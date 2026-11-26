@@ -15,6 +15,11 @@ Training data (--data):
 - 'questions': the same data as the learned interventions: the subagent-written training questions in the Q:/A:
   format (loss on the answer tokens) and, with --doc_lm_weight > 0, the document text in chunks of --chunk_tokens
   (next-token loss on every token).
+- 'prag_qa': the generated question-answer pairs of 'prag', but trained like 'questions' (Q:/A: format, no passage in
+  context, loss on the answer tokens only): the same data and loss as learn_document_intervention.py
+  --train_source prag, so that LoRA and learned vectors can be compared on equal data.
+
+--target_modules and --layers (default: all layers) make smaller LoRAs, e.g. rank 1 on down_proj of two layers.
 
 Differences from PRAG, on purpose: one LoRA per document (trained on all its passages) instead of one per 100-word
 passage; float16 base weights with float32 LoRA parameters and loss scaling instead of float32 (16 GB GPU); optional
@@ -59,9 +64,11 @@ if __name__ == "__main__":
     parser.add_argument('--questions', type=str, default='filtered_v2.json')
     parser.add_argument('--augmented', type=str, default='prag_augmented.json')
     parser.add_argument('--save_path', type=str, required=True)
-    parser.add_argument('--data', type=str, required=True, choices=['prag', 'questions'])
+    parser.add_argument('--data', type=str, required=True, choices=['prag', 'questions', 'prag_qa'])
     parser.add_argument('--doc_lm_weight', type=float, default=0.0, help="--data questions: weight of the document-text examples")
     parser.add_argument('--chunk_tokens', type=int, default=256)
+    parser.add_argument('--target_modules', type=str, nargs='+', default=['down_proj', 'gate_proj', 'up_proj'])
+    parser.add_argument('--layers', type=int, nargs='+', default=None, help='layers that get a LoRA (default: all)')
     parser.add_argument('--rank', type=int, default=2)
     parser.add_argument('--alpha', type=float, default=32)
     parser.add_argument('--lr', type=float, default=3e-4)
@@ -82,8 +89,8 @@ if __name__ == "__main__":
         p.requires_grad_(False)
     set_seed(args.seed)
     os.makedirs(args.save_path, exist_ok=True)
-    model = get_peft_model(base, LoraConfig(task_type=TaskType.CAUSAL_LM, target_modules=['down_proj', 'gate_proj', 'up_proj'],
-                                            r=args.rank, lora_alpha=args.alpha, lora_dropout=0.0))
+    model = get_peft_model(base, LoraConfig(task_type=TaskType.CAUSAL_LM, target_modules=args.target_modules,
+                                            layers_to_transform=args.layers, r=args.rank, lora_alpha=args.alpha, lora_dropout=0.0))
     model.eval()  # no dropout anywhere; LoRA parameters still get gradients
     lora_params = [p for p in model.parameters() if p.requires_grad]
     assert all(p.dtype == torch.float32 for p in lora_params)
@@ -93,8 +100,8 @@ if __name__ == "__main__":
     device = base.device
 
     docs, data = load_documents(args.data_dir, args.questions)
-    augmented = {a['doc_id']: a for a in json.load(open(f'{args.data_dir}/{args.augmented}'))} if args.data == 'prag' else None
-    train_items = make_train_items('prag' if args.data == 'prag' else 'questions', augmented)
+    augmented = {a['doc_id']: a for a in json.load(open(f'{args.data_dir}/{args.augmented}'))} if args.data != 'questions' else None
+    train_items = make_train_items('questions' if args.data == 'questions' else 'prag', augmented)
     qa_prompt = lambda q: bare_prompt(q, 'x', model_config)
     chat_prompt = lambda q: tokenizer.apply_chat_template([{'role': 'user', 'content': prag_user_message(q)}], tokenize=False,
                                                           add_generation_prompt=True, enable_thinking=False)
@@ -136,8 +143,10 @@ if __name__ == "__main__":
         return inner.lm_head(hidden[torch.arange(len(last), device=device), last]).float()
 
     def plain(ids, mask, positions, last):
+        """Unmodified model, in chunks of --eval_batch_size prompts (hundreds of contrast questions don't fit at once)."""
         with torch.no_grad(), model.disable_adapter():
-            return last_logits(ids, mask, positions, last)
+            return torch.cat([last_logits(ids[k:k + args.eval_batch_size], mask[k:k + args.eval_batch_size], None,
+                                          last[k:k + args.eval_batch_size]) for k in range(0, len(ids), args.eval_batch_size)])
 
     general_batch = encode([qa_prompt(t) for t in GENERAL_TRAIN_QUESTIONS], [None] * len(GENERAL_TRAIN_QUESTIONS), tokenizer, device)
     general_ref = torch.log_softmax(plain(*general_batch[:3], general_batch[2]), -1) if args.contrast_weight > 0 else None

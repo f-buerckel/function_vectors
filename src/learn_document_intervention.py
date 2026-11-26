@@ -94,6 +94,8 @@ if __name__ == "__main__":
     parser.add_argument('--questions', type=str, default='filtered.json', help='question file in --data_dir')
     parser.add_argument('--train_source', type=str, default='questions', choices=['questions', 'prag'])
     parser.add_argument('--augmented', type=str, default='prag_augmented.json', help='--train_source prag: file in --data_dir')
+    parser.add_argument('--train_batch_size', type=int, default=0,
+                        help='question-answer items per forward pass, gradients accumulated over the whole set (0: all at once)')
     parser.add_argument('--qa_weight', type=float, default=1.0, help='weight of the question-answer loss')
     parser.add_argument('--doc_lm_weight', type=float, default=0.0, help='weight of next-token loss on the document text')
     parser.add_argument('--chunk_tokens', type=int, default=256)
@@ -162,10 +164,17 @@ if __name__ == "__main__":
         return [t.to(device) for t in (input_ids, mask, rows_last, out_positions, targets)]
 
     def plain(ids, mask, positions, last):
-        """Unmodified model's float32 logits at each prompt's last token (output head only there, to save memory)."""
+        """
+        Unmodified model's float32 logits at each prompt's last token (output head only there, to save memory), in
+        chunks of --eval_batch_size prompts (hundreds of generated contrast questions don't fit in one batch).
+        """
+        out = []
         with torch.no_grad():
-            hidden = model.model(input_ids=ids, attention_mask=mask).last_hidden_state
-            return logits_at_positions(model, hidden, last[:, None], already_normed=True)[:, 0]
+            for k in range(0, len(ids), args.eval_batch_size):
+                c = slice(k, k + args.eval_batch_size)
+                hidden = model.model(input_ids=ids[c], attention_mask=mask[c]).last_hidden_state
+                out.append(logits_at_positions(model, hidden, last[c][:, None], already_normed=True)[:, 0])
+        return torch.cat(out)
 
     general_batch = encode([prompt(q) for q in GENERAL_TRAIN_QUESTIONS], [None] * len(GENERAL_TRAIN_QUESTIONS), tokenizer, device)
     unmodified_cache = {}
@@ -207,11 +216,17 @@ if __name__ == "__main__":
             own_loss, contrast_loss = 0.0, 0.0
             with torch.enable_grad():
                 if args.qa_weight > 0:
-                    logits = intervention.run(ids, mask, pos(last), last, cache=caches['own'], out_positions=out_pos)
-                    part = args.qa_weight * ce(logits, targets)
-                    (part * args.loss_scale).backward()
-                    own_loss += part.item()
-                    del logits, part
+                    # mean cross-entropy over all answer tokens of all items, accumulated chunk by chunk
+                    n_tokens = (targets != -100).sum()
+                    for chunk in torch.arange(len(ids), device=device).split(args.train_batch_size or len(ids)):
+                        logits = intervention.run(ids[chunk], mask[chunk], pos(last[chunk]), last[chunk], cache=caches['own'],
+                                                  cache_rows=chunk, out_positions=out_pos[chunk])
+                        part = args.qa_weight * torch.nn.functional.cross_entropy(
+                            logits.reshape(-1, logits.shape[-1]), targets[chunk].reshape(-1), ignore_index=-100,
+                            reduction='sum') / n_tokens
+                        (part * args.loss_scale).backward()
+                        own_loss += part.item()
+                        del logits, part
                 if doc_batch is not None:
                     cidx = torch.randperm(len(doc_batch[0]), generator=generator)[:args.doc_chunks_per_step].to(device)
                     d = [t[cidx] for t in doc_batch]
