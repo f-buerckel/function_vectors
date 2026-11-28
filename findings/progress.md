@@ -195,6 +195,17 @@ One short entry per experiment, newest last. Details are in each experiment's `R
   - PRAG LoRA with contrast: held-out 22/90; general answers drifting into the document fall from 67 to 1 of 240.
   - LoRA at learning rate 1e-3 diverged; the small LoRA was dropped for time.
 
+## 18. Dense, reworded generated questions (2026-11-27/28, branch `document-interventions`)
+
+[`2026-11-28_qwen3-4b_dense_questions`](2026-11-28_qwen3-4b_dense_questions/README.md) · commit `a501a3c`
+
+- **Changed from 17:** Qwen3-4B writes a question for every sentence, each in three wordings (3,051 pairs instead of 645). Pairs answering a held-out fact are removed, so the 70 test phrasings measure transfer. A LoRA near the vectors' size (98,304 numbers). The full LoRA hung the GPU on every try.
+- **Results:**
+  - Coverage of the trained facts rises only from 43 to 50 of 70. For the 20 uncovered facts, the generated questions mention the fact but ask for something else. Uncovered facts are never answered (0 of 20).
+  - Vectors: 13 of 70 test phrasings (12 in experiment 17), although 93% of the training pairs are right. For 29 of 47 covered facts every matching training pair is right and the test phrasing wrong.
+  - Small LoRA at 3e-4: 19 of 70 test phrasings while fitting 27% of its training pairs; undertrained. At 1e-3 it diverged.
+  - Held-out facts: 1 and 0 of 90, as intended. One seed, unmatched optimisers.
+
 ## Next
 
-Generate denser questions (every subagent fact covered, several phrasings each) and retrain vectors and LoRA on them; a LoRA as small as the vectors; then the remaining 54 wiki2026 documents. See the README of experiment 17.
+A validated PRAG baseline: run PRAG's official code on its own benchmarks on the TCML cluster and match the paper's numbers; then train the vectors in that pipeline on the same data, with equal tuning and several seeds. Later: questions that ask for every fact of a sentence (answer-first generation). See the README of experiment 18.

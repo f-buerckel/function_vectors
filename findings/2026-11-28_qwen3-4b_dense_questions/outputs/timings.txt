@@ -1,0 +1,27 @@
+augment exit 0 1189 s
+vec_dense_layers8_all start Fri Nov 27 12:42:40 CET 2026
+vec_dense_layers8_all exit 1 51 s
+lora_dense_small_lr1e-3_c1 start Fri Nov 27 12:43:31 CET 2026
+lora_dense_small_lr1e-3_c1 exit 0 4218 s
+lora_dense_small_lr3e-4_c1 start Fri Nov 27 13:53:50 CET 2026
+lora_dense_small_lr3e-4_c1 exit 0 4216 s
+lora_dense_c1 start Fri Nov 27 15:04:06 CET 2026
+vec_dense_layers8_all start (try 1) Fri Nov 27 20:00:40 CET 2026
+run3 stopped by hand Fri Nov 27 21:31:13 CET 2026 to speed up the evaluation
+vec_dense_layers8_all start (try 1) Fri Nov 27 22:20:29 CET 2026
+vec_dense_layers8_all exit 1 1500 s
+vec_dense_layers8_all start (try 2) Fri Nov 27 22:45:29 CET 2026
+vec_dense_layers8_all exit 1 1560 s
+lora_dense_c1 start (try 1) Fri Nov 27 23:11:29 CET 2026
+lora_dense_c1: log unchanged for 60 min, killed Sat Nov 28 00:58:30 CET 2026
+lora_dense_c1 exit 1 6431 s
+lora_dense_c1 start (try 2) Sat Nov 28 00:58:40 CET 2026
+lora_dense_c1: log unchanged for 60 min, killed Sat Nov 28 02:45:41 CET 2026
+lora_dense_c1 exit 1 6431 s
+smoke vec_fly start Sat Nov 28 02:46:05 CET 2026
+smoke vec_fly exit 0 Sat Nov 28 02:49:39 CET 2026
+vec_dense_layers8_all start (try 1) Sat Nov 28 02:49:39 CET 2026
+vec_dense_layers8_all exit 1 1921 s
+vec_dense_layers8_all start (try 2) Sat Nov 28 03:21:40 CET 2026
+vec_dense_layers8_all start (try 1) Sat Nov 28 14:43:35 CET 2026
+vec_dense_layers8_all exit 0 6509 s

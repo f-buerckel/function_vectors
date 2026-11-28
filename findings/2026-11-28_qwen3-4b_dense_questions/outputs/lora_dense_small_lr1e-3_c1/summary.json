@@ -1,0 +1,71 @@
+{
+  "args": {
+    "model_name": "Qwen/Qwen3-4B",
+    "data_dir": "../dataset_files/knowledge/wiki2026",
+    "questions": "filtered_v2.json",
+    "augmented": "dense_augmented.json",
+    "save_path": "../results/exp18/lora_dense_small_lr1e-3_c1",
+    "data": "prag_qa",
+    "doc_lm_weight": 0.0,
+    "chunk_tokens": 256,
+    "target_modules": [
+      "down_proj"
+    ],
+    "layers": [
+      24,
+      26,
+      29,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "rank": 1,
+    "alpha": 32,
+    "lr": 0.001,
+    "epochs": 2,
+    "contrast_weight": 1.0,
+    "contrast_per_step": 16,
+    "n_contrast_docs": 6,
+    "eval_formats": [
+      "qa"
+    ],
+    "max_new_tokens": 48,
+    "eval_batch_size": 32,
+    "max_docs": null,
+    "device": "cuda",
+    "seed": 42
+  },
+  "numbers_per_document": 98304,
+  "n_docs": 10,
+  "n_examples_per_document": {
+    "d002": 468,
+    "d016": 207,
+    "d025": 249,
+    "d026": 183,
+    "d031": 147,
+    "d032": 132,
+    "d048": 348,
+    "d049": 432,
+    "d050": 456,
+    "d056": 429
+  },
+  "formats": {
+    "qa": {
+      "train_right": 0.09931170108161258,
+      "test_right": 0.02857142857142857,
+      "two_hop_right": 0.1111111111111111,
+      "held_out_fact_right": 0.03333333333333333,
+      "held_out_fact_right_unmodified": 0.0,
+      "test_right_unmodified": 0.02857142857142857,
+      "two_hop_right_unmodified": 0.0,
+      "held_out_docs_unchanged": 0.03550295857988166,
+      "held_out_docs_gives_own_answer": 0.01775147928994083,
+      "held_out_docs_right": 0.023668639053254437,
+      "general_right": 0.9458333333333333,
+      "general_right_unmodified": 1.0,
+      "general_unchanged": 0.3
+    }
+  }
+}
