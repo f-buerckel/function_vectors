@@ -174,9 +174,13 @@ if __name__ == "__main__":
                 optimizer.zero_grad()
                 with torch.enable_grad():
                     x = torch.tensor([ids], device=device)
-                    logits = inner(input_ids=x).logits[0, :-1].float()
-                    own = weight * torch.nn.functional.cross_entropy(logits, torch.tensor(labels[1:], device=device),
-                                                                     ignore_index=-100)
+                    # output head only at positions that enter the loss (same loss): the full head over every position
+                    # hung the GPU on some shapes (ROCm 7.2.1 under WSL2, 2026-11-27)
+                    target = torch.tensor(labels[1:], device=device)
+                    at = (target != -100).nonzero()[:, 0]
+                    hidden = inner.model(input_ids=x).last_hidden_state[0, :-1]
+                    logits = inner.lm_head(hidden[at]).float()
+                    own = weight * torch.nn.functional.cross_entropy(logits, target[at])
                     scaler.scale(own).backward()
                     del logits
                     contrast = 0.0

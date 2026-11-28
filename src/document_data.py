@@ -36,17 +36,19 @@ def held_out_facts(q):
     return [f for f in q['facts'] if f.get('split', 'trained') == 'held_out']
 
 
-def make_train_items(source, augmented=None):
+def make_train_items(source, augmented=None, original_wording_only=False):
     """
     Returns train_items(q) -> [(question, answer, [answers], item_id)]. For 'prag', every generated question-answer pair
-    of the document's passages (augmented: {doc_id: augmentation record}).
+    of the document's passages (augmented: {doc_id: augmentation record}). original_wording_only: leave out the
+    rewordings of augment_documents_dense.py (pairs with 'variant' > 0); item ids stay the same.
     """
     if source == 'questions':
         return lambda q: [(t, f['answer'], answers_of(f), f"{f['fact_id']}_train{j}")
                           for f in trained_facts(q) for j, t in enumerate(f['train'])]
     assert source == 'prag' and augmented is not None
     return lambda q: [(a['question'], a['answer'], [a['answer']], f"{q['doc_id']}_{p['pid']}_qa{j}")
-                      for p in augmented[q['doc_id']]['passages'] for j, a in enumerate(p['qa'])]
+                      for p in augmented[q['doc_id']]['passages'] for j, a in enumerate(p['qa'])
+                      if not (original_wording_only and a.get('variant', 0) > 0)]
 
 
 def test_items(q):

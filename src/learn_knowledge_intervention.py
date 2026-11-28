@@ -33,8 +33,33 @@ class PrefixCache:
     forward pass, because nothing below start_layer depends on the intervention.
     """
 
-    def __init__(self, model, input_ids, attention_mask, start_layer):
+    def __init__(self, model, input_ids, attention_mask, start_layer, chunk_size=None):
+        """
+        chunk_size: run the frozen layers on at most this many prompts at a time and join the results (same values;
+        for batches whose activations don't fit in memory at once). The batch's prompts are padded to one length.
+        """
         self.model, self.start_layer, self.batch_size = model, start_layer, input_ids.shape[0]
+        if chunk_size is None or self.batch_size <= chunk_size:
+            self.hidden, self.kwargs = self._run(input_ids, attention_mask)
+            return
+        if chunk_size == input_ids.shape[1]:
+            chunk_size -= 1  # so that shared tensors of length T (e.g. cache_position) aren't taken for per-prompt ones
+        parts =[self._run(input_ids[k:k + chunk_size], attention_mask[k:k + chunk_size])
+                 for k in range(0, self.batch_size, chunk_size)]
+        first = parts[0][1]
+
+        def join(values, ref):
+            # per-prompt tensors (first dimension = the first chunk's size) are joined, shared ones kept once
+            if isinstance(ref, torch.Tensor) and ref.dim() > 0 and ref.shape[0] == chunk_size:
+                return torch.cat(values)
+            if isinstance(ref, tuple):
+                return tuple(join([v[j] for v in values], ref[j]) for j in range(len(ref)))
+            return ref
+
+        self.hidden = torch.cat([h for h, _ in parts])
+        self.kwargs = {k: join([kw[k] for _, kw in parts], first[k]) for k in first}
+
+    def _run(self, input_ids, attention_mask):
         captured = {}
 
         def pre_hook(module, args, kwargs):
@@ -42,15 +67,15 @@ class PrefixCache:
             captured['kwargs'] = {k: v for k, v in kwargs.items() if k != 'hidden_states'}
             raise _StopForward
 
-        handle = model.model.layers[start_layer].register_forward_pre_hook(pre_hook, with_kwargs=True)
+        handle = self.model.model.layers[self.start_layer].register_forward_pre_hook(pre_hook, with_kwargs=True)
         try:
             with torch.no_grad():
-                model.model(input_ids=input_ids, attention_mask=attention_mask, use_cache=False)
+                self.model.model(input_ids=input_ids, attention_mask=attention_mask, use_cache=False)
         except _StopForward:
             pass
         finally:
             handle.remove()
-        self.hidden, self.kwargs = captured['hidden'].detach(), captured['kwargs']
+        return captured['hidden'].detach(), captured['kwargs']
 
     def _select(self, value, rows):
         if isinstance(value, torch.Tensor) and value.dim() > 0 and value.shape[0] == self.batch_size and self.batch_size > 1:
@@ -142,11 +167,13 @@ class Intervention:
                 return logits_at_positions(self.model, hidden, out_positions, already_normed=True)
             if cache is not None:
                 return cache.last_logits(cache_rows, last)
-            logits = self.model(input_ids=input_ids, attention_mask=attention_mask).logits
+            # output head only at the last tokens: the full head over all positions (e.g. 32 x 89 tokens) hangs the GPU
+            # (ROCm 7.2.1 under WSL2, 2026-11-27), and is wasted work
+            hidden = self.model.model(input_ids=input_ids, attention_mask=attention_mask).last_hidden_state
+            return logits_at_positions(self.model, hidden, last[:, None], already_normed=True)[:, 0]
         finally:
             for handle in handles:
                 handle.remove()
-        return logits[rows, last].float()
 
     def n_numbers(self):
         return sum(p.numel() for p in self.params.values())

@@ -64,7 +64,11 @@ def encode_with_answers(prompts, answers, tokenizer, device):
 
 
 def generate(forward, prompts, tokenizer, device, n_new, batch_size):
-    """Greedy answers with the intervention at each prompt's last token (no cache; first line of the answer)."""
+    """
+    Greedy answers with the intervention at each prompt's last token (no cache; first line of the answer).
+    A batch stops early once every answer's first line is complete (a newline after non-blank text): only the first
+    line is kept, so the answers are the same as after all n_new tokens.
+    """
     out = []
     for start in range(0, len(prompts), batch_size):
         chunk = prompts[start:start + batch_size]
@@ -77,7 +81,9 @@ def generate(forward, prompts, tokenizer, device, n_new, batch_size):
             mask = torch.cat([mask, torch.zeros_like(mask[:, :1])], 1)
             current = current + 1
             ids[rows, current], mask[rows, current] = token, 1
-        texts = tokenizer.batch_decode(torch.stack(new, 1).tolist(), skip_special_tokens=True)
+            texts = tokenizer.batch_decode(torch.stack(new, 1).tolist(), skip_special_tokens=True)
+            if all('\n' in t.lstrip() for t in texts):
+                break
         out += [t.strip().split('\n')[0].strip() for t in texts]
     return out
 
@@ -107,6 +113,10 @@ if __name__ == "__main__":
     parser.add_argument('--contrast_weight', type=float, default=1.0)
     parser.add_argument('--n_contrast_docs', type=int, default=6)
     parser.add_argument('--other_questions_per_step', type=int, default=24)
+    parser.add_argument('--other_on_the_fly', action='store_true',
+                        help="compute the unmodified model's outputs and the intervened run for each step's sampled "
+                             "other-document questions when needed, instead of caching them for all of them up front "
+                             "(same loss; for thousands of generated contrast questions, whose cache runs out of memory)")
     parser.add_argument('--steps', type=int, default=300)
     parser.add_argument('--lr', type=float, default=0.1)
     parser.add_argument('--loss_scale', type=float, default=1024.0)
@@ -114,6 +124,8 @@ if __name__ == "__main__":
     parser.add_argument('--early_stop', action='store_true')
     parser.add_argument('--max_new_tokens', type=int, default=48)
     parser.add_argument('--eval_batch_size', type=int, default=32)
+    parser.add_argument('--eval_train_original_only', action='store_true',
+                        help='evaluate the own training pairs in their original wording only (not the rewordings)')
     parser.add_argument('--max_docs', type=int, default=None, help='for quick tests')
     parser.add_argument('--device', type=str, default='cuda')
     parser.add_argument('--seed', type=int, default=42)
@@ -137,6 +149,7 @@ if __name__ == "__main__":
     augmented = ({a['doc_id']: a for a in json.load(open(f'{args.data_dir}/{args.augmented}'))}
                  if args.train_source == 'prag' else None)
     train_items = make_train_items(args.train_source, augmented)
+    eval_train_items = make_train_items(args.train_source, augmented, original_wording_only=args.eval_train_original_only)
     heads = [(int(l), int(h)) for l, h, _ in json.load(open(args.heads_from))['top_heads'][:args.n_heads]]
 
     def make_intervention():
@@ -195,18 +208,20 @@ if __name__ == "__main__":
         caches = {'own': None, 'general': None, 'other': None}
         if args.fast:
             start = intervention.start_layer()
-            caches = {'own': PrefixCache(model, ids, mask, start),
-                      'general': PrefixCache(model, general_batch[0], general_batch[1], start),
-                      'other': PrefixCache(model, other_batch[0], other_batch[1], start)}
+            cs = args.eval_batch_size  # lower layers in chunks: thousands of generated questions don't fit at once
+            caches = {'own': PrefixCache(model, ids, mask, start, chunk_size=cs),
+                      'general': PrefixCache(model, general_batch[0], general_batch[1], start, chunk_size=cs),
+                      'other': None if args.other_on_the_fly else
+                               PrefixCache(model, other_batch[0], other_batch[1], start, chunk_size=cs)}
             if doc_batch is not None:
                 caches['doc'] = PrefixCache(model, doc_batch[0], doc_batch[1], start)
         general_ref = torch.log_softmax(plain(*general_batch[:3], general_batch[2]), -1)
-        other_ref = torch.log_softmax(plain(*other_batch[:3], other_batch[2]), -1)
+        other_ref = None if args.other_on_the_fly else torch.log_softmax(plain(*other_batch[:3], other_batch[2]), -1)
 
         optimizer = torch.optim.Adam(list(intervention.params.values()), lr=args.lr)
         generator = torch.Generator().manual_seed(args.seed + i)
         kl = lambda new, ref: torch.nn.functional.kl_div(new, ref, log_target=True, reduction='batchmean')
-        losses = []
+        losses, n_skipped = [], 0
         for step in range(args.steps):
             optimizer.zero_grad()
             # Each loss part is backpropagated on its own (same total gradient), so only one graph is in memory at a
@@ -245,9 +260,19 @@ if __name__ == "__main__":
                     (args.contrast_weight * part * args.loss_scale).backward()
                     contrast_loss += part.item()
                     del new_general, part
+                    if other_ref is None:
+                        ref = torch.log_softmax(plain(*sub[:3], sub[2]), -1)
+                        # questions whose unmodified output isn't finite (the LoRA run saw a NaN contrast loss on
+                        # d026) are left out of this step's contrast, instead of stopping the run
+                        keep = torch.isfinite(ref).all(-1)
+                        if not keep.all():
+                            n_skipped += int((~keep).sum())
+                            idx, sub, ref = idx[keep], [t[keep] for t in sub], ref[keep]
+                    else:
+                        ref = other_ref[idx]
                     new_other = torch.log_softmax(intervention.run(sub[0], sub[1], pos(sub[2]), sub[2], cache=caches['other'],
                                                                    cache_rows=idx), -1)
-                    part = kl(new_other, other_ref[idx])
+                    part = kl(new_other, ref)
                     (args.contrast_weight * part * args.loss_scale).backward()
                     contrast_loss += part.item()
                     del new_other, part
@@ -260,7 +285,8 @@ if __name__ == "__main__":
                 break
         curves[doc_id] = losses
         learned[doc_id] = {str(k): p.detach().cpu() for k, p in intervention.params.items()}
-        print(f"{doc_id}: {len(losses)} steps, final own loss {losses[-1][0]:.4f}, contrast loss {losses[-1][1]:.4f}", flush=True)
+        print(f"{doc_id}: {len(losses)} steps, final own loss {losses[-1][0]:.4f}, contrast loss {losses[-1][1]:.4f}"
+              + (f", {n_skipped} non-finite contrast references skipped" if n_skipped else ""), flush=True)
         del caches, optimizer
         torch.cuda.empty_cache()  # long runs otherwise fragment GPU memory (out of memory on the 9th document)
 
@@ -268,7 +294,7 @@ if __name__ == "__main__":
         with torch.no_grad():
             answer = lambda forward: lambda prompts: generate(forward, prompts, tokenizer, device, args.max_new_tokens,
                                                               args.eval_batch_size)
-            rows += evaluate_document(q, held_out_docs, train_items, prompt,
+            rows += evaluate_document(q, held_out_docs, eval_train_items, prompt,
                                       answer(lambda a, b, c, d: intervention.run(a, b, pos(c), d)), answer(plain),
                                       unmodified_cache)
 
