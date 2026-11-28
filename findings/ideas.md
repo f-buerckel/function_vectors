@@ -38,3 +38,139 @@ This differs from the paper: there, the query is a word that doesn't appear in t
 - **Comparability:** FVs built from different heads live in different coordinates, so cosine similarity, mean subtraction and the twin test become harder to interpret.
 
 **To compare:** per-person against shared heads on the same people and held-out questions, once injection works.
+
+## Directions from a discussion on avoiding per-document questions (2026-11-27)
+
+**Code at the time:** commit `c21be8d925a2cc195ec3988f9fba842e86467bcd` (branch `document-interventions`)
+
+**Core problem.** PRAG-style modules and our learned vectors are trained on generated questions about each document, so what they learn is limited to those questions. Training on the document text alone stores facts that the model can't retrieve when asked (Allen-Zhu & Li, Physics of LMs 3.1). The ideas below separate *storing* a document, which needs no questions, from *retrieving* from storage, which is a general skill learned once across many documents.
+
+Literature claims below come from abstracts, search snippets or memory and are not checked against the full papers.
+
+### 1. Context distillation instead of answer cross-entropy
+
+**Idea.** Keep the exp 17 carrier (one learned vector per layer) and swap only the objective. Teacher: frozen model with document + question. Student: frozen model with question + vectors. Loss: KL between their distributions over the teacher's answer tokens, optionally plus matching hidden states at question and answer positions (Deep Context Distillation, Caccia et al. 2025).
+
+**Prompts.** Generated questions mixed with generic ones (summarise, continue, paraphrase), plus unrelated questions so the vectors learn to stay silent.
+
+**To compare:**
+- Cross-entropy against distillation, same vectors. If distillation wins, the objective was the bottleneck; if both plateau at the same level, the carrier is.
+- A LoRA trained with the identical distillation loss, to tell a weak objective from a weak carrier.
+- Vectors added at all positions against only the last token (global mode against lookup cue).
+- Accuracy against document length for vectors and LoRA, as a direct measure of the vectors' capacity.
+
+**Test of the core problem.** Train on some question types (who/what), evaluate on held-out ones (when/how many, paraphrased, multi-hop).
+
+### 2. Shared reading vector plus text-only document modules
+
+**Idea.** Combines PRAG, function vectors and context distillation. Each document gets a LoRA trained only on its text, or by distillation on its chunks, with no questions about it. One vector shared by all documents encodes the task "answer from what the module stored". Questions are needed only once, on a set of training documents.
+
+**Hypothesis.** Text-only fine-tuning stores the facts but leaves them unretrievable; if retrieval is a general skill, one vector can carry it across documents.
+
+**Two ways to get the vector:**
+1. Extracted, FV style: mean last-token activation difference between the model with the document in context and the LoRA model without it, over many (document, question) pairs. Needs only forward passes.
+2. Trained: freeze the per-document LoRAs and optimise the shared vector by distillation across the training documents.
+
+**Experiments:**
+- QA on held-out documents with text-only LoRAs, with and without the vector. References: standard PRAG (QA-trained LoRA) and the document in context.
+- Transfer of a vector built from some question types to others.
+- Layer sweep for where the vector is added; activation patching between teacher and student to see where they diverge.
+- Ablation: vector on the base model without a LoRA. A gain there means it leaks answers or priors rather than unlocking stored knowledge.
+
+**Check first that the facts are stored:** after text-only fine-tuning, prompt with the passage's own preceding sentences and see whether the model completes the fact. If it doesn't, no vector can help.
+
+**Possible overlap:** *Decoupling Knowledge and Task Subspaces for Composable PRAG* (arXiv 2604.26768) and Jiang et al. 2024 (instruction tuning before continued pretraining). Read before building.
+
+#### 2b. Two stages per document: text LoRA, then vectors that activate it (added 2026-11-27)
+
+**Idea.** The per-document version of idea 2. Stage 1: train a LoRA on next-token prediction of the document text, so the whole document goes into the weights without any questions. Stage 2: learn vectors added to the residual stream at chosen layers and positions, trained on QA about that document. The hope is that the vectors don't store answers but learn to *activate* knowledge already stored in the LoRA, so the model can answer questions that weren't trained, as long as the facts are in the text.
+
+**Why the LoRA should stay frozen in stage 2.** If it is trainable, the easiest way to reduce QA loss is to store the training answers in the LoRA itself, and the bottleneck comes back. The vectors have little capacity, so with a frozen LoRA they can't memorise the answers and have to learn to read from it. Less protective options if the LoRA has to adapt:
+- Trainable LoRA, but keep the next-token loss on the document alongside the QA loss.
+- Trainable LoRA with a much lower learning rate, or only some layers.
+
+**Experiment.** Same document; test questions drawn from types held out from training.
+
+| Setup | Stage 1 | Stage 2 |
+|---|---|---|
+| A: standard PRAG | — | LoRA on QA |
+| B: text only | LoRA on next tokens | — |
+| C: LoRA frozen | LoRA on next tokens | vectors on QA |
+| D: everything trainable | LoRA on next tokens | vectors + LoRA on QA (optionally + next-token loss) |
+
+**Reading the results:**
+- C or D beats A on held-out questions: stage 1 reduced the question bottleneck.
+- C works: the vectors act as a reader of stored knowledge. This is the most interesting outcome.
+- D ≈ A: QA training overwrote stage 1.
+- B fails but C succeeds: facts were stored, and retrieval was the missing piece.
+- Control: the same vectors on the base model without the LoRA. A gain there means they carry answers or priors, not activation.
+
+**Check first that the facts are stored.** After stage 1, prompt with the passage's own preceding text and see whether the model completes the facts. If not, the bottleneck is storage and C and D can't work. The LoRA would then need paraphrase augmentation (Allen-Zhu & Li) or distillation first. *Rethinking LoRA Memory Through the Lens of KV Cache Compression* (arXiv 2606.05698) reports next-token-only document LoRAs stay close to the base model's no-context behaviour, so this check may fail.
+
+**Afterwards.** If C works per document, test whether vectors learned on other documents work on a new one (idea 2). That removes per-document questions entirely. Jiang et al. 2024 and Allen-Zhu & Li suggest the retrieval skill transfers across documents.
+
+**Cost.** Per document this is a few hundred steps per stage on one short text, minutes on one GPU for a few-billion-parameter model. It only gets expensive across thousands of documents.
+
+**Related work (abstracts only, none does this exact combination):**
+- Caccia et al. 2025, Knowledge Modules (arXiv 2503.08727): document LoRAs plus a separate "Knowledge Extractor" LoRA for QA. Same structure with a LoRA in place of vectors, but the document modules are trained by distillation, not next-token prediction.
+- D-PRAG / Orthogonal Subspace Decomposition (arXiv 2604.26768, code https://github.com/oneal2000/OSD): a shared Task LoRA plus per-document Knowledge LoRAs in an orthogonal subspace.
+- Simple Mechanistic Explanations for Out-Of-Context Reasoning (arXiv 2507.08218): fine-tuning LoRAs behave largely like steering vectors, so vectors and LoRA may do overlapping jobs.
+- Cache2LoRA (arXiv 2610.24107): not read yet, looks relevant.
+
+### 3. Hidden tokens per sentence as extreme input compression
+
+**Idea.** One learned token per document sentence, placed before the question, optimised per document by distillation (question tokens attend to these tokens as they would to the document in the teacher). Roughly 20–30x compression; one token per paragraph would be about 100x.
+
+**Design choices:**
+- Input embedding only (`d_model` parameters per token) against keys and values at every layer (L times more, more capacity).
+- Initialise each token from the teacher's hidden state at the end of its sentence (Cartridges reports initialisation matters).
+- Auxiliary loss without questions: each token reconstructs its own sentence. Combined with distillation, this reduces the dependence on questions.
+- Train a document's tokens jointly, so references across sentences ("she" in sentence 5) still resolve.
+
+**Evaluation:**
+- Sweep the ratio: one token per half sentence, sentence, two sentences, paragraph.
+- Baseline at the same token budget: a plain-text summary with as many ordinary tokens as hidden tokens. Learned tokens have to beat it to justify the training cost.
+- Split questions into exact details (numbers, names) and gist; compression usually loses details first.
+- Check whether a question attends to the token of the sentence that holds the answer.
+
+**Relation to existing work.** xRAG maps a retriever embedding to one token per passage with a trained projector (no cost per document, loses details and multi-hop). Cartridges optimises keys and values per corpus without tying them to sentences. Kuratov et al. 2025 optimise one input vector per text for reconstruction only. ICAE uses an encoder to produce memory tokens. Per-document optimisation + sentence-level tokens + distillation in one method: no paper known to us, but not searched yet.
+
+### 4. Carrier spectrum at matched parameter counts
+
+**Idea.** Train carriers of increasing capacity with the same distillation loss and place them on one curve of recall against parameters:
+1. One vector per layer added everywhere (acts mostly as a mode switch).
+2. A few prefix positions per layer (read selectively by attention).
+3. Many prefix positions with learned keys and values (Cartridges).
+4. LoRA as reference.
+
+**Counts for Llama-3.1-8B.** A vector per head, layer and position in each head's own space costs `L · d_model` = 131k parameters per position (a full `d_model` vector per head collapses to the same thing). 100 positions ≈ 13M. A rank-8 LoRA on q and v ≈ 3.4M, equal to about 26 positions.
+
+**Expected result.** If the constant vector is much worse on fact recall but equal on style or task behaviour, that confirms the split between mode (vector) and facts (positions or LoRA).
+
+### 5. Residual-stream diagnostics for learned vectors
+
+Measurements motivated by the residual stream as a limited shared memory (Elhage et al. 2021, *A Mathematical Framework*; Elhage et al. 2022, *Toy Models of Superposition*):
+- **Where the document acts:** run a question with and without the document in context and take the hidden-state difference per token and layer. If it concentrates on entity tokens and the last token (as in Geva et al. 2023), target those positions and layers.
+- **Relative size:** the vector's norm as a fraction of the residual norm per layer. Residual norm grows with depth, so layer comparisons may otherwise measure scale, not location.
+- **Overlap between documents:** cosine similarity and subspace overlap of vectors for different documents. A shared subspace predicts interference when combining several.
+- **Content:** project vectors onto unembedding directions and onto the top principal components of activations with the document in context.
+
+### Considered and set aside: locating facts by weight changes
+
+Tracking which parameters change most during text fine-tuning, per step and passage, to find where each fact is stored. Probably won't work: updates are diffuse, later steps overwrite earlier ones, and localisation barely predicts the best layer to edit (Hase et al. 2023). A per-passage weight delta is also just a per-passage adapter again. Activation patching (idea 5) is the better localisation tool.
+
+### References
+
+- Caccia et al. 2025, Deep Context Distillation: https://arxiv.org/abs/2503.08727
+- Eyuboglu et al., Cartridges (ICLR 2026): https://arxiv.org/abs/2506.06266
+- Cartridges at Scale: https://arxiv.org/abs/2606.04557
+- Doc-to-LoRA (ICML 2026): https://arxiv.org/abs/2602.15902
+- Context Distillation as Latent Memory Management: https://arxiv.org/abs/2605.28889
+- Knowledge-distilled parametric RAG (Findings of ACL 2026): https://arxiv.org/abs/2509.01088
+- Decoupling Knowledge and Task Subspaces for Composable PRAG: https://arxiv.org/abs/2604.26768
+- Where Should a Document Live: https://arxiv.org/abs/2609.17346
+- Rethinking LoRA Memory Through the Lens of KV Cache Compression: https://arxiv.org/abs/2606.05698
+- Simple Mechanistic Explanations for Out-Of-Context Reasoning: https://arxiv.org/abs/2507.08218
+- Cache2LoRA: https://arxiv.org/abs/2610.24107
+- A Mathematical Framework for Transformer Circuits: https://transformer-circuits.pub/2021/framework/index.html
+- Recalled but not looked up here: Allen-Zhu & Li (Physics of LMs 3.1), Jiang et al. 2024, Geva et al. 2023, Hase et al. 2023, Kuratov et al. 2025, xRAG, ICAE, KBLaM, Snell et al. 2023.

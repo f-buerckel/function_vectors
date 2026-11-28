@@ -183,6 +183,18 @@ One short entry per experiment, newest last. Details are in each experiment's `R
   - Generated pairs (LoRA, no contrast): held-out 24/90 (27%, interval 13–42%), test 24%. The pairs cover about 20 of the 30 held-out facts, and the LoRA fits only 18–20% of them, so it is undertrained. In the Q:/A: format 67 of 240 general answers drift into the document, although all count as right.
   - Whether the questions or the LoRA caused the held-out gain is not separated.
 
+## 17. Vectors and LoRA on the generated questions (2026-11-26, branch `document-interventions`)
+
+[`2026-11-26_qwen3-4b_prag_matched`](2026-11-26_qwen3-4b_prag_matched/README.md) · commit `c21be8d`
+
+- **Changed from 16:** memory fix. Vectors and LoRA trained on the same generated pairs, in the same Q:/A: format, loss and contrast. PRAG LoRA rerun with contrast. Facts split by whether a generated pair covers them (held-out: 20 of 30 covered).
+- **Results:**
+  - Vectors on the generated pairs: held-out 19/90 (0 on our questions), so the questions explain most of PRAG's gain. Test 12/70 (46 on our questions), because the pairs cover only 40 of 70 trained facts.
+  - Neither Q:/A: run answers an uncovered fact: 0 of 30 held-out and 1 of 27 test phrasings for both.
+  - Same data: LoRA 34/90 held-out against 19 for the vectors (covered facts 26/48 against 14/48), although it fits fewer training pairs (54% against 93%). General questions and leakage similar. One seed, unmatched optimisers.
+  - PRAG LoRA with contrast: held-out 22/90; general answers drifting into the document fall from 67 to 1 of 240.
+  - LoRA at learning rate 1e-3 diverged; the small LoRA was dropped for time.
+
 ## Next
 
-Fix the memory use and rerun the vectors on the generated pairs and the PRAG LoRA with contrast; train both on the generated pairs alone with matched budgets; then the remaining 54 wiki2026 documents with more two-step questions. See the PRAG baseline README.
+Generate denser questions (every subagent fact covered, several phrasings each) and retrain vectors and LoRA on them; a LoRA as small as the vectors; then the remaining 54 wiki2026 documents. See the README of experiment 17.

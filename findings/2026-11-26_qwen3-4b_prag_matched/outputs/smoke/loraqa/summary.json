@@ -1,0 +1,55 @@
+{
+  "args": {
+    "model_name": "Qwen/Qwen3-4B",
+    "data_dir": "../dataset_files/knowledge/wiki2026",
+    "questions": "filtered_v2.json",
+    "augmented": "prag_augmented.json",
+    "save_path": "../results/exp17/smoke/loraqa",
+    "data": "prag_qa",
+    "doc_lm_weight": 0.0,
+    "chunk_tokens": 256,
+    "target_modules": [
+      "down_proj",
+      "gate_proj",
+      "up_proj"
+    ],
+    "layers": null,
+    "rank": 2,
+    "alpha": 32,
+    "lr": 0.0003,
+    "epochs": 3,
+    "contrast_weight": 1.0,
+    "contrast_per_step": 16,
+    "n_contrast_docs": 6,
+    "eval_formats": [
+      "qa"
+    ],
+    "max_new_tokens": 48,
+    "eval_batch_size": 32,
+    "max_docs": 1,
+    "device": "cuda",
+    "seed": 42
+  },
+  "numbers_per_document": 2654208,
+  "n_docs": 1,
+  "n_examples_per_document": {
+    "d002": 87
+  },
+  "formats": {
+    "qa": {
+      "train_right": 0.26436781609195403,
+      "test_right": 0.14285714285714285,
+      "two_hop_right": 0.0,
+      "held_out_fact_right": 0.2222222222222222,
+      "held_out_fact_right_unmodified": 0.0,
+      "test_right_unmodified": 0.0,
+      "two_hop_right_unmodified": 0.0,
+      "held_out_docs_unchanged": 0.017857142857142856,
+      "held_out_docs_gives_own_answer": 0.0,
+      "held_out_docs_right": 0.03571428571428571,
+      "general_right": 1.0,
+      "general_right_unmodified": 1.0,
+      "general_unchanged": 0.25
+    }
+  }
+}
