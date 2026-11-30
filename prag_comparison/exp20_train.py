@@ -35,6 +35,7 @@ model, tokenizer, _ = get_model(M)
 for q in model.parameters(): q.requires_grad_(False)
 t0 = time.time()
 if args.arm == "vectors":
+    if torch.cuda.get_device_properties(0).total_memory < 12 * 2**30: args.max_tokens = min(args.max_tokens, 400)  # 11 GB cards
     assert all(not os.path.exists(f"{args.out}/ep{e}/vectors.pt") for e in args.snaps), "output exists"
     layers = list(range(model.config.num_hidden_layers)) if args.layers == ["all"] else [int(l) for l in args.layers]
     exs = [examples(passages[k], args.recipe, tokenizer) for k in keys]

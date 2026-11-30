@@ -35,7 +35,11 @@ PAPER = (3e-4, 2)
 STEPS = [1e-5, 3e-5, 1e-4, 3e-4, 1e-3, 3e-3, 1e-2, 3e-2, 1e-1, 3e-1, 1.0]  # learning rates of the grids
 
 
+A4000 = "nvidia-smi --query-gpu=name --format=csv,noheader | grep -q A4000"   # LoRAs and PRAG's long examples need 16 GB
+
+
 def task(name, body, needs=None):
+    if needs is None and ("--arm lora" in body or "--recipe prag" in body): needs = A4000
     open(f"{Q}/{name}", "w").write((f"# needs: {needs}\n" if needs else "") + HEAD + body)
     print("queued", name)
 
