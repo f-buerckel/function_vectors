@@ -177,6 +177,15 @@ unchanged model 0.084 / 0.061, another question's LoRAs 0.080 / 0.143. With pass
   PopQA at its tuned setting (lr 1e-4 instead of 3e-4). The chosen settings are lighter training that learns the
   format; all three tuned arms are probably under-trained for storage, so the vectors' result is not their ceiling
   either.
+- **The vectors are barely trained under PRAG's budget.** Each passage gives 5 training examples, so 1 epoch is 5
+  AdamW steps; at 3e-3 each number moves by at most 0.015, and the trained wiki2026 vectors sit at that limit (largest
+  absolute value 0.0151, mean norm 0.50 per layer vector; `~/PRAG/output_vectors/.../wiki2026/vectors_total.pt`).
+  Experiments 14–15 trained up to 300 full-batch steps at 0.1. On wiki2026 the vectors score the same whether or not a
+  generated question asks the tested fact (0.104 for 37 such questions, 0.100 for the other 63; PRAG at paper settings
+  0.207 / 0.156, unchanged model 0.068 / 0.084; `analysis/coverage_split.py`). So the comparison holds under PRAG's
+  training budget, which may be the wrong budget for 12,288 numbers.
+- **PRAG also stores facts no generated question asks:** its loss covers the whole sequence, and 4 of 5 examples
+  contain the passage or its rewrite (0.156 on the 63 uncovered wiki2026 questions against 0.084 unchanged).
 - **With passages in the prompt** the arms are close on wiki2026 (0.557–0.594 against 0.528 for standard RAG); on PopQA
   the LoRAs help more.
 - **Limits:**
@@ -185,11 +194,14 @@ unchanged model 0.084 / 0.061, another question's LoRAs 0.080 / 0.143. With pass
   - wiki2026 has 100 questions; the split by retrieval (75 / 25) is small and coarse (evidence matched by its first
     60 characters; other passages of the same document may hold the fact), and PRAG at paper settings scores the same
     on both halves, which is not explained;
-  - vectors on 8 late layers only; one layer set, not tuned.
+  - vectors on 8 late layers only; one layer set, not tuned; 5 training steps per passage (PRAG's budget);
+  - on wiki2026 the other-question control mostly takes LoRAs of the same document (questions are ordered by
+    document), so it overstates the control there (0.161 on covered questions); on PopQA it is clean.
 
 ## What we investigate next
 
-1. **Tune on a dataset that measures storage:** a tuning split of wiki2026-style documents (or PopQA questions outside
+1. **Train the vectors to convergence** (more epochs or steps, higher learning rates) under a budget that suits them,
+   and **tune on a dataset that measures storage:** a tuning split of wiki2026-style documents (or PopQA questions outside
    the first 300), selected by the gain over the wrong-LoRA control, then rerun the finals.
 2. **Vectors with more capacity or other layers** (all layers, earlier layers), and learning rates above 3e-3.
 3. **Why PRAG at paper settings stores more than at the tuned setting** on PopQA but not on ComplexWebQuestions.
