@@ -1,0 +1,32 @@
+worker 2433907 on tcml-node19, Sun Nov 29 12:31:28 PM CET 2026
+Namespace(model_name='qwen2.5-1.5b-instruct', augment_model='qwen2.5-1.5b-instruct', dataset='2wikimultihopqa', data_type='comparison', with_cot=True, sample=3, num_train_epochs=1, learning_rate=0.003, max_new_tokens=128, layers=[18, 20, 22, 23, 24, 25, 26, 27], methods=['prag', 'combine'], tag='smoke_cot')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+### Solving comparison ###
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`...
+0 16s loss first step 1.898 last step 1.756 | prag f1 0.0000 combine f1 0.0000
+== /home/stud108/PRAG/output_vectors/smoke_cot/2wikimultihopqa/prag/comparison
+em	0.6667
+f1	0.6667
+prec	0.6667
+recall	0.6667
+loss_first_step	1.8864
+loss_last_step	1.7722
+
+== /home/stud108/PRAG/output_vectors/smoke_cot/2wikimultihopqa/combine/comparison
+em	0.6667
+f1	0.6667
+prec	0.6667
+recall	0.6667
+loss_first_step	1.8864
+loss_last_step	1.7722
+
+ok

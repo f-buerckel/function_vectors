@@ -1,0 +1,19 @@
+em	0.1867
+f1	0.2899
+prec	0.3068
+recall	0.3076
+
+{
+    "model_name": "qwen2.5-1.5b-instruct",
+    "max_new_tokens": 20,
+    "dataset": "complexwebquestions",
+    "data_type": null,
+    "with_cot": false,
+    "sample": 300,
+    "augment_model": "qwen2.5-1.5b-instruct",
+    "num_train_epochs": 1,
+    "learning_rate": 0.0003,
+    "inference_method": "combine",
+    "lora_rank": 1,
+    "lora_alpha": 16
+}

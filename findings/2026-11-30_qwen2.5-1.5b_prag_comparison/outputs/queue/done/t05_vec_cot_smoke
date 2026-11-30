@@ -1,0 +1,4 @@
+# Vectors on 3 chain-of-thought questions (2Wiki comparison) with gradient checkpointing: runs, fits?
+export HF_HOME=~/hf_cache HF_HUB_OFFLINE=1 PRAG_GRAD_CKPT=1; cd ~/PRAG
+~/venvs/prag/bin/python ~/prag_ext/vectors.py --dataset=2wikimultihopqa --data_type=comparison --with_cot --sample=3 --num_train_epochs=1 --learning_rate=0.003 --max_new_tokens=128 --layers 18 20 22 23 24 25 26 27 --tag=smoke_cot 2>&1 | grep -v -i warn
+~/venvs/prag/bin/python -c "import torch; print(\"ok\")"

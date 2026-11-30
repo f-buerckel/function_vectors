@@ -1,0 +1,702 @@
+[
+    {
+        "test_id": 0,
+        "question": "Who was the president in 1980 of the country that has Azad Kashmir?",
+        "answer": [
+            "Muhammad Zia-ul-Haq"
+        ],
+        "text": "1980, the University of Azad Jammu and Kashmir was established. Therefore, there",
+        "eval_predict": "1980",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 1,
+        "question": "What is the mascot of the team that has Nicholas S. Zeppos as its leader?",
+        "answer": [
+            "Vanderbilt University Mr. Commodore"
+        ],
+        "text": " not provided in the given passages.",
+        "eval_predict": "not provided in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 2,
+        "question": "What country borders Bolivia and contains Goi\u00c3\u00a1s?",
+        "answer": [
+            "Rep\u00fablica Federativa do Brasil",
+            "Brasil",
+            "Brazil",
+            "Brazilian ",
+            "Federative Republic of Brazil"
+        ],
+        "text": " Brazil. According to Passage 1, \"Bolivia is a country in South America, bordered",
+        "eval_predict": "Brazil",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 3,
+        "question": "Who is the coach of the team owned by Steve Bisciotti?",
+        "answer": [
+            "John Harbaugh"
+        ],
+        "text": " John Harbaugh. According to Passage 2, \"In 2012, the Baltimore",
+        "eval_predict": "John Harbaugh",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 4,
+        "question": "Which professional athletes who began their careers in or before 2007 did the Cleveland Browns draft?",
+        "answer": [
+            "Braylon Jamel Edwards",
+            "Kellen Boswell Winslow",
+            "Kellen Winslow",
+            "Shash",
+            "Kellen Winslow II",
+            "Jeffrey Kalei Faine",
+            "Braylon Edwards",
+            "Kamerion Wimbley",
+            "Jeff Faine",
+            "Kellen Boswell Winslow, Jr."
+        ],
+        "text": "2007 Cleveland Browns season. According to Passage 1, the Cleveland Browns attempted to improve",
+        "eval_predict": "2007 Cleveland Browns season",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 5,
+        "question": "The country that has the national anthem Ee Mungu Nguvu Yetu accepts what currency?",
+        "answer": [
+            "Kenyan shilling",
+            "Kenya Shilling"
+        ],
+        "text": " Kenya. The passage states that \"Ee Mungu Nguvu Yetu\" is the",
+        "eval_predict": "Kenya",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 6,
+        "question": "Rift Valley Province is located in a nation that uses which form of currency?",
+        "answer": [
+            "Kenyan shilling",
+            "Kenya Shilling"
+        ],
+        "text": " Kenya. Kenya uses the Kenyan Shilling (KES) as its official currency.",
+        "eval_predict": "Kenya",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 7,
+        "question": "When did the champion of the 1999 World Series win their first World Series?",
+        "answer": [
+            "1923 World",
+            "1923 World Series"
+        ],
+        "text": "2015. According to Passage 2, the Cubs won the 2015",
+        "eval_predict": "2015",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 8,
+        "question": "What is the governmental type in the country where God Bless Fiji is recognized as the national anthem?",
+        "answer": [
+            "Military junta",
+            "Parliamentary republic",
+            "Parliamentary",
+            "Military dictatorship"
+        ],
+        "text": "1970. According to Passage 2, the English and Fijian lyrics of God",
+        "eval_predict": "1970",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 9,
+        "question": "Who is the current president of where the tv show named The Bride with White Hair was filmed in 2010?",
+        "answer": [
+            "Hu Jintao",
+            "\u80e1\u9526\u6d9b",
+            "Jintao Hu",
+            "\u80e1\u9326\u6fe4",
+            "Hu Jin Tao"
+        ],
+        "text": "7th President of China Hu Jintao. He was born in 1942 and",
+        "eval_predict": "7th President of China Hu Jintao",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.3333333333333333",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 10,
+        "question": "What college did the President who attended Minneapolis High School go to?",
+        "answer": [
+            "Simpson College, Indianola",
+            "Iowa State University",
+            "ISU",
+            "Simpson College, main campus",
+            "Simpson College",
+            "Iowa State",
+            "Iowa State University, Ames",
+            "Simpson",
+            "Iowa State University, main campus"
+        ],
+        "text": " DeLaSalle High School. According to Passage 1, the current president of DeLaS",
+        "eval_predict": "DeLaSalle High School",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 11,
+        "question": "Kronoberg County is part of the country using what currency?",
+        "answer": [
+            "Swedish krona"
+        ],
+        "text": " Swedish krona (SEK).",
+        "eval_predict": "Swedish krona (SEK)",
+        "em": "0",
+        "f1": "0.8",
+        "prec": "0.6666666666666666",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 12,
+        "question": "Where does Hector Camacho live, where the location time zone is UTC\u00e2\u0088\u009205:00?",
+        "answer": [
+            "New York County",
+            "Manhattan"
+        ],
+        "text": "7:00 PM.",
+        "eval_predict": "7:00 PM",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 13,
+        "question": "What college did Bill Clinton attend that is in Eastern Time Zone?",
+        "answer": [
+            "Georgetown University, main campus",
+            "Georgetown University",
+            "Georgetown"
+        ],
+        "text": " Georgetown University. According to Passage 2, Bill Clinton attended Georgetown University before becoming president. Georgetown University",
+        "eval_predict": "Georgetown University",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 14,
+        "question": "Which state includes a university that sometimes goes by the name USC and also includes a city named Columbia?",
+        "answer": [
+            "Palmetto State",
+            "South Carolina",
+            "SC"
+        ],
+        "text": " South Carolina. \n\nSouth Carolina includes the University of South Carolina (USC), which is one of",
+        "eval_predict": "South Carolina",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 15,
+        "question": "What cars are made my the company who has a leader named Carl-Peter Forster?",
+        "answer": [
+            "General Motors",
+            "GMC",
+            "Pontiac",
+            "PUMA",
+            "GM PUMA",
+            "LaSalle",
+            "Hummer",
+            "Vauxhall",
+            "GM Segway",
+            "HSV",
+            "Buick",
+            "P.U.M.A.",
+            "Terex",
+            "GM Korea",
+            "Oakland Motor Car Company",
+            "Acadian",
+            "La Salle",
+            "Holden",
+            "Oldsmobile",
+            "Geo"
+        ],
+        "text": " Jaguar and Land Rover. According to Passage 3, \"On 15 February 20",
+        "eval_predict": "Jaguar and Land Rover",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 16,
+        "question": "What is the mascot of the school where Thomas R. Ford is a grad student?",
+        "answer": [
+            "Vanderbilt University Mr. Commodore"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 17,
+        "question": "Where is mascot Phillie Phanatic's team's spring training stadium located?",
+        "answer": [
+            "Bright House Field"
+        ],
+        "text": " Veterans Stadium. This can be inferred from the passage where it states that the Phanatic replaced \"",
+        "eval_predict": "Veterans Stadium",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 18,
+        "question": "What country in Mediterranean that has Zonguldak Province?",
+        "answer": [
+            "Turkiye",
+            "Republic of Turkey",
+            "T\u00fcrkiye",
+            "Turkey"
+        ],
+        "text": " Turkey.",
+        "eval_predict": "Turkey",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 19,
+        "question": "People from the country with the capital Brussels speak what languages?",
+        "answer": [
+            "Fran\u00e7ais",
+            "Dutch",
+            "Nederlandse taal",
+            "Hochdeutsch",
+            "German Language",
+            "Hollands",
+            "Deutsch",
+            "German",
+            "Tedesco",
+            "Dutch Language",
+            "High German",
+            "French language",
+            "German, Standard Language",
+            "Francais",
+            "German, Standard",
+            "Nederlands",
+            "French"
+        ],
+        "text": "75% of the population speaks French and 25% speak Dutch.",
+        "eval_predict": "75% of the population speaks French and 25% speak Dutch",
+        "em": "0",
+        "f1": "0.19999999999999998",
+        "prec": "0.1111111111111111",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 20,
+        "question": "What religion does Canada follow with a religious text called The Bible?",
+        "answer": [
+            "Catholicism",
+            "Protestantism",
+            "Roman Catholic",
+            "Roman Catholic convert",
+            "Protestant"
+        ],
+        "text": " Christianity. The passage mentions that Canada follows Christianity with a religious text called The Bible.",
+        "eval_predict": "Christianity",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 21,
+        "question": "Who is the leader of France in 2012 who held the governmental position prior to 5-16-2007?",
+        "answer": [
+            "The Bling Bling President",
+            "Speedy",
+            "Nicolas Paul St\u00e9phane Sark\u00f6zy de Nagy-Bocsa",
+            "Sarko",
+            "Sarko l'Am\u00e9ricain",
+            "Hyperpresident",
+            "Mayor Fran\u00e7ois Hollande",
+            "Nicolas Sarkozy",
+            "Francois Hollande",
+            "Fran\u00e7ois G\u00e9rard Georges Hollande",
+            "Fran\u00e7ois Hollande"
+        ],
+        "text": " Didier Reynders. According to Passage 3, on 13 June 20",
+        "eval_predict": "Didier Reynders",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 22,
+        "question": "Where was the home of the illustrator of \"Feu de Joie\"?",
+        "answer": [
+            "Villa de Madrid",
+            "M\u00e1laga",
+            "France",
+            "R\u00e9publique fran\u00e7aise",
+            "Malaga",
+            "Madrid, Spain",
+            "Madrid",
+            "French Republic",
+            "l'Hexagone"
+        ],
+        "text": "1911 Delhi Coronation Durbar of King George V.",
+        "eval_predict": "1911 Delhi Coronation Durbar of King George V",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 23,
+        "question": "What US state has a capital named Springfield and also the Illinois River?",
+        "answer": [
+            "Illinois",
+            "IL",
+            "IL, Ill.",
+            "Ill",
+            "Land of Lincoln"
+        ],
+        "text": " Illinois. The passage states that Springfield is both the capital of Illinois and the location where the Illinois River",
+        "eval_predict": "Illinois",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 24,
+        "question": "Where are the Giza Pyramids located that appointed Hosni Mubarak to a governmental position?",
+        "answer": [
+            "Arab Republic of Egypt",
+            "Egypt"
+        ],
+        "text": "9 km (5 mi) west of the Nile river at the old town of Giza, and",
+        "eval_predict": "9 km (5 mi) west of the Nile river at the old town of Giza",
+        "em": "0",
+        "f1": "0.11764705882352941",
+        "prec": "0.07692307692307693",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 25,
+        "question": "What currency is used in the country with national anthem La Bayamesa?",
+        "answer": [
+            "Cuban convertible peso",
+            "Cuban peso",
+            "Chavito"
+        ],
+        "text": " peso.",
+        "eval_predict": "peso",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 26,
+        "question": "What EU countries contain the wine regions that produces Retsina wine style?",
+        "answer": [
+            "Hellas",
+            "Greece",
+            "Hellenic Republic"
+        ],
+        "text": "4 EU countries: Greece, Cyprus, Italy, and Spain.",
+        "eval_predict": "4 EU countries: Greece",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.25",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 27,
+        "question": "What form of government is used in the country that uses Chilean Peso?",
+        "answer": [
+            "Presidential system",
+            "Unitary republic",
+            "Constitutional",
+            "Democratic",
+            "Constitutional republic",
+            "Presidential",
+            "Unitary",
+            "Democratic republic",
+            "Unitary state"
+        ],
+        "text": " not applicable. The passage does not mention any specific form of government associated with the use of the Chile",
+        "eval_predict": "not applicable",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 28,
+        "question": "In the country where the currency is the Afghan afghani, what languages do people speak?",
+        "answer": [
+            "Madaglashti",
+            "Persian",
+            "Dari",
+            "Farsi",
+            "Tajik",
+            "Pukhto",
+            "Eastern Farsi",
+            "Farsi, Eastern",
+            "Afghan Persian",
+            "Pushto language",
+            "Farsi, Eastern Language",
+            "Parsi",
+            "Pashto language",
+            "Pashto",
+            "Pushto",
+            "Badakhshi"
+        ],
+        "text": " Pashto and Dari.",
+        "eval_predict": "Pashto and Dari",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.3333333333333333",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 29,
+        "question": "The Buyuk Selimiye Mosque is a place of worship in which religion observed in Canada?",
+        "answer": [
+            "Islam"
+        ],
+        "text": " Sunni Islam. The passage states that the Selimiye Mosque, also known as the Big Selimi",
+        "eval_predict": "Sunni Islam",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 30,
+        "question": "What color are the uniforms of the team whose mascot is \"Big Red\"?",
+        "answer": [
+            "Black",
+            "White",
+            "Cardinal"
+        ],
+        "text": "1909 when the Razorbacks played like a wild band of razorback hogs. The",
+        "eval_predict": "1909 when the Razorbacks played like a wild band of razorback hogs",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 31,
+        "question": "Where is the college with the team South Carolina Gamecocks men's basketball team located in?",
+        "answer": [
+            "U.S.",
+            "United States of America",
+            "US",
+            "SC",
+            "U.S.A.",
+            "Columbia, South Carolina",
+            "USA",
+            "United States",
+            "South Carolina",
+            "Richland County / Columbia city",
+            "Columbia, SC",
+            "America",
+            "The States",
+            "Estats Units d'Am\u00e8rica",
+            "U.S. of A.",
+            "Columbia",
+            "Palmetto State"
+        ],
+        "text": "2012\u201313 South Carolina Gamecocks men's basketball team. According to Passage",
+        "eval_predict": "2012\u201313 South Carolina Gamecocks men's basketball team",
+        "em": "0",
+        "f1": "0.4444444444444445",
+        "prec": "0.2857142857142857",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 32,
+        "question": "Who was the pro athlete who started his career in 2002 and was drafted by the Cleveland Browns?",
+        "answer": [
+            "Jeffrey Kalei Faine",
+            "Jeff Faine"
+        ],
+        "text": "1981. The passage states that Hanford Dixon, born on December 25,",
+        "eval_predict": "1981",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 33,
+        "question": "What Tebetan-speaking country's CO2 emissions per capita were once 1965 metric ton?",
+        "answer": [
+            "China",
+            "People's Republic of China"
+        ],
+        "text": "1965 metric ton CO2 per capita for the Tebetan-speaking country of Armenia.\n\n",
+        "eval_predict": "1965 metric ton CO2 per capita for the Tebetan-speaking country of Armenia",
+        "em": "0",
+        "f1": "0.13333333333333333",
+        "prec": "0.09090909090909091",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 34,
+        "question": "What team that won the 1997 AFC Championship Game championship did Tom Brady play for?",
+        "answer": [
+            "Pats",
+            "The Patsies",
+            "New England Patriots"
+        ],
+        "text": "2000 New England Patriots. Tom Brady played for the New England Patriots from 20",
+        "eval_predict": "2000 New England Patriots",
+        "em": "0",
+        "f1": "0.8571428571428571",
+        "prec": "0.75",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 35,
+        "question": "The team that won the '94 FIFA World Cup and has Ronaldinho on it is who?",
+        "answer": [
+            "Brazil Mens National Football Team",
+            "Brazil Football Team",
+            "Brazil national football team",
+            "Brazil national football",
+            "Brazil National Soccer Team",
+            "Brazil Mens Soccer Team",
+            "Brazil Men's National Soccer Team",
+            "Brazil Soccer Team",
+            "Sele\u00e7\u00e3o",
+            "Brazil Men's Football Team",
+            "Brazil Men's Soccer Team",
+            "Brazil Mens Football Team",
+            "Brazil Mens National Soccer Team",
+            "Brazil Men's National Football Team"
+        ],
+        "text": "1994 FIFA World Cup winning team. According to Passage 2, Ronaldinho played for",
+        "eval_predict": "1994 FIFA World Cup winning team",
+        "em": "0",
+        "f1": "0.2222222222222222",
+        "prec": "0.16666666666666666",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 36,
+        "question": "What religion is found in Australia whose place of worship includes chapels?",
+        "answer": [
+            "Catholicism",
+            "Roman Catholic convert",
+            "Roman Catholic"
+        ],
+        "text": "10.9%, which represents those who have no religion in Australia according to the given data.",
+        "eval_predict": "10",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 37,
+        "question": "The location that appointed Sean Parnell to govermental position belongs to what country?",
+        "answer": [
+            "U.S.",
+            "United States of America",
+            "US",
+            "U.S.A.",
+            "USA",
+            "United States",
+            "America",
+            "The States",
+            "Estats Units d'Am\u00e8rica",
+            "U.S. of A."
+        ],
+        "text": " United States.",
+        "eval_predict": "United States",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 38,
+        "question": "What is the government type where \"Le Mali\" is the national anthem?",
+        "answer": [
+            "Semi-presidential",
+            "Unitary republic",
+            "Republic",
+            "Unitary",
+            "Semi-presidential system",
+            "Unitary state"
+        ],
+        "text": "1960. The passage mentions that \"Le Mali\" was created by the Federation's Official",
+        "eval_predict": "1960",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 39,
+        "question": "Where is the country whose national anthem is \"Koste Seselwa\" located?",
+        "answer": [
+            "Africa",
+            "Afrique"
+        ],
+        "text": " Seychelles.",
+        "eval_predict": "Seychelles",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    }
+]

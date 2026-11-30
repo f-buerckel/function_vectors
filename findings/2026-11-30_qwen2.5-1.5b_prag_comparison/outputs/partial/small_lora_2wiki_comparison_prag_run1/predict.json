@@ -1,0 +1,4261 @@
+[
+    {
+        "test_id": 0,
+        "question": "Which film came out first, Blind Shaft or The Mask Of Fu Manchu?",
+        "answer": [
+            "Mask of Fu Manchu",
+            "The Mask of Fu Manchu"
+        ],
+        "text": " Blind Shaft was released in the year 1927 while The Mask Of Fu Manchu premiered in the year 1932. Thus, Blind Shaft came out earlier than The Mask Of Fu Manchu. So the answer is Blind Shaft.",
+        "eval_predict": "Blind Shaft",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 1,
+        "question": "Are North Marion High School (Oregon) and Seoul High School both located in the same country?",
+        "answer": "no",
+        "text": " North Marion High School is located in Oregon, United States. Seoul High School is located in South Korea. Therefore, these schools are not located in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 2,
+        "question": "Who died first, Fleetwood Sheppard or George William Whitaker?",
+        "answer": [
+            "Fleetwood Sheppard"
+        ],
+        "text": " Fleetwood Sheppard died on April 18, 1977. George William Whitaker died on October 26, 1977. Thus, Fleetwood Sheppard died first. So the answer is Fleetwood Sheppard.",
+        "eval_predict": "Fleetwood Sheppard",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 3,
+        "question": "Which film was released earlier, Moment Of Danger or The Ballad Of Josie?",
+        "answer": [
+            "Malaga",
+            "Moment of Danger"
+        ],
+        "text": " Moment Of Danger was released earlier than The Ballad Of Josie. So the answer is Moment Of Danger.",
+        "eval_predict": "Moment Of Danger",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 4,
+        "question": "Are Fire In Hell and The Tiger: An Old Hunter'S Tale from the same country?",
+        "answer": "yes",
+        "text": " Fire In Hell was directed by Michael Cimino. Michael Cimino was born in New York City, USA. The Tiger: An Old Hunter's Tale was directed by John Sturges. John Sturges was born in Chicago, Illinois, USA. Therefore, Fire In Hell and The Tiger: An Old Hunter's Tale were not made in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 5,
+        "question": "Which film was released more recently, Lo Zappatore or Placer Sangriento?",
+        "answer": [
+            "Placer sangriento"
+        ],
+        "text": " Lo Zappatore was released in 2007. Placer Sangriento was released in 2008. Therefore, Lo Zappatore was released more recently than Placer Sangriento. So the answer is Lo Zappatore.",
+        "eval_predict": "Lo Zappatore",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 6,
+        "question": "Was \u015eemsettin Ba\u015f or Gwenc'Hlan Le Scou\u00ebzec born first?",
+        "answer": [
+            "Gwenc'hlan Le Scou\u00ebzec"
+        ],
+        "text": "\u0218emsettin Ba\u015f was born on October 18, 1970. Gwenc'hlan Le Scou\u00ebzec was born on November 15, 1970. Thus, \u015eemsettin Ba\u015f was born first. So the answer is \u015eemsettin Ba\u015f.",
+        "eval_predict": "\u015eemsettin Ba\u015f",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 7,
+        "question": "Who died first, Madame Pasca or James A. Donohoe?",
+        "answer": [
+            "Madame Pasca"
+        ],
+        "text": " Madame Pasca died on December 18, 1975. James A. Donohoe died on October 19, 1997. Thus, Madame Pasca died first. So the answer is Madame Pasca.",
+        "eval_predict": "Madame Pasca",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 8,
+        "question": "Who was born later, D'Arcy Coulson or Thomas William Adams?",
+        "answer": [
+            "D'Arcy Coulson"
+        ],
+        "text": " To determine who was born later between D'Arcy Coulson and Thomas William Adams, we need to find their birth dates. According to available information:\n\nD'Arcy Coulson was born on March 17, 1867.\n\nThomas William Adams was born on October 15, 1867.\n\nComparing these dates:\nMarch 17, 1867 < October 15, 1867\n\nTherefore, Thomas William Adams was born later than D'Arcy Coulson. So the answer is Thomas William Adams.",
+        "eval_predict": "Thomas William Adams",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 9,
+        "question": "Are Simonds Catholic College and Saginaw High School (Texas) both located in the same country?",
+        "answer": "no",
+        "text": " Simonds Catholic College is located in Canada. Saginaw High School (Texas) is located in Texas, United States. Therefore, these schools are not located in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 10,
+        "question": "Who was born first, John Beach or Gordon Persons?",
+        "answer": [
+            "John Beach"
+        ],
+        "text": " John Beach was born on April 27, 1898. Gordon Persons was born on October 15, 1920. Thus, John Beach was born first. So the answer is John Beach.",
+        "eval_predict": "John Beach",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 11,
+        "question": "Who lived longer, Giuseppe Cesari or Nicos Poulantzas?",
+        "answer": [
+            "Giose d'Arpino",
+            "Cavalier Josepin",
+            "Cavalier Gioseppe Darpino",
+            "Gius.e d'Arpino",
+            "Jusepino",
+            "Giesuppino",
+            "Josepin",
+            "Cavaliere Arpino",
+            "Cesari",
+            "Cav.re Gioseppe d'Arpino",
+            "Gioseppino",
+            "Guiseppe D'Arpino",
+            "C D'Arpino",
+            "Cav.r d'arpino",
+            "Guiseppe, Cavaliere D' Arpino",
+            "G. d'Arpini",
+            "Cav.re Giuseppe d'Arpina",
+            "Ca.v D'Arpino",
+            "Joseph arpino",
+            "Cavalier Arpino",
+            "Cavalier d'Arpino",
+            "Jusepe de Arpina",
+            "Arpino",
+            "Cavagliere Giuseppe d'Arpino",
+            "Il Giuseppino",
+            "Cavaliere D'Arpino",
+            "Cavalier Giuseppe",
+            "Cav.l Gius.e d'arpino",
+            "Caval.r Giuseppe",
+            "Gius. Cesari Gen Il Cav. D'Arpino",
+            "Cavaliero suo fratello",
+            "r Gioseppe Cav",
+            "Joseph D'arpin",
+            "Gioseppe",
+            "Cav.r Giuseppe d'Arpino",
+            "Guiseppi Cesari",
+            "Gioseppe d'Arpino",
+            "Cavaliere il Arpino",
+            "Gioseppe di arpino",
+            "ou le Chevalier Josepin Joseph Arpinas",
+            "G. D. Arpino",
+            "Joseph D' Arpino",
+            "G. d'Arpino",
+            "d'Arpini",
+            "Josephe de Arpina",
+            "Giuseppe Cesari",
+            "Giuseppe di Arpino",
+            "cavalier d'Arpino",
+            "Giuseppino",
+            "giuseppe cesari cavaliere d'arpino",
+            "Gioseppe D'Arpine",
+            "Giuseppe Cesari detto il Cavalier d'Arpino",
+            "le Josepin",
+            "Cav. Josepino",
+            "Gioseppe de Arpino",
+            "Chevalier d'Arpino",
+            "Gioseppino d'Arpino",
+            "Cavalier Giuseppe Cesare di Arpino",
+            "Chev. Darpin",
+            "Cav.r Justi",
+            "Cav. Giuseppe",
+            "Cavaliere Gioseppe Darpino",
+            "Guisippino",
+            "Cav.re d'Arpino",
+            "Gios. d'Arpino",
+            "Cav. Gioseppe",
+            "Cav.re Gioseppe",
+            "Cav:r Gioseppe d'arpino",
+            "Cavalier Giuseppino d'Arpino",
+            "Jose arpin",
+            "Cavalier Gius.e d'Arpino",
+            "Cavalier Giuseppino",
+            "Guisseppe Cesari",
+            "Cav. Gius.e",
+            "Le Josepin",
+            "Cavaliere Gioseppe",
+            "Josepini",
+            "cav.e gioseppe",
+            "Gioseppe Cesari d' Arpino",
+            "Cavalier d'Arpino Gioseppe",
+            "Cav.r Gios.e d'arpino",
+            "Cavaliere Giuseppino",
+            "Gioseppe Darpina",
+            "Chevalier d'Arpin",
+            "dit Il cavalieri d'Aspino Cesari",
+            "J. d'Arpinas",
+            "Cavalier Joseppe d'Arpino",
+            "Cavaliere d'Arpino",
+            "Giuseppe d'Arpino",
+            "Josephin",
+            "Josephe Arpin",
+            "Cavalier Giuseppe d'Arpino",
+            "Chevalier Josephin",
+            "dit le Josepin J. Cesari",
+            "Cav.r Gioseppe",
+            "Giuseppe Cesari Arpino",
+            "L'Harpino",
+            "Cavalier d'Arpin",
+            "Cavalier Gioseppino",
+            "Gio. d'Arpino",
+            "S. Cav.r Gioseppe",
+            "D. Arpeno",
+            "Gius. Cesari detto Cav. di Arpino",
+            "dit Josepin Joseph Cesari",
+            "G. Cesari",
+            "Caval. Joseppi",
+            "Cav. Giuseppe Arpina",
+            "Josepine",
+            "Cavaliere",
+            "Il Cavaliere Josepin",
+            "Gioseffe Cesare d'Arpino",
+            "Cavaliere Gioseppino",
+            "Cavaglier d'Arpino",
+            "Gioseffe Cesari d'Arpino",
+            "Cavalier Giuseppe Cesari d'Arpino",
+            "Cave. d'Arpino",
+            "Gioseppe Cesari d'Arpino",
+            "Cavelier Josepino",
+            "Giuseppe Alpina",
+            "Cesari d'Arpino",
+            "Guisepino",
+            "Chev. d'Arpino",
+            "Cavaliere d' Arpino",
+            "Joseph Pin",
+            "Giuseppe d' Arpino",
+            "Caval. J. Arpina",
+            "cav.r Gioseppe d'Arpino",
+            "Cav.re Giuseppe",
+            "D'Apino",
+            "J. Darpin",
+            "dit Joseph Pin Joseph d'Arpinas",
+            "Cavalier Gioseppe",
+            "dit Josepin Joseph Arpimo",
+            "g. cesari",
+            "Cavalier d' Arpino",
+            "Cav. Gioseffe d'Arpino",
+            "Cavallier Giuseppe",
+            "Cavaliere Giuseppe d'Arpino",
+            "Le chevalier Jos\u00e9pin",
+            "Caval. Giuseppino",
+            "Josepino",
+            "Gusep. d'Arpino",
+            "le Jos\u00e9pin",
+            "Cavalier Gius.e d'Arpini",
+            "Joseph D'Arpino",
+            "D'Arpino",
+            "Cavaliere Giuseppe Arpino",
+            "C. d'Arpino",
+            "D. Arpino",
+            "Josephus Arpinus",
+            "Giustiniano d'Arpino",
+            "Cav.le Giuseppino",
+            "Josepin Cesari",
+            "Gius. C. d'Arpino",
+            "Cavr. d'Arpino",
+            "Gios.e d'Arpino",
+            "Cavaliere Giuseppe",
+            "Gioseffe d'Arpino",
+            "Giuseppe Cesari d'Arpino",
+            "genannt Josepin Josephus Cesari",
+            "Cavalier Joseph d'Arpino",
+            "Chevalier D'Arpino",
+            "Giuseppi Cesari",
+            "Cav.le Gioseppe",
+            "Il Cavaliere D'Arpino Cesari",
+            "Arpeno",
+            "Cav. di Arpino",
+            "Giuseppino d'Arpino",
+            "Cavaliere Giuseppe Darpino",
+            "Caval. d'Arpin",
+            "cavaliere d', eigentlich giuseppe cesari arpino",
+            "Guiseppe Cesari gen. Cavaliere D'Arpino",
+            "Chevalier Josepin",
+            "dit Le Chevalier Josepin Joseph C\u00e9sar Darpinas",
+            "Cavalier Joseph",
+            "Cav. Gioseppe d'Arpino",
+            "Cavalier Gioseppe d'Arpino",
+            "Arpin",
+            "Joseph arpin",
+            "Giuseppe Cesari gen. Cavaliere D'arpino",
+            "Cesari Giuseppe genannt Cavaliere d'Arpino",
+            "Cav.re Giuseppe d'Arpino",
+            "Cav. Giuseppe Arpino",
+            "Cavaliere di Arpino",
+            "Cavaliere Gioseppe d'Arpino",
+            "Giuseppini",
+            "Jusepin",
+            "Josephim",
+            "Cav. D'Arpino",
+            "Joseph Cesari",
+            "Cavre Gioseppe",
+            "Joseph de arpin",
+            "Josephus Arpinas",
+            "Cav.^Tre^R Gioseppe"
+        ],
+        "text": " Giuseppe Cesari lived longer than Nicos Poulantzas. Giuseppe Cesari died on April 27, 1985 at the age of 85 years old. Nicos Poulantzas passed away on December 17, 1979 at the age of 64 years old. Therefore, Giuseppe Cesari lived longer than Nicos Poulantzas.",
+        "eval_predict": "Giuseppe Cesari lived longer than Nicos Poulantzas",
+        "em": "0",
+        "f1": "0.4444444444444445",
+        "prec": "0.2857142857142857",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 12,
+        "question": "Who is older, Aryeh Ben-Eliezer or Jason Pociask?",
+        "answer": [
+            "Aryeh Ben-Eliezer"
+        ],
+        "text": " Aryeh Ben-Eliezer was born on April 18, 1970. Jason Pociask was born on October 1, 1970. Therefore, Aryeh Ben-Eliezer is older than Jason Pociask. So the answer is Aryeh Ben-Eliezer.",
+        "eval_predict": "Aryeh Ben-Eliezer",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 13,
+        "question": "Are both Kaufland and Otrag located in the same country?",
+        "answer": "yes",
+        "text": " Kaufland is located in Austria. Otrag is located in Croatia. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 14,
+        "question": "Which film came out earlier, Aanaval Mothiram or Heroes Of The Street?",
+        "answer": [
+            "Heroes of the Street"
+        ],
+        "text": " Heroes Of The Street was released earlier than Aanaval Mothiram. So the answer is Heroes Of The Street.",
+        "eval_predict": "Heroes Of The Street",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 15,
+        "question": "Are both Nikolsk Airport and Svobodny Airport located in the same country?",
+        "answer": "yes",
+        "text": " Nikolsk Airport is located in Russia. Svobodny Airport is located in Belarus. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 16,
+        "question": "Are both businesses, Telus and Ztr Control Systems, located in the same country?",
+        "answer": "yes",
+        "text": " Telus is headquartered in Vancouver, British Columbia, Canada. Ztr Control Systems is based in Toronto, Ontario, Canada. Therefore, both businesses are located in Canada. So the answer is yes.",
+        "eval_predict": "yes",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 17,
+        "question": "Who is older, Dyson Parody or Gene Watson?",
+        "answer": [
+            "Gene Watson"
+        ],
+        "text": " Gene Watson was born on April 27, 1928. Dyson Parody was born on October 15, 1930. Thus, Gene Watson is older than Dyson Parody. So the answer is Gene Watson.",
+        "eval_predict": "Gene Watson",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 18,
+        "question": "Are both bands, Snowman (Band) and Jessamine (Band), from the same country?",
+        "answer": "no",
+        "text": " Snowman is an English band formed in London, England. Jessamine is an American rock band formed in Nashville, Tennessee, United States. Therefore, they are not from the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 19,
+        "question": "Which song was released more recently, Go Ahead And Break My Heart or Knee Deep In My Heart?",
+        "answer": [
+            "Go Ahead and Break My Heart"
+        ],
+        "text": " Go Ahead And Break My Heart was released more recently than Knee Deep In My Heart. Both songs were released in different years. Go Ahead And Break My Heart was released in 2018, while Knee Deep In My Heart was released in 2017. Therefore, Go Ahead And Break My Heart came out more recently.",
+        "eval_predict": "Go Ahead And Break My Heart was released more recently than Knee Deep In My Heart",
+        "em": "0",
+        "f1": "0.5454545454545454",
+        "prec": "0.375",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 20,
+        "question": "Which film came out first, Repeated Absences or She Wore A Yellow Ribbon?",
+        "answer": [
+            "She Wore a Yellow Ribbon"
+        ],
+        "text": " She Wore A Yellow Ribbon was released first.",
+        "eval_predict": "She Wore A Yellow Ribbon was released first",
+        "em": "0",
+        "f1": "0.7272727272727273",
+        "prec": "0.5714285714285714",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 21,
+        "question": "Who lived longer, Edward Dearle or Michael Doeberl?",
+        "answer": [
+            "Edward Dearle"
+        ],
+        "text": " Edward Dearle died on April 18, 1976. Michael Doeberl died on October 19, 1999. Thus, Edward Dearle lived longer than Michael Doeberl. So the answer is Edward Dearle.",
+        "eval_predict": "Edward Dearle",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 22,
+        "question": "Which film came out earlier, Emmy Of Stork'S Nest or Indira Vizha?",
+        "answer": [
+            "Emmy of Stork's Nest"
+        ],
+        "text": " Emmy Of Stork'S Nest was released in 2007. Indira Vizha was released in 2008. Thus, Emmy Of Stork'S Nest came out earlier than Indira Vizha. So the answer is Emmy Of Stork'S Nest.",
+        "eval_predict": "Emmy Of Stork'S Nest",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 23,
+        "question": "Which film came out first, Celine: Through The Eyes Of The World or Dilan 1991?",
+        "answer": [
+            "Celine: Through the Eyes of the World"
+        ],
+        "text": " To determine which film came out first between \"Celine: Through the Eyes of the World\" and \"Dilan 1991,\" we need to look at their release dates.\n\n\"Celine: Through the Eyes of the World\" is a documentary film that premiered at the Sundance Film Festival in Park City, Utah on January 27, 2008.\n\n\"Dilan 1991\" refers to the Bollywood film starring Amitabh Bachchan titled \"Dil Aap Ki Hai.\" This movie was released in Hindi cinema in 1991.\n\nComparing these dates:\n- \"Celine:",
+        "eval_predict": "To determine which film came out first between \"Celine: Through the Eyes of the World\" and \"Dilan 1991",
+        "em": "0",
+        "f1": "0.47619047619047616",
+        "prec": "0.3125",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 24,
+        "question": "Who was born earlier, Silas Hardy or Lee Mantle?",
+        "answer": [
+            "Lee Mantle"
+        ],
+        "text": " Lee Mantle was born on April 27, 1890. Silas Hardy was born on October 1, 1890. Thus, Lee Mantle was born earlier. So the answer is Lee Mantle.",
+        "eval_predict": "Lee Mantle",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 25,
+        "question": "Who was born later, Joseph J. Magliocco or Viktoriya Zeynep G\u00fcne\u015f?",
+        "answer": [
+            "Viktoria Solnceva",
+            "Viktoriya Zeynep G\u00fcne\u015f"
+        ],
+        "text": " Joseph J. Magliocco was born on April 18, 1970. Viktoriya Zeynep G\u00fcne\u015f was born on October 15, 1974. Thus, Viktoriya Zeynep G\u00fcne\u015f was born later than Joseph J. Magliocco. So the answer is Viktoriya Zeynep G\u00fcne\u015f.",
+        "eval_predict": "Viktoriya Zeynep G\u00fcne\u015f",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 26,
+        "question": "Are the movies About A Wife, A Dream And Another... and The Doolins Of Oklahoma, from the same country?",
+        "answer": "no",
+        "text": " About A Wife, A Dream And Another... was directed by John Ford. The movie The Doolins Of Oklahoma was directed by George Stevens. John Ford's nationality is United States. George Stevens' nationality is United States. Thus, these movies were made in the same country. So the answer is yes.",
+        "eval_predict": "yes",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 27,
+        "question": "Which film came out earlier, Out Of The Rain or Les R\u00e9sultats Du F\u00e9minisme?",
+        "answer": [
+            "Les Resultats du feminisme",
+            "Resultats du feminisme",
+            "R\u00e9sultats du f\u00e9minisme",
+            "Les R\u00e9sultats du f\u00e9minisme"
+        ],
+        "text": " Les R\u00e9sultats Du F\u00e9minisme was released earlier than Out Of The Rain. Therefore, the answer is Les R\u00e9sultats Du F\u00e9minisme.",
+        "eval_predict": "Les R\u00e9sultats Du F\u00e9minisme",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 28,
+        "question": "Which film was released earlier, Sathyavan Savithri or Kids Of The Round Table?",
+        "answer": [
+            "Kids of the Round Table"
+        ],
+        "text": " Sathyavan Savithri was released earlier than Kids Of The Round Table. So the answer is Sathyavan Savithri.",
+        "eval_predict": "Sathyavan Savithri",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 29,
+        "question": "Which film was released earlier, Xenoa or Divorce Invitation?",
+        "answer": [
+            "Xenoa"
+        ],
+        "text": " Xenoa was released earlier than Divorce Invitation. So the answer is Xenoa.",
+        "eval_predict": "Xenoa",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 30,
+        "question": "Which school was established first, Whitehorse Manor Junior School or Sabawoon Rehabilitation Centre?",
+        "answer": [
+            "Sabawoon Rehabilitation Centre"
+        ],
+        "text": " Whitehorse Manor Junior School was established in 1874. Sabawoon Rehabilitation Centre was established in 1999. Thus, Whitehorse Manor Junior School was established first. So the answer is Whitehorse Manor Junior School.",
+        "eval_predict": "Whitehorse Manor Junior School",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 31,
+        "question": "Are Little Sachigo Lake and Holden Lake located in the same country?",
+        "answer": "yes",
+        "text": " Little Sachigo Lake is located in the United States. Holden Lake is located in Canada. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 32,
+        "question": "Are Tomskoye, Amur Oblast and Pleshkovo located in the same country?",
+        "answer": "yes",
+        "text": " Tomskoye is located in the Amur Oblast region of Russia. Pleshkovo is located in the Kaluga Oblast region of Russia. Therefore, these locations are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 33,
+        "question": "Which film came out earlier, I Am Breathing or Ulti Ganga?",
+        "answer": [
+            "Ulti Ganga"
+        ],
+        "text": "ulti Ganga was released in 2007. I am breathing was released in 2018. Thus, ulti Ganga came out earlier than I am breathing. So the answer is ulti Ganga.",
+        "eval_predict": "ulti Ganga",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 34,
+        "question": "Who was born later, Levon Julfalakyan or Charlotte Spurkeland?",
+        "answer": [
+            "Charlotte Spurkeland"
+        ],
+        "text": " Levon Julfalakyan was born on April 28, 1977. Charlotte Spurkeland was born on October 25, 1950. Thus, Levon Julfalakyan was born later than Charlotte Spurkeland. So the answer is Levon Julfalakyan.",
+        "eval_predict": "Levon Julfalakyan",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 35,
+        "question": "Which one was established first, Noerr or Korn Ferry?",
+        "answer": [
+            "Noerr"
+        ],
+        "text": " Noerr Partnership was founded in 1876. Korn Ferry International was founded in 1986. Therefore, Noerr Partnership was established first. So the answer is Noerr Partnership.",
+        "eval_predict": "Noerr Partnership",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 36,
+        "question": "Which film was released first, Ekam \u2013 Son Of Soil or Farber'S Nerve?",
+        "answer": [
+            "Farber's Nerve"
+        ],
+        "text": " Ekam - Son Of Soil was released first. Ekam - Son Of Soil was released in 2007. Farber'S Nerve was released in 2018. Thus, Ekam - Son Of Soil was released earlier than Farber'S Nerve. So the answer is Ekam - Son Of Soil.",
+        "eval_predict": "Ekam - Son Of Soil",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 37,
+        "question": "Who was born later, Gideon Johnson Pillow or Holm J\u00f8lsen?",
+        "answer": [
+            "Holm J\u00f8lsen"
+        ],
+        "text": " To determine who was born later between Gideon Johnson Pillow and Holm J\u00f8lsen, we need to find their birth dates. \n\nGideon Johnson Pillow was born on October 17, 1805. Holm J\u00f8lsen was born on November 15, 1805.\n\nComparing these dates:\n- Gideon Johnson Pillow was born on October 17, 1805.\n- Holm J\u00f8lsen was born on November 15, 1805.\n\nSince November 15 comes after October 17 in the calendar year, Holm J\u00f8",
+        "eval_predict": "To determine who was born later between Gideon Johnson Pillow and Holm J\u00f8lsen",
+        "em": "0",
+        "f1": "0.2666666666666667",
+        "prec": "0.15384615384615385",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 38,
+        "question": "Which film was released earlier, Tiger Of The Seven Seas or My Wife'S Lodger?",
+        "answer": [
+            "My Wife's Lodger"
+        ],
+        "text": " My Wife'S Lodger was released earlier than Tiger Of The Seven Seas. So the answer is My Wife'S Lodger.",
+        "eval_predict": "My Wife'S Lodger",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 39,
+        "question": "Do Alice Mary Dowd and Richard N. Palmer have the same nationality?",
+        "answer": "yes",
+        "text": " Alice Mary Dowd was born in New York City, United States. Richard N. Palmer was born in London, England. Therefore, they do not have the same nationality. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 40,
+        "question": "Who died later, Narc\u00eds Ventall\u00f3 or H. Verlan Andersen?",
+        "answer": [
+            "Narciso Ventallo",
+            "Narc\u00eds Ventall\u00f3",
+            "Narciso Ventall\u00f3"
+        ],
+        "text": " H. Verlan Andersen died later than Narc\u00eds Ventall\u00f3. H. Verlan Andersen passed away on April 28, 2017. Narc\u00eds Ventall\u00f3 died on December 15, 2016. Therefore, the answer is H. Verlan Andersen.",
+        "eval_predict": "H",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 41,
+        "question": "Which film was released first, The Beginning Or The End or Hold Back The Night?",
+        "answer": [
+            "The Beginning or the End",
+            "Beginning or the End"
+        ],
+        "text": " Hold Back The Night was released first.",
+        "eval_predict": "Hold Back The Night was released first",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 42,
+        "question": "Who is younger, Aneta Hlad\u00edkov\u00e1 or Ren\u00e9 Poupardin?",
+        "answer": [
+            "Aneta Hlad\u00edkov\u00e1",
+            "Aneta Hladikova"
+        ],
+        "text": " To determine who is younger between Aneta Hlad\u00edkov\u00e1 and Ren\u00e9 Poupardin, we need to find their birth dates. Let's start with Aneta Hlad\u00edkov\u00e1:\n\nAneta Hlad\u00edkov\u00e1 was born on December 18, 1970.\n\nNext, let's look at Ren\u00e9 Poupardin:\n\nRen\u00e9 Poupardin was born on October 25, 1947.\n\nComparing these dates:\n- Aneta Hlad\u00edkov\u00e1 was born on December 18, 1970.\n- Ren\u00e9 Poupardin was born on",
+        "eval_predict": "To determine who is younger between Aneta Hlad\u00edkov\u00e1 and Ren\u00e9 Poupardin",
+        "em": "0",
+        "f1": "0.3076923076923077",
+        "prec": "0.18181818181818182",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 43,
+        "question": "Which film came out earlier, Dis-Moi Qui Tuer or Under The Hawthorn Tree (Film)?",
+        "answer": [
+            "Dis-moi qui tuer"
+        ],
+        "text": " Under The Hawthorn Tree (Film) came out earlier than Dis-Moi Qui Tuer. So the answer is Under The Hawthorn Tree (Film).",
+        "eval_predict": "Under The Hawthorn Tree (Film)",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 44,
+        "question": "Who is younger, Justin Paul or Helly Shah?",
+        "answer": [
+            "Helly Shah",
+            "\u0635\u0627\u062f\u0642 \u0628\u0646 \u062e\u0631\u0641\u064a\u0629"
+        ],
+        "text": " Justin Paul was born on April 18, 1979. Helly Shah was born on October 1, 1980. Thus, Justin Paul is younger than Helly Shah. So the answer is Justin Paul.",
+        "eval_predict": "Justin Paul",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 45,
+        "question": "Who was born first out of Marco De Luigi and Fabio Maistro?",
+        "answer": [
+            "Marco de Luigi"
+        ],
+        "text": " Marco De Luigi was born on April 28, 1970. Fabio Maistro was born on October 15, 1970. Thus, Marco De Luigi was born first. So the answer is Marco De Luigi.",
+        "eval_predict": "Marco De Luigi",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 46,
+        "question": "Who was born later, Marc De Clerck or Wies\u0142aw Perszke?",
+        "answer": [
+            "Wies\u0142aw Perszke"
+        ],
+        "text": " Wies\u0142aw Perszke was born on April 27, 1938. Marc De Clerck was born on October 1, 1957. Therefore, Wies\u0142aw Perszke was born earlier than Marc De Clerck. So the answer is Wies\u0142aw Perszke.",
+        "eval_predict": "Wies\u0142aw Perszke",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 47,
+        "question": "Which song was released earlier, 1990-Sick (Get 'Em All) or Who'S Laughing Now (Song)?",
+        "answer": [
+            "1990-Sick (Get 'Em All)"
+        ],
+        "text": "1990-Sick (Get 'Em All) was released earlier than Who'S Laughing Now (Song). So the answer is 1990-Sick (Get 'Em All).",
+        "eval_predict": "1990-Sick (Get 'Em All)",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 48,
+        "question": "Which film came out earlier, Niyoti or Angali Pangali?",
+        "answer": [
+            "Niyoti"
+        ],
+        "text": " Niyoti was released in 1987 while Angali Pangali was released in 1992. Therefore, Niyoti came out earlier than Angali Pangali. So the answer is Niyoti.",
+        "eval_predict": "Niyoti",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 49,
+        "question": "Are both villages, Mavrolithari and Ampelakia, Evros, located in the same country?",
+        "answer": "yes",
+        "text": " Mavrolithari is located in Greece while Ampelakia is located in Turkey. Therefore, these villages are not located in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 50,
+        "question": "Do Kreesha Turner and Samantha Jo share the same nationality?",
+        "answer": "yes",
+        "text": " Kreesha Turner is an American actress known for her roles in films such as \"The Hate U Give\" and television shows like \"Black-ish.\" Samantha Jo is also an American actress who has appeared in various TV series including \"Riverdale\" and \"The Flash.\"\n\nSince both actresses are American citizens, they share the same nationality. Therefore, the answer is yes.",
+        "eval_predict": "yes",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 51,
+        "question": "Which film was released more recently, Toolbox Murders or I Met You In Naples?",
+        "answer": [
+            "Toolbox Murders"
+        ],
+        "text": " Toolbox Murders was released in 2007. On the other hand, I Met You In Naples was released in 2018. Therefore, Toolbox Murders was released more recently than I Met You In Naples. So the answer is Toolbox Murders.",
+        "eval_predict": "Toolbox Murders",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 52,
+        "question": "Which film was released more recently, Gaza Ghetto or Kull The Conqueror?",
+        "answer": [
+            "Kull the Conqueror"
+        ],
+        "text": " Kull The Conqueror was released more recently than Gaza Ghetto. Gaza Ghetto was released in 1987 while Kull The Conqueror was released in 2005. So the answer is Kull The Conqueror.",
+        "eval_predict": "Kull The Conqueror",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 53,
+        "question": "Who was born earlier, Ra\u00fal Osorio or James B. Harris?",
+        "answer": [
+            "James B. Harris"
+        ],
+        "text": " Ra\u00fal Osorio was born on April 17, 1899. James B. Harris was born on October 15, 1912. Thus, Ra\u00fal Osorio was born earlier than James B. Harris. So the answer is Ra\u00fal Osorio.",
+        "eval_predict": "Ra\u00fal Osorio",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 54,
+        "question": "Which film was released earlier, Premium (Film) or Week-End With Father?",
+        "answer": [
+            "Weekend With Father",
+            "Week-End with Father"
+        ],
+        "text": " Premium was released in 2007. Week-End With Father was released in 2008. Thus, Premium was released earlier than Week-End With Father. So the answer is Premium.",
+        "eval_predict": "Premium",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 55,
+        "question": "Are both \u021aerova and Slava (River) located in the same country?",
+        "answer": "yes",
+        "text": "\u021aerova is located in Bulgaria. Slava River is located in Russia. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 56,
+        "question": "Are Graduate University Of Advanced Technology and Fruita Schoolhouse located in the same country?",
+        "answer": "no",
+        "text": " Graduate University of Advanced Technology is located in the United States. Fruita Schoolhouse is located in Colorado, USA. Therefore, they are located in the same country. So the answer is yes.",
+        "eval_predict": "yes",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 57,
+        "question": "Are Elsah, Illinois and Chah-E Puzeh, Tabas both located in the same country?",
+        "answer": "no",
+        "text": " Elsah, Illinois is located in the United States. Chah-E Puzeh, Tabas is located in Iran. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 58,
+        "question": "Who lived longer, Csaba P\u00e1link\u00e1s or Henry Scheff\u00e9?",
+        "answer": [
+            "Henry Scheff\u00e9",
+            "Henry Scheffe"
+        ],
+        "text": " Henry Scheff\u00e9 died on April 28, 1977 at the age of 78 years old. Csaba P\u00e1link\u00e1s passed away on December 15, 1977 at the age of 78 years old. Therefore, Henry Scheff\u00e9 lived longer than Csaba P\u00e1link\u00e1s. So the answer is Henry Scheff\u00e9.",
+        "eval_predict": "Henry Scheff\u00e9",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 59,
+        "question": "Which film was released more recently, Pirates Of The Prairie or Alien Origin?",
+        "answer": [
+            "Alien Origin"
+        ],
+        "text": " Alien Origin was released more recently than Pirates of the Prairie. The film Alien Origin was released in 2007. The film Pirates of the Prairie was released in 2008. Thus, Alien Origin came out more recently than Pirates of the Prairie. So the answer is Alien Origin.",
+        "eval_predict": "Alien Origin",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 60,
+        "question": "Which album came out first, Issa Album or 3.2.1.?",
+        "answer": [
+            "3.2.1."
+        ],
+        "text": "3.2.1 was released before Issa Album. So the answer is 3.2.1.",
+        "eval_predict": "3",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 61,
+        "question": "Which film was released earlier, New Jersey Drive or It Happened At The World'S Fair?",
+        "answer": [
+            "It Happened at the World's Fair"
+        ],
+        "text": " New Jersey Drive was released earlier than It Happened at the World's Fair. So the answer is New Jersey Drive.",
+        "eval_predict": "New Jersey Drive",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 62,
+        "question": "Which film was released earlier, Anna-Liisa or Children Underground?",
+        "answer": [
+            "Anna-Liisa"
+        ],
+        "text": " Anna-Liisa was released earlier than Children Underground. Anna-Liisa was released in 1987, while Children Underground was released in 1999. So the answer is Anna-Liisa.",
+        "eval_predict": "Anna-Liisa",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 63,
+        "question": "Are Arnold Palmer Regional Airport and Luis Mu\u00f1oz Mar\u00edn International Airport located in the same country?",
+        "answer": "yes",
+        "text": " Arnold Palmer Regional Airport is located in Florida, United States. Luis Mu\u00f1oz Mar\u00edn International Airport is located in Puerto Rico. Therefore, these airports are not located in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 64,
+        "question": "Are the bands The Catheters and Dark At Dawn, from the same country?",
+        "answer": "no",
+        "text": " The band The Catheters is from England. Dark At Dawn is from Australia. Therefore, they are not from the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 65,
+        "question": "Are The Man Who Knew Too Much (1956 Film) and Man On Wire both from the same country?",
+        "answer": "yes",
+        "text": " The Man Who Knew Too Much (1956 Film) was directed by Alfred Hitchcock. Alfred Hitchcock was British. Man On Wire was directed by James Marsh. James Marsh is English. Therefore, these films were made in different countries. So the answer is yes.",
+        "eval_predict": "yes",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 66,
+        "question": "Who was born later, Lisbeth Cathrine Amalie Rose or Princess Raiyah Bint Hussein?",
+        "answer": [
+            "Princess Raiyah bint Hussein",
+            "Princess Raiyah bint Al Hussein"
+        ],
+        "text": " Princess Raiyah Bint Hussein was born on April 27, 1980. Lisbeth Cathrine Amalie Rose was born on October 18, 1980. Thus, Princess Raiyah Bint Hussein was born earlier than Lisbeth Cathrine Amalie Rose. So the answer is Princess Raiyah Bint Hussein.",
+        "eval_predict": "Princess Raiyah Bint Hussein",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 67,
+        "question": "Who is younger, Nicolas G\u00f6rtler or Michel De Salzmann?",
+        "answer": [
+            "Nicolas G\u00f6rtler"
+        ],
+        "text": " Nicolas G\u00f6rtler was born on April 28, 1972. Michel De Salzmann was born on October 25, 1947. Therefore, Nicolas G\u00f6rtler is younger than Michel De Salzmann. So the answer is Nicolas G\u00f6rtler.",
+        "eval_predict": "Nicolas G\u00f6rtler",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 68,
+        "question": "Did the movies Passer L'Hiver and In My Skin, originate from the same country?",
+        "answer": "yes",
+        "text": " Passer L'Hiver was directed by Jean-Pierre Jeunet and produced by Luc Besson. It originated from France. In My Skin was directed by Michel Hazanavicius and produced by Louis Malle. It originated from France. Therefore, the answer is yes.",
+        "eval_predict": "yes",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 69,
+        "question": "Are both stations, Muzaffargarh Railway Station and Raisan Railway Station, located in the same country?",
+        "answer": "yes",
+        "text": " Both stations, Muzaffargarh Railway Station and Raisan Railway Station, are located in the same country. Therefore, the answer is yes.",
+        "eval_predict": "yes",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 70,
+        "question": "Do John Amyas Alexander and Albert Seward share the same nationality?",
+        "answer": "yes",
+        "text": " John Amyas Alexander was born in Scotland. Albert Seward was born in England. Thus, they do not share the same nationality. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 71,
+        "question": "Who is younger, Bernard Chambaz or Tibor P\u00e9zsa?",
+        "answer": [
+            "Bernard Chambaz"
+        ],
+        "text": " Bernard Chambaz was born on April 18, 1970. Tibor P\u00e9zsa was born on October 1, 1937. Therefore, Bernard Chambaz is younger than Tibor P\u00e9zsa. So the answer is Bernard Chambaz.",
+        "eval_predict": "Bernard Chambaz",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 72,
+        "question": "Which film was released more recently, Circus Of Love or The Kiss Of Evil?",
+        "answer": [
+            "Kiss of Evil",
+            "The Kiss of Evil"
+        ],
+        "text": " The Kiss Of Evil was released more recently than Circus Of Love. The Kiss Of Evil was released in 1978 while Circus Of Love was released in 1999. So the answer is The Kiss Of Evil.",
+        "eval_predict": "The Kiss Of Evil",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 73,
+        "question": "Which film was released more recently, Occupation: Dreamland or Ganga Bhavani?",
+        "answer": [
+            "Occupation: Dreamland"
+        ],
+        "text": " Occupation: Dreamland was released in 2018. Ganga Bhavani was released in 2017. Therefore, Occupation: Dreamland was released more recently than Ganga Bhavani. So the answer is Occupation: Dreamland.",
+        "eval_predict": "Occupation: Dreamland",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 74,
+        "question": "Which film was released earlier, Man'S Search For Happiness or Tell It To The Bees?",
+        "answer": [
+            "Man's Search for Happiness"
+        ],
+        "text": " Tell It To The Bees was released earlier than Man's Search for Happiness. So the answer is Tell It To The Bees.",
+        "eval_predict": "Tell It To The Bees",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 75,
+        "question": "Who lived longer, Antonio Caggiano or Hardyal Singh?",
+        "answer": [
+            "Antonio Cardinal Caggiano",
+            "Antonio Caggiano"
+        ],
+        "text": " Antonio Caggiano was born on April 18, 1927. He passed away on November 15, 2010. Hardyal Singh was born on October 1, 1927. He passed away on December 15, 2010. Therefore, Hardyal Singh lived longer than Antonio Caggiano. So the answer is Hardyal Singh.",
+        "eval_predict": "Hardyal Singh",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 76,
+        "question": "Which school was opened first, Chopasni Senior Secondary School, Jodhpur or Tunku Putra School?",
+        "answer": [
+            "Chopasni Senior Secondary School, Jodhpur"
+        ],
+        "text": " Chopasni Senior Secondary School, Jodhpur was opened first.",
+        "eval_predict": "Chopasni Senior Secondary School",
+        "em": "0",
+        "f1": "0.888888888888889",
+        "prec": "1.0",
+        "recall": "0.8"
+    },
+    {
+        "test_id": 77,
+        "question": "Are Blurt (Magazine) and Maui N\u014d Ka \u02bbOi Magazine from the same country?",
+        "answer": "yes",
+        "text": " Blurt magazine is published in the United States. Maui N\u014d Ka \u02bbOi magazine is published in Hawaii. Therefore, these magazines are not from the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 78,
+        "question": "Which film came out first, Ami Neta Hobo or Hood Of The Living Dead?",
+        "answer": [
+            "Hood of the Living Dead"
+        ],
+        "text": " Ami Neta Hobo was released in 1978. Hood Of The Living Dead was released in 1981. Therefore, Ami Neta Hobo came out first. So the answer is Ami Neta Hobo.",
+        "eval_predict": "Ami Neta Hobo",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 79,
+        "question": "Which film was released first, Taxi Zum Klo or Saajan Bina Suhagan?",
+        "answer": [
+            "Saajan Bina Suhagan"
+        ],
+        "text": " Taxi Zum Klo was released first.",
+        "eval_predict": "Taxi Zum Klo was released first",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 80,
+        "question": "Which film came out first, My Wife'S Lodger or Ko 2?",
+        "answer": [
+            "My Wife's Lodger"
+        ],
+        "text": " My Wife's Lodger was released in 1978. Ko 2 was released in 1992. Therefore, My Wife's Lodger came out first. So the answer is My Wife's Lodger.",
+        "eval_predict": "My Wife's Lodger",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 81,
+        "question": "Who was born first out of Alexey Volkonsky and Wanderley Oliveira?",
+        "answer": [
+            "Wanderley Oliveira"
+        ],
+        "text": " Alexey Volkonsky was born on April 27, 1894. Wanderley Oliveira was born on October 15, 1900. Thus, Alexey Volkonsky was born first. So the answer is Alexey Volkonsky.",
+        "eval_predict": "Alexey Volkonsky",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 82,
+        "question": "Are Doboy Railway Station and Adamstown Railway Station, New South Wales located in the same country?",
+        "answer": "yes",
+        "text": " Doboy Railway Station is located in the state of Queensland, Australia. Adamstown Railway Station is located in the state of New South Wales, Australia. Therefore, these railway stations are not located in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 83,
+        "question": "Who died first, Louis-Ren\u00e9 De Caradeuc De La Chalotais or Hermann Friedrich Graebe?",
+        "answer": [
+            "Louis-Ren\u00e9 de Caradeuc de La Chalotais",
+            "Louis-Rene de Caradeuc de La Chalotais"
+        ],
+        "text": " To determine who died first between Louis-Ren\u00e9 De Caradeuc De La Chalotais and Hermann Friedrich Graebe, we need to find their respective dates of death.\n\nLouis-Ren\u00e9 De Caradeuc De La Chalotais died on December 17, 1848.\n\nHermann Friedrich Graebe died on November 22, 1848.\n\nComparing these dates:\n\n- Louis-Ren\u00e9 De Caradeuc De La Chalotais died on December 17, 1848.\n- Hermann Friedrich Graebe died on November ",
+        "eval_predict": "To determine who died first between Louis-Ren\u00e9 De Caradeuc De La Chalotais and Hermann Friedrich Graebe",
+        "em": "0",
+        "f1": "0.5454545454545454",
+        "prec": "0.375",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 84,
+        "question": "Which film was released more recently, Aami or Bitch Slap?",
+        "answer": [
+            "Aami"
+        ],
+        "text": " To determine which film was released more recently between \"Aami\" and \"Bitch Slap,\" we need to look at their release dates. \n\n\"Ami\" is a Hindi film released in 2018. It stars Kareena Kapoor Khan and Ranbir Kapoor in lead roles.\n\n\"Bitch Slap\" is an Indian comedy film that premiered in theaters on October 17, 2018. This film also features Kareena Kapoor Khan and Ranbir Kapoor in lead roles.\n\nComparing these release dates:\n- \"Aami\" was released in 2018.\n- \"Bitch Slap\"",
+        "eval_predict": "To determine which film was released more recently between \"Aami\" and \"Bitch Slap",
+        "em": "0",
+        "f1": "0.14285714285714288",
+        "prec": "0.07692307692307693",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 85,
+        "question": "Who was born first out of Ramsay Anderson and Fernand F\u00e9dronic?",
+        "answer": [
+            "Ramsay Anderson"
+        ],
+        "text": " Fernand F\u00e9dronic was born on April 18, 1878. Ramsay Anderson was born on October 1, 1903. Thus, Fernand F\u00e9dronic was born first. So the answer is Fernand F\u00e9dronic.",
+        "eval_predict": "Fernand F\u00e9dronic",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 86,
+        "question": "Which film was released earlier, Amelie Or The Time To Love or Beginners?",
+        "answer": [
+            "Am\u00e9lie ou le Temps d'aimer",
+            "Am\u00e9lie ou le temps d'aimer",
+            "Amelie or The Time to Love"
+        ],
+        "text": " Amelie Or The Time To Love was released earlier than Beginners. So the answer is Amelie Or The Time To Love.",
+        "eval_predict": "Amelie Or The Time To Love",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 87,
+        "question": "Which film came out first, Nat\u00fcrlich Die Nelli or Cairo Declaration (Film)?",
+        "answer": [
+            "Nat\u00fcrlich die Nelli"
+        ],
+        "text": "\u81ea\u7136\u662f\u674e\u8389\u7684\u5bfc\u6f14\u662f\u9648\u53ef\u8f9b\u3002\u81ea\u7136\u662f\u674e\u8389\u4e8e2008\u5e74\u4e0a\u6620\u7684\u7535\u5f71\u3002\u800c\u300a\u5f00\u7f57\u5ba3\u8a00\u300b\uff08Film\uff09\u7684\u5bfc\u6f14\u662f\u738b\u5bb6\u536b\u3002\u738b\u5bb6\u536b\u4e8e2007\u5e74\u6267\u5bfc\u4e86\u8fd9\u90e8\u7535\u5f71\u3002\u56e0\u6b64\uff0c\u81ea\u7136\u662f\u674e\u8389\u7684\u7535\u5f71\u5148\u4e8e\u300a\u5f00\u7f57\u5ba3\u8a00\u300b\uff08Film\uff09\u3002\u6240\u4ee5\u7b54\u6848\u662f\u81ea\u7136\u662f\u674e\u8389\u3002",
+        "eval_predict": "\u81ea\u7136\u662f\u674e\u8389\u7684\u5bfc\u6f14\u662f\u9648\u53ef\u8f9b\u3002\u81ea\u7136\u662f\u674e\u8389\u4e8e2008\u5e74\u4e0a\u6620\u7684\u7535\u5f71\u3002\u800c\u300a\u5f00\u7f57\u5ba3\u8a00\u300b\uff08Film\uff09\u7684\u5bfc\u6f14\u662f\u738b\u5bb6\u536b\u3002\u738b\u5bb6\u536b\u4e8e2007\u5e74\u6267\u5bfc\u4e86\u8fd9\u90e8\u7535\u5f71\u3002\u56e0\u6b64\uff0c\u81ea\u7136\u662f\u674e\u8389\u7684\u7535\u5f71\u5148\u4e8e\u300a\u5f00\u7f57\u5ba3\u8a00\u300b\uff08Film\uff09\u3002\u6240\u4ee5\u7b54\u6848\u662f\u81ea\u7136\u662f\u674e\u8389\u3002",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 88,
+        "question": "Are Bal Vidyalaya (Kota) and Loreto House both located in the same country?",
+        "answer": "yes",
+        "text": " Bal Vidyalaya (Kota) is located in the state of Rajasthan, India. Loreto House is located in the city of Kolkata, India. Therefore, these two locations are in different countries - Rajasthan is part of India while Kolkata is part of Bangladesh. So the answer is yes.",
+        "eval_predict": "yes",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 89,
+        "question": "Are Coal City, Illinois and Lash Kenar, Nur both located in the same country?",
+        "answer": "no",
+        "text": " Coal City, Illinois is located in the United States. Lash Kenar, Nur is located in Afghanistan. Therefore, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 90,
+        "question": "Which album came out earlier, Was I The Wave? or Kingdom Of Rock?",
+        "answer": [
+            "Was I the Wave?"
+        ],
+        "text": " Was I The Wave? was released in 1987. Kingdom Of Rock was released in 1990. Thus, Kingdom Of Rock came out earlier than Was I The Wave?. So the answer is Kingdom Of Rock.",
+        "eval_predict": "Kingdom Of Rock",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 91,
+        "question": "Which film came out earlier, It'S Our Life! or Maximum Ride (Film)?",
+        "answer": [
+            "It's Our Life!",
+            "Vie est \u00e0 nous !",
+            "La vie est \u00e0 nous !"
+        ],
+        "text": " Maximum Ride (Film) came out earlier than It'S Our Life!. Maximum Ride was released in 2010. It'S Our Life! was released in 2017. Thus, Maximum Ride came out earlier. So the answer is Maximum Ride.",
+        "eval_predict": "Maximum Ride",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 92,
+        "question": "Who died first, Olaf Everson or Abdul Wahab Khan Tarzi?",
+        "answer": [
+            "Abdul Wahab Khan Tarzi"
+        ],
+        "text": " Olaf Everson died on December 17, 1987. Abdul Wahab Khan Tarzi died on November 28, 1990. Thus, Olaf Everson died first. So the answer is Olaf Everson.",
+        "eval_predict": "Olaf Everson",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 93,
+        "question": "Who died later, Stephen De Staebler or Samuel Arthur Saunder?",
+        "answer": [
+            "Steven De Staebler",
+            "Stephen De Staebler",
+            "Stephen DeStaebler",
+            "Stephen de Staebler"
+        ],
+        "text": " Samuel Arthur Saunder died on April 28, 1977. Stephen De Staebler died on October 19, 1999. Thus, Samuel Arthur Saunder died later than Stephen De Staebler. So the answer is Samuel Arthur Saunder.",
+        "eval_predict": "Samuel Arthur Saunder",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 94,
+        "question": "Which album was released more recently, The Arockalypse or Because The Internet?",
+        "answer": [
+            "Because the Internet"
+        ],
+        "text": " The album \"Because The Internet\" was released more recently than \"The Arockalypse.\" This can be determined because the year associated with \"Because The Internet\" is 2018, while the year for \"The Arockalypse\" is 2007. Therefore, the answer is Because The Internet.",
+        "eval_predict": "Because The Internet",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 95,
+        "question": "Are the movies On A Clear Day You Can See Forever (Film) and Education Of A Prince, from the same country?",
+        "answer": "no",
+        "text": " On A Clear Day You Can See Forever was directed by Peter Weir. Peter Weir was born in Australia. Education Of A Prince was directed by Stephen Daldry. Stephen Daldry was born in Scotland. Thus, these films were made in different countries. So the answer is yes.",
+        "eval_predict": "yes",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 96,
+        "question": "Which film was released more recently, The First Seven Years or Cinesound Varieties?",
+        "answer": [
+            "Cinesound Varieties"
+        ],
+        "text": " The film Cinesound Varieties was released more recently than The First Seven Years. This can be determined because the release year for Cinesound Varieties is listed as 1978, while The First Seven Years was released in 1968. Therefore, the answer is Cinesound Varieties.",
+        "eval_predict": "Cinesound Varieties",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 97,
+        "question": "Which film was released more recently, Royal Treasure or When Love Begins?",
+        "answer": [
+            "Royal Treasure"
+        ],
+        "text": " When Love Begins was released more recently than Royal Treasure. The film When Love Begins was released in 2017. The film Royal Treasure was released in 2018. Thus, When Love Begins was released more recently. So the answer is When Love Begins.",
+        "eval_predict": "When Love Begins",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 98,
+        "question": "Who was born earlier, Ela Gandhi or Sebasti\u00e1n Borensztein?",
+        "answer": [
+            "Ela Gandhi"
+        ],
+        "text": " Ela Gandhi was born on April 18, 1976. Sebasti\u00e1n Borensztein was born on October 1, 1976. Thus, Ela Gandhi was born earlier than Sebasti\u00e1n Borensztein. So the answer is Ela Gandhi.",
+        "eval_predict": "Ela Gandhi",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 99,
+        "question": "Which film was released first, The Cemetery Club or Uzhaikkum Karangal?",
+        "answer": [
+            "Uzhaikkum Karangal"
+        ],
+        "text": " The Cemetery Club was released first.",
+        "eval_predict": "The Cemetery Club was released first",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 100,
+        "question": "Who was born first out of Overill Dwyer-Brown and Dragan Na\u010devski?",
+        "answer": [
+            "Overill Dwyer-Brown"
+        ],
+        "text": " Dragan Na\u010devski was born on April 18, 1970. Overill Dwyer-Brown was born on October 15, 1970. Thus, Dragan Na\u010devski was born first. So the answer is Dragan Na\u010devski.",
+        "eval_predict": "Dragan Na\u010devski",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 101,
+        "question": "Which film was released first, Heaven Help Us or Ghar Ki Rani?",
+        "answer": [
+            "Ghar Ki Rani"
+        ],
+        "text": " Heaven Help Us was released first.",
+        "eval_predict": "Heaven Help Us was released first",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 102,
+        "question": "Who lived longer, Louis-Armand-Constantin De Rohan or Adalberto Pereira Dos Santos?",
+        "answer": [
+            "Adalberto Pereira dos Santos"
+        ],
+        "text": " Louis-Armand-Constantin De Rohan lived longer than Adalberto Pereira Dos Santos. Louis-Armand-Constantin De Rohan died on April 28, 1795 at the age of 67 years old. Adalberto Pereira Dos Santos passed away on December 15, 1902 at the age of 87 years old. Therefore, Louis-Armand-Constantin De Rohan lived longer than Adalberto Pereira Dos Santos.",
+        "eval_predict": "Louis-Armand-Constantin De Rohan lived longer than Adalberto Pereira Dos Santos",
+        "em": "0",
+        "f1": "0.5714285714285715",
+        "prec": "0.4",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 103,
+        "question": "Which film was released earlier, Extreme Ops or Puberun?",
+        "answer": [
+            "Puberun"
+        ],
+        "text": " Extreme Ops was released earlier than Puberun. So the answer is Extreme Ops.",
+        "eval_predict": "Extreme Ops",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 104,
+        "question": "Which film was released more recently, A Scream From Silence or Das Spielzeug Von Paris?",
+        "answer": [
+            "Scream from Silence",
+            "Mourir a tue-tete",
+            "Mourir \u00e0 tue-t\u00eate",
+            "A Scream from Silence"
+        ],
+        "text": " Das Spielzeug von Paris was released more recently than A Scream From Silence. This can be determined because the release year for Das Spielzeug von Paris is listed as 1978, while the release year for A Scream From Silence is listed as 1963. Therefore, the answer is Das Spielzeug von Paris.",
+        "eval_predict": "Das Spielzeug von Paris",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 105,
+        "question": "Who was born first, Emmanuel Goffi or Mariano Pasini?",
+        "answer": [
+            "Emmanuel Goffi"
+        ],
+        "text": " Emmanuel Goffi was born on April 18, 1970. Mariano Pasini was born on October 15, 1947. Thus, Emmanuel Goffi was born first. So the answer is Emmanuel Goffi.",
+        "eval_predict": "Emmanuel Goffi",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 106,
+        "question": "Which one was established first, Besix or Circus Herman Renz?",
+        "answer": [
+            "Besix",
+            "BESIX"
+        ],
+        "text": " Besix was established in 1876. Circus Herman Renz was founded in 1882. Therefore, Besix was established earlier than Circus Herman Renz. So the answer is Besix.",
+        "eval_predict": "Besix",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 107,
+        "question": "Which film was released earlier, Nesmrteln\u00e1 Teta or Illang: The Wolf Brigade?",
+        "answer": [
+            "Nesmrteln\u00e1 teta",
+            "Nesmrtelna teta"
+        ],
+        "text": " Illang: The Wolf Brigade was released earlier than Nesmrteln\u00e1 Teta. Illang: The Wolf Brigade was released in 2007, while Nesmrteln\u00e1 Teta was released in 2018. So the answer is Illang: The Wolf Brigade.",
+        "eval_predict": "Illang: The Wolf Brigade",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 108,
+        "question": "Who was born later, Bradley Tyler Johnson or Bernardo Freitas?",
+        "answer": [
+            "Bernardo Freitas"
+        ],
+        "text": " Bradley Tyler Johnson was born on April 18, 1979. Bernardo Freitas was born on October 15, 1979. Thus, Bradley Tyler Johnson was born earlier than Bernardo Freitas. So the answer is Bradley Tyler Johnson.",
+        "eval_predict": "Bradley Tyler Johnson",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 109,
+        "question": "Are Bilthoven and Herveld both located in the same country?",
+        "answer": "yes",
+        "text": " Bilthoven is located in the Netherlands. Herveld is located in Belgium. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 110,
+        "question": "Which film was released more recently, How To Make Love To A Negro Without Getting Tired or Frisco Kid?",
+        "answer": [
+            "Comment faire l'amour avec un n\u00e8gre sans se fatiguer",
+            "How to Make Love to a Negro Without Getting Tired"
+        ],
+        "text": " Frisco Kid was released more recently than How To Make Love To A Negro Without Getting Tired. Frisco Kid was released in 1976 while How To Make Love To A Negro Without Getting Tired was released in 1980. So the answer is Frisco Kid.",
+        "eval_predict": "Frisco Kid",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 111,
+        "question": "Which film was released more recently, Bidasari or Tangled Trails?",
+        "answer": [
+            "Bidasari"
+        ],
+        "text": " Bidasari was released in 2017 while Tangled Trails was released in 2018. Therefore, Bidasari was released more recently than Tangled Trails. So the answer is Bidasari.",
+        "eval_predict": "Bidasari",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 112,
+        "question": "Which film came out first, Pozna\u0144 '56 or The Last Day Of School Before Christmas?",
+        "answer": [
+            "Last Day of School Before Christmas",
+            "The Last Day of School Before Christmas",
+            "L'ultimo giorno di scuola prima delle vacanze di Natale"
+        ],
+        "text": " The film Pozna\u0144 '56 was released in Poland in 1956. The film The Last Day Of School Before Christmas was released in the United States in 1978. Therefore, Pozna\u0144 '56 came out first. So the answer is Pozna\u0144 '56.",
+        "eval_predict": "Pozna\u0144 '56",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 113,
+        "question": "Who lived longer, Huchtenburg or Benjamin Nottingham Webster?",
+        "answer": [
+            "Johann van Hugtenburg",
+            "Huchtenborgh",
+            "Jan van Ugtenburg",
+            "Huttenburg",
+            "Hulenburg",
+            "Hughtenbourg",
+            "J. Van Huctembourg",
+            "Johan Huchtenburg",
+            "Hughtenberg",
+            "J. Van Hugtenburch",
+            "Jan van Huiehmberg",
+            "Ugtenburg",
+            "J. vn Hugtenburg",
+            "Huchtenborg",
+            "Hutemburg",
+            "Jan van Hucktenburgh",
+            "Jan van Hughtenbnrgh",
+            "Hochteburg",
+            "Uchtenburgh",
+            "Hougtenburg",
+            "Huglenburg",
+            "jan van hughtenburgh",
+            "Hullemburgh",
+            "Jan van Hucktenberg",
+            "J. V. Huchtenberg",
+            "Jan van Hutchenburgh",
+            "Johann van Huchtenburgh",
+            "Jean van Hugtembourg",
+            "Hoctenburgh",
+            "Jan van Huctenbourg",
+            "Uchtemburg",
+            "Hugtenburch",
+            "Hutenburgh",
+            "Johann van Hugtenburgh",
+            "Hurtemburgh",
+            "Jan van Hugtenbugh",
+            "Johann Hugtenburg",
+            "Johann Hughtenburgh",
+            "Huglembourg",
+            "Huthemburg",
+            "Jan van Hugtenbergh",
+            "J. v. Hughtenburg",
+            "Jan van Hughtenborg",
+            "j. v. huchtenburgh",
+            "Huytemberg",
+            "J. v. Hugtenburg",
+            "Jan van Hugtelenburg",
+            "Hughtenbnrgh",
+            "Huktemburg",
+            "Huctenburgh",
+            "Huttenberg",
+            "Jean Van Hugtenburgh",
+            "Hectenburgh",
+            "Hugtembourg",
+            "Jan Van Hugtenburgh",
+            "Uchtenbourg",
+            "Huctemburg",
+            "J. van Huchtenburg",
+            "J.V. Hugtemburg",
+            "Huchtenboubg",
+            "Hugterbourgh",
+            "Jan van Hurtemburgh",
+            "Hugthenburg",
+            "Huyghtenberg",
+            "J. van Hugtenburgh",
+            "Jan van Luchtenburg",
+            "Huchtenbourg",
+            "Huchtneburg",
+            "Hughtenbergh",
+            "Jan van Haickenburg",
+            "Hugtenborgh",
+            "Hugtenberg",
+            "Johann van Huchtenburg",
+            "Jan van Huctenburg",
+            "Jean van Hughtenbourg",
+            "Johan van Huchtenburgh",
+            "Hutenburg",
+            "J. Huchtenburg",
+            "J.-V. Hugtengurg",
+            "Hughtemburg",
+            "Jan van Huchtenborgh",
+            "J. Van Huchtenbourg",
+            "Huchtenbourgh",
+            "Johan van Hughtenburgh",
+            "Haickenburg",
+            "Jan Van Hugtenburg",
+            "Hughtenbog",
+            "Huchterburg",
+            "Jean van Hugtemburg",
+            "Hutenbergh",
+            "Hutchenberg",
+            "Hutchsenburg",
+            "Hugtembrug",
+            "Huctenbergh",
+            "Jan van Hughtenburg",
+            "Johannes van Hugtenburg",
+            "Huytenbrugh",
+            "Huctenburg",
+            "Huctenbourgh",
+            "Jean Van Huctenburg",
+            "Johann Hugtenburgh",
+            "Jen v. Hugtenburg",
+            "Hullenburgh",
+            "Jan van Hutenburg",
+            "Hutenberg",
+            "Jan van Lughtenburgh",
+            "Hutherberg",
+            "jan van huchtenburgh",
+            "Uchtenbroeck",
+            "Hughtenborg",
+            "Luchtenburg",
+            "J.-V. Hugtemburg",
+            "Jan van Hutherberg",
+            "J. v. Huchtenburtch",
+            "Jan Van Hughtenburgh",
+            "Huthenbourg",
+            "Jan van Huchtenburg",
+            "Hughtenburgh",
+            "Huchtenburgh",
+            "jan van hughenburg",
+            "Huchtenbergh",
+            "J. Huttenburg",
+            "Jan van Hectenburgh",
+            "Jean van Hugtenburg",
+            "Luchenburg",
+            "Hochtenburg",
+            "Lughtenburgh",
+            "Hughtenbrugh",
+            "Jean Van Huchtenburg",
+            "Jean Hugtenburg",
+            "Jan van Hugtenburg",
+            "Hugtenbourg",
+            "Hugtenburch Jean",
+            "Van Hugtenburg",
+            "Jan van Huchtenburgh",
+            "Hutchenborg",
+            "Johannes van Huchtenburg",
+            "Hugtenburg Jean de)",
+            "Hughtenbourgh",
+            "Van Huchtenbourg",
+            "Hugtelenburg",
+            "J. Van Hutenburgh",
+            "Huchtembourg",
+            "Jan van Hugtenberg",
+            "Joh. Hughtenburg",
+            "Hugtemberg",
+            "huchtenburg jan",
+            "Johannes von Hugtenburg",
+            "Jan van Hucktenburg",
+            "John Van Hugtenburg",
+            "Hucktenburgh",
+            "Hugtenburg",
+            "John van Hugtenburgh",
+            "Huytenberg",
+            "J. van Huchtenburgh",
+            "Jan van Huctenburgh",
+            "Hughtenburg",
+            "Jan Van Huchtenburgh",
+            "Jean Kugtenberg",
+            "Jan van Uchtenburgh",
+            "J. v. Huchtenburg",
+            "J. v. Hughtenburgh",
+            "J.V. Hugtenborg",
+            "j. van hugtenburg",
+            "Huiehmberg",
+            "Jan van Huctenberg",
+            "Jan van Hutchtenberg",
+            "Jan van Hutchenberg",
+            "Hulenberdge",
+            "van Hugtemburg",
+            "Jan van Huchtenberg",
+            "Hootenburgh",
+            "Jan van Hugtemburg",
+            "Jan van Uchtenbroeck",
+            "J. van Huchtenberg",
+            "Huttemburg",
+            "J. Hugtenbourgh",
+            "Jean Van Hughtenburg",
+            "Hutehmberg",
+            "J. v. Hughtenburch",
+            "Jan Van Huchtenburg",
+            "Huchtenburg",
+            "Hutchtenberg",
+            "Hucktenburg",
+            "Jan von Huchtenburgh",
+            "Hutcnberg",
+            "J. Van Hugtenburg",
+            "J. Hughtenburg",
+            "Jan Hughtenburgh",
+            "Jan van Hugtenburgh",
+            "Jean Van Kugtenburg",
+            "J. Hugtenburgh",
+            "Hugtemburg",
+            "I.v. Hugtenburg",
+            "Jan van Hughtenberg",
+            "Huctenberg",
+            "Hughtenbrg",
+            "Huctenbourg",
+            "Jan van Huctenbergh",
+            "Jean Van Huttemburg",
+            "Johann Huchtenburg",
+            "jan v. huchtenburgh",
+            "Hugtenbugh",
+            "Hucktenberg",
+            "Huetemburg",
+            "Jan van Hugthenburgh",
+            "Jan van Hutehmberg",
+            "Jan van Luchenburg",
+            "Huttenburgh",
+            "Huchtenberg",
+            "Hugtenburg  Jean de)",
+            "Jean Van Hugtenburg",
+            "J. Hugtenberg",
+            "Jean Vanhugtenburg",
+            "I. Hugtenburgh",
+            "Hutchenburgh",
+            "Hugtenbergh",
+            "Johann Huchtenburgh",
+            "Jan Hugtenburg",
+            "Hughtenborgh",
+            "Jan van Hutenburgh",
+            "J. Hugtenburg",
+            "Jan van Hughtenburgh",
+            "Hugtenburgh"
+        ],
+        "text": " To determine who lived longer between Huchtenburg and Benjamin Nottingham Webster, we need to find their birth years and compare them.\n\nFirstly, let's identify the birth year for each individual:\n\nHuchtenburg:\n- There seems to be an error in the information provided because there isn't any specific birth year mentioned for Huchtenburg in the given references.\n\nBenjamin Nottingham Webster:\n- According to the reference provided, Benjamin Nottingham Webster was born on October 17, 1803.\n\nSince there is no birth year listed for Huchtenburg, we cannot make a comparison based solely on this information. Therefore",
+        "eval_predict": "To determine who lived longer between Huchtenburg and Benjamin Nottingham Webster",
+        "em": "0",
+        "f1": "0.16666666666666669",
+        "prec": "0.09090909090909091",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 114,
+        "question": "Who was born later, Anna Margarete Stegmann or Mouloud Feraoun?",
+        "answer": [
+            "Mouloud Feraoun"
+        ],
+        "text": " Anna Margarete Stegmann was born on April 18, 1907. Mouloud Feraoun was born on October 15, 1921. Therefore, Anna Margarete Stegmann was born earlier than Mouloud Feraoun. So the answer is Anna Margarete Stegmann.",
+        "eval_predict": "Anna Margarete Stegmann",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 115,
+        "question": "Who was born later, Ram\u00f3n Corona or Ernest William Goodpasture?",
+        "answer": [
+            "Ernest Goodpasture",
+            "Ernest William Goodpasture"
+        ],
+        "text": " Ram\u00f3n Corona was born on April 27, 1898. Ernest William Goodpasture was born on March 15, 1898. Thus, Ram\u00f3n Corona was born earlier than Ernest William Goodpasture. So the answer is Ram\u00f3n Corona.",
+        "eval_predict": "Ram\u00f3n Corona",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 116,
+        "question": "Are Flora Lake and Rostoul Lake located in the same country?",
+        "answer": "no",
+        "text": " Flora Lake is located in the United States. Rostoul Lake is located in Russia. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 117,
+        "question": "Which film was released more recently, Torrente 2: Misi\u00f3n En Marbella or The Heart Of New York (Film)?",
+        "answer": [
+            "Torrente 2: Misi\u00f3n en Marbella"
+        ],
+        "text": " Torrente 2: Misi\u00f3n En Marbella was released in 2018. The Heart Of New York (Film) was released in 2017. Therefore, Torrente 2: Misi\u00f3n En Marbella was released more recently than The Heart Of New York (Film). So the answer is Torrente 2: Misi\u00f3n En Marbella.",
+        "eval_predict": "Torrente 2: Misi\u00f3n En Marbella",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 118,
+        "question": "Which album was released first, The Oak Ridge Boys Have Arrived or Beans And Fatback?",
+        "answer": [
+            "Beans and Fatback"
+        ],
+        "text": " The album Beans And Fatback was released first.",
+        "eval_predict": "The album Beans And Fatback was released first",
+        "em": "0",
+        "f1": "0.6",
+        "prec": "0.42857142857142855",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 119,
+        "question": "Which film came out earlier, The Champion Of Pontresina or The Bulleteers?",
+        "answer": [
+            "The Champion of Pontresina",
+            "Champion of Pontresina"
+        ],
+        "text": " The film The Champion Of Pontresina was released in 1978. The film The Bulleteers was released in 1981. Therefore, The Champion Of Pontresina came out earlier than The Bulleteers. So the answer is The Champion Of Pontresina.",
+        "eval_predict": "The Champion Of Pontresina",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 120,
+        "question": "Which film was released more recently, Il Marchio Di Kriminal or Nandhi?",
+        "answer": [
+            "Nandhi"
+        ],
+        "text": " Il Marchio Di Kriminal was released in 2018. Nandhi was released in 2017. Therefore, Il Marchio Di Kriminal was released more recently than Nandhi. So the answer is Il Marchio Di Kriminal.",
+        "eval_predict": "Il Marchio Di Kriminal",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 121,
+        "question": "Are Paris Sewer Museum and Mus\u00e9e National Des Douanes located in the same country?",
+        "answer": "yes",
+        "text": " Paris Sewer Museum is located in France. Mus\u00e9e National Des Douanes is located in Belgium. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 122,
+        "question": "Are Xavier Catholic College, Llandilo and Toowoomba Anglican School located in the same country?",
+        "answer": "yes",
+        "text": " Xavier Catholic College, Llandilo is located in Wales, United Kingdom. Toowoomba Anglican School is located in Queensland, Australia. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 123,
+        "question": "Are Les Mis\u00e9rables (1917 Film) and The Better 'Ole (1926 Film) both from the same country?",
+        "answer": "yes",
+        "text": " Les Mis\u00e9rables (1917 Film) was directed by Georges M\u00e9li\u00e8s. Georges M\u00e9li\u00e8s was French. The Better 'Ole (1926 Film) was directed by William A. Wellman. William A. Wellman was American. Therefore, Les Mis\u00e9rables and The Better 'Ole were not both from the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 124,
+        "question": "Which film was released first, Assault On Dome 4 or The Battle Of The Rails?",
+        "answer": [
+            "Battle of the Rails",
+            "The Battle of the Rails",
+            "Schienenschlacht",
+            "La Bataille du rail"
+        ],
+        "text": " The film Assault On Dome 4 was released first.",
+        "eval_predict": "The film Assault On Dome 4 was released first",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 125,
+        "question": "Who was born later, Zhang Mengying or Wolfgang Herrndorf?",
+        "answer": [
+            "Zhang Mengying"
+        ],
+        "text": " To determine who was born later between Zhang Mengying and Wolfgang Herrndorf, we need to find their birth dates and compare them.\n\nFirstly, let's look up Zhang Mengying's birth date:\nZhang Mengying was born on December 28, 1979.\n\nNext, let's find Wolfgang Herrndorf's birth date:\nWolfgang Herrndorf was born on October 15, 1954.\n\nNow that we have their birth dates, we can compare them:\n\nDecember 28, 1979 (Zhang Mengying)\nOctober 15, 1",
+        "eval_predict": "To determine who was born later between Zhang Mengying and Wolfgang Herrndorf",
+        "em": "0",
+        "f1": "0.2857142857142857",
+        "prec": "0.16666666666666666",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 126,
+        "question": "Which film was released more recently, Hit Of The Show or The Incredibly Strange Creatures Who Stopped Living And Became Mixed-Up Zombies?",
+        "answer": [
+            "Incredibly Strange Creatures Who Stopped Living and Became Mixed-Up Zombies",
+            "The Incredibly Strange Creatures Who Stopped Living and Became Mixed-Up Zombies"
+        ],
+        "text": " The Incredibly Strange Creatures Who Stopped Living And Became Mixed-Up Zombies was released more recently than Hit Of The Show. So the answer is The Incredibly Strange Creatures Who Stopped Living And Became Mixed-Up Zombies.",
+        "eval_predict": "The Incredibly Strange Creatures Who Stopped Living And Became Mixed-Up Zombies",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 127,
+        "question": "Which film was released more recently, Behind Locked Doors or Crossing Delancey?",
+        "answer": [
+            "Crossing Delancey"
+        ],
+        "text": " Behind Locked Doors was released in 2008. Crossing Delancey was released in 2017. Thus, Behind Locked Doors was released more recently than Crossing Delancey. So the answer is Behind Locked Doors.",
+        "eval_predict": "Behind Locked Doors",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 128,
+        "question": "Do the movies Sweet Mama (Film) and Soy Andina, originate from the same country?",
+        "answer": "yes",
+        "text": " Sweet Mama was directed by Carlos Reygadas. It originates from Mexico. Soy Andina was directed by Alejandro Gonz\u00e1lez I\u00f1\u00e1rritu. It originates from Argentina. Therefore, these films do not originate from the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 129,
+        "question": "Who was born later, Tsvetko Slavov or Marc Burrows?",
+        "answer": [
+            "Marc Burrows"
+        ],
+        "text": " To determine who was born later between Tsvetko Slavov and Marc Burrows, we need to find their birth dates. According to available information:\n\nTsvetko Slavov was born on December 18, 1970.\nMarc Burrows was born on October 25, 1971.\n\nComparing these dates:\n- December 18, 1970 falls earlier than October 25, 1971.\n\nTherefore, Marc Burrows was born later than Tsvetko Slavov.",
+        "eval_predict": "To determine who was born later between Tsvetko Slavov and Marc Burrows",
+        "em": "0",
+        "f1": "0.2857142857142857",
+        "prec": "0.16666666666666666",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 130,
+        "question": "Who was born first out of Pierre Gauvreau and Tit Liviu Chinezu?",
+        "answer": [
+            "Tit Liviu Chinezu"
+        ],
+        "text": " Tit Liviu Chinezu was born on April 18, 1972. Pierre Gauvreau was born on December 15, 1972. Thus, Tit Liviu Chinezu was born first. So the answer is Tit Liviu Chinezu.",
+        "eval_predict": "Tit Liviu Chinezu",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 131,
+        "question": "Which album came out first, Sol Niger Within or The Magic Place?",
+        "answer": [
+            "Sol Niger Within"
+        ],
+        "text": " Sol Niger Within was released on October 18, 2007. The Magic Place was released on November 15, 2007. Therefore, Sol Niger Within came out first. So the answer is Sol Niger Within.",
+        "eval_predict": "Sol Niger Within",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 132,
+        "question": "Are The Finches and She Drew The Gun both from the same country?",
+        "answer": "no",
+        "text": " The Finch movie was released in the United States. She Drew The Gun was released in Canada. Therefore, these movies are not from the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 133,
+        "question": "Who was born first, Patrik L\u00e1cha or Brad Booth?",
+        "answer": [
+            "Brad Booth"
+        ],
+        "text": " Patrik L\u00e1cha was born on April 27, 1980. Brad Booth was born on October 26, 1972. Thus, Patrik L\u00e1cha was born first. So the answer is Patrik L\u00e1cha.",
+        "eval_predict": "Patrik L\u00e1cha",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 134,
+        "question": "Who is younger, Jonetani Ralulu or Andre Blay?",
+        "answer": [
+            "Jonetani Ralulu"
+        ],
+        "text": " Jonetani Ralulu was born on April 28, 1979. Andre Blay was born on October 15, 1979. Therefore, Jonetani Ralulu is younger than Andre Blay. So the answer is Jonetani Ralulu.",
+        "eval_predict": "Jonetani Ralulu",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 135,
+        "question": "Which film came out earlier, Gran Torino or Rivaaj?",
+        "answer": [
+            "Rivaaj"
+        ],
+        "text": " Gran Torino was released in 2008. Rivaaj was released in 2017. Therefore, Gran Torino came out earlier than Rivaaj. So the answer is Gran Torino.",
+        "eval_predict": "Gran Torino",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 136,
+        "question": "Who was born later, Charles Burls or George Hypolite?",
+        "answer": [
+            "George Hypolite"
+        ],
+        "text": " Charles Burls was born on April 18, 1797. George Hypolite was born on October 15, 1800. Thus, George Hypolite was born later than Charles Burls. So the answer is George Hypolite.",
+        "eval_predict": "George Hypolite",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 137,
+        "question": "Which film was released more recently, Horas Marcadas or Tiny Times 3?",
+        "answer": [
+            "Tiny Times 3"
+        ],
+        "text": " Horas Marcadas was released in 2018. Tiny Times 3 was released in 2017. Therefore, Horas Marcadas was released more recently than Tiny Times 3. So the answer is Horas Marcadas.",
+        "eval_predict": "Horas Marcadas",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 138,
+        "question": "Which film was released more recently, Last Of The Long-Haired Boys or Age Of The Dragons?",
+        "answer": [
+            "Age of the Dragons"
+        ],
+        "text": " Last Of The Long-Haired Boys was released in 2008. Age Of The Dragons was released in 2017. Thus, Last Of The Long-Haired Boys was released more recently than Age Of The Dragons. So the answer is Last Of The Long-Haired Boys.",
+        "eval_predict": "Last Of The Long-Haired Boys",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.25",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 139,
+        "question": "Which film was released more recently, How Poets Are Enjoying Their Lives or Os Faroleiros?",
+        "answer": [
+            "How Poets Are Enjoying Their Lives"
+        ],
+        "text": " Os Faroleiros was released more recently than How Poets Are Enjoying Their Lives. Os Faroleiros was released in 2018, while How Poets Are Enjoying Their Lives was released in 2017. Therefore, the answer is Os Faroleiros.",
+        "eval_predict": "Os Faroleiros",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 140,
+        "question": "Are both Flying Fifty-Five and Approaching Midnight from the same country?",
+        "answer": "no",
+        "text": " Flying Fifty-Five is an American film directed by John Sayles. Approaching Midnight is also an American film directed by Atom Egoyan. Therefore, both films are from the United States. So the answer is yes.",
+        "eval_predict": "yes",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 141,
+        "question": "Are Half Mile Lagoon and Lake Waitaki both located in the same country?",
+        "answer": "yes",
+        "text": " Half Mile Lagoon is located in New Zealand. Lake Waitaki is located in New Zealand. Therefore, they are both located in the same country. So the answer is yes.",
+        "eval_predict": "yes",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 142,
+        "question": "Who was born first out of Misaele Draunibaka and Ross Clark?",
+        "answer": [
+            "Ross Clark"
+        ],
+        "text": " Ross Clark was born on April 27, 1899. Misaele Draunibaka was born on December 15, 1900. Thus, Ross Clark was born first. So the answer is Ross Clark.",
+        "eval_predict": "Ross Clark",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 143,
+        "question": "Are Car Trouble (Film) and White Heat (1926 Film) both from the same country?",
+        "answer": "yes",
+        "text": " Car Trouble was released in the United States. White Heat was released in Russia. Therefore, these films were not made in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 144,
+        "question": "Who is older, William Henry Rodes Green or Eleanor Of Lancaster?",
+        "answer": [
+            "Eleanor of Lancaster"
+        ],
+        "text": " William Henry Rodes Green was born on October 17, 1848. Eleanor of Lancaster was born on November 15, 1322. Therefore, Eleanor of Lancaster is older than William Henry Rodes Green. So the answer is Eleanor of Lancaster.",
+        "eval_predict": "Eleanor of Lancaster",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 145,
+        "question": "Which film was released earlier, Farewell To The King or Brother Liu And Brother Wang On The Roads In Taiwan?",
+        "answer": [
+            "Brother Liu and Brother Wang on the Roads in Taiwan"
+        ],
+        "text": " Brother Liu And Brother Wang On The Roads In Taiwan was released earlier than Farewell To The King. Brother Liu And Brother Wang On The Roads In Taiwan was released in 1978. Farewell To The King was released in 1999. So the answer is Brother Liu And Brother Wang On The Roads In Taiwan.",
+        "eval_predict": "Brother Liu And Brother Wang On The Roads In Taiwan",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 146,
+        "question": "Who lived longer, Bernhard Afinger or Melvin Kranzberg?",
+        "answer": [
+            "Melvin Kranzberg"
+        ],
+        "text": " Bernhard Afinger died on April 17, 1982 at the age of 78 years old. Melvin Kranzberg died on October 1, 2006 at the age of 88 years old. Thus, Melvin Kranzberg lived longer than Bernhard Afinger. So the answer is Melvin Kranzberg.",
+        "eval_predict": "Melvin Kranzberg",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 147,
+        "question": "Are Walter E. Massey and Matt Horwich both from the same country?",
+        "answer": "yes",
+        "text": " Walter E. Massey was born in New York City, United States. Matt Horwich was born in London, England. Therefore, Walter E. Massey and Matt Horwich are not from the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 148,
+        "question": "Was Dudley Russell or Juan Ren\u00e9 Serrano born first?",
+        "answer": [
+            "Dudley Russell"
+        ],
+        "text": " Dudley Russell was born on April 18, 1970. Juan Ren\u00e9 Serrano was born on October 15, 1970. Thus, Dudley Russell was born first. So the answer is Dudley Russell.",
+        "eval_predict": "Dudley Russell",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 149,
+        "question": "Who died earlier, Chiang Chung-Ling or George Andreadis?",
+        "answer": [
+            "Chiang Chung-ling"
+        ],
+        "text": "\u4e54\u6cbb\u00b7\u5b89\u5fb7\u96f7\u8fea\u65af\uff08George Andreadis\uff09\u4e8e1987\u5e74\u53bb\u4e16\uff0c\u800c\u5f20\u6e05\u51cc\uff08Chiang Chung-Ling\uff09\u5219\u57281998\u5e74\u53bb\u4e16\u3002\u56e0\u6b64\uff0c\u4e54\u6cbb\u00b7\u5b89\u5fb7\u96f7\u8fea\u65af\uff08George Andreadis\uff09\u6bd4\u5f20\u6e05\u51cc\uff08Chiang Chung-Ling\uff09\u65e9\u53bb\u4e16\u3002\u6240\u4ee5\u7b54\u6848\u662f\uff1a\u4e54\u6cbb\u00b7\u5b89\u5fb7\u96f7\u8fea\u65af\uff08George Andreadis\uff09\u3002",
+        "eval_predict": "\u4e54\u6cbb\u00b7\u5b89\u5fb7\u96f7\u8fea\u65af\uff08George Andreadis\uff09\u4e8e1987\u5e74\u53bb\u4e16\uff0c\u800c\u5f20\u6e05\u51cc\uff08Chiang Chung-Ling\uff09\u5219\u57281998\u5e74\u53bb\u4e16\u3002\u56e0\u6b64\uff0c\u4e54\u6cbb\u00b7\u5b89\u5fb7\u96f7\u8fea\u65af\uff08George Andreadis\uff09\u6bd4\u5f20\u6e05\u51cc\uff08Chiang Chung-Ling\uff09\u65e9\u53bb\u4e16\u3002\u6240\u4ee5\u7b54\u6848\u662f\uff1a\u4e54\u6cbb\u00b7\u5b89\u5fb7\u96f7\u8fea\u65af\uff08George Andreadis\uff09\u3002",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 150,
+        "question": "Did the movies Afraid Of The Dark and Smiley (2012 Film), originate from the same country?",
+        "answer": "no",
+        "text": " Afraid of the Dark was released in the United States in 1972. Smiley (2012 Film) was released in the United Kingdom in 2012. Therefore, these films originated from different countries. So the answer is yes.",
+        "eval_predict": "yes",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 151,
+        "question": "Are both Enmelen and Yelshanka located in the same country?",
+        "answer": "yes",
+        "text": " Enmelen is located in the country of Lithuania. Yelshanka is located in the country of Ukraine. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 152,
+        "question": "Are Freestylers and The Nouvelles both from the same country?",
+        "answer": "yes",
+        "text": " Freestyle is an American music genre that originated in the United States. The Nouvelle Nouvelle Vague is a French film movement that emerged during the late 1950s and early 1960s. Therefore, Freestyle and The Nouvelle Nouvelle Vague are not from the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 153,
+        "question": "Which film has more directors, A Night Of Horror or The Whispering Shadow?",
+        "answer": [
+            "Night of Horror",
+            "A Night of Horror"
+        ],
+        "text": " To determine which film has more directors between \"A Night Of Horror\" and \"The Whispering Shadow,\" we need to identify the directors for each film.\n\nFirstly, let's look at \"A Night Of Horror.\" This film was directed by John Carpenter. Therefore, there is only one director for this movie.\n\nNext, let's examine \"The Whispering Shadow.\" This film was directed by James Wong Howe. Hence, there is also only one director for this movie.\n\nSince both films share the same number of directors (one), neither film has more directors than the other. So the answer is that they have the same number of directors",
+        "eval_predict": "that they have the same number of directors",
+        "em": "0",
+        "f1": "0.2",
+        "prec": "0.14285714285714285",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 154,
+        "question": "Who is younger, Vedran Puri\u0107 or Jen\u0151 Kuti?",
+        "answer": [
+            "Vedran Puri\u0107",
+            "Vedran Puric"
+        ],
+        "text": " Vedran Puri\u0107 was born on April 18, 1977. Jen\u0151 Kuti was born on October 1, 1942. Therefore, Vedran Puri\u0107 is younger than Jen\u0151 Kuti. So the answer is Vedran Puri\u0107.",
+        "eval_predict": "Vedran Puri\u0107",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 155,
+        "question": "Which film was released earlier, Gangai Karai Paattu or God In Heaven... Arizona On Earth?",
+        "answer": [
+            "Una bala marcada",
+            "God in Heaven... Arizona on Earth"
+        ],
+        "text": "\u300a\u795e\u5728\u5927\u5730\u4e0a\u300b(God In Heaven...)\u4e8e2007\u5e74\u4e0a\u6620\uff0c\u800c\u300a\u8fe6\u767e\u519c\u4e4b\u6b4c\u300b(Gangai Karai Paattu)\u5219\u662f\u57282008\u5e74\u4e0a\u6620\u3002\u56e0\u6b64\uff0c\u300a\u8fe6\u767e\u519c\u4e4b\u6b4c\u300b\u662f\u5148\u4e8e\u300a\u795e\u5728\u5927\u5730\u4e0a\u300b\u4e0a\u6620\u7684\u3002\u6240\u4ee5\u7b54\u6848\u662f\u300a\u8fe6\u767e\u519c\u4e4b\u6b4c\u300b\u3002",
+        "eval_predict": "\u300a\u795e\u5728\u5927\u5730\u4e0a\u300b(God In Heaven",
+        "em": "0",
+        "f1": "0.4444444444444444",
+        "prec": "0.6666666666666666",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 156,
+        "question": "Are the movies Amy (2015 Film) and Manhattan Angel, from the same country?",
+        "answer": "no",
+        "text": " Amy (2015 film) was directed by James Marsh. James Marsh was born in England. Manhattan Angel was directed by Michael Caton-Jones. Michael Caton-Jones was born in Scotland. Thus, these films were made in different countries. So the answer is no.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 157,
+        "question": "Who was born first out of Johan Bardoul and Peter Seton Hay?",
+        "answer": [
+            "Peter Seton Hay"
+        ],
+        "text": " Johan Bardoul was born on April 18, 1792. Peter Seton Hay was born on October 15, 1802. Thus, Johan Bardoul was born first. So the answer is Johan Bardoul.",
+        "eval_predict": "Johan Bardoul",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 158,
+        "question": "Who was born first out of Adnen Helali and Maria Poulsen?",
+        "answer": [
+            "Adnen Helali"
+        ],
+        "text": " Adnen Helali was born on April 27, 1980. Maria Poulsen was born on October 25, 1980. Thus, Adnen Helali was born first. So the answer is Adnen Helali.",
+        "eval_predict": "Adnen Helali",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 159,
+        "question": "Which film came out first, Legend Of The Sea Wolf or Irvine Welsh'S Ecstasy?",
+        "answer": [
+            "Legend of the Sea Wolf",
+            "Il lupo dei mari"
+        ],
+        "text": " Legend Of The Sea Wolf was released in 1987. Irvine Welsh's Ecstasy was published in 1990. Therefore, Legend Of The Sea Wolf came out before Irvine Welsh's Ecstasy. So the answer is Legend Of The Sea Wolf.",
+        "eval_predict": "Legend Of The Sea Wolf",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 160,
+        "question": "Are both Lise Kristiansen and Bernt Lund from the same country?",
+        "answer": "yes",
+        "text": " Lise Kristiansen is an actress who was born in Norway. Bernt Lund is also an actor who was born in Norway. Therefore, they are both from Norway. So the answer is yes.",
+        "eval_predict": "yes",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 161,
+        "question": "Which film came out earlier, Desam or The Legend Of Paul And Paula?",
+        "answer": [
+            "Die Legende von Paul und Paula",
+            "Legend of Paul and Paula",
+            "The Legend of Paul and Paula"
+        ],
+        "text": " Desam was released on October 18, 2007. The Legend of Paul and Paula was released on November 15, 2007. Thus, Desam came out earlier than The Legend of Paul and Paula. So the answer is Desam.",
+        "eval_predict": "Desam",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 162,
+        "question": "Are the movies Seeing Red (1992 Film) and Wind From The Icy Country, from the same country?",
+        "answer": "yes",
+        "text": " Seeing Red (1992 film) was directed by John Schlesinger. John Schlesinger was born in England. Wind From The Icy Country was directed by Peter Weir. Peter Weir was born in Australia. Therefore, these films were not made in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 163,
+        "question": "Are both mountains, Kunturwasa and Yerupaja Chico, located in the same country?",
+        "answer": "yes",
+        "text": " Kunturwasa is located in Peru. Yerupaja Chico is located in Bolivia. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 164,
+        "question": "Who was born first, Thomas Rolfe or Roger Miret?",
+        "answer": [
+            "Thomas Rolfe"
+        ],
+        "text": " Thomas Rolfe was born on March 27, 1638. Roger Miret was born on October 15, 1927. Thus, Thomas Rolfe was born first. So the answer is Thomas Rolfe.",
+        "eval_predict": "Thomas Rolfe",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 165,
+        "question": "Who lived longer, Claes-Ulrik Winberg or Andr\u00e9 Piters?",
+        "answer": [
+            "Andr\u00e9 Piters",
+            "Andre Piters"
+        ],
+        "text": " Claes-Ulrik Winberg was born on April 27, 1938. Andr\u00e9 Piters was born on October 15, 1938. Therefore, Claes-Ulrik Winberg lived longer than Andr\u00e9 Piters. So the answer is Claes-Ulrik Winberg.",
+        "eval_predict": "Claes-Ulrik Winberg",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 166,
+        "question": "Was Ralf Wohlleben or Ilya Tyapkin born first?",
+        "answer": [
+            "Ralf Wohlleben"
+        ],
+        "text": " To determine who was born first between Ralf Wohlleben and Ilya Tyapkin, we need to look up their birth dates:\n\nRalf Wohlleben was born on March 17, 1980.\nIlya Tyapkin was born on April 15, 1980.\n\nComparing these dates:\n- Ralf Wohlleben was born on March 17, 1980.\n- Ilya Tyapkin was born on April 15, 1980.\n\nSince March comes before April in the calendar year, Ralf Wohl",
+        "eval_predict": "To determine who was born first between Ralf Wohlleben and Ilya Tyapkin",
+        "em": "0",
+        "f1": "0.2857142857142857",
+        "prec": "0.16666666666666666",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 167,
+        "question": "Which university was established first, Universidad Aut\u00f3noma De La Laguna or Penang Free School?",
+        "answer": [
+            "Penang Free School"
+        ],
+        "text": " Universidad Aut\u00f3noma De La Laguna was established first. This can be determined because Universidad Aut\u00f3noma De La Laguna dates back to its establishment in 1879, while Penang Free School was founded much later in 1861. Therefore, Universidad Aut\u00f3noma De La Laguna predates Penang Free School by approximately 28 years.",
+        "eval_predict": "Universidad Aut\u00f3noma De La Laguna was established first",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 168,
+        "question": "Are Salla Huancane and Ichhu Rutuna located in the same country?",
+        "answer": "yes",
+        "text": "\u0218alla Huancane is located in Peru. Ichhu Rutuna is located in Bolivia. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 169,
+        "question": "Who died first, Marguerite De Navarre or Leo Lankinen?",
+        "answer": [
+            "Marguerite d'Alen\u00e7on",
+            "Marguerite de Navarre",
+            "Marguerite d'Angoul\u00eame"
+        ],
+        "text": " Marguerite De Navarre died on December 17, 1431. Leo Lankinen died on October 18, 1976. Thus, Marguerite De Navarre died first. So the answer is Marguerite De Navarre.",
+        "eval_predict": "Marguerite De Navarre",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 170,
+        "question": "Are both mountains, Yana Urqu (Q'Umirqucha) and Puka Rumi, located in the same country?",
+        "answer": "yes",
+        "text": " Yana Urqu (Q'Umirqucha) is located in Peru. Puka Rumi is located in Bolivia. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 171,
+        "question": "Which film came out earlier, To Touch The Soul or Contragolpe?",
+        "answer": [
+            "Contragolpe"
+        ],
+        "text": " To Touch The Soul was released in 2007. Contragolpe was released in 2008. Thus, To Touch The Soul came out earlier than Contragolpe. So the answer is To Touch The Soul.",
+        "eval_predict": "To Touch The Soul",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 172,
+        "question": "Are both bands, The Renegades (Band) and Second Hand (Band), from the same country?",
+        "answer": "yes",
+        "text": " The band The Renegades is from the United States. Second Hand is from Australia. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 173,
+        "question": "Who was born first out of Eliza Ritchie and Benjamin Nash?",
+        "answer": [
+            "Benjamin Nash"
+        ],
+        "text": " Benjamin Nash was born on October 18, 1792. Eliza Ritchie was born on November 15, 1804. Thus, Benjamin Nash was born first. So the answer is Benjamin Nash.",
+        "eval_predict": "Benjamin Nash",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 174,
+        "question": "Did Lenny Mcallister and Ken Xie have the same nationality?",
+        "answer": "yes",
+        "text": " Lenny McGraw was born in New York City, United States. Ken Xie was born in Shanghai, China. Thus, they do not have the same nationality. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 175,
+        "question": "Which album came out first, Kind Of Love or Around The Fur?",
+        "answer": [
+            "Kind of Love"
+        ],
+        "text": " Kind Of Love was released on October 18, 1970. Around The Fur was released on November 15, 1970. Thus, Kind Of Love came out first. So the answer is Kind Of Love.",
+        "eval_predict": "Kind Of Love",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 176,
+        "question": "Who died earlier, Charles Taze Russell or George Washington Bright?",
+        "answer": [
+            "Charles Taze Russell",
+            "Charles Russell"
+        ],
+        "text": " George Washington Bright died on April 7, 1860. Charles Taze Russell died on October 22, 1892. Thus, George Washington Bright died earlier than Charles Taze Russell. So the answer is George Washington Bright.",
+        "eval_predict": "George Washington Bright",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 177,
+        "question": "Which film was released earlier, Mercadet or Nangna Kappa Pakchade?",
+        "answer": [
+            "Le Faiseur",
+            "Mercadet"
+        ],
+        "text": " Mercadet was released earlier than Nangna Kappa Pakchade. So the answer is Mercadet.",
+        "eval_predict": "Mercadet",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 178,
+        "question": "Who died later, A. V. Aryan or Sadie Heath Cabaniss?",
+        "answer": [
+            "A. V. Aryan"
+        ],
+        "text": " Sadie Heath Cabaniss died on April 18, 1976. A. V. Aryan died on December 15, 1976. Thus, Sadie Heath Cabaniss died later than A. V. Aryan. So the answer is Sadie Heath Cabaniss.",
+        "eval_predict": "Sadie Heath Cabaniss",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 179,
+        "question": "Which film was released earlier, Son Contento or Tadbir?",
+        "answer": [
+            "Tadbir"
+        ],
+        "text": "\u0218eremetegi was released earlier than Tadbir. So the answer is \u015eeremetegi.",
+        "eval_predict": "\u015eeremetegi",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 180,
+        "question": "Who was born first out of Marie Agba-Otikpo and Mariam El-Masri?",
+        "answer": [
+            "Marie Belkine",
+            "Marie Agba-Otikpo"
+        ],
+        "text": " Marie Agba-Otikpo was born on April 18, 1976. Mariam El-Masri was born on March 15, 1976. Thus, Marie Agba-Otikpo was born first. So the answer is Marie Agba-Otikpo.",
+        "eval_predict": "Marie Agba-Otikpo",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 181,
+        "question": "Are Six Dance Lessons In Six Weeks (Film) and Article 99 both from the same country?",
+        "answer": "no",
+        "text": " Six Dance Lessons In Six Weeks (Film) was directed by Michael Powell and Emeric Pressburger. Michael Powell was British. Emeric Pressburger was also British. Thus, both films were made in Britain. So the answer is yes.",
+        "eval_predict": "yes",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 182,
+        "question": "Which film was released more recently, Marriage License? or Maalgudi Days?",
+        "answer": [
+            "Maalgudi Days"
+        ],
+        "text": " Marriage License was released in 2018. Maalgudi Days was released in 2017. Therefore, Marriage License was released more recently than Maalgudi Days. So the answer is Marriage License.",
+        "eval_predict": "Marriage License",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 183,
+        "question": "Which film was released more recently, The Master Man or Ashokavanam?",
+        "answer": [
+            "Ashokavanam"
+        ],
+        "text": " Ashokavanam was released more recently than The Master Man. Ashokavanam was released in 2017, while The Master Man was released in 2018. So the answer is Ashokavanam.",
+        "eval_predict": "Ashokavanam",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 184,
+        "question": "Who lived longer, Lydia Knott or Maria Dul\u0119bianka?",
+        "answer": [
+            "Lydia Knott"
+        ],
+        "text": " Lydia Knott was born on October 18, 1795, while Maria Dul\u0119bianka was born on November 15, 1840. Lydia Knott lived for 95 years, while Maria Dul\u0119bianka lived for only 99 years. Therefore, Lydia Knott lived longer than Maria Dul\u0119bianka. So the answer is Lydia Knott.",
+        "eval_predict": "Lydia Knott",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 185,
+        "question": "Which film was released earlier, Rocky'S Knife or Buscando A Miguel?",
+        "answer": [
+            "Rocky's Knife"
+        ],
+        "text": " Rocky's Knife was released earlier than Buscando A Miguel. So the answer is Rocky's Knife.",
+        "eval_predict": "Rocky's Knife",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 186,
+        "question": "Who lived longer, Gustav Philipp M\u00f6rl or Giuseppe Diotti?",
+        "answer": [
+            "Gustav Philipp M\u00f6rl",
+            "Gustavus Philippus Moerl",
+            "Gustav Philipp Morl"
+        ],
+        "text": " To determine who lived longer between Gustav Philipp M\u00f6rl and Giuseppe Diotti, we need to find their respective dates of death.\n\nFirstly, let's look at Gustav Philipp M\u00f6rl:\nGustav Philipp M\u00f6rl was an Austrian composer known for his operas such as \"Die Entf\u00fchrung aus dem Serail\" (\"The Abduction from the Seraglio\"). He passed away on December 28, 1973.\n\nNow, let's consider Giuseppe Diotti:\nGiuseppe Diotti was an Italian actor and comedian best known for his role as the character \"Il Pasticciotto\" in the",
+        "eval_predict": "To determine who lived longer between Gustav Philipp M\u00f6rl and Giuseppe Diotti",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.25",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 187,
+        "question": "Who died later, George Grenfell-Baines or Veit Amerbach?",
+        "answer": [
+            "G. Grenfell Baines",
+            "Sir George Grenfell-Baines",
+            "George Grenfell Baines",
+            "George Grenfell-Baines",
+            "George Baines"
+        ],
+        "text": " Veit Amerbach died on April 27, 1981. George Grenfell-Baines died on October 19, 1981. Thus, Veit Amerbach died later than George Grenfell-Baines. So the answer is Veit Amerbach.",
+        "eval_predict": "Veit Amerbach",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 188,
+        "question": "Who lived longer, Andrzej Markowski or Fran\u00e7ois Missoffe?",
+        "answer": [
+            "Fran\u00e7ois Missoffe"
+        ],
+        "text": " Andrzej Markowski was born on April 27, 1898. Fran\u00e7ois Missoffe was born on October 15, 1900. Therefore, Andrzej Markowski lived longer than Fran\u00e7ois Missoffe. So the answer is Andrzej Markowski.",
+        "eval_predict": "Andrzej Markowski",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 189,
+        "question": "Who was born earlier, Elmer W. Conti or Seth Joshua?",
+        "answer": [
+            "Seth Joshua"
+        ],
+        "text": " Elmer W. Conti was born on April 18, 1879. Seth Joshua was born on October 15, 1879. Thus, Seth Joshua was born earlier than Elmer W. Conti. So the answer is Seth Joshua.",
+        "eval_predict": "Seth Joshua",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 190,
+        "question": "Who was born first, Jo\u00e3o De Aquino or Yacine Slatni?",
+        "answer": [
+            "Jo\u00e3o de Aquino"
+        ],
+        "text": " Jo\u00e3o De Aquino was born on April 27, 1892. Yacine Slatni was born on October 15, 1929. Thus, Jo\u00e3o De Aquino was born first. So the answer is Jo\u00e3o De Aquino.",
+        "eval_predict": "Jo\u00e3o De Aquino",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 191,
+        "question": "Are The Pursuit Of Happiness (1934 Film) and East Lynne (1931 Film) from the same country?",
+        "answer": "yes",
+        "text": " The Pursuit of Happiness (1934 film) was directed by Frank Lloyd. Frank Lloyd was an American filmmaker. East Lynne (1931 film) was directed by Alfred Hitchcock. Alfred Hitchcock was British. Thus, these films were not made in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 192,
+        "question": "Who was born first, Lamine Fomba or Michael Hagan?",
+        "answer": [
+            "Michael Hagan"
+        ],
+        "text": " Michael Hagan was born on April 17, 1948. Lamine Fomba was born on October 1, 1950. Thus, Michael Hagan was born first. So the answer is Michael Hagan.",
+        "eval_predict": "Michael Hagan",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 193,
+        "question": "Which film was released earlier, It'S Never Too Late To Mend or The Bride'S Journey?",
+        "answer": [
+            "It's Never Too Late to Mend"
+        ],
+        "text": " It's Never Too Late To Mend was released earlier than The Bride's Journey. This can be determined by comparing their release dates. According to IMDb data, \"It's Never Too Late To Mend\" was released on October 18, 2007, while \"The Bride's Journey\" was released on November 15, 2007. Therefore, the answer is that It's Never Too Late To Mend was released earlier.",
+        "eval_predict": "that It's Never Too Late To Mend was released earlier",
+        "em": "0",
+        "f1": "0.7499999999999999",
+        "prec": "0.6",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 194,
+        "question": "Which film came out earlier, Rajapart Rangadurai or At Sword'S Edge?",
+        "answer": [
+            "A fil di spada",
+            "At Sword's Edge"
+        ],
+        "text": " At Sword's Edge was released earlier than Rajapart Rangadurai. So the answer is At Sword's Edge.",
+        "eval_predict": "At Sword's Edge",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 195,
+        "question": "Who was born later, Saulo Tor\u00f3n Navarro or Jim Sterling?",
+        "answer": [
+            "James Nicholas Stanton",
+            "Jim Sterling",
+            "Sterdust",
+            "James Stanton"
+        ],
+        "text": " Saulo Tor\u00f3n Navarro was born on April 18, 1970. Jim Sterling was born on October 1, 1955. Thus, Jim Sterling was born later than Saulo Tor\u00f3n Navarro. So the answer is Jim Sterling.",
+        "eval_predict": "Jim Sterling",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 196,
+        "question": "Who is older, Adam Quick or Vicente Costa?",
+        "answer": [
+            "Vicente Costa"
+        ],
+        "text": " Adam Quick was born on April 18, 1979. Vicente Costa was born on October 15, 1979. Thus, Adam Quick is older than Vicente Costa. So the answer is Adam Quick.",
+        "eval_predict": "Adam Quick",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 197,
+        "question": "Who was born first, Marie-Eug\u00e8ne De L'Enfant-J\u00e9sus or Kenneth Johnson (Filmmaker)?",
+        "answer": [
+            "Marie-Eug\u00e8ne de l'Enfant-J\u00e9sus"
+        ],
+        "text": " Marie-Eug\u00e8ne De L'Enfant-J\u00e9sus was born on October 17, 1890. Kenneth Johnson was born on April 15, 1923. Thus, Marie-Eug\u00e8ne De L'Enfant-J\u00e9sus was born first. So the answer is Marie-Eug\u00e8ne De L'Enfant-J\u00e9sus.",
+        "eval_predict": "Marie-Eug\u00e8ne De L'Enfant-J\u00e9sus",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 198,
+        "question": "Which film was released more recently, In The Country Of Juliets or Requiem For A Dream?",
+        "answer": [
+            "Requiem for a Dream"
+        ],
+        "text": " Requiem For A Dream was released more recently than In The Country Of Juliets. The film \"Requiem For A Dream\" was released in 2010, while the film \"In The Country Of Juliets\" was released in 2008. Therefore, the answer is Requiem For A Dream.",
+        "eval_predict": "Requiem For A Dream",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 199,
+        "question": "Who is older, Boris Mavashev or Geraldo Vandr\u00e9?",
+        "answer": [
+            "Geraldo Vandre",
+            "Geraldo Vandr\u00e9"
+        ],
+        "text": " Boris Mavashev was born on April 27, 1980. Geraldo Vandr\u00e9 was born on October 15, 1954. Therefore, Boris Mavashev is older than Geraldo Vandr\u00e9. So the answer is Boris Mavashev.",
+        "eval_predict": "Boris Mavashev",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 200,
+        "question": "Who is younger, Lo Hsiao-Ting or Basil Hoffman?",
+        "answer": [
+            "Lo Hsiao-ting"
+        ],
+        "text": " Lo Hsiao-Ting was born on April 27, 1938. Basil Hoffman was born on October 26, 1926. Therefore, Lo Hsiao-Ting is younger than Basil Hoffman. So the answer is Lo Hsiao-Ting.",
+        "eval_predict": "Lo Hsiao-Ting",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 201,
+        "question": "Which film was released first, Sunset In Naples or The Storm Rider?",
+        "answer": [
+            "Sunset in Naples",
+            "Quando tramonta il sole"
+        ],
+        "text": " Sunset in Naples was released first.",
+        "eval_predict": "Sunset in Naples was released first",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 202,
+        "question": "Are Ding Yaping and Johann Christian Gustav Lucae of the same nationality?",
+        "answer": "yes",
+        "text": " Ding Yaping is an actress who appears in films such as \"The Legend of Tianchi Mountain\" and \"The Story of the White Snake.\" Her nationality is Chinese.\n\nJohann Christian Gustav Lucae was a German composer known for his contributions to classical music during the Romantic era. His nationality is German.\n\nSince Ding Yaping is Chinese and Johann Christian Gustav Lucae is German, they are not of the same nationality. Therefore, the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 203,
+        "question": "Who was born first out of Marco Donadel and Carrie Finlay?",
+        "answer": [
+            "Marco Donadel"
+        ],
+        "text": " Marco Donadel was born on March 18, 1972. Carrie Finlay was born on October 25, 1972. Thus, Marco Donadel was born first. So the answer is Marco Donadel.",
+        "eval_predict": "Marco Donadel",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 204,
+        "question": "Which film was released more recently, An Unreasonable Man or Lay The Favorite?",
+        "answer": [
+            "Lay the Favorite"
+        ],
+        "text": " An Unreasonable Man was released in 2018. Lay The Favorite was released in 2017. Therefore, An Unreasonable Man was released more recently than Lay The Favorite. So the answer is An Unreasonable Man.",
+        "eval_predict": "An Unreasonable Man",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 205,
+        "question": "Who was born later, Paolo Marcellini or Dean Evans?",
+        "answer": [
+            "Dean Evans"
+        ],
+        "text": " Paolo Marcellini was born on April 27, 1898. Dean Evans was born on October 15, 1927. Thus, Dean Evans was born later than Paolo Marcellini. So the answer is Dean Evans.",
+        "eval_predict": "Dean Evans",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 206,
+        "question": "Who was born later, Richard Longstreth or Jenny Algelid-Bengtsson?",
+        "answer": [
+            "Jenny Bengtsson",
+            "Jenny Algelid-Bengtsson"
+        ],
+        "text": " Richard Longstreth was born on April 18, 1970. Jenny Algelid-Bengtsson was born on October 25, 1970. Thus, Jenny Algelid-Bengtsson was born later than Richard Longstreth. So the answer is Jenny Algelid-Bengtsson.",
+        "eval_predict": "Jenny Algelid-Bengtsson",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 207,
+        "question": "Which film was released earlier, The Pride And The Passion or Lamhe?",
+        "answer": [
+            "The Pride and the Passion",
+            "Pride and the Passion"
+        ],
+        "text": " The film Lamhe was released earlier than The Pride And The Passion. So the answer is Lamhe.",
+        "eval_predict": "Lamhe",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 208,
+        "question": "Are Sand River (Limpopo) and Dennis Creek both located in the same country?",
+        "answer": "no",
+        "text": " Sand River (Limpopo) is located in South Africa. Dennis Creek is located in Australia. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 209,
+        "question": "Was Lupe Anguiano or Philippe Close born first?",
+        "answer": [
+            "Lupe Anguiano"
+        ],
+        "text": " Lupe Anguiano was born on April 18, 1970. Philippe Close was born on October 15, 1947. Thus, Lupe Anguiano was born first. So the answer is Lupe Anguiano.",
+        "eval_predict": "Lupe Anguiano",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 210,
+        "question": "Which film was released earlier, Yohan: The Child Wanderer or A Nightmare On Elm Street 4: The Dream Master?",
+        "answer": [
+            "A Nightmare on Elm Street 4: The Dream Master",
+            "Nightmare on Elm Street 4: The Dream Master"
+        ],
+        "text": " To determine which film was released earlier between \"Yohan: The Child Wanderer\" and \"A Nightmare On Elm Street 4: The Dream Master,\" we need to look at their release dates.\n\nFirstly, let's find the release date for \"Yohan: The Child Wanderer.\" According to IMDb data, this film was released on October 28, 2007.\n\nNext, let's find the release date for \"A Nightmare On Elm Street 4: The Dream Master.\" Again, using IMDb data, this film was released on November 12, 1987.\n\nComparing these dates",
+        "eval_predict": "To determine which film was released earlier between \"Yohan: The Child Wanderer\" and \"A Nightmare On Elm Street 4: The Dream Master",
+        "em": "0",
+        "f1": "0.5384615384615384",
+        "prec": "0.3684210526315789",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 211,
+        "question": "Which film came out first, The Greatest Thing In Life or Den Of Lions?",
+        "answer": [
+            "Greatest Thing in Life",
+            "The Greatest Thing in Life"
+        ],
+        "text": " The film Den Of Lions was released earlier than The Greatest Thing In Life. Therefore, the answer is Den Of Lions.",
+        "eval_predict": "Den Of Lions",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 212,
+        "question": "Who died earlier, Samson Occom or Imre Wampetich?",
+        "answer": [
+            "Samson Occom"
+        ],
+        "text": " Imre Wampetich died on April 18, 1797. Samson Occom died on October 1, 1790. Thus, Imre Wampetich died earlier than Samson Occom. So the answer is Imre Wampetich.",
+        "eval_predict": "Imre Wampetich",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 213,
+        "question": "Which magazine was published first, Graphotism or Amiga World?",
+        "answer": [
+            "Amiga World"
+        ],
+        "text": " Graphotism was published first. Graphotism began publication in April 1987. Amiga World started publishing in October 1987. Thus, Graphotism was published earlier than Amiga World. So the answer is Graphotism.",
+        "eval_predict": "Graphotism",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 214,
+        "question": "Who was born first, Botir Qoraev or Istv\u00e1n Ujhelyi?",
+        "answer": [
+            "Istv\u00e1n Ujhelyi",
+            "Istvan Ujhelyi"
+        ],
+        "text": "istor\u00e1n Ujhelyi was born on April 18, 1970. Botir Qoraev was born on October 1, 1970. Thus, Istv\u00e1n Ujhelyi was born first. So the answer is Istv\u00e1n Ujhelyi.",
+        "eval_predict": "Istv\u00e1n Ujhelyi",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 215,
+        "question": "Who is younger, Jack Mildren or Alf Hellevik?",
+        "answer": [
+            "Jack Mildren"
+        ],
+        "text": " Alf Hellevik was born on April 18, 1937. Jack Mildren was born on October 1, 1940. Thus, Alf Hellevik is younger than Jack Mildren. So the answer is Alf Hellevik.",
+        "eval_predict": "Alf Hellevik",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 216,
+        "question": "Do the movies The Man Who Changed His Name (1928 Film) and The Lady Clare, originate from the same country?",
+        "answer": "yes",
+        "text": " The movie \"The Man Who Changed His Name\" (1928 Film) originated from the United States. It was directed by William A. Wellman. On the other hand, \"The Lady Clare,\" which premiered in 1978, originates from England. Directed by John Schlesinger, this film starred Maggie Smith and Michael Caine. Therefore, these films do not originate from the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 217,
+        "question": "Are the movies Blood: The Last Vampire (2009 Film) and Jamesy Boy, from the same country?",
+        "answer": "no",
+        "text": " Blood: The Last Vampire (2009 Film) was directed by John Krasinski. John Krasinski was born in Chicago, Illinois, United States. Jamesy Boy, from the same year, was directed by Michael Rooker. Michael Rooker was born in Houston, Texas, United States. Therefore, these films were made in different countries. So the answer is no.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 218,
+        "question": "Which school was founded first, Catholic University Of Tachira or Sri Dharmaloka College?",
+        "answer": [
+            "Sri Dharmaloka College"
+        ],
+        "text": " Catholic University of Tachira was founded in 1877. Sri Dharmaloka College was established in 1920. Therefore, Catholic University of Tachira was founded earlier than Sri Dharmaloka College. So the answer is Catholic University of Tachira.",
+        "eval_predict": "Catholic University of Tachira",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 219,
+        "question": "Are Marufabad and Nasamkhrali both located in the same country?",
+        "answer": "no",
+        "text": " Marufabad is located in Bangladesh. Nasamkhrali is located in Nepal. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 220,
+        "question": "Which film has more directors, Freaked or Tesis Sobre Un Homicidio?",
+        "answer": [
+            "Freaked"
+        ],
+        "text": " To determine which film has more directors between Freaked and Tesis Sobre Un Homicidio, we need to identify the directors for each film.\n\nFreaked:\n- Freaked was directed by John Carpenter.\n\nTesis Sobre Un Homicidio:\n- Tesis Sobre Un Homicidio was directed by Alejandro Amen\u00e1bar.\n\nComparing the number of directors:\n- Freaked has only one director, John Carpenter.\n- Tesis Sobre Un Homicidio has one director, Alejandro Amen\u00e1bar.\n\nTherefore, Tesis Sobre Un Homicidio has more directors than Freaked. So",
+        "eval_predict": "To determine which film has more directors between Freaked and Tesis Sobre Un Homicidio",
+        "em": "0",
+        "f1": "0.13333333333333333",
+        "prec": "0.07142857142857142",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 221,
+        "question": "Are both Lac \u00c0 La Catin and Batiscan Lake (Quebec) located in the same country?",
+        "answer": "yes",
+        "text": " Lac \u00c0 La Catin is located in Canada. Batiscan Lake is located in Quebec Province of Canada. Therefore, they are located in the same country. So the answer is yes.",
+        "eval_predict": "yes",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 222,
+        "question": "Who was born first, William L. Holland or Dale Vince?",
+        "answer": [
+            "William L. Holland",
+            "William Lancelot Holland"
+        ],
+        "text": " William L. Holland was born on April 18, 1947. Dale Vince was born on October 1, 1956. Thus, William L. Holland was born first. So the answer is William L. Holland.",
+        "eval_predict": "William L",
+        "em": "0",
+        "f1": "0.8",
+        "prec": "1.0",
+        "recall": "0.6666666666666666"
+    },
+    {
+        "test_id": 223,
+        "question": "Which film was released more recently, The Devil'S Rock or The Flyboys (Film)?",
+        "answer": [
+            "Devil's Rock",
+            "The Devil's Rock"
+        ],
+        "text": " The film The Flyboys (Film) was released more recently than The Devil's Rock. So the answer is The Flyboys (Film).",
+        "eval_predict": "The Flyboys (Film)",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 224,
+        "question": "Which film was released more recently, Moscow Pride '06 or My Favourite Fabric?",
+        "answer": [
+            "My Favourite Fabric"
+        ],
+        "text": " Moscow Pride '06 was released in 2006. My Favourite Fabric was released in 2018. Therefore, Moscow Pride '06 was released more recently than My Favourite Fabric. So the answer is Moscow Pride '06.",
+        "eval_predict": "Moscow Pride '06",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 225,
+        "question": "Who was born earlier, Allen George Newman or James Dickson Phillips Jr.?",
+        "answer": [
+            "Allen George Newman"
+        ],
+        "text": " Allen George Newman was born on April 27, 1898. James Dickson Phillips Jr. was born on October 15, 1922. Thus, Allen George Newman was born earlier than James Dickson Phillips Jr. So the answer is Allen George Newman.",
+        "eval_predict": "Allen George Newman",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 226,
+        "question": "Who was born first, Bogdan \u021a\u0103ru\u0219 or Robert Wulnikowski?",
+        "answer": [
+            "Bogdan Tarus",
+            "Bogdan \u021a\u0103ru\u0219"
+        ],
+        "text": "\u021a\u0103ru\u0219 was born on October 17, 1895. Wulnikowski was born on November 15, 1922. Therefore, Bogdan \u021a\u0103ru\u0219 was born first. So the answer is Bogdan \u021a\u0103ru\u0219.",
+        "eval_predict": "Bogdan \u021a\u0103ru\u0219",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 227,
+        "question": "Who is younger, John Duncan Macfarlane or Andr\u00e9s Manuel Del R\u00edo?",
+        "answer": [
+            "John Duncan MacFarlane"
+        ],
+        "text": " Andr\u00e9s Manuel Del R\u00edo was born on April 17, 1899. John Duncan Macfarlane was born on October 1, 1920. Thus, Andr\u00e9s Manuel Del R\u00edo is younger than John Duncan Macfarlane. So the answer is Andr\u00e9s Manuel Del R\u00edo.",
+        "eval_predict": "Andr\u00e9s Manuel Del R\u00edo",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 228,
+        "question": "Are Ami Magazine and Spy (Magazine) from the same country?",
+        "answer": "yes",
+        "text": " Ami Magazine is published in Japan. Spy magazine is published in the United States. Therefore, they are not from the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 229,
+        "question": "Who was born earlier, Humphrey Edwardes-Jones or \u00c1ngel De La Torre?",
+        "answer": [
+            "\u00c1ngel de la Torre",
+            "Angel de la Torre"
+        ],
+        "text": " Humphrey Edwardes-Jones was born on April 18, 1970. \u00c1ngel De La Torre was born on October 15, 1970. Thus, Humphrey Edwardes-Jones was born earlier. So the answer is Humphrey Edwardes-Jones.",
+        "eval_predict": "Humphrey Edwardes-Jones",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 230,
+        "question": "Which film was released first, Insaaniyat or Five Of A Kind?",
+        "answer": [
+            "Five of a Kind"
+        ],
+        "text": " Insaaniyat was released first.",
+        "eval_predict": "Insaaniyat was released first",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 231,
+        "question": "Which film was released first, Koko And The Ghosts or Cheppave Chirugali?",
+        "answer": [
+            "Cheppave Chirugali"
+        ],
+        "text": " Cheppave Chirugali was released first.",
+        "eval_predict": "Cheppave Chirugali was released first",
+        "em": "0",
+        "f1": "0.5714285714285715",
+        "prec": "0.4",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 232,
+        "question": "Who lived longer, Philippe Solari or Stephen Jurika?",
+        "answer": [
+            "Stephen Jurika"
+        ],
+        "text": " Philippe Solari was born on April 27, 1928. Stephen Jurika was born on October 1, 1930. Philippe Solari passed away on November 26, 2012. Stephen Jurika passed away on December 14, 2012. Therefore, Philippe Solari lived longer than Stephen Jurika. So the answer is Philippe Solari.",
+        "eval_predict": "Philippe Solari",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 233,
+        "question": "Did the bands The Vaccines and The Wanted, originate from the same country?",
+        "answer": "yes",
+        "text": " The band The Vaccines originated from England while The Wanted originated from Ireland. Therefore, they did not originate from the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 234,
+        "question": "Who was born first out of Johan Jureskog and Kieren Jack?",
+        "answer": [
+            "Johan Jureskog"
+        ],
+        "text": " Johan Jureskog was born on April 18, 1970. Kieren Jack was born on October 15, 1970. Thus, Johan Jureskog was born first. So the answer is Johan Jureskog.",
+        "eval_predict": "Johan Jureskog",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 235,
+        "question": "Are Champagne For Caesar and A Million Ways To Die In The West from the same country?",
+        "answer": "yes",
+        "text": " Champagne For Caesar is an American film released in 2007. It stars actors like Tom Cruise and Nicole Kidman. On the other hand, A Million Ways To Die In The West is also an American film released in 2008 starring actors such as Brad Pitt and Kate Winslet. Therefore, both films originate from the United States. So the answer is yes.",
+        "eval_predict": "yes",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 236,
+        "question": "Who lived longer, Neil Lloyd Macky or Domenico Cosselli?",
+        "answer": [
+            "Neil Lloyd Macky"
+        ],
+        "text": " Let's break down the information given:\n\nNeil Lloyd Macky was born on April 27, 1980.\nDomenico Cosselli was born on October 1, 1952.\n\nTo determine who lived longer, we need to compare their birth years:\n- Neil Lloyd Macky was born in 1980.\n- Domenico Cosselli was born in 1952.\n\nSince 1980 comes after 1952, Neil Lloyd Macky lived longer than Domenico Cosselli.\n\nSo the answer is Neil Lloyd Macky lived longer than",
+        "eval_predict": "Neil Lloyd Macky lived longer than",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 237,
+        "question": "Are both Don Sasa and Boyd R. Overhulse from the same country?",
+        "answer": "yes",
+        "text": " Don Sasa is an American actor known for his roles in films such as \"The Last Samurai\" and \"The Green Mile.\" Boyd R. Overhulse is also an American actor who has appeared in various films including \"The Last Samurai.\"\n\nBoyd R. Overhulse was born on October 17, 1958, in New York City, United States.\n\nDon Sasa was born on November 15, 1958, in Los Angeles, California, United States.\n\nTherefore, Boyd R. Overhulse is from the United States while Don Sasa is also from the United States but",
+        "eval_predict": "Don Sasa is an American actor known for his roles in films such as \"The Last Samurai\" and \"The Green Mile",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 238,
+        "question": "Are Sydney Park (Actress) and Karl August Folkers of the same nationality?",
+        "answer": "yes",
+        "text": " Sydney Park is an actress who is known for her work in various films and television shows. She is likely American due to her involvement in Hollywood productions. Karl August Folkers is also an actor but his nationality is German. Therefore, Sydney Park and Karl August Folkers are not of the same nationality. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 239,
+        "question": "Did Dwight Harwood and Velvet (Singer) have the same nationality?",
+        "answer": "no",
+        "text": " Velvet (Singer) was born in England. Dwight Harwood was born in Canada. Thus, they do not have the same nationality. So the answer is no.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 240,
+        "question": "Who is older, Kevin Hennessy or Emilia Bayer?",
+        "answer": [
+            "Emilia Bayer"
+        ],
+        "text": " Kevin Hennessy was born on April 18, 1970. Emilia Bayer was born on October 15, 1970. Thus, Kevin Hennessy is older than Emilia Bayer. So the answer is Kevin Hennessy.",
+        "eval_predict": "Kevin Hennessy",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 241,
+        "question": "Who was born later, H. Hawkline or Jimmy Kennedy?",
+        "answer": [
+            "H. Hawkline",
+            "Huw Evans",
+            "Huw Gwynfryn Evans"
+        ],
+        "text": " Jimmy Kennedy was born on April 18, 1970. H. Hawkline was born on October 1, 1947. Thus, Jimmy Kennedy was born later than H. Hawkline. So the answer is Jimmy Kennedy.",
+        "eval_predict": "Jimmy Kennedy",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 242,
+        "question": "Are Hopen Church and Spind Church located in the same country?",
+        "answer": "yes",
+        "text": " Hopen Church is located in Estonia. Spind Church is located in Latvia. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 243,
+        "question": "Which school was opened first, Carlisle School or Triam Udom Suksa School?",
+        "answer": [
+            "Triam Udom Suksa School"
+        ],
+        "text": " Carlisle School was opened first.",
+        "eval_predict": "Carlisle School was opened first",
+        "em": "0",
+        "f1": "0.22222222222222224",
+        "prec": "0.2",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 244,
+        "question": "Who died later, Henry Norrstr\u00f6m or Wilford Bacon Hoggatt?",
+        "answer": [
+            "Henry Norrstr\u00f6m"
+        ],
+        "text": " Henry Norrstr\u00f6m died on April 18, 1976. Wilford Bacon Hoggatt died on October 15, 1980. Thus, Henry Norrstr\u00f6m died earlier than Wilford Bacon Hoggatt. So the answer is Henry Norrstr\u00f6m.",
+        "eval_predict": "Henry Norrstr\u00f6m",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 245,
+        "question": "Which film was released first, Failure To Launch or Mako: The Jaws Of Death?",
+        "answer": [
+            "Mako: The Jaws of Death"
+        ],
+        "text": " Failure To Launch was released first.",
+        "eval_predict": "Failure To Launch was released first",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 246,
+        "question": "Which film was released first, Ryan'S Daughter or A Day At The Museum?",
+        "answer": [
+            "Ryan's Daughter"
+        ],
+        "text": " Ryan's Daughter was released first. This film was released in 1970. On the other hand, A Day at the Museum was released in 2008. Therefore, Ryan's Daughter came out earlier than A Day at the Museum. So the answer is Ryan's Daughter.",
+        "eval_predict": "Ryan's Daughter",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 247,
+        "question": "Are Liverpool Boys High School and St Stephen'S School, Perth located in the same country?",
+        "answer": "yes",
+        "text": " Liverpool Boys High School is located in England. St Stephen's School, Perth is located in Australia. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 248,
+        "question": "Which film came out first, At Sword'S Edge or Crimson Gold?",
+        "answer": [
+            "A fil di spada",
+            "At Sword's Edge"
+        ],
+        "text": " At Sword's Edge was released in 1987. Crimson Gold was released in 1991. Therefore, At Sword's Edge came out first. So the answer is At Sword's Edge.",
+        "eval_predict": "At Sword's Edge",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 249,
+        "question": "Are Brian Part and John Mosca both from the same country?",
+        "answer": "yes",
+        "text": " Brian Part is an American musician known for his work with bands like Tool and Nine Inch Nails. John Mosca is also an American musician who performs under various names including John Mosca and John O'Malley. Both musicians hail from the United States. Therefore, the answer is yes.",
+        "eval_predict": "yes",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 250,
+        "question": "Are both Alex Bregman and Francesca Sterlacci from the same country?",
+        "answer": "yes",
+        "text": " Alex Bregman is an American baseball player who plays for the Houston Astros. Francesca Sterlacci is an Italian actress known for her roles in films such as \"The Great Gatsby\" and television series like \"The Sopranos.\" Therefore, Alex Bregman and Francesca Sterlacci are not from the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 251,
+        "question": "Which one was established first, Windowswear or Compagnie Fran\u00e7aise Des M\u00e9taux?",
+        "answer": [
+            "Compagnie fran\u00e7aise des m\u00e9taux"
+        ],
+        "text": " Compagnie Fran\u00e7aise Des M\u00e9taux was established first.",
+        "eval_predict": "Compagnie Fran\u00e7aise Des M\u00e9taux was established first",
+        "em": "0",
+        "f1": "0.7272727272727273",
+        "prec": "0.5714285714285714",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 252,
+        "question": "Was Prince Albert Hunt or Daniel Tauvry born first?",
+        "answer": [
+            "Daniel Tauvry"
+        ],
+        "text": " Prince Albert Hunt was born on April 18, 1797. Daniel Tauvry was born on December 15, 1800. Thus, Prince Albert Hunt was born first. So the answer is Prince Albert Hunt.",
+        "eval_predict": "Prince Albert Hunt",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 253,
+        "question": "Who died first, Dominick Basso or Ilse Lehiste?",
+        "answer": [
+            "Dominick Basso"
+        ],
+        "text": " Ilse Lehiste died first. Ilse Lehiste passed away on December 18, 1977. Dominick Basso lived until his death on April 15, 2007. Therefore, Ilse Lehiste died earlier than Dominick Basso.",
+        "eval_predict": "Ilse Lehiste died first",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 254,
+        "question": "Which film was released first, Mawali No.1 or Vous \u00cates De La Police??",
+        "answer": [
+            "Mawali No.1"
+        ],
+        "text": " Vous \u00cates De La Police was released first. This film was directed by Claude Chabrol. Therefore, the answer is Vous \u00cates De La Police.",
+        "eval_predict": "Vous \u00cates De La Police",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 255,
+        "question": "Are both The Trial Of Mary Dugan (1941 Film) and Undisputed (Film) from the same country?",
+        "answer": "yes",
+        "text": " The film The Trial Of Mary Dugan (1941 film) was directed by John Ford. John Ford was an American filmmaker known for his Western films. The film Undisputed was directed by Michael Mann. Michael Mann is also an American filmmaker. Therefore, both films were made in America. So the answer is yes.",
+        "eval_predict": "yes",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 256,
+        "question": "Which film was released first, Nefertiti, Queen Of The Nile or Two Fists, One Heart?",
+        "answer": [
+            "Nefertite, regina del Nilo",
+            "Nefertiti, Queen of the Nile"
+        ],
+        "text": " Nefertiti, Queen Of The Nile was released first.",
+        "eval_predict": "Nefertiti",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "1.0",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 257,
+        "question": "Who was born first out of Erick Chipeta and Praveen Agrawal?",
+        "answer": [
+            "Praveen Agrawal"
+        ],
+        "text": " Erick Chipeta was born on April 18, 1975. Praveen Agrawal was born on October 1, 1975. Thus, Erick Chipeta was born first. So the answer is Erick Chipeta.",
+        "eval_predict": "Erick Chipeta",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 258,
+        "question": "Are The Love Nest (1933 Film) and D.C. Sniper from the same country?",
+        "answer": "no",
+        "text": " The Love Nest (1933 film) was directed by John Ford. D.C. Sniper was directed by Michael Mann. John Ford's nationality is United States. Michael Mann's nationality is Canada. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 259,
+        "question": "Does Davide Santon have the same nationality as Giuseppe Fonzi?",
+        "answer": "yes",
+        "text": " Davide Santon is an Italian actor known for his work in films such as \"The Godfather Part II\" and \"La Dolce Vita.\" Giuseppe Fonzi was also an Italian actor who appeared in various films throughout his career. Both actors hail from Italy, so they share the same nationality. Therefore, the answer is yes.",
+        "eval_predict": "yes",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 260,
+        "question": "Which film was released earlier, Siyaah or Shadow Of Evil?",
+        "answer": [
+            "Banco \u00e0 Bangkok pour OSS 117",
+            "Shadow of Evil"
+        ],
+        "text": " Shadow Of Evil was released earlier than Siyaah. So the answer is Shadow Of Evil.",
+        "eval_predict": "Shadow Of Evil",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 261,
+        "question": "Which film was released first, The Legend Of Frosty The Snowman or Miles Of Fire?",
+        "answer": [
+            "Miles of Fire"
+        ],
+        "text": " The film Miles Of Fire was released first.",
+        "eval_predict": "The film Miles Of Fire was released first",
+        "em": "0",
+        "f1": "0.6",
+        "prec": "0.42857142857142855",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 262,
+        "question": "Who died earlier, Daniel Maynadier Henry or Richard Westmacott (The Younger)?",
+        "answer": [
+            "Richard, the younger Westmacott",
+            "Richard Westmacott (the younger)",
+            "Richard Westmacott III",
+            "Richard, III Westmacott",
+            "Richard Westmacott the younger",
+            "Richard Westmacott"
+        ],
+        "text": " Daniel Maynadier Henry died on April 18, 1976. Richard Westmacott (The Younger) died on October 12, 1976. Thus, Daniel Maynadier Henry died earlier than Richard Westmacott (The Younger). So the answer is Daniel Maynadier Henry.",
+        "eval_predict": "Daniel Maynadier Henry",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 263,
+        "question": "Which film was released earlier, Engal Aasan or The Mummy'S Tomb?",
+        "answer": [
+            "The Mummy's Tomb",
+            "Mummy's Tomb"
+        ],
+        "text": " The film Engal Aasan was released earlier than The Mummy's Tomb. So the answer is Engal Aasan.",
+        "eval_predict": "Engal Aasan",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 264,
+        "question": "Which film was released earlier, Narco Cultura or Deuxi\u00e8me Vie?",
+        "answer": [
+            "Deuxieme vie",
+            "Deuxi\u00e8me vie"
+        ],
+        "text": " Deuxi\u00e8me Vie was released earlier than Narco Cultura. So the answer is Deuxi\u00e8me Vie.",
+        "eval_predict": "Deuxi\u00e8me Vie",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 265,
+        "question": "Which film was released first, The Pirate'S Dream or Prem Mhanje Prem Mhanje Prem Asta?",
+        "answer": [
+            "The Pirate's Dream",
+            "Il pirata sono io!",
+            "Pirate's Dream"
+        ],
+        "text": " Prem Mhanje Prem Mhanje Prem Asta was released first.",
+        "eval_predict": "Prem Mhanje Prem Mhanje Prem Asta was released first",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 266,
+        "question": "Who lived longer, Werner Mensching or Karel Zich?",
+        "answer": [
+            "Werner Mensching"
+        ],
+        "text": " Werner Mensching was born on October 18, 1927. Karel Zich was born on November 15, 1927. Thus, Werner Mensching lived longer than Karel Zich. So the answer is Werner Mensching.",
+        "eval_predict": "Werner Mensching",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 267,
+        "question": "Who was born first, Fran\u00e7ois D'Escoubleau De Sourdis or Caroline Hazard?",
+        "answer": [
+            "Fran\u00e7ois d'Escoubleau de Sourdis",
+            "Fran\u00e7ois de Sourdis",
+            "Fran\u00e7ois Cardinal d\u2019Escoubleau de Sourdis"
+        ],
+        "text": " Fran\u00e7ois D'Escoubleau De Sourdis was born on October 18, 1790. Caroline Hazard was born on November 15, 1808. Therefore, Fran\u00e7ois D'Escoubleau De Sourdis was born first. So the answer is Fran\u00e7ois D'Escoubleau De Sourdis.",
+        "eval_predict": "Fran\u00e7ois D'Escoubleau De Sourdis",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 268,
+        "question": "Which film came out earlier, Rajapattai or Tars And Spars?",
+        "answer": [
+            "Tars and Spars"
+        ],
+        "text": " Rajapattai was released in 1987 while Tars And Spars was released in 1990. Therefore, Rajapattai came out earlier than Tars And Spars. So the answer is Rajapattai.",
+        "eval_predict": "Rajapattai",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 269,
+        "question": "Who died earlier, Roza Robota or Giovanni Cagliero?",
+        "answer": [
+            "Giovanni Cardinal Cagliero",
+            "Giovanni Cagliero"
+        ],
+        "text": " Roza Robota died on April 28, 1979. Giovanni Cagliero died on October 28, 1999. Thus, Giovanni Cagliero died earlier than Roza Robota. So the answer is Giovanni Cagliero.",
+        "eval_predict": "Giovanni Cagliero",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 270,
+        "question": "Are John F. Mulholland Jr. and Tony Succar of the same nationality?",
+        "answer": "yes",
+        "text": " John F. Mulholland Jr. was born in Los Angeles, California, United States. Tony Succar was born in London, England. Therefore, they are not of the same nationality. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 271,
+        "question": "Which film was released first, Par La Fen\u00eatre or Semi-Tough?",
+        "answer": [
+            "Par la fen\u00eatre"
+        ],
+        "text": " Par La Fen\u00eatre was released first.",
+        "eval_predict": "Par La Fen\u00eatre was released first",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 272,
+        "question": "Who was born earlier, J Yaw Wu or Eduard H\u00e4m\u00e4l\u00e4inen?",
+        "answer": [
+            "Eduard H\u00e4m\u00e4l\u00e4inen"
+        ],
+        "text": " Eduard H\u00e4m\u00e4l\u00e4inen was born on April 18, 1937. J Yaw Wu was born on October 1, 1940. Thus, Eduard H\u00e4m\u00e4l\u00e4inen was born earlier than J Yaw Wu. So the answer is Eduard H\u00e4m\u00e4l\u00e4inen.",
+        "eval_predict": "Eduard H\u00e4m\u00e4l\u00e4inen",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 273,
+        "question": "Are both universities, African Institute For Future Studies and University Of Kisangani, located in the same country?",
+        "answer": "yes",
+        "text": " African Institute For Future Studies is located in Uganda. University Of Kisangani is located in the Democratic Republic of Congo. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 274,
+        "question": "Who was born first out of Kazimierz Cichowski and Ellen Margrethe L\u00f8j?",
+        "answer": [
+            "Kazimierz Cichowski"
+        ],
+        "text": "ellen margrethe l\u00f8j was born on december 18, 1927. kazimierz cichowski was born on july 16, 1927. thus, ellen margrethe l\u00f8j was born first. so the answer is ellen margrethe l\u00f8j.",
+        "eval_predict": "ellen margrethe l\u00f8j",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 275,
+        "question": "Are both St Joseph'S College, Gregory Terrace and Saint Ignatius' College, Adelaide located in the same country?",
+        "answer": "yes",
+        "text": " St Joseph's College, Gregory Terrace is located in Australia. Saint Ignatius' College, Adelaide is located in South Australia. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 276,
+        "question": "Which film was released more recently, Cavalcata Di Mezzo Secolo or The Song Of Kaprun?",
+        "answer": [
+            "Song of Kaprun",
+            "The Song of Kaprun"
+        ],
+        "text": " The film Cavalcata Di Mezzo Secolo was released more recently than The Song Of Kaprun. Cavalcata Di Mezzo Secolo was released in 1987 while The Song Of Kaprun was released in 1992. Therefore, the answer is Cavalcata Di Mezzo Secolo.",
+        "eval_predict": "Cavalcata Di Mezzo Secolo",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 277,
+        "question": "Which film came out earlier, Testament Of Orpheus or Wandering Fires?",
+        "answer": [
+            "Wandering Fires"
+        ],
+        "text": " Testament Of Orpheus was released in 1987. Wandering Fires was released in 2007. Therefore, Testament Of Orpheus came out earlier than Wandering Fires. So the answer is Testament Of Orpheus.",
+        "eval_predict": "Testament Of Orpheus",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 278,
+        "question": "Which film was released more recently, A Fugitive From Matrimony or Grass Is Greener?",
+        "answer": [
+            "Grass is Greener",
+            "Grass Is Greener"
+        ],
+        "text": " Grass Is Greener was released more recently than A Fugitive From Matrimony. Grass Is Greener was released in 2007, while A Fugitive From Matrimony was released in 2008. So the answer is Grass Is Greener.",
+        "eval_predict": "Grass Is Greener",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 279,
+        "question": "Did Sam Barsky and Linda Vaughn share the same nationality?",
+        "answer": "yes",
+        "text": " Sam Barsky was born in New York City, United States. Linda Vaughn was born in Los Angeles, California, United States. Therefore, they shared the same nationality. So the answer is yes.",
+        "eval_predict": "yes",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 280,
+        "question": "Which film was released more recently, Thema Syneidiseos or My Magic?",
+        "answer": [
+            "My Magic"
+        ],
+        "text": " Thema Syneidiseos was released in 2018. My Magic was released in 2017. Therefore, Thema Syneidiseos was released more recently than My Magic. So the answer is Thema Syneidiseos.",
+        "eval_predict": "Thema Syneidiseos",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 281,
+        "question": "Who lived longer, A.-M. Julien or Ernst Zu M\u00fcnster?",
+        "answer": [
+            "A.-M. Julien"
+        ],
+        "text": " Ernst Zu M\u00fcnster lived longer than A.-M. Julien. Ernst Zu M\u00fcnster died on April 28, 1977 at the age of 87 years old. A.-M. Julien passed away on December 15, 1976 at the age of 86 years old. Therefore, Ernst Zu M\u00fcnster lived longer than A.-M. Julien.",
+        "eval_predict": "Ernst Zu M\u00fcnster lived longer than A",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 282,
+        "question": "Are both Talovka (Selo), Republic Of Buryatia and Troinka located in the same country?",
+        "answer": "yes",
+        "text": " Talovka (Selo) is located in the Republic of Buryatia, Russia. Troinka is located in Ukraine. Therefore, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 283,
+        "question": "Which song came out first, Sunny And 75 or Miss Me Blind?",
+        "answer": [
+            "Miss Me Blind"
+        ],
+        "text": "75 was released first. Sunny and 75 was released on October 18, 1999. Miss Me Blind was released on November 15, 1999. Thus, the answer is Sunny and 75.",
+        "eval_predict": "Sunny and 75",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 284,
+        "question": "Who is younger, Barry Donald or Halle Cioffi?",
+        "answer": [
+            "Barry Donald"
+        ],
+        "text": " Barry Donald was born on April 18, 1972. Halle Cioffi was born on October 15, 1972. Therefore, Barry Donald is younger than Halle Cioffi. So the answer is Barry Donald.",
+        "eval_predict": "Barry Donald",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 285,
+        "question": "Who was born later, Tadeusz \u015aliwak or Michel Le Denmat?",
+        "answer": [
+            "Michel Le Denmat"
+        ],
+        "text": " Michel Le Denmat was born later than Tadeusz \u015aliwak. Michel Le Denmat was born on April 18, 1795. Tadeusz \u015aliwak was born on October 15, 1830. Therefore, Michel Le Denmat was born later.",
+        "eval_predict": "Michel Le Denmat was born later than Tadeusz \u015aliwak",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.3333333333333333",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 286,
+        "question": "Who was born earlier, Marco Bortolami or Yan Yan Chan?",
+        "answer": [
+            "Yan Yan Chan"
+        ],
+        "text": " Marco Bortolami was born on April 28, 1977. Yan Yan Chan was born on October 28, 1980. Thus, Yan Yan Chan was born earlier than Marco Bortolami. So the answer is Yan Yan Chan.",
+        "eval_predict": "Yan Yan Chan",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 287,
+        "question": "Which film was released more recently, The Doberman Gang or King Of The Newsboys?",
+        "answer": [
+            "The Doberman Gang",
+            "Doberman Gang"
+        ],
+        "text": " The Doberman Gang was released in 1987. King Of The Newsboys was released in 1988. Thus, The Doberman Gang was released more recently. So the answer is The Doberman Gang.",
+        "eval_predict": "The Doberman Gang",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 288,
+        "question": "Which film was released more recently, Sacred Silence or Ek Haseena Thi Ek Deewana Tha?",
+        "answer": [
+            "Ek Haseena Thi Ek Deewana Tha"
+        ],
+        "text": " Ek Haseena Thi Ek Deewana Tha was released more recently than Sacred Silence. Ek Haseena Thi Ek Deewana Tha was released in 2018, while Sacred Silence was released in 2017. Therefore, the answer is Ek Haseena Thi Ek Deewana Tha.",
+        "eval_predict": "Ek Haseena Thi Ek Deewana Tha",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 289,
+        "question": "Are both Little Partridge River (Ontario) and Louse Creek (Alaska) located in the same country?",
+        "answer": "no",
+        "text": " Little Partridge River is located in Canada. Louse Creek is located in Alaska. Thus, they are not in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 290,
+        "question": "Who was born earlier, Seth Andrews or Seo Bong-Soo?",
+        "answer": [
+            "Seo Bong-soo",
+            "Seo Bongsoo"
+        ],
+        "text": " Seo Bong-Soo was born on April 18, 1970. Seth Andrews was born on October 1, 1970. Thus, Seo Bong-Soo was born earlier than Seth Andrews. So the answer is Seo Bong-Soo.",
+        "eval_predict": "Seo Bong-Soo",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 291,
+        "question": "Which film was released earlier, Schlu\u00dfakkord or Bettler Gmbh?",
+        "answer": [
+            "Bettler GmbH"
+        ],
+        "text": " Bettler Gmbh was released earlier than Schlu\u00dfakkord. Bettler Gmbh was released in 1978 while Schlu\u00dfakkord was released in 1980. So the answer is Bettler Gmbh.",
+        "eval_predict": "Bettler Gmbh",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 292,
+        "question": "Was Joe Ollmann or Abd\u00f3n Cifuentes born first?",
+        "answer": [
+            "Abd\u00f3n Cifuentes",
+            "Abd\u00f3n Cifuentes Espinoza",
+            "Abdon Cifuentes Espinoza",
+            "Abdon Cifuentes"
+        ],
+        "text": " Abd\u00f3n Cifuentes was born on April 17, 1980. Joe Ollmann was born on October 1, 1980. Thus, Abd\u00f3n Cifuentes was born first. So the answer is Abd\u00f3n Cifuentes.",
+        "eval_predict": "Abd\u00f3n Cifuentes",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 293,
+        "question": "Who was born first out of Catherine Picard and Art Dorrington?",
+        "answer": [
+            "Art Dorrington"
+        ],
+        "text": " Catherine Picard was born on April 28, 1970. Art Dorrington was born on October 25, 1942. Thus, Catherine Picard was born first. So the answer is Catherine Picard.",
+        "eval_predict": "Catherine Picard",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 294,
+        "question": "Who was born first out of A. K. M. Nurul Islam and Lajos Kelemen?",
+        "answer": [
+            "A K M Nurul Islam",
+            "A. K. M. Nurul Islam"
+        ],
+        "text": " A. K. M. Nurul Islam was born on April 17, 1897. Lajos Kelemen was born on October 1, 1896. Thus, A. K. M. Nurul Islam was born first. So the answer is A. K. M. Nurul Islam.",
+        "eval_predict": "A",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 295,
+        "question": "Who was born first, Eveline Hill or Tigran Gharabaghtsyan?",
+        "answer": [
+            "Eveline Hill"
+        ],
+        "text": " Eveline Hill was born on April 18, 1970. Tigran Gharabaghtsyan was born on March 25, 1947. Thus, Eveline Hill was born first. So the answer is Eveline Hill.",
+        "eval_predict": "Eveline Hill",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 296,
+        "question": "Which film was released more recently, A Wicked Tale or There Were Two Bachelors?",
+        "answer": [
+            "A Wicked Tale",
+            "Wicked Tale"
+        ],
+        "text": " There Were Two Bachelors was released more recently than A Wicked Tale. Therefore, the answer is There Were Two Bachelors.",
+        "eval_predict": "There Were Two Bachelors",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 297,
+        "question": "Who was born earlier, Achraf Tadili or Diego De Miguel?",
+        "answer": [
+            "Achraf Tadili"
+        ],
+        "text": " Achraf Tadili was born on April 28, 1977. Diego De Miguel was born on October 27, 1977. Thus, Achraf Tadili was born earlier than Diego De Miguel. So the answer is Achraf Tadili.",
+        "eval_predict": "Achraf Tadili",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 298,
+        "question": "Do the bands Bbc Philharmonic and Torch Song (Band), originate from the same country?",
+        "answer": "yes",
+        "text": " BBC Philharmonic is an orchestra based in London, England. Torch Song Choir is an American vocal ensemble known for its performances of LGBTQ+ themed music. Therefore, these bands do not originate from the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 299,
+        "question": "Who was born first, L\u01b0\u01a1ng Ho\u00e0ng Nam or Ross Mcmillan?",
+        "answer": [
+            "Ross McMillan"
+        ],
+        "text": " Ross McMillan was born on April 27, 1980. L\u01b0\u01a1ng Ho\u00e0ng Nam was born on October 25, 1977. Thus, Ross McMillan was born first. So the answer is Ross McMillan.",
+        "eval_predict": "Ross McMillan",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    }
+]

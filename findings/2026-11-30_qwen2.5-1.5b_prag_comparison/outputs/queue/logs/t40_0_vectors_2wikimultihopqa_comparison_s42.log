@@ -1,0 +1,58 @@
+worker 2434246 on tcml-node18, Sun Nov 29 03:30:27 PM CET 2026
+Sun Nov 29 03:30:28 PM CET 2026 job 2434246 on tcml-node18: arm=vectors 2wikimultihopqa comparison lr=0.003 epochs=1 seed=42 --with_cot root=/home/stud108/PRAG; PRAG 43d7e143383040cbe16f800cd2139575f154184b
+c3c937998d6e87447678a7a2c42118c3  /home/stud108/prag_ext/augment_wiki2026.py
+6574e8cee44d0949115065e2adbe331f  /home/stud108/prag_ext/check_ckpt.py
+a527aad29d0965e614c30a59d3eb8e5c  /home/stud108/prag_ext/check_cot_memory.py
+131809f011150b728017fffa91910269  /home/stud108/prag_ext/check_nopad.py
+d0d8ecc6796ea6132b06c21556b42464  /home/stud108/prag_ext/cmp_adapters.py
+6eb4d1e77e2eb1884eaec661d4a7da15  /home/stud108/prag_ext/control.py
+2b10203bbd949be4f525d3384ab67a0f  /home/stud108/prag_ext/encode_nopad.py
+74c13f4f17829d924228c126b9be6cc3  /home/stud108/prag_ext/launch_finals.py
+fb969b85b4aa31564764eaafed2e9154  /home/stud108/prag_ext/make_base.py
+c91a609dd606db2ed0ad148f5fc072fa  /home/stud108/prag_ext/make_small_lora_base.py
+8cb953f865cef793caaeac8a05f6a4ef  /home/stud108/prag_ext/prepare_wiki2026.py
+4d38e27416b65b42870c8e9e07eff3b5  /home/stud108/prag_ext/vectors.py
+Namespace(model_name='qwen2.5-1.5b-instruct', augment_model='qwen2.5-1.5b-instruct', dataset='2wikimultihopqa', data_type='comparison', with_cot=True, sample=300, num_train_epochs=1, learning_rate=0.003, max_new_tokens=128, layers=[18, 20, 22, 23, 24, 25, 26, 27], methods=['prag', 'combine'], tag='layers=18-20-22-23-24-25-26-27_lr=0.003_epoch=1')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+### Solving comparison ###
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`...
+0 16s loss first step 1.898 last step 1.756 | prag f1 0.0000 combine f1 0.0000
+20 362s loss first step 1.912 last step 1.768 | prag f1 0.5563 combine f1 0.5561
+40 721s loss first step 1.914 last step 1.770 | prag f1 0.5370 combine f1 0.4475
+60 1063s loss first step 1.910 last step 1.772 | prag f1 0.5190 combine f1 0.4306
+80 1399s loss first step 1.913 last step 1.770 | prag f1 0.5201 combine f1 0.4403
+100 1748s loss first step 1.917 last step 1.769 | prag f1 0.4652 combine f1 0.4171
+120 2090s loss first step 1.920 last step 1.770 | prag f1 0.4479 combine f1 0.4089
+140 2417s loss first step 1.921 last step 1.771 | prag f1 0.4505 combine f1 0.4063
+160 2760s loss first step 1.921 last step 1.771 | prag f1 0.4434 combine f1 0.4101
+180 3104s loss first step 1.920 last step 1.771 | prag f1 0.4236 combine f1 0.4047
+200 3446s loss first step 1.919 last step 1.771 | prag f1 0.4484 combine f1 0.4014
+220 3763s loss first step 1.917 last step 1.770 | prag f1 0.4500 combine f1 0.3970
+240 4093s loss first step 1.916 last step 1.770 | prag f1 0.4485 combine f1 0.3880
+260 4402s loss first step 1.916 last step 1.770 | prag f1 0.4492 combine f1 0.3853
+280 4748s loss first step 1.916 last step 1.770 | prag f1 0.4550 combine f1 0.3767
+== /home/stud108/PRAG/output_vectors/layers=18-20-22-23-24-25-26-27_lr=0.003_epoch=1/2wikimultihopqa/prag/comparison
+em	0.4033
+f1	0.4583
+prec	0.447
+recall	0.5121
+loss_first_step	1.9146
+loss_last_step	1.7699
+
+== /home/stud108/PRAG/output_vectors/layers=18-20-22-23-24-25-26-27_lr=0.003_epoch=1/2wikimultihopqa/combine/comparison
+em	0.2733
+f1	0.3803
+prec	0.3478
+recall	0.5124
+loss_first_step	1.9146
+loss_last_step	1.7699
+

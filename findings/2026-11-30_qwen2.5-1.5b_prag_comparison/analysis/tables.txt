@@ -1,0 +1,73 @@
+1. Reproduction with PRAG's code and the paper's settings (F1, ours / paper / difference)
+dataset              subset                       standard RAG                   PRAG                combine
+2wikimultihopqa      comparison         0.3875 / 0.3875 / +0.0000 0.4496 / 0.4529 / -0.0033 0.4025 / 0.4053 / -0.0028
+2wikimultihopqa      bridge_comparison  0.3884 / 0.3884 / -0.0000 0.4396 / 0.4494 / -0.0098 0.4400 / 0.4420 / -0.0020
+2wikimultihopqa      inference          0.1187 / 0.1187 / +0.0000 0.1909 / 0.2072 / -0.0163 0.1630 / 0.1705 / -0.0075
+2wikimultihopqa      compositional      0.0568 / 0.0568 / -0.0000 0.1114 / 0.1372 / -0.0258 0.0817 / 0.1154 / -0.0337
+2wikimultihopqa      total              0.2431 / 0.2431 / -0.0000 0.2755 / 0.3025 / -0.0270 0.2749 / 0.2627 / +0.0122
+hotpotqa             bridge             0.1619 / 0.1619 / -0.0000 0.1765 / 0.1720 / +0.0045 0.2212 / 0.2383 / -0.0171
+hotpotqa             comparison         0.3713 / 0.3713 / +0.0000 0.4577 / 0.4623 / -0.0046 0.4696 / 0.5037 / -0.0341
+hotpotqa             total              0.2073 / 0.2073 / +0.0000 0.2227 / 0.2165 / +0.0062 0.2971 / 0.2942 / +0.0029
+popqa                total              0.0999 / 0.0999 / +0.0000 0.2162 / 0.1885 / +0.0277 0.2344 / 0.2261 / +0.0083
+complexwebquestions  total              0.2823 / 0.2823 / -0.0000 0.3082 / 0.3280 / -0.0198 0.3209 / 0.3495 / -0.0286
+
+2. Controls without passages (F1): unchanged model; LoRAs of another question (question i gets those of i+1)
+dataset                             unchanged  other LoRAs     PRAG  standard RAG
+popqa total                             0.029        0.074    0.216         0.100
+complexwebquestions total               0.265        0.302    0.308         0.282
+2wikimultihopqa comparison              0.457        0.443    0.450         0.388
+2wikimultihopqa compositional           0.073        0.094    0.111         0.057
+wiki2026 total                          0.078        0.096    0.175         0.528
+
+3. Tuning on ComplexWebQuestions (first 300 questions), F1 without / with passages
+  lora        lr=0.0001 epochs=1: 0.280/0.307  lr=0.0003 epochs=1: 0.308/0.321  lr=0.001 epochs=1: 0.270/0.275  lr=0.0001 epochs=2: 0.328/0.323  lr=0.0003 epochs=2: 0.312/0.303  lr=0.001 epochs=2: 0.232/0.213
+  small_lora  lr=0.0003 epochs=1: 0.282/0.290  lr=0.001 epochs=1: 0.322/0.316  lr=0.003 epochs=1: 0.208/0.223  lr=0.0003 epochs=2: 0.311/0.312  lr=0.001 epochs=2: 0.243/0.259  lr=0.003 epochs=2: 0.265/0.269
+  vectors     lr=0.0003 epochs=1: 0.268/0.280  lr=0.001 epochs=1: 0.273/0.279  lr=0.003 epochs=1: 0.285/0.290  lr=0.0003 epochs=2: 0.273/0.279  lr=0.001 epochs=2: 0.277/0.283  lr=0.003 epochs=2: 0.284/0.310
+  selected (best without passages): {'lora': 'lr=0.0001 epochs=2', 'small_lora': 'lr=0.001 epochs=1', 'vectors': 'lr=0.003 epochs=1'}
+
+4. Final comparison, F1 without passages (stored knowledge only); several seeds: mean [min-max] (n)
+arm                                                     popqa total            wiki2 total            2wiki compa            2wiki compo
+PRAG LoRA, paper settings (2.65 M numbers)                    0.216                  0.175                  0.450                  0.111
+PRAG LoRA, tuned                             0.091 [0.087-0.094] (3) 0.124 [0.123-0.126] (3)                  0.436                  0.100
+small LoRA, tuned (83,968)                   0.044 [0.034-0.056] (3) 0.123 [0.117-0.126] (3)                  0.473                  0.071
+vectors, tuned (12,288)                                       0.037                  0.102                  0.458                  0.081
+
+4. Final comparison, F1 with passages (combine); several seeds: mean [min-max] (n)
+arm                                                     popqa total            wiki2 total            2wiki compa            2wiki compo
+PRAG LoRA, paper settings (2.65 M numbers)                    0.234                  0.551                  0.403                  0.082
+PRAG LoRA, tuned                             0.191 [0.189-0.193] (3) 0.594 [0.581-0.607] (3)                  0.397                  0.071
+small LoRA, tuned (83,968)                   0.125 [0.118-0.131] (3) 0.575 [0.541-0.605] (3)                      -                  0.074
+vectors, tuned (12,288)                                       0.107                  0.557                  0.380                  0.045
+standard RAG                                                  0.100                  0.528                  0.388                  0.057
+
+5. Paired bootstrap over questions, F1 without passages: difference [95% interval] (seed 42 runs)
+  popqa total   vectors - small_lora: -0.019 [-0.036, -0.003]
+  popqa total   vectors - lora      : -0.049 [-0.079, -0.022]
+  popqa total   vectors - paper     : -0.179 [-0.221, -0.138]
+  popqa total   small_lora - paper    : -0.160 [-0.202, -0.120]
+  wiki2 total   vectors - small_lora: -0.023 [-0.057, +0.003]
+  wiki2 total   vectors - lora      : -0.021 [-0.059, +0.012]
+  wiki2 total   vectors - paper     : -0.073 [-0.133, -0.017]
+  wiki2 total   small_lora - paper    : -0.050 [-0.112, +0.010]
+  2wiki compar  vectors - small_lora: -0.014 [-0.059, +0.028]
+  2wiki compar  vectors - lora      : +0.023 [-0.029, +0.074]
+  2wiki compar  vectors - paper     : +0.009 [-0.047, +0.064]
+  2wiki compar  small_lora - paper    : +0.023 [-0.033, +0.081]
+  2wiki compos  vectors - small_lora: +0.011 [-0.012, +0.035]
+  2wiki compos  vectors - lora      : -0.019 [-0.046, +0.009]
+  2wiki compos  vectors - paper     : -0.030 [-0.060, -0.001]
+  2wiki compos  small_lora - paper    : -0.041 [-0.073, -0.009]
+
+6. wiki2026 by whether BM25 retrieved the evidence passage (75 yes / 25 no), F1
+                                          evidence retrieved  not retrieved
+unchanged model                                        0.084          0.061
+other question's LoRAs                                 0.080          0.143
+standard RAG                                           0.667          0.108
+PRAG LoRA, paper settings prag                         0.176          0.172
+PRAG LoRA, paper settings combine                      0.696          0.115
+PRAG LoRA, tuned prag                                  0.140          0.079
+PRAG LoRA, tuned combine                               0.742          0.148
+small LoRA, tuned prag                                 0.135          0.086
+small LoRA, tuned combine                              0.709          0.175
+vectors, tuned prag                                    0.115          0.061
+vectors, tuned combine                                 0.690          0.161

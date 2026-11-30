@@ -1,0 +1,14 @@
+worker 2438283 on tcml-node19, Mon Nov 30 09:43:43 AM CET 2026
+Mon Nov 30 09:43:43 AM CET 2026 job 2438283 on tcml-node19: arm=small_lora 2wikimultihopqa comparison lr=0.001 epochs=1 seed=42 --with_cot root=/home/stud108/PRAG; PRAG 43d7e143383040cbe16f800cd2139575f154184b
+c3c937998d6e87447678a7a2c42118c3  /home/stud108/prag_ext/augment_wiki2026.py
+6574e8cee44d0949115065e2adbe331f  /home/stud108/prag_ext/check_ckpt.py
+a527aad29d0965e614c30a59d3eb8e5c  /home/stud108/prag_ext/check_cot_memory.py
+131809f011150b728017fffa91910269  /home/stud108/prag_ext/check_nopad.py
+d0d8ecc6796ea6132b06c21556b42464  /home/stud108/prag_ext/cmp_adapters.py
+6eb4d1e77e2eb1884eaec661d4a7da15  /home/stud108/prag_ext/control.py
+2b10203bbd949be4f525d3384ab67a0f  /home/stud108/prag_ext/encode_nopad.py
+74c13f4f17829d924228c126b9be6cc3  /home/stud108/prag_ext/launch_finals.py
+fb969b85b4aa31564764eaafed2e9154  /home/stud108/prag_ext/make_base.py
+c91a609dd606db2ed0ad148f5fc072fa  /home/stud108/prag_ext/make_small_lora_base.py
+8cb953f865cef793caaeac8a05f6a4ef  /home/stud108/prag_ext/prepare_wiki2026.py
+4d38e27416b65b42870c8e9e07eff3b5  /home/stud108/prag_ext/vectors.py

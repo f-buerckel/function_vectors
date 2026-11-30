@@ -1,0 +1,26 @@
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+/home/stud108/venvs/prag/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in Qwen/Qwen2.5-1.5B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+plain peak 8.5 GB base_model.model.model.layers.0.mlp.down_proj.lora_A.weight
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`...
+ckpt peak 7.2 GB base_model.model.model.layers.0.mlp.down_proj.lora_A.weight
+ckpt_again peak 7.2 GB base_model.model.model.layers.0.mlp.down_proj.lora_A.weight
+plain_again peak 8.5 GB base_model.model.model.layers.0.mlp.down_proj.lora_A.weight
+change by training:         max 3.04e-03, mean 1.24e-03, norm 1.907e+00
+plain twice:                max 0.00e+00, mean 0.00e+00, norm 0.000e+00
+checkpointing twice:        max 0.00e+00, mean 0.00e+00, norm 0.000e+00
+plain vs checkpointing:     max 0.00e+00, mean 0.00e+00, norm 0.000e+00
+2wikimultihopqa: 3600 passages; longest example per passage: median 902, max 1185 (compositional.json data_182 passage_1)
+  trained; peak GPU memory 9.6 GB; change by training max 1.51e-03, mean 8.30e-04, norm 1.224e+00
+hotpotqa: 1800 passages; longest example per passage: median 1048, max 1380 (comparison.json data_118 passage_2)
+  trained; peak GPU memory 10.0 GB; change by training max 3.04e-03, mean 1.37e-03, norm 2.098e+00

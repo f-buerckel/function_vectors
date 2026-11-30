@@ -1,0 +1,2 @@
+export DATA_TYPE=compositional
+bash /home/stud108/prag_ext/final.sbatch lora 2wikimultihopqa 0.0001 2 128 42 --with_cot

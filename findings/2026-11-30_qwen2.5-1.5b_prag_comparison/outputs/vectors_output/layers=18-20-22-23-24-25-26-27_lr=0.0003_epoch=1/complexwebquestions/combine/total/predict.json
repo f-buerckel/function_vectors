@@ -1,0 +1,5552 @@
+[
+    {
+        "test_id": 0,
+        "question": "Who was the president in 1980 of the country that has Azad Kashmir?",
+        "answer": [
+            "Muhammad Zia-ul-Haq"
+        ],
+        "text": "1980, the University of Azad Jammu and Kashmir was established. Therefore, there",
+        "eval_predict": "1980",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 1,
+        "question": "What is the mascot of the team that has Nicholas S. Zeppos as its leader?",
+        "answer": [
+            "Vanderbilt University Mr. Commodore"
+        ],
+        "text": " not provided in the given passages. The passage does not mention any specific team or its mascot associated with",
+        "eval_predict": "not provided in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 2,
+        "question": "What country borders Bolivia and contains Goi\u00c3\u00a1s?",
+        "answer": [
+            "Rep\u00fablica Federativa do Brasil",
+            "Brasil",
+            "Brazil",
+            "Brazilian ",
+            "Federative Republic of Brazil"
+        ],
+        "text": " Brazil. According to Passage 1, \"Bolivia is a country in South America, bordered",
+        "eval_predict": "Brazil",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 3,
+        "question": "Who is the coach of the team owned by Steve Bisciotti?",
+        "answer": [
+            "John Harbaugh"
+        ],
+        "text": " John Harbaugh. According to Passage 2, \"In 2012, the Baltimore",
+        "eval_predict": "John Harbaugh",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 4,
+        "question": "Which professional athletes who began their careers in or before 2007 did the Cleveland Browns draft?",
+        "answer": [
+            "Braylon Jamel Edwards",
+            "Kellen Boswell Winslow",
+            "Kellen Winslow",
+            "Shash",
+            "Kellen Winslow II",
+            "Jeffrey Kalei Faine",
+            "Braylon Edwards",
+            "Kamerion Wimbley",
+            "Jeff Faine",
+            "Kellen Boswell Winslow, Jr."
+        ],
+        "text": "2007 Cleveland Browns season. According to Passage 1, the Cleveland Browns attempted to improve",
+        "eval_predict": "2007 Cleveland Browns season",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 5,
+        "question": "The country that has the national anthem Ee Mungu Nguvu Yetu accepts what currency?",
+        "answer": [
+            "Kenyan shilling",
+            "Kenya Shilling"
+        ],
+        "text": " Kenya. The passage states that \"Ee Mungu Nguvu Yetu\" is the",
+        "eval_predict": "Kenya",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 6,
+        "question": "Rift Valley Province is located in a nation that uses which form of currency?",
+        "answer": [
+            "Kenyan shilling",
+            "Kenya Shilling"
+        ],
+        "text": " Kenya. Kenya uses the Kenyan Shilling (KES) as its official currency.",
+        "eval_predict": "Kenya",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 7,
+        "question": "When did the champion of the 1999 World Series win their first World Series?",
+        "answer": [
+            "1923 World",
+            "1923 World Series"
+        ],
+        "text": "2015. According to Passage 2, the Chicago Cubs won the 201",
+        "eval_predict": "2015",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 8,
+        "question": "What is the governmental type in the country where God Bless Fiji is recognized as the national anthem?",
+        "answer": [
+            "Military junta",
+            "Parliamentary republic",
+            "Parliamentary",
+            "Military dictatorship"
+        ],
+        "text": "1970. According to Passage 2, the English and Fijian lyrics of God",
+        "eval_predict": "1970",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 9,
+        "question": "Who is the current president of where the tv show named The Bride with White Hair was filmed in 2010?",
+        "answer": [
+            "Hu Jintao",
+            "\u80e1\u9526\u6d9b",
+            "Jintao Hu",
+            "\u80e1\u9326\u6fe4",
+            "Hu Jin Tao"
+        ],
+        "text": "7th President of China Hu Jintao. He was born in 1942 and",
+        "eval_predict": "7th President of China Hu Jintao",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.3333333333333333",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 10,
+        "question": "What college did the President who attended Minneapolis High School go to?",
+        "answer": [
+            "Simpson College, Indianola",
+            "Iowa State University",
+            "ISU",
+            "Simpson College, main campus",
+            "Simpson College",
+            "Iowa State",
+            "Iowa State University, Ames",
+            "Simpson",
+            "Iowa State University, main campus"
+        ],
+        "text": " DeLaSalle High School. According to Passage 1, the current president of DeLaS",
+        "eval_predict": "DeLaSalle High School",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 11,
+        "question": "Kronoberg County is part of the country using what currency?",
+        "answer": [
+            "Swedish krona"
+        ],
+        "text": " Swedish krona (SEK).",
+        "eval_predict": "Swedish krona (SEK)",
+        "em": "0",
+        "f1": "0.8",
+        "prec": "0.6666666666666666",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 12,
+        "question": "Where does Hector Camacho live, where the location time zone is UTC\u00e2\u0088\u009205:00?",
+        "answer": [
+            "New York County",
+            "Manhattan"
+        ],
+        "text": "7:00 PM.",
+        "eval_predict": "7:00 PM",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 13,
+        "question": "What college did Bill Clinton attend that is in Eastern Time Zone?",
+        "answer": [
+            "Georgetown University, main campus",
+            "Georgetown University",
+            "Georgetown"
+        ],
+        "text": " Georgetown University. According to Passage 2, Bill Clinton attended Georgetown University before becoming president. Georgetown University",
+        "eval_predict": "Georgetown University",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 14,
+        "question": "Which state includes a university that sometimes goes by the name USC and also includes a city named Columbia?",
+        "answer": [
+            "Palmetto State",
+            "South Carolina",
+            "SC"
+        ],
+        "text": " South Carolina. \n\nSouth Carolina includes the University of South Carolina (USC), which is one of",
+        "eval_predict": "South Carolina",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 15,
+        "question": "What cars are made my the company who has a leader named Carl-Peter Forster?",
+        "answer": [
+            "General Motors",
+            "GMC",
+            "Pontiac",
+            "PUMA",
+            "GM PUMA",
+            "LaSalle",
+            "Hummer",
+            "Vauxhall",
+            "GM Segway",
+            "HSV",
+            "Buick",
+            "P.U.M.A.",
+            "Terex",
+            "GM Korea",
+            "Oakland Motor Car Company",
+            "Acadian",
+            "La Salle",
+            "Holden",
+            "Oldsmobile",
+            "Geo"
+        ],
+        "text": " Jaguar and Land Rover. According to the passage, \"Tata Motors announced that Carl Peter Forster",
+        "eval_predict": "Jaguar and Land Rover",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 16,
+        "question": "What is the mascot of the school where Thomas R. Ford is a grad student?",
+        "answer": [
+            "Vanderbilt University Mr. Commodore"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 17,
+        "question": "Where is mascot Phillie Phanatic's team's spring training stadium located?",
+        "answer": [
+            "Bright House Field"
+        ],
+        "text": " Veterans Stadium. This can be inferred from the passage where it states that the Phanatic replaced \"",
+        "eval_predict": "Veterans Stadium",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 18,
+        "question": "What country in Mediterranean that has Zonguldak Province?",
+        "answer": [
+            "Turkiye",
+            "Republic of Turkey",
+            "T\u00fcrkiye",
+            "Turkey"
+        ],
+        "text": " Turkey.",
+        "eval_predict": "Turkey",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 19,
+        "question": "People from the country with the capital Brussels speak what languages?",
+        "answer": [
+            "Fran\u00e7ais",
+            "Dutch",
+            "Nederlandse taal",
+            "Hochdeutsch",
+            "German Language",
+            "Hollands",
+            "Deutsch",
+            "German",
+            "Tedesco",
+            "Dutch Language",
+            "High German",
+            "French language",
+            "German, Standard Language",
+            "Francais",
+            "German, Standard",
+            "Nederlands",
+            "French"
+        ],
+        "text": "75% of the population speaks French and 25% speak Dutch.",
+        "eval_predict": "75% of the population speaks French and 25% speak Dutch",
+        "em": "0",
+        "f1": "0.19999999999999998",
+        "prec": "0.1111111111111111",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 20,
+        "question": "What religion does Canada follow with a religious text called The Bible?",
+        "answer": [
+            "Catholicism",
+            "Protestantism",
+            "Roman Catholic",
+            "Roman Catholic convert",
+            "Protestant"
+        ],
+        "text": " Christianity. The passage states that \"Canada follows Christianity with a religious text called The Bible.\" This indicates",
+        "eval_predict": "Christianity",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 21,
+        "question": "Who is the leader of France in 2012 who held the governmental position prior to 5-16-2007?",
+        "answer": [
+            "The Bling Bling President",
+            "Speedy",
+            "Nicolas Paul St\u00e9phane Sark\u00f6zy de Nagy-Bocsa",
+            "Sarko",
+            "Sarko l'Am\u00e9ricain",
+            "Hyperpresident",
+            "Mayor Fran\u00e7ois Hollande",
+            "Nicolas Sarkozy",
+            "Francois Hollande",
+            "Fran\u00e7ois G\u00e9rard Georges Hollande",
+            "Fran\u00e7ois Hollande"
+        ],
+        "text": " Didier Reynders. According to Passage 3, on 13 June 20",
+        "eval_predict": "Didier Reynders",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 22,
+        "question": "Where was the home of the illustrator of \"Feu de Joie\"?",
+        "answer": [
+            "Villa de Madrid",
+            "M\u00e1laga",
+            "France",
+            "R\u00e9publique fran\u00e7aise",
+            "Malaga",
+            "Madrid, Spain",
+            "Madrid",
+            "French Republic",
+            "l'Hexagone"
+        ],
+        "text": "1911 Delhi Coronation Durbar of King George V.",
+        "eval_predict": "1911 Delhi Coronation Durbar of King George V",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 23,
+        "question": "What US state has a capital named Springfield and also the Illinois River?",
+        "answer": [
+            "Illinois",
+            "IL",
+            "IL, Ill.",
+            "Ill",
+            "Land of Lincoln"
+        ],
+        "text": " Illinois. The passage states that \"The city has a mayor\u2013council form of government and govern",
+        "eval_predict": "Illinois",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 24,
+        "question": "Where are the Giza Pyramids located that appointed Hosni Mubarak to a governmental position?",
+        "answer": [
+            "Arab Republic of Egypt",
+            "Egypt"
+        ],
+        "text": "9 km (5 mi) west of the Nile river at the old town of Giza, and",
+        "eval_predict": "9 km (5 mi) west of the Nile river at the old town of Giza",
+        "em": "0",
+        "f1": "0.11764705882352941",
+        "prec": "0.07692307692307693",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 25,
+        "question": "What currency is used in the country with national anthem La Bayamesa?",
+        "answer": [
+            "Cuban convertible peso",
+            "Cuban peso",
+            "Chavito"
+        ],
+        "text": " peso.",
+        "eval_predict": "peso",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 26,
+        "question": "What EU countries contain the wine regions that produces Retsina wine style?",
+        "answer": [
+            "Hellas",
+            "Greece",
+            "Hellenic Republic"
+        ],
+        "text": "4 EU countries: Greece, Cyprus, Italy, and Spain.",
+        "eval_predict": "4 EU countries: Greece",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.25",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 27,
+        "question": "What form of government is used in the country that uses Chilean Peso?",
+        "answer": [
+            "Presidential system",
+            "Unitary republic",
+            "Constitutional",
+            "Democratic",
+            "Constitutional republic",
+            "Presidential",
+            "Unitary",
+            "Democratic republic",
+            "Unitary state"
+        ],
+        "text": " not applicable. The passage does not mention any specific form of government used in the country that uses the",
+        "eval_predict": "not applicable",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 28,
+        "question": "In the country where the currency is the Afghan afghani, what languages do people speak?",
+        "answer": [
+            "Madaglashti",
+            "Persian",
+            "Dari",
+            "Farsi",
+            "Tajik",
+            "Pukhto",
+            "Eastern Farsi",
+            "Farsi, Eastern",
+            "Afghan Persian",
+            "Pushto language",
+            "Farsi, Eastern Language",
+            "Parsi",
+            "Pashto language",
+            "Pashto",
+            "Pushto",
+            "Badakhshi"
+        ],
+        "text": " Pashto and Dari. These two languages are spoken in Afghanistan, which is the country where",
+        "eval_predict": "Pashto and Dari",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.3333333333333333",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 29,
+        "question": "The Buyuk Selimiye Mosque is a place of worship in which religion observed in Canada?",
+        "answer": [
+            "Islam"
+        ],
+        "text": " Sunni Islam. The passage states that the Selimiye Mosque, also known as the Big Selimi",
+        "eval_predict": "Sunni Islam",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 30,
+        "question": "What color are the uniforms of the team whose mascot is \"Big Red\"?",
+        "answer": [
+            "Black",
+            "White",
+            "Cardinal"
+        ],
+        "text": "1909 when the Razorbacks played like a wild band of razorback hogs. The",
+        "eval_predict": "1909 when the Razorbacks played like a wild band of razorback hogs",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 31,
+        "question": "Where is the college with the team South Carolina Gamecocks men's basketball team located in?",
+        "answer": [
+            "U.S.",
+            "United States of America",
+            "US",
+            "SC",
+            "U.S.A.",
+            "Columbia, South Carolina",
+            "USA",
+            "United States",
+            "South Carolina",
+            "Richland County / Columbia city",
+            "Columbia, SC",
+            "America",
+            "The States",
+            "Estats Units d'Am\u00e8rica",
+            "U.S. of A.",
+            "Columbia",
+            "Palmetto State"
+        ],
+        "text": "2012\u201313 South Carolina Gamecocks men's basketball team. According to Passage",
+        "eval_predict": "2012\u201313 South Carolina Gamecocks men's basketball team",
+        "em": "0",
+        "f1": "0.4444444444444445",
+        "prec": "0.2857142857142857",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 32,
+        "question": "Who was the pro athlete who started his career in 2002 and was drafted by the Cleveland Browns?",
+        "answer": [
+            "Jeffrey Kalei Faine",
+            "Jeff Faine"
+        ],
+        "text": "1981. The passage states that Hanford Dixon, born on December 25,",
+        "eval_predict": "1981",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 33,
+        "question": "What Tebetan-speaking country's CO2 emissions per capita were once 1965 metric ton?",
+        "answer": [
+            "China",
+            "People's Republic of China"
+        ],
+        "text": "1965 metric ton CO2 per capita for the Tebetan-speaking country of Armenia.\n\n",
+        "eval_predict": "1965 metric ton CO2 per capita for the Tebetan-speaking country of Armenia",
+        "em": "0",
+        "f1": "0.13333333333333333",
+        "prec": "0.09090909090909091",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 34,
+        "question": "What team that won the 1997 AFC Championship Game championship did Tom Brady play for?",
+        "answer": [
+            "Pats",
+            "The Patsies",
+            "New England Patriots"
+        ],
+        "text": "2000 New England Patriots. Tom Brady played for the New England Patriots from 20",
+        "eval_predict": "2000 New England Patriots",
+        "em": "0",
+        "f1": "0.8571428571428571",
+        "prec": "0.75",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 35,
+        "question": "The team that won the '94 FIFA World Cup and has Ronaldinho on it is who?",
+        "answer": [
+            "Brazil Mens National Football Team",
+            "Brazil Football Team",
+            "Brazil national football team",
+            "Brazil national football",
+            "Brazil National Soccer Team",
+            "Brazil Mens Soccer Team",
+            "Brazil Men's National Soccer Team",
+            "Brazil Soccer Team",
+            "Sele\u00e7\u00e3o",
+            "Brazil Men's Football Team",
+            "Brazil Men's Soccer Team",
+            "Brazil Mens Football Team",
+            "Brazil Mens National Soccer Team",
+            "Brazil Men's National Football Team"
+        ],
+        "text": "1994 FIFA World Cup winning team. According to Passage 2, Ronaldinho played for",
+        "eval_predict": "1994 FIFA World Cup winning team",
+        "em": "0",
+        "f1": "0.2222222222222222",
+        "prec": "0.16666666666666666",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 36,
+        "question": "What religion is found in Australia whose place of worship includes chapels?",
+        "answer": [
+            "Catholicism",
+            "Roman Catholic convert",
+            "Roman Catholic"
+        ],
+        "text": "10.9%, which represents those who have no religion in Australia according to the given data.",
+        "eval_predict": "10",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 37,
+        "question": "The location that appointed Sean Parnell to govermental position belongs to what country?",
+        "answer": [
+            "U.S.",
+            "United States of America",
+            "US",
+            "U.S.A.",
+            "USA",
+            "United States",
+            "America",
+            "The States",
+            "Estats Units d'Am\u00e8rica",
+            "U.S. of A."
+        ],
+        "text": " United States.",
+        "eval_predict": "United States",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 38,
+        "question": "What is the government type where \"Le Mali\" is the national anthem?",
+        "answer": [
+            "Semi-presidential",
+            "Unitary republic",
+            "Republic",
+            "Unitary",
+            "Semi-presidential system",
+            "Unitary state"
+        ],
+        "text": "1960. The passage mentions that \"Le Mali\" was created by the Federation's Official",
+        "eval_predict": "1960",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 39,
+        "question": "Where is the country whose national anthem is \"Koste Seselwa\" located?",
+        "answer": [
+            "Africa",
+            "Afrique"
+        ],
+        "text": " Seychelles.",
+        "eval_predict": "Seychelles",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 40,
+        "question": "What country bordering China appointed Emomali Rahmon to a governmental position?",
+        "answer": [
+            "Tajikistan"
+        ],
+        "text": " Tajikistan. The passage states that Emomali Rahmon was appointed Mayor of Dushan",
+        "eval_predict": "Tajikistan",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 41,
+        "question": "When did the champion of the 1994 NBA Finals win the championship?",
+        "answer": [
+            "1995 NBA Finals",
+            "1994 NBA Finals"
+        ],
+        "text": "1994. According to Passage 1, the Houston Rockets won their first NBA championship in",
+        "eval_predict": "1994",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "1.0",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 42,
+        "question": "What Eastern Europe main religion worshipers also attend St. Mary's Cathedral,  in Batticaloa, Sri Lanka?",
+        "answer": [
+            "Catholicism",
+            "Roman Catholic convert",
+            "Roman Catholic"
+        ],
+        "text": " not applicable based on the given passages. The passage does not mention any specific religious sites or worshippers",
+        "eval_predict": "not applicable based on the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 43,
+        "question": "Which countries border the nation where National People's Congress was placed in a government position?",
+        "answer": [
+            "State of Japan",
+            "Bharat Ganrajya",
+            "Nepal",
+            "Federal Democratic Republic of Nepal",
+            "\ub77c\uc624\uc2a4",
+            "Islamic Republic of Pakistan",
+            "Socialist Republic of Vietnam",
+            "DPRK",
+            "Federation of Pakistan",
+            "Russia",
+            "Russian Federation",
+            "Afghanistan",
+            "Laos",
+            "Kirgisistan",
+            "Japan",
+            "\u042f\u043f\u043e\u043d\u0438\u044f",
+            "Tajikistan",
+            "Nihon",
+            "Annam",
+            "Myanmar (Burma)",
+            "The Republic of India",
+            "Mongolia",
+            "Republic of the Union of Myanmar",
+            "Democratic People's Republic of Korea",
+            "\u30df\u30e3\u30f3\u30de\u30fc\u9023\u90a6\u5171\u548c\u56fd",
+            "ROC",
+            "Republic of India",
+            "Pakistan",
+            "Taiwan",
+            "Hindustan",
+            "Afganistan",
+            "Dai-Nippon",
+            "Vietnam",
+            "Kyrgyzstan",
+            "NTSC J",
+            "Land of the Rising Sun",
+            "Taiwan, Republic of China",
+            "Nippon",
+            "India",
+            "Bhutan",
+            "Chinese Taipei",
+            "JPN",
+            "Nihon-koku",
+            "Bharat",
+            "Kazakhstan",
+            "Viet nam",
+            "Lao People's Democratic Republic",
+            "Myanmar",
+            "\u0420\u043e\u0441\u0441\u0438\u044f",
+            "North Korea",
+            "Nippon-koku",
+            "JAP",
+            "Democratic Republic of Nepal",
+            "Islamic Republic of Afghanistan",
+            "Burma",
+            "Republic of Vietnam"
+        ],
+        "text": "2014 National People's Congress. The passage states \"Following that on August 2,",
+        "eval_predict": "2014 National People's Congress",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.25",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 44,
+        "question": "What is the currency of the country with the national anthem called \"National Anthem of Russia\"?",
+        "answer": [
+            "rouble",
+            "Russian ruble"
+        ],
+        "text": " ruble .",
+        "eval_predict": "ruble",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 45,
+        "question": "Which countries does the Niger River flow through, where the location that appointed Dioncounda Traor\u00c3\u00a9 to a governmental position?",
+        "answer": [
+            "Mali"
+        ],
+        "text": "4 countries. The Niger River flows through Mali, Burkina Faso, Benin, and Nigeria",
+        "eval_predict": "4 countries",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 46,
+        "question": "Which country with the religious leader Sviatoslav Shevchuk does Russia border?",
+        "answer": [
+            "Ukraine Region",
+            "Ukraine"
+        ],
+        "text": " Ukraine. Sviatoslav Shevchuk is the Major Archbishop of the Ukrainian Greek Catholic Church",
+        "eval_predict": "Ukraine",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 47,
+        "question": "Organization leader Jeanie Buss won their first championship in what year?",
+        "answer": [
+            "1949 BAA Finals"
+        ],
+        "text": "2018. The passage states that \"In 2014, public pressure mounted",
+        "eval_predict": "2018",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 48,
+        "question": "What is the cause of death to the artist that went on Live & more Encore Tour?",
+        "answer": [
+            "Cancer",
+            "Lung cancer",
+            "Malignant neoplasm"
+        ],
+        "text": "2013.",
+        "eval_predict": "2013",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 49,
+        "question": "What country speaks Welch and has the capital Edinburgh?",
+        "answer": [
+            "Kingdom of Great Britain"
+        ],
+        "text": " Scotland. According to Passage 2, \"Welche Welche is a Gallo-Romance",
+        "eval_predict": "Scotland",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 50,
+        "question": "What airport is close to Sandals Grande in the country with national anthem Sons and daughters of St. Lucia?",
+        "answer": [
+            "George F. L. Charles Airport"
+        ],
+        "text": "40 minutes away from the airport. The airport closest to Sandals Grande in Saint Lucia is V",
+        "eval_predict": "40 minutes away from the airport",
+        "em": "0",
+        "f1": "0.20000000000000004",
+        "prec": "0.2",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 51,
+        "question": "Which continent is the capital city San Jose located on?",
+        "answer": [
+            "North America"
+        ],
+        "text": " North America. San Jose is located on the continent of North America.",
+        "eval_predict": "North America",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 52,
+        "question": "What western African country is home to the Niger river, one which also contains the Kano Emirate Council?",
+        "answer": [
+            "Federal Republic of Nigeria",
+            "Nigeria"
+        ],
+        "text": " Nigeria. The passage mentions that the Kano Emirate Council is located in Northern Nigeria, which is",
+        "eval_predict": "Nigeria",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 53,
+        "question": "Which team has a mascot named Sir Saint and included Reggie Bush as a teammate in 2011?",
+        "answer": [
+            "New Orleans Saints"
+        ],
+        "text": "2011. In 2011, there were two teams mentioned:\n\n1.",
+        "eval_predict": "2011",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 54,
+        "question": "What trades was the person who is an alumni of Luitpol Gymnasium known for?",
+        "answer": [
+            "Mathematician",
+            "Scientist",
+            "Teacher",
+            "Scribe",
+            "Philosopher",
+            "Physicist",
+            "Theoretical Physicist",
+            "Writer",
+            "Author"
+        ],
+        "text": "2,800 seats.",
+        "eval_predict": "2",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 55,
+        "question": "What educational institution with sports team named LSU Lady Tigers basketball did David Duke go to?",
+        "answer": [
+            "Louisiana State",
+            "Louisiana State University and Agricultural & Mechanical College",
+            "LSU",
+            "Louisiana State University and Agricultural and Mechanical College",
+            "Louisiana State University",
+            "Louisiana State University, main campus",
+            "Baton Rouge Louisiana State University"
+        ],
+        "text": " Louisiana State University (LSU). David Duke was a member of the LSU Lady Tigers basketball team from",
+        "eval_predict": "Louisiana State University (LSU)",
+        "em": "0",
+        "f1": "0.8571428571428571",
+        "prec": "0.75",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 56,
+        "question": "What occupations did the person who went to Aargua Cantonal School have?",
+        "answer": [
+            "Mathematician",
+            "Scientist",
+            "Teacher",
+            "Scribe",
+            "Philosopher",
+            "Physicist",
+            "Theoretical Physicist",
+            "Writer",
+            "Author"
+        ],
+        "text": "0.5%.",
+        "eval_predict": "0",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 57,
+        "question": "What State with Tallahassee where Sam Shepard live?",
+        "answer": [
+            "Florida",
+            "FL",
+            "State of Florida",
+            "Sunshine State",
+            "Fla"
+        ],
+        "text": " Florida. Sam Shepard lived in Tallahassee, Florida. The passage states that he died at his",
+        "eval_predict": "Florida",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 58,
+        "question": "Where is the college with the South Carolina Gamecocks football team located?",
+        "answer": [
+            "U.S.",
+            "United States of America",
+            "US",
+            "SC",
+            "U.S.A.",
+            "Columbia, South Carolina",
+            "USA",
+            "United States",
+            "South Carolina",
+            "Richland County / Columbia city",
+            "Columbia, SC",
+            "America",
+            "The States",
+            "Estats Units d'Am\u00e8rica",
+            "U.S. of A.",
+            "Columbia",
+            "Palmetto State"
+        ],
+        "text": "2008 South Carolina Gamecocks football team. According to Passage 1, the ",
+        "eval_predict": "2008 South Carolina Gamecocks football team",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.3333333333333333",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 59,
+        "question": "Salt Lake City is the capital of which US State where Sam Shepard lives?",
+        "answer": [
+            "Utah",
+            "Beehive State",
+            "UT"
+        ],
+        "text": " Utah. Sam Shepard lives in Salt Lake City, Utah.",
+        "eval_predict": "Utah",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 60,
+        "question": "The location that appointed the National People's Congress to govermental position in 2011 is run by whom?",
+        "answer": [
+            "Hu Jintao",
+            "Jintao Hu",
+            "\u80e1\u9526\u6d9b",
+            "Hu Jin Tao",
+            "\u80e1\u9326\u6fe4"
+        ],
+        "text": "2011 National People's Congress. According to Passage 2, \"The government will established",
+        "eval_predict": "2011 National People's Congress",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 61,
+        "question": "Which of the EU countries, includes the wine regions that produce Lancers wine style version?",
+        "answer": [
+            "Portugal",
+            "Portuguese Republic"
+        ],
+        "text": "14 EU countries including the wine regions that produce Lancer's wine style version. These include Austria",
+        "eval_predict": "14 EU countries including the wine regions that produce Lancer's wine style version",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 62,
+        "question": "What Mediterranean country uses the Turkish lira as its currency?",
+        "answer": [
+            "Turkiye",
+            "Republic of Turkey",
+            "T\u00fcrkiye",
+            "Turkey"
+        ],
+        "text": " Cyprus. According to Passage 2, \"When the Ottoman Empire collapsed in years 191",
+        "eval_predict": "Cyprus",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 63,
+        "question": "What  structure that started construction in 1558 is a sight to see in Madrid?",
+        "answer": [
+            "Royal Seat of San Lorenzo de El Escorial",
+            "El Escorial"
+        ],
+        "text": "16th-century Gothic architecture. Specifically, the Alcazar de Toledo is a well-known example",
+        "eval_predict": "16th-century Gothic architecture",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 64,
+        "question": "Which country that borders Skovakia is Kiev the capital of?",
+        "answer": [
+            "Ukraine Region",
+            "Ukraine"
+        ],
+        "text": " Ukraine. According to Passage 1, Kiev was proclaimed by the Red Army and served as the capital",
+        "eval_predict": "Ukraine",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 65,
+        "question": "Who were the artists who had a tour When You Look Me in the Eyes?",
+        "answer": [
+            "Nicholas Jerry Jonas",
+            "Joseph Jonas",
+            "Nicholas Jonas",
+            "Paul Kevin Jonas II",
+            "K2",
+            "Joe",
+            "Mr. President",
+            "Paul Kevin Jonas",
+            "Kevin Jonas II",
+            "The Jonas Brothers",
+            "JJ",
+            "The High Flier",
+            "Nick",
+            "Kev",
+            "Paul Jonas II",
+            "Jonas Brothers",
+            "the Jonas Brothers",
+            "John Cahill Lawless",
+            "Kevin Jonas",
+            "DJ Danger",
+            "Joseph Adam Jonas",
+            "Nick J.",
+            "SOS dancer",
+            "Joe Jonas",
+            "Nick Jonas",
+            "Jack Lawless"
+        ],
+        "text": " Jonas Brothers. They performed as the main artists in the When You Look Me in the Eyes Tour.",
+        "eval_predict": "Jonas Brothers",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 66,
+        "question": "Which city hosted the 1906 Intercalted games and was knows for having Greek Temples?",
+        "answer": [
+            "Athens"
+        ],
+        "text": "1906 Intercalated Games, which was hosted in Athens, Greece. Athenes",
+        "eval_predict": "1906 Intercalated Games",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 67,
+        "question": "Where did the person who lived in Grand Duchy of Tuscany attend college?",
+        "answer": [
+            "University of Pisa",
+            "University of Pisa, main campus"
+        ],
+        "text": "17th century Florence. The passage states \"Gastone died; the last male Medici",
+        "eval_predict": "17th century Florence",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 68,
+        "question": "Which country with the religious organization Ukrainian Orthodox Church of the Kyivan Patriarchate does Russia border?",
+        "answer": [
+            "Ukraine Region",
+            "Ukraine"
+        ],
+        "text": " Ukraine.",
+        "eval_predict": "Ukraine",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 69,
+        "question": "Also the location that appointed Ollanta Humala to govermental position, what country does Bolivia border?",
+        "answer": [
+            "Peru"
+        ],
+        "text": " Brazil.",
+        "eval_predict": "Brazil",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 70,
+        "question": "What is the name of the high school that the president who went to Ramble Elementary attended?",
+        "answer": [
+            "Hot Springs High School, main campus",
+            "Hot Springs High",
+            "Hot Springs High School"
+        ],
+        "text": " Arundel High School. According to Passage 1, students who lived in the district for Cro",
+        "eval_predict": "Arundel High School",
+        "em": "0",
+        "f1": "0.5714285714285715",
+        "prec": "0.6666666666666666",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 71,
+        "question": "What country bordering Argentina is in the Brasilia Time Zone?",
+        "answer": [
+            "Rep\u00fablica Federativa do Brasil",
+            "Brasil",
+            "Brazil",
+            "Brazilian ",
+            "Federative Republic of Brazil"
+        ],
+        "text": " Brazil. According to Passage 1, \"the course follows the Uruguay river, passing west of the",
+        "eval_predict": "Brazil",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 72,
+        "question": "Which religion in Canada uses a Chapel as a place of worship?",
+        "answer": [
+            "Catholicism",
+            "Roman Catholic convert",
+            "Roman Catholic"
+        ],
+        "text": " **Roman Catholic**. According to Passage 3, Rugby Chapel, which was built in 1",
+        "eval_predict": "**Roman Catholic**",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 73,
+        "question": "People from the location that appointed Adly Mansour to governmental position speak what languages?",
+        "answer": [
+            "Domra Magu Hiya",
+            "\u0627\u0644\u0644\u063a\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629",
+            "Oasis Berber",
+            "Modern Standard Arabic",
+            "Arabic, Eastern Egyptian Bedawi Spoken Language",
+            "Fedicca",
+            "Near-eastern Gypsy",
+            "Arabic, Standard",
+            "Barake",
+            "Nobiin Language",
+            "Domari",
+            "Fiadidja",
+            "Tsigene",
+            "Lower Egypt Arabic",
+            "Al Arabiya",
+            "Fasih",
+            "Mahas-fiadidja",
+            "Mahas-fiyadikkya",
+            "Egyptian Arabic",
+            "Sioua",
+            "Massry",
+            "Fiyadikkya",
+            "Bedawi Arabic",
+            "Fadicca",
+            "Arabic",
+            "High Arabic",
+            "Sa`idi",
+            "Sa'idi Arabic",
+            "Siwi",
+            "Fedija",
+            "Mehtar",
+            "Upper Egypt Arabic",
+            "Sa<idi",
+            "Fadija",
+            "Middle Eastern Romani",
+            "Al Fus-ha",
+            "\u0639\u0631\u0628\u064a",
+            "Eastern Egyptian Bedawi Arabic language",
+            "Mahas",
+            "Sukot",
+            "Fiadidja-mahas",
+            "Siwa",
+            "Nobiin",
+            "Nile Nubian",
+            "Arabic, Egyptian Spoken Language",
+            "Arabic Language",
+            "Bedawi",
+            "Arabic, Sudanese Spoken Language",
+            "Arabic Bedawi language",
+            "Levantine Bedawi Arabic",
+            "Fadicha",
+            "/m/0jzc",
+            "Domari Language",
+            "Nawari",
+            "Bedawi Arabic language",
+            "Nawar",
+            "Arabic, Sudanese Spoken",
+            "Arabic, Egyptian Spoken",
+            "Kurbat",
+            "Siwi Language",
+            "Modern Literary Arabic",
+            "Gypsy",
+            "Dom",
+            "Normal Egyptian Arabic",
+            "Zenati",
+            "Luti",
+            "Arabic, Levantine Bedawi Spoken",
+            "Khartoum Arabic"
+        ],
+        "text": " Arabic. The passage mentions that Adly Mansour was appointed as the interim President of Egypt by Abdel",
+        "eval_predict": "Arabic",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 74,
+        "question": "Which currency is used in the country that imports products from Zimbabwe?",
+        "answer": [
+            "South African rand",
+            "Rand"
+        ],
+        "text": " foreign currency.",
+        "eval_predict": "foreign currency",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 75,
+        "question": "Where is the country located with the National Anthem There is a Lovely Country?",
+        "answer": [
+            "The Old Continent",
+            "Europe"
+        ],
+        "text": "1774. The passage states that \"O Sacred Love of the Beloved Country\" is",
+        "eval_predict": "1774",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 76,
+        "question": "What major religion in the UK has a place of worship named St. Mary's Cathedral, Batticaloa?",
+        "answer": [
+            "Catholicism",
+            "Roman Catholic convert",
+            "Roman Catholic"
+        ],
+        "text": "1) Roman Catholicism.",
+        "eval_predict": "1) Roman Catholicism",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.3333333333333333",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 77,
+        "question": "What country in Greenwich Mean time does the Niger River flow through them?",
+        "answer": [
+            "Mali",
+            "Guinea"
+        ],
+        "text": " Nigeria. According to Passage 2, the Niger River originates in Nigeria and flows through various parts of",
+        "eval_predict": "Nigeria",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 78,
+        "question": "What state if the sports franchise that has Steely McBeam as a team mascot located in?",
+        "answer": [
+            "Pittsburgh, PA",
+            "Iron City",
+            "Pittsburgh, Pennsylvania",
+            "Pittsburg [Pa.",
+            "Pgh",
+            "Pittsburgh Pennsylvania",
+            "Pittsburgh",
+            "Allegheny County / Pittsburgh city"
+        ],
+        "text": " Pennsylvania. According to Passage 1, Steely McBeam is an official mascot of the Pittsburgh Steelers",
+        "eval_predict": "Pennsylvania",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 79,
+        "question": "Which countries does Russia border, which country has the capital of Baku?",
+        "answer": [
+            "Republic of Azerbaijan",
+            "Az\u0259rbaycan Respublikas\u0131",
+            "Azerbaijan"
+        ],
+        "text": "16 countries. Russia borders 16 sovereign states, including two with maritime boundaries (US,",
+        "eval_predict": "16 countries",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 80,
+        "question": "In the movie that feature a character named Naboo courier, who is the actor that plays the role of Anakin Skywalker?",
+        "answer": [
+            "Flick",
+            "Mannequin Skywalker",
+            "Jacob Christopher Lloyd",
+            "Jake Lloyd",
+            "Pumpkin Head"
+        ],
+        "text": " Mark Hamill. In the Star Wars movies, Mark Hamill played the role of Anakin Skywalker",
+        "eval_predict": "Mark Hamill",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 81,
+        "question": "What structure which began construction in 1734 is a sight to see in Madrid?",
+        "answer": [
+            "Royal Palace of Madrid",
+            "The Royal Palace of Madrid"
+        ],
+        "text": "1734-constructed Alc\u00e1zar in Madrid.",
+        "eval_predict": "1734-constructed Alc\u00e1zar in Madrid",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.25",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 82,
+        "question": "What form of money is used in the country that has Jacob Zuma as a member of the government?",
+        "answer": [
+            "South African rand",
+            "Rand"
+        ],
+        "text": "15 years in prison.",
+        "eval_predict": "15 years in prison",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 83,
+        "question": "What country bordering Slovakia is in the Eastern Time Zone?",
+        "answer": [
+            "Ukraine Region",
+            "Ukraine"
+        ],
+        "text": " Hungary. According to Passage 3, Southern and eastern Slovakia was reclaimed by Hungary after the First Vienna",
+        "eval_predict": "Hungary",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 84,
+        "question": "What major UK religion has a religious organization named Tamil Nadu Thowheed Jamath?",
+        "answer": [
+            "Islam"
+        ],
+        "text": " not mentioned in the given passages. The passage does not provide information about any major UK religion or its",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 85,
+        "question": "What is the spoken language in the country with N\u00c3\u00b3gr\u00c3\u00a1d County?",
+        "answer": [
+            "Hungarian Language",
+            "Hungarian language",
+            "Magyar",
+            "Hungarian"
+        ],
+        "text": " Hungarian. The passage mentions that Hungary is a country where Hungarian is spoken. Therefore, based on the",
+        "eval_predict": "Hungarian",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 86,
+        "question": "Who is the company that owns Ford Mexico Holdings Inc?",
+        "answer": [
+            "Henry Sr.",
+            "Henry Ford"
+        ],
+        "text": " not clear from the given passages. The passage mentions \"Ford Motors\" but does not provide any information",
+        "eval_predict": "not clear from the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 87,
+        "question": "Which religion do people in Canada follow, where the religious sacred site is in Jerusalem?",
+        "answer": [
+            "Islam"
+        ],
+        "text": " Christianity. This can be inferred from the passage that mentions \"the Abrahamic religions Judaism, Christianity",
+        "eval_predict": "Christianity",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 88,
+        "question": "What nation bordering Russia has a religious leader named Filaret?",
+        "answer": [
+            "Ukraine Region",
+            "Ukraine"
+        ],
+        "text": " Ukraine. Filaret Gumilevsky, an archbishop of the Ukrainian Orthodox Church (Moscow",
+        "eval_predict": "Ukraine",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 89,
+        "question": "What form of government is used in the country with national anthem called Bilady, Bilady, Bilady?",
+        "answer": [
+            "Provisional government",
+            "Semi-presidential system",
+            "Semi-presidential"
+        ],
+        "text": "1952-1958. The passage states that the anthem was used as part",
+        "eval_predict": "1952-1958",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 90,
+        "question": "What time zone would I be in if I was in the US state whose capital is Jefferson City?",
+        "answer": [
+            "Central Daylight Time",
+            "Central Standard Time",
+            "Central Time Zone",
+            "Central Standard Time Zone",
+            "Central Time"
+        ],
+        "text": " Eastern Time Zone.",
+        "eval_predict": "Eastern Time Zone",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.6666666666666666",
+        "recall": "0.6666666666666666"
+    },
+    {
+        "test_id": 91,
+        "question": "What place to visit in Barcelona has a structure that was constructed last?",
+        "answer": [
+            "Park Guell",
+            "Parque G\u00fcell",
+            "Park G\u00fcell",
+            "Parc G\u00fcell"
+        ],
+        "text": " Barcelona Royal Shipyard. According to Passage 2, the Barcelona Royal Shipyard is a shipyard",
+        "eval_predict": "Barcelona Royal Shipyard",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 92,
+        "question": "Where did Picasso live that appointed Georges Pompidou to a governmental position?",
+        "answer": [
+            "French Republic",
+            "R\u00e9publique fran\u00e7aise",
+            "l'Hexagone",
+            "France"
+        ],
+        "text": "1942. Georges Pompidou was born in 1942. Picasso lived",
+        "eval_predict": "1942",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 93,
+        "question": "Team owner Tom Gores won the Championship in what year?",
+        "answer": [
+            "1989 NBA Finals",
+            "1990 NBA Finals",
+            "2004 NBA Finals"
+        ],
+        "text": "1990. In the passage about Tom Gores, it states that \"She [Al",
+        "eval_predict": "1990",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "1.0",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 94,
+        "question": "What country is both home to Midlothian Scotland and the Pitcairn Islands?",
+        "answer": [
+            "United Kingdom, with Dependencies and Territories"
+        ],
+        "text": " United Kingdom. Both Midlothian, which is located in Scotland, and the Pitcairn",
+        "eval_predict": "United Kingdom",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "1.0",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 95,
+        "question": "Which country with a capital of Beijing does Russia border?",
+        "answer": [
+            "China",
+            "People's Republic of China"
+        ],
+        "text": "14, 2008. According to Passage 1, there is a bilateral treaty",
+        "eval_predict": "14",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 96,
+        "question": "What language do people in the Central Western Time Zone speak?",
+        "answer": [
+            "Esperanto Language",
+            "La Lingvo Internacia",
+            "Lojban",
+            "Sekgoa",
+            "Anglit",
+            "English language",
+            "Loglang",
+            "Esperanto",
+            "English",
+            "La Internacia Lingvo",
+            "English Language"
+        ],
+        "text": " not applicable. There is no information provided about any specific time zone or its inhabitants speaking a particular language",
+        "eval_predict": "not applicable",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 97,
+        "question": "What langagues are spoken by people who live in the Heard and MCDonals Islands time zone?",
+        "answer": [
+            "Esperanto Language",
+            "La Lingvo Internacia",
+            "Lojban",
+            "Sekgoa",
+            "Anglit",
+            "English language",
+            "Loglang",
+            "Esperanto",
+            "English",
+            "La Internacia Lingvo",
+            "English Language"
+        ],
+        "text": " English.",
+        "eval_predict": "English",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 98,
+        "question": "What state is the college that Sampson Salter Blowers is a grad student of located?",
+        "answer": [
+            "Commonwealth of Massachusetts",
+            "Mass.",
+            "US-MA",
+            "The Codfish State",
+            "Massachusetts",
+            "The Old Colony State",
+            "Bay State",
+            "Mass",
+            "MA"
+        ],
+        "text": " Massachusetts. According to Passage 3, Salter College is a for-profit junior college owned by Premier",
+        "eval_predict": "Massachusetts",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 99,
+        "question": "What types of government is present in the country whose capital is Suva?",
+        "answer": [
+            "Parliamentary republic",
+            "Parliamentary",
+            "Military junta",
+            "Military dictatorship"
+        ],
+        "text": "2.",
+        "eval_predict": "2",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 100,
+        "question": "What is the mascot of the child organization of Peabody College?",
+        "answer": [
+            "Vanderbilt University Mr. Commodore"
+        ],
+        "text": " \"The Golden Tide\". According to Passage 3, Peabody High School (Tennessee),",
+        "eval_predict": "\"The Golden Tide\"",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 101,
+        "question": "Which university where Bill Clinton was educated has a mascot with the moniker Handsome Dan?",
+        "answer": [
+            "Yale University",
+            "University Yale",
+            "YU",
+            "Yale University, main campus",
+            "Yale University, New Haven",
+            "Yale"
+        ],
+        "text": "16. The passage states that Handsome Dan is the mascot of Yale University's sports teams.",
+        "eval_predict": "16",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 102,
+        "question": "What lngague is used in the country where the National People's Congress is a part of the government?",
+        "answer": [
+            "Chinese, Mandarin",
+            "Hanyu",
+            "Standard Chinese",
+            "Xui",
+            "Huayu",
+            "Northern Chinese",
+            "Hui",
+            "Chinese, Mandarin Language",
+            "Mandarin",
+            "Beifang Fangyan",
+            "Hui-zu",
+            "Qotong",
+            "Mandarin Chinese",
+            "Guanhua",
+            "Hytad",
+            "Kuoyu",
+            "Hoton",
+            "Standard Mandarin",
+            "Guoyu",
+            "Putonghua"
+        ],
+        "text": " Chinese.",
+        "eval_predict": "Chinese",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 103,
+        "question": "What does the Sharia religion believe in?",
+        "answer": [
+            "Islamic view of angels",
+            "Imam Mahdi",
+            "Masih ad-Dajjal",
+            "God in Islam",
+            "Predestination in Islam",
+            "Tawhid",
+            "Monotheism",
+            "Muhammad",
+            "Qiyamah",
+            "Dajjal",
+            "\u1e6c\u016bb\u0101",
+            "Sharia",
+            "Entering Heaven alive",
+            "Islamic holy books",
+            "Prophets in Islam",
+            "Mahdi"
+        ],
+        "text": "2014, bills aimed against use of Sharia have been introduced in 34 states and",
+        "eval_predict": "2014",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 104,
+        "question": "Who held his govermental position from the earliest and influenced Whitman's poetry?",
+        "answer": [
+            "Father Abraham",
+            "Ancient Abe",
+            "The Tycoon",
+            "The Sage of Springfield",
+            "The Flatboat Man",
+            "The Illinois Baboon",
+            "Caesar",
+            "The Buffoon",
+            "Uncle Abe",
+            "Long 'Un",
+            "The Martyr President",
+            "Abe Lincoln",
+            "Honest Abe",
+            "The Grand Wrestler",
+            "The Jester",
+            "Abraham Lincoln",
+            "The Railsplitter",
+            "The Tyrany",
+            "Man of the People",
+            "The Great Emancipator",
+            "The Sectional President"
+        ],
+        "text": " Ralph Waldo Emerson. According to Passage 3, Ralph Waldo Emerson was influenced by the Trans",
+        "eval_predict": "Ralph Waldo Emerson",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 105,
+        "question": "What spoken languages are used in the country with national anthem of the Republic of China?",
+        "answer": [
+            "Hakka Chinese",
+            "Ke",
+            "Khek",
+            "Taiwanese Hokkien",
+            "Kek",
+            "Majiahua",
+            "Hokka",
+            "Chinese, Hakka Language",
+            "Kechia",
+            "Mandarin dialects",
+            "Kehia",
+            "Taiwanese Mandarin",
+            "Kejia",
+            "Tu Guangdonghua",
+            "Taiwanese",
+            "Hakka",
+            "Mandarin Chinese",
+            "Chinese, Hakka",
+            "Xinminhua",
+            "Taiwanese language"
+        ],
+        "text": "5. Mandarin Chinese.",
+        "eval_predict": "5",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 106,
+        "question": "From where is the University of South Carolina Beaufort Child Organization?",
+        "answer": [
+            "Estats Units d'Am\u00e8rica",
+            "United States",
+            "America",
+            "SC",
+            "United States of America",
+            "USA",
+            "Columbia",
+            "Columbia, South Carolina",
+            "U.S.A.",
+            "Palmetto State",
+            "U.S. of A.",
+            "U.S.",
+            "US",
+            "Richland County / Columbia city",
+            "Columbia, SC",
+            "The States",
+            "South Carolina"
+        ],
+        "text": "1795. The University of South Carolina Beaufort Child Organization was established in 1",
+        "eval_predict": "1795",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 107,
+        "question": "What language is spoken in the country with Scotland the Brave as its national anthem?",
+        "answer": [
+            "English language",
+            "English",
+            "Anglit",
+            "Sekgoa",
+            "English Language"
+        ],
+        "text": " English. The passage states that \"Scotland the Brave\" was used as the victory anthem of Scotland at",
+        "eval_predict": "English",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 108,
+        "question": "What year did the team who won the 2014 Supercoppa Italian championship win the champions league?",
+        "answer": [
+            "1996 UEFA Champions League Final"
+        ],
+        "text": "2015. According to Passage 3, after securing the league title and the Coppa",
+        "eval_predict": "2015",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 109,
+        "question": "What type of money is used in the country where the currency is the Tusnian dinar?",
+        "answer": [
+            "Tunisian dinar"
+        ],
+        "text": " Tunisian dinar.",
+        "eval_predict": "Tunisian dinar",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 110,
+        "question": "Where is the spring training stadium of the team that won the 2008 National League Championship Series championship?",
+        "answer": [
+            "Bright House Field"
+        ],
+        "text": "2008 National League Championship Series. According to Passage 1, the series was held at",
+        "eval_predict": "2008 National League Championship Series",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 111,
+        "question": "Which player that started in 2004 was drafted by the Cleveland Browns?",
+        "answer": [
+            "Braylon Jamel Edwards",
+            "Kellen Boswell Winslow",
+            "Kellen Winslow",
+            "Shash",
+            "Kellen Winslow II",
+            "Braylon Edwards",
+            "Kellen Boswell Winslow, Jr."
+        ],
+        "text": " Andrew Brown. According to Passage 3, Andrew Brown was drafted by the Cleveland Browns in the ",
+        "eval_predict": "Andrew Brown",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 112,
+        "question": "What team with mascot named T.D. did Reggie Bush play for in 2011?",
+        "answer": [
+            "Miami Dolphins",
+            "The Fins",
+            "The Fish",
+            "The Phins"
+        ],
+        "text": "2011, when Reggie Bush played for the Miami Dolphins. This can be inferred from the",
+        "eval_predict": "2011",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 113,
+        "question": "Where does the team play with the Seattle Seahawks Blitz mascot?",
+        "answer": [
+            "Qwest Field",
+            "CenturyLink Field",
+            "Qwest Field, Seattle"
+        ],
+        "text": "1998, when Blitz first debuted at the Seahawks' home opener at the Kingdome",
+        "eval_predict": "1998",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 114,
+        "question": "What European country sharing borders with Slovakia used  the Hungarian Forint as domestic currency?",
+        "answer": [
+            "Hungary",
+            "Magyarorsz\u00e1g",
+            "Hungary, Europe"
+        ],
+        "text": " Austria. According to Passage 2, \"All banknotes are 154 \u00d7 7",
+        "eval_predict": "Austria",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 115,
+        "question": "What main Eastern European religion has a religious organization named Heritage Netherlands Reformed Congregations?",
+        "answer": [
+            "Protestant",
+            "Protestantism"
+        ],
+        "text": " not mentioned in the given passages. However, based on the information provided, it seems that the passage",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 116,
+        "question": "The Daily Gamecock newspaper is from an educational institution located where?",
+        "answer": [
+            "Estats Units d'Am\u00e8rica",
+            "United States",
+            "America",
+            "SC",
+            "United States of America",
+            "USA",
+            "Columbia",
+            "Columbia, South Carolina",
+            "U.S.A.",
+            "Palmetto State",
+            "U.S. of A.",
+            "U.S.",
+            "US",
+            "Richland County / Columbia city",
+            "Columbia, SC",
+            "The States",
+            "South Carolina"
+        ],
+        "text": " **South Carolina**. According to Passage 1, \"The Daily Gamecock (formerly The Game",
+        "eval_predict": "**South Carolina**",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 117,
+        "question": "Which system of government does the country that includes the \u00c3\u0096mn\u00c3\u00b6govi Province, utilize?",
+        "answer": [
+            "Parliamentary republic",
+            "Parliamentary",
+            "Semi-presidential",
+            "Semi-presidential system"
+        ],
+        "text": "1. Democratic Republic of Mongolia.",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 118,
+        "question": "What EU country contains an airport that serves Nijmegen?",
+        "answer": [
+            "BRD",
+            "Germany",
+            "Deutschland",
+            "Bundesrepublik Deutschland",
+            "Federal Republic of Germany"
+        ],
+        "text": " Denmark. Ilulissat Airport serves the city of Ilulissat in Greenland, which is",
+        "eval_predict": "Denmark",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 119,
+        "question": "What country in the UTC-05:00 time zone borders Bolivia?",
+        "answer": [
+            "Peru"
+        ],
+        "text": " not applicable. There is no country in the UTC-05:00 time zone that borders",
+        "eval_predict": "not applicable",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 120,
+        "question": "What religion in UK has a sacred site named Safed?",
+        "answer": [
+            "Jewish",
+            "Judaism"
+        ],
+        "text": "10th century Muslim saint Al-Hasan al-Basri who lived in Safed,",
+        "eval_predict": "10th century Muslim saint Al-Hasan al-Basri who lived in Safed",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 121,
+        "question": "What kind of money does the country with the nation antem Du gamla, Du fria use?",
+        "answer": [
+            "Swedish krona"
+        ],
+        "text": " kronor.",
+        "eval_predict": "kronor",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 122,
+        "question": "What zoo opened earliest and is fun to do in Seattle, WA?",
+        "answer": [
+            "Woodland Park Zoo",
+            "Woodland Park Zoo, Seattle"
+        ],
+        "text": " Zoo Park in Windhoek, Namibia.",
+        "eval_predict": "Zoo Park in Windhoek",
+        "em": "0",
+        "f1": "0.5714285714285715",
+        "prec": "0.5",
+        "recall": "0.6666666666666666"
+    },
+    {
+        "test_id": 123,
+        "question": "What religion practiced in Australia has as one of its holy texts the Book of Nehemiah?",
+        "answer": [
+            "Roman Catholic convert",
+            "Roman Catholic",
+            "Catholicism"
+        ],
+        "text": "0. The passage does not mention any religious practices or holy texts associated with Australia. It only discusses",
+        "eval_predict": "0",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 124,
+        "question": "In what seasons did the NBA team coached by Kevin McHale win the championship?",
+        "answer": [
+            "1994 NBA Finals",
+            "1995 NBA Finals"
+        ],
+        "text": "1985-86. According to Passage 3, Kevin McHale was part",
+        "eval_predict": "1985-86",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 125,
+        "question": "What American southern  State  does Sam Shepard and Jeb Bush call home?",
+        "answer": [
+            "State of Florida",
+            "Fla",
+            "FL",
+            "Sunshine State",
+            "Florida"
+        ],
+        "text": " Georgia. Both Sam Shepard and Jeb Bush were born in Texas but later moved to Florida. They both",
+        "eval_predict": "Georgia",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 126,
+        "question": "The nation where Tunis is located used which money as its currency?",
+        "answer": [
+            "Tunisian dinar"
+        ],
+        "text": " Tunisian Dinar.",
+        "eval_predict": "Tunisian Dinar",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 127,
+        "question": "What continent is home to the country that has an anthem that contains the phrase \"Land of the Free\"?",
+        "answer": [
+            "North America"
+        ],
+        "text": " **North America**. The passage mentions that the country whose anthem contains the phrase \"Land of the",
+        "eval_predict": "**North America**",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 128,
+        "question": "What country, with the capital of Ray, speaks Arabic?",
+        "answer": [
+            "Seljuk Empire"
+        ],
+        "text": " Iraq. Iraq is a country located in western Asia, and its capital city is Baghdad. While Iraq",
+        "eval_predict": "Iraq",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 129,
+        "question": "What country speaks Arabic and has religious leader Ovadia Yosef.?",
+        "answer": [
+            "Israel",
+            "State of Israel"
+        ],
+        "text": " Iraq. According to Passage 1, Ovadia Yosef was born in Baghdad, Ottoman",
+        "eval_predict": "Iraq",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 130,
+        "question": "What person lived doncce in Cholame?",
+        "answer": [
+            "Theatre Actor",
+            "Film actor",
+            "Film actress",
+            "Movie actress",
+            "Actress",
+            "Movie actor",
+            "Actor"
+        ],
+        "text": " Ellen E. White. According to Passage 2, Ellen E. White filed a claim for Ran",
+        "eval_predict": "Ellen E",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 131,
+        "question": "In the nation that has Filaret as a religious leader, what form of currency is used?",
+        "answer": [
+            "Ukrainian hryvnia",
+            "Ukrainian Hrivna"
+        ],
+        "text": "18 rubles and 7 kopecks. This can be inferred from the passage where it",
+        "eval_predict": "18 rubles and 7 kopecks",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 132,
+        "question": "What is the location where Bob Dylan live and where the show Two and a Half Men takes place?",
+        "answer": [
+            "Malibu Vista",
+            "Malibu, California",
+            "Malibu Vista, California",
+            "Los Angeles County / Malibu city",
+            "Malibu"
+        ],
+        "text": "1.8 miles away from the birthplace of Bob Dylan in Duluth, Minnesota.",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 133,
+        "question": "What zoo that opened earliest is there to see in Sydney, Australia?",
+        "answer": [
+            "Featherdale Wildlife Park",
+            "Featherdale Wildlife"
+        ],
+        "text": " Taronga Zoo Sydney. According to Passage 1, Taronga Zoo Sydney was officially opened on ",
+        "eval_predict": "Taronga Zoo Sydney",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 134,
+        "question": "Who is the coach of the team with the fight song \"Seven Nation Army\"?",
+        "answer": [
+            "John Harbaugh"
+        ],
+        "text": " Earl Blaik. According to Passage 1, the fight song of the U.S. Military",
+        "eval_predict": "Earl Blaik",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 135,
+        "question": "What holy books are used at the Beiyue Temple?",
+        "answer": [
+            "I Ching",
+            "Y\u00ec J\u012bng",
+            "Daozang",
+            "Chuang Tzu",
+            "Zhuangzi.",
+            "Tao Te Ching",
+            "Classic of Changes",
+            "Zhuangzi",
+            "Chuang Tse",
+            "Book of Changes",
+            "Zhuang Zhou",
+            "Chouang-Dsi",
+            "Chuang Tsu",
+            "Zhouyi",
+            "Dao De Jing",
+            "Master Chuang",
+            "Tao Teh King"
+        ],
+        "text": "\u65e0\u3002",
+        "eval_predict": "\u65e0\u3002",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 136,
+        "question": "Where is the educational institution with the mascot University of South Carolina Cocky located in?",
+        "answer": [
+            "Estats Units d'Am\u00e8rica",
+            "United States",
+            "America",
+            "SC",
+            "United States of America",
+            "USA",
+            "Columbia",
+            "Columbia, South Carolina",
+            "U.S.A.",
+            "Palmetto State",
+            "U.S. of A.",
+            "U.S.",
+            "US",
+            "Richland County / Columbia city",
+            "Columbia, SC",
+            "The States",
+            "South Carolina"
+        ],
+        "text": " United States. The passage mentions that Cocky is the mascot of the University of South Carolina, which",
+        "eval_predict": "United States",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 137,
+        "question": "Of the people who speak Arabic, in which country is the capital is Baghdad?",
+        "answer": [
+            "Iraq"
+        ],
+        "text": " Iraq. According to Passage 1, Baghdad is the capital city of Iraq where the Arabic dialect known",
+        "eval_predict": "Iraq",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 138,
+        "question": "When did the team that won the Super Bowl XVIII championship win a Championship last?",
+        "answer": [
+            "2003 AFC Championship Game"
+        ],
+        "text": "1998. According to Passage 3, the Green Bay Packers won Super Bowl XXXI",
+        "eval_predict": "1998",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 139,
+        "question": "Which german speaking country has the capital city Bonn?",
+        "answer": [
+            "West Germany",
+            "Bundesrepublik Deutschland",
+            "Federal Republic of Germany",
+            "FRG"
+        ],
+        "text": " Germany. Bonn is the capital city of Germany.",
+        "eval_predict": "Germany",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 140,
+        "question": "What country uses Tibetan that has Anren Town , Sichuan?",
+        "answer": [
+            "People's Republic of China",
+            "China"
+        ],
+        "text": " China. Anren Town is located in the Garz\u00ea Tibetan Autonomous Prefecture of Sichuan",
+        "eval_predict": "China",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 141,
+        "question": "What kind of money is spent in the nation where Beatrix of the Netherlands was selected to hold a political job?",
+        "answer": [
+            "Aruban florin"
+        ],
+        "text": "100% Netherlands.",
+        "eval_predict": "100% Netherlands",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 142,
+        "question": "Who did Warren Moon play for whose fight song was \"Skol, Vikings\"?",
+        "answer": [
+            "Minnesota Vikings"
+        ],
+        "text": " not mentioned in the given passages. However, based on the information provided:\n\n- \"Skol,",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 143,
+        "question": "What type of currency  is used in the country with . Santiago de Cuba Province?",
+        "answer": [
+            "Chavito",
+            "Cuban peso",
+            "Cuban convertible peso"
+        ],
+        "text": " pesos.",
+        "eval_predict": "pesos",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 144,
+        "question": "What type of currency is used in the country with national anthem Shche ne vmerla Ukraina?",
+        "answer": [
+            "Ukrainian hryvnia",
+            "Ukrainian Hrivna"
+        ],
+        "text": " not specified in the given passages.",
+        "eval_predict": "not specified in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 145,
+        "question": "Where was the film with a character named Vern Tessio filmed?",
+        "answer": [
+            "Beaver State",
+            "OR",
+            "Oreg",
+            "Oregon"
+        ],
+        "text": "2004. The passage states that Salvatore Tessio, who appears in both the novel",
+        "eval_predict": "2004",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 146,
+        "question": "In what year was the winner of the 2009 NBA Finals' first championship win?",
+        "answer": [
+            "1949 BAA Finals"
+        ],
+        "text": "1995. The passage states \"The 1995 NBA Finals was the championship",
+        "eval_predict": "1995",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 147,
+        "question": "Where is the artist from who had the concert tour Anfibio?",
+        "answer": [
+            "Colombia",
+            "Republic of Colombia",
+            "\u30b3\u30ed\u30f3\u30d3\u30a2\u5171\u548c\u56fd"
+        ],
+        "text": " Colombia. According to Passage 1, the artist who had the concert tour Anfibio was Shak",
+        "eval_predict": "Colombia",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 148,
+        "question": "Which state is the one where the athletic team whose fight song is Steelers Polka is located?",
+        "answer": [
+            "Pittsburgh Pennsylvania",
+            "Pittsburgh, Pennsylvania",
+            "Iron City",
+            "Allegheny County / Pittsburgh city",
+            "Pgh",
+            "Pittsburg [Pa.",
+            "Pittsburgh",
+            "Pittsburgh, PA"
+        ],
+        "text": " Pennsylvania. The passage states that the Steelers are located in Pennsylvania.",
+        "eval_predict": "Pennsylvania",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 149,
+        "question": "What did Bob Dylan live in the Central Time Zone?",
+        "answer": [
+            "Minneapolis",
+            "Hibbing",
+            "Hibbing, Minnesota",
+            "Hennepin County / Minneapolis city",
+            "Minneapolis, Minnesota",
+            "Duluth, Minnesota",
+            "St. Louis County / Duluth city",
+            "St. Louis County / Hibbing city",
+            "Duluth"
+        ],
+        "text": "1988. According to Passage 3, Bob Dylan initiated what came to be called the",
+        "eval_predict": "1988",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 150,
+        "question": "What religion with the sacred site Harmandir Sahib is in the UK?",
+        "answer": [
+            "Sikhism"
+        ],
+        "text": " not applicable. There is no mention of any religious site named Harmandir Sahib in the UK",
+        "eval_predict": "not applicable",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 151,
+        "question": "What country has the city of Cairo and is home of the pyramids of giza?",
+        "answer": [
+            "Egypt",
+            "Arab Republic of Egypt"
+        ],
+        "text": " Egypt. The passage states \"Giza Governorate ( \"\") is one of the governorates of Egypt",
+        "eval_predict": "Egypt",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 152,
+        "question": "What religions that use The Bible are found in Australia?",
+        "answer": [
+            "Catholicism",
+            "Roman Catholic convert",
+            "Anglican",
+            "Roman Catholic",
+            "Anglicanism"
+        ],
+        "text": " Christianity.",
+        "eval_predict": "Christianity",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 153,
+        "question": "In what year the did the team that won the 1987 NBA Finals win their first championship?",
+        "answer": [
+            "1949 BAA Finals"
+        ],
+        "text": "1988. According to Passage 1, the 1987\u201388",
+        "eval_predict": "1988",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 154,
+        "question": "Which country whose religious organization is led by the Ukrainian Orthodox Church of the Kyivan Patriarchate borders Slovakia?",
+        "answer": [
+            "Ukraine",
+            "Ukraine Region"
+        ],
+        "text": " Ukraine. The passage mentions that the Ukrainian Orthodox Church of the Kyivan Patriarchate has a significant",
+        "eval_predict": "Ukraine",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 155,
+        "question": "What museum established in 2002 is good to visit with kids in Manchester?",
+        "answer": [
+            "Urbis",
+            "Urbis, Manchester"
+        ],
+        "text": "2-6 June 1868. The Mechanics' Institute, Manchester, is noted for",
+        "eval_predict": "2-6 June 1868",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 156,
+        "question": "Which country has Mohamed Morsi in a government post and is the location of the Giza Pyramids?",
+        "answer": [
+            "Egypt",
+            "Arab Republic of Egypt"
+        ],
+        "text": " Egypt. Mohamed Morsi served as the President of Egypt from 2012 until he was",
+        "eval_predict": "Egypt",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 157,
+        "question": "The country that contains Balochistan, Pakistan had what President in 1980?",
+        "answer": [
+            "Muhammad Zia-ul-Haq"
+        ],
+        "text": "1970. According to Passage 2, \"Although the Governor is the head of the",
+        "eval_predict": "1970",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 158,
+        "question": "When did the team that led by Giuseppe Marotta win the champions league?",
+        "answer": [
+            "1996 UEFA Champions League Final"
+        ],
+        "text": "2016-2017. The passage states that during the 201",
+        "eval_predict": "2016-2017",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 159,
+        "question": "What is the currency where the Ukrainian Greek Catholic Church is a religious organization leadership?",
+        "answer": [
+            "Ukrainian hryvnia",
+            "Ukrainian Hrivna"
+        ],
+        "text": "18.6-21.3%.",
+        "eval_predict": "18",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 160,
+        "question": "What team has the mascot named Fred the Red and won the most FA cup?",
+        "answer": [
+            "Newton Heath LYR Football Club",
+            "Man United",
+            "Manchester United F.C.",
+            "Man Utd",
+            "Manchester United Football Club",
+            "The Red Devils",
+            "Manchester United",
+            "Manchester United FC"
+        ],
+        "text": "1933-34 FA Cup. In this year, Manchester City won the competition for",
+        "eval_predict": "1933-34 FA Cup",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 161,
+        "question": "What team owned by Paul G. Allen Family Foundation did Warren Moon play for?",
+        "answer": [
+            "Seattle Seahawks"
+        ],
+        "text": " not mentioned in the passages provided.",
+        "eval_predict": "not mentioned in the passages provided",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 162,
+        "question": "What is the mascot of the school with grad student named Ryan Rote?",
+        "answer": [
+            "Vanderbilt University Mr. Commodore"
+        ],
+        "text": "1. The mascot of the school with grad student named Ryan Rote is a lion. This information",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 163,
+        "question": "The Sacatep\u00c3\u00a9quez Department is which of 3 countries bordering Mexico?",
+        "answer": [
+            "Guatemala.",
+            "Guatemala"
+        ],
+        "text": "3 countries bordering Mexico:\n\n- Guatemala\n- Belize\n- Honduras\n\nThese three countries share borders",
+        "eval_predict": "3 countries bordering Mexico:",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 164,
+        "question": "Greenwich Mean Time Zone is the time zone of this university where Bill Clnton studied?",
+        "answer": [
+            "Universitas Oxoniensis",
+            "University of Oxford",
+            "Oxford University"
+        ],
+        "text": "1986. According to Passage 2, \"1986, and still remains",
+        "eval_predict": "1986",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 165,
+        "question": "Which stadium does the team that claimed the 2006 NFC Championship play in?",
+        "answer": [
+            "Qwest Field",
+            "CenturyLink Field",
+            "Qwest Field, Seattle"
+        ],
+        "text": "2016 NFC Championship game winner, which is the Carolina Panthers. They played their second NFC",
+        "eval_predict": "2016 NFC Championship game winner",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 166,
+        "question": "What college did Bill Clinton attend that publishes The Oxford Student?",
+        "answer": [
+            "Universitas Oxoniensis",
+            "University of Oxford",
+            "Oxford University"
+        ],
+        "text": " University College, Oxford. According to Passage 2, \"He attended University College, Oxford, which",
+        "eval_predict": "University College",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 167,
+        "question": "Belmopan is capital of a country in what Continent?",
+        "answer": [
+            "North America"
+        ],
+        "text": " America. Belmopan is the capital city of Belize, which is located in North America.",
+        "eval_predict": "America",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 168,
+        "question": "What movie with character Primrose Everdeen did Liam Hemsworth play in?",
+        "answer": [
+            "Catching Fire",
+            "The Hunger Games: Mockingjay \u2013 Part 1",
+            "The Hunger Games 2",
+            "The Hunger Games: Catching Fire",
+            "The Hunger Games",
+            "The Hunger Games: Mockingjay, Part 1"
+        ],
+        "text": " The Hunger Games film series.",
+        "eval_predict": "The Hunger Games film series",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 169,
+        "question": "Where did Jerry Spinelli go to college that have a sports team called the Temple Owls?",
+        "answer": [
+            "TU",
+            "Temple",
+            "Temple University, Philadelphia",
+            "Temple University"
+        ],
+        "text": "16th Street Baptist Church School. This can be inferred from the passage where it states that Jerry",
+        "eval_predict": "16th Street Baptist Church School",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 170,
+        "question": "When did the champion of the 1950 World Series win their first World Series?",
+        "answer": [
+            "1923 World",
+            "1923 World Series"
+        ],
+        "text": "1950. The passage states that the 1950 World Series was the ",
+        "eval_predict": "1950",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 171,
+        "question": "What university wtih The Daily Reveille newspaper did David Duke go to?",
+        "answer": [
+            "Louisiana State",
+            "LSU",
+            "Louisiana State University",
+            "Louisiana State University and Agricultural & Mechanical College",
+            "Louisiana State University, main campus",
+            "Baton Rouge Louisiana State University",
+            "Louisiana State University and Agricultural and Mechanical College"
+        ],
+        "text": " Louisiana State University (LSU). According to Passage 1, \"The 'Daily Reveille'",
+        "eval_predict": "Louisiana State University (LSU)",
+        "em": "0",
+        "f1": "0.8571428571428571",
+        "prec": "0.75",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 172,
+        "question": "In which state is the organization that has Evelynn M. Hammonds among its leaders located?",
+        "answer": [
+            "Bay State",
+            "Commonwealth of Massachusetts",
+            "Mass.",
+            "MA",
+            "Mass",
+            "The Old Colony State",
+            "Massachusetts",
+            "The Codfish State",
+            "US-MA"
+        ],
+        "text": " Georgia. The passage states that Evelynn M. Hammonds is currently the Barbara Gutmann Rosenkr",
+        "eval_predict": "Georgia",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 173,
+        "question": "What currency is used where the religious organization leadership is the Ukrainian Orthodox Church of the Kyivan Patriarchate?",
+        "answer": [
+            "Ukrainian hryvnia",
+            "Ukrainian Hrivna"
+        ],
+        "text": "100 hryvnia. This can be inferred from the passage that mentions \"the Ukrainian",
+        "eval_predict": "100 hryvnia",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 174,
+        "question": "What city was the place of death for the Architect who was credited for designing the Charlotte County Courthouse?",
+        "answer": [
+            "Charlottesville, Virginia",
+            "Charlottesville city / Charlottesville city",
+            "Charlottesville, VA",
+            "Charlottesville",
+            "Hoo-Ville",
+            "Charlottesville city",
+            "C-Ville"
+        ],
+        "text": "1874. The Charlotte County Courthouse was designed by architects Leitner and Henson",
+        "eval_predict": "1874",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 175,
+        "question": "Who held his governmental position from before April 4, 1861 and influenced Whitman's poetry?",
+        "answer": [
+            "Abraham Lincoln",
+            "The Tyrany",
+            "Caesar",
+            "Man of the People",
+            "The Jester",
+            "The Martyr President",
+            "The Great Emancipator",
+            "The Buffoon",
+            "The Sage of Springfield",
+            "Honest Abe",
+            "The Illinois Baboon",
+            "Father Abraham",
+            "The Railsplitter",
+            "Long 'Un",
+            "The Tycoon",
+            "Ancient Abe",
+            "The Flatboat Man",
+            "Abe Lincoln",
+            "Uncle Abe",
+            "The Sectional President",
+            "The Grand Wrestler"
+        ],
+        "text": "1861. Whitman was born in 1819 and died in 1",
+        "eval_predict": "1861",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 176,
+        "question": "People from the location that appointed Michelle Bachelet to govermental position speak what language?",
+        "answer": [
+            "Pascuense",
+            "Araucano",
+            "Mapudungu",
+            "Spanish language",
+            "Maputongo",
+            "Mapuche",
+            "The language of Cervantes",
+            "Castellano",
+            "Aymara language",
+            "Puquina",
+            "Rapa Nui",
+            "Rapa Nui Language",
+            "Easter Island",
+            "Castillan",
+            "Puquina Language",
+            "Mapudungun",
+            "Mapudungun Language",
+            "Castilian",
+            "Spanish Language",
+            "Spanish",
+            "Castillian",
+            "Espa\u00f1ol",
+            "Aymara"
+        ],
+        "text": " Spanish. This can be inferred from Passage 1 where it states \"Michelle Bachelet Ver\u00f3nica",
+        "eval_predict": "Spanish",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 177,
+        "question": "Where is the location that speak Welsh and appointed George II of Great Britain to government position?",
+        "answer": [
+            "Kingdom of Great Britain"
+        ],
+        "text": "1707 when the Union of England and Scotland took place. This event led to the creation",
+        "eval_predict": "1707 when the Union of England and Scotland took place",
+        "em": "0",
+        "f1": "0.15384615384615383",
+        "prec": "0.1111111111111111",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 178,
+        "question": "What is the name of the mascot of the Yale Bulldogs Men's Basketball team?",
+        "answer": [
+            "Yale University Handsome Dan"
+        ],
+        "text": "1896, as it was the first time that Yale Bulldogs men's basketball team won the",
+        "eval_predict": "1896",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 179,
+        "question": "Which currency is utilized in the country, that includes the location Kiev?",
+        "answer": [
+            "Ukrainian hryvnia",
+            "Ukrainian Hrivna"
+        ],
+        "text": " Euro. According to Passage 1, \"Kiev authorities presented a 15-year development strategy",
+        "eval_predict": "Euro",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 180,
+        "question": "When did the team who has a man named Aldo Mazzia in its leadership win the Champions League?",
+        "answer": [
+            "1996 UEFA Champions League Final"
+        ],
+        "text": "1996. The passage mentions that \"In 1996 Italy didn't enter",
+        "eval_predict": "1996",
+        "em": "0",
+        "f1": "0.33333333333333337",
+        "prec": "1.0",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 181,
+        "question": "What team did Drogba play for that won the 2014 Coupe de France Final championship?",
+        "answer": [
+            "En Avant de Guingamp"
+        ],
+        "text": "2014 Coupe de France Final. According to Passage 3, Drogba scored two",
+        "eval_predict": "2014 Coupe de France Final",
+        "em": "0",
+        "f1": "0.22222222222222224",
+        "prec": "0.2",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 182,
+        "question": "Who are the owners of Envi child organization?",
+        "answer": [
+            "Jim Press",
+            "Robert James Eaton",
+            "James Press",
+            "Robert S. Miller, Jr.",
+            "Robert S. Miller",
+            "Robert A. Lutz",
+            "Robert Anthony \"Bob\" Lutz",
+            "Peter A. Magowan",
+            "Robert J. Eaton",
+            "Robert Steve Miller",
+            "Bob Lutz",
+            "Robert Stevens Miller",
+            "Robert Lutz",
+            "Robert Anthony Lutz",
+            "Peter Alden Magowan",
+            "James E. Press",
+            "Steve Miller"
+        ],
+        "text": " Michaelangelo \"Hastr0\" Rufail. According to Passage 1, he was the principal",
+        "eval_predict": "Michaelangelo \"Hastr0\" Rufail",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 183,
+        "question": "What educational institution with The Arkansas Traveler newspaper did Derek Fisher go to college?",
+        "answer": [
+            "U of A",
+            "University of Arkansas, main campus",
+            "University of Arkansas, Fayetteville",
+            "University of Arkansas"
+        ],
+        "text": " Arkansas\u2013Little Rock Trojans. According to Passage 1, Derek Fisher played college basketball for",
+        "eval_predict": "Arkansas\u2013Little Rock Trojans",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 184,
+        "question": "What bordering country to Slovakia that has Voralberg?",
+        "answer": [
+            "\u00d6sterreich",
+            "Oesterreich",
+            "Republic of Austria",
+            "Ostarrichi",
+            "Autriche",
+            "Austria"
+        ],
+        "text": " Austria. According to Passage 3, \"the only Slovak club that has won a match at the",
+        "eval_predict": "Austria",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 185,
+        "question": "What team whose fight song is \"The Victors\" did Tom Brady play for?",
+        "answer": [
+            "Michigan Men's Football",
+            "University of Michigan Football",
+            "University of Michigan Men's Football",
+            "Michigan Wolverines Mens Football",
+            "Michigan Mens Football",
+            "University of MIchigan Mens Football",
+            "Michigan Wolverines football",
+            "University of Michigan Wolverines Mens Football",
+            "Michigan Football",
+            "University of Michigan Wolverines Men's Football",
+            "University of Michigan Wolverines Football",
+            "Michigan Wolverines Men's Football",
+            "Michigan Wolverines Football"
+        ],
+        "text": " University of Michigan. According to Passage 2, Tom Brady played college football for the University of Michigan",
+        "eval_predict": "University of Michigan",
+        "em": "0",
+        "f1": "0.8571428571428571",
+        "prec": "1.0",
+        "recall": "0.75"
+    },
+    {
+        "test_id": 186,
+        "question": "Which nation whose capital is Kabul borders on China?",
+        "answer": [
+            "Afganistan",
+            "Afghanistan",
+            "Islamic Republic of Afghanistan"
+        ],
+        "text": " Pakistan.",
+        "eval_predict": "Pakistan",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 187,
+        "question": "Which religions are practiced by significant portions of the population in the Heard and McDonald islands time zone?",
+        "answer": [
+            "Islam",
+            "Catholicism",
+            "Roman Catholic convert",
+            "Anglican",
+            "Roman Catholic",
+            "Buddhism",
+            "Anglicanism",
+            "Buddhist"
+        ],
+        "text": "0. There is no information provided in the given passages about any specific religious practices or populations within the",
+        "eval_predict": "0",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 188,
+        "question": "Where did Picasso live with a capital called Paris?",
+        "answer": [
+            "France",
+            "l'Hexagone",
+            "R\u00e9publique fran\u00e7aise",
+            "French Republic"
+        ],
+        "text": "1900 when Pablo Picasso arrived in Montmartre at the turn of the century. He",
+        "eval_predict": "1900 when Pablo Picasso arrived in Montmartre at the turn of the century",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 189,
+        "question": "What is the mascot of the organization called Yale Center for British Art?",
+        "answer": [
+            "Yale University Handsome Dan"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 190,
+        "question": "What main religion with places of worship called Chapels is in Eastern Europe?",
+        "answer": [
+            "Roman Catholic convert",
+            "Roman Catholic",
+            "Catholicism"
+        ],
+        "text": " Religion of Humanity. This religion has chapels of Humanity in France and Brazil. It is described as",
+        "eval_predict": "Religion of Humanity",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 191,
+        "question": "What movie was Rihanna in with a chracter named CIC Gunner?",
+        "answer": [
+            "Battleship"
+        ],
+        "text": "2014 film \"Jack Reacher.\" In this action thriller, Rihanna plays the character of",
+        "eval_predict": "2014 film \"Jack Reacher",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 192,
+        "question": "What major religion is in the UK that worships in a chapel?",
+        "answer": [
+            "Roman Catholic convert",
+            "Roman Catholic",
+            "Catholicism"
+        ],
+        "text": " Christianity. The passage states that \"In the UK, due to the rise in Nonconformist",
+        "eval_predict": "Christianity",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 193,
+        "question": "What country in the EU is in the Atlantic Time Zone?",
+        "answer": [
+            "The Netherlands",
+            "Netherlands",
+            "Holland",
+            "Hollanti",
+            "Nederland",
+            "Nederlands"
+        ],
+        "text": " not applicable. The passage does not mention any countries in the EU that are in the Atlantic Time Zone",
+        "eval_predict": "not applicable",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 194,
+        "question": "What Australian religion has a place of worship named Candi Laras?",
+        "answer": [
+            "Buddhism",
+            "Buddhist"
+        ],
+        "text": " not mentioned in the given passages. There is no information about any Australian religion having a place of worship",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 195,
+        "question": "Which city hosted the 1896 summer olympics and was historically known for Greek Temples?",
+        "answer": [
+            "Athens"
+        ],
+        "text": "1896 Summer Olympics, which was hosted in Athens, Greece. Athenians are historically known",
+        "eval_predict": "1896 Summer Olympics",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 196,
+        "question": "What college did Bill Clinton attend that has newspaper Yale Daily News?",
+        "answer": [
+            "Yale University, New Haven",
+            "Yale University, main campus",
+            "Yale University",
+            "University Yale",
+            "Yale",
+            "YU"
+        ],
+        "text": " Yale University. According to Passage 1, the Yale Daily News is an independent student newspaper published by",
+        "eval_predict": "Yale University",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 197,
+        "question": "Which country, which has the capital of Edinburgh, was home to James Cook?",
+        "answer": [
+            "Kingdom of Great Britain"
+        ],
+        "text": "18th century Britain, specifically Scotland. James Cook was born in 1728 in",
+        "eval_predict": "18th century Britain",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.3333333333333333",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 198,
+        "question": "What zoo in Sydney, Australia opened after 1972?",
+        "answer": [
+            "Wild Life Sydney"
+        ],
+        "text": "1972. According to the passage, Taronga Zoo Sydney opened on 7 October ",
+        "eval_predict": "1972",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 199,
+        "question": "What Middle Eastern country whose people speak Arabic from also uses the Saudi Riyal as currency?",
+        "answer": [
+            "Kingdom of Saudi Arabia",
+            "Saudi Arabia"
+        ],
+        "text": " Qatar. According to Passage 3, \"Qatar's currency is the Qatari riy",
+        "eval_predict": "Qatar",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 200,
+        "question": "What country includes Sulaymaniyah as a city and speaks the arabic language?",
+        "answer": [
+            "Iraq"
+        ],
+        "text": " Iraq. According to Passage 1, Sulaymaniyah is located in the Kurdistan Region of",
+        "eval_predict": "Iraq",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 201,
+        "question": "Denver is the capital of which US state that has a Downtown Littleton?",
+        "answer": [
+            "Colo",
+            "Centennial State",
+            "CO",
+            "Colorado"
+        ],
+        "text": " Colorado. According to Passage 3, Littleton is a community within the southern Denver metropolitan area,",
+        "eval_predict": "Colorado",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 202,
+        "question": "In what city was the TV show The Stand filmed and where Joey King lived?",
+        "answer": [
+            "Las Vegas",
+            "Sin City",
+            "Clark County / Las Vegas city",
+            "Vegas",
+            "Las Vegas, Nevada"
+        ],
+        "text": "1961-1964.",
+        "eval_predict": "1961-1964",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 203,
+        "question": "What team won the FA Cup and the 1968 European Cup Final?",
+        "answer": [
+            "Newton Heath LYR Football Club",
+            "Man United",
+            "Manchester United F.C.",
+            "Man Utd",
+            "Manchester United Football Club",
+            "The Red Devils",
+            "Manchester United",
+            "Manchester United FC"
+        ],
+        "text": "1968 FA Cup winner West Bromwich Albion and the 1968 European",
+        "eval_predict": "1968 FA Cup winner West Bromwich Albion and the 1968 European",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 204,
+        "question": "What are bordering countries of the country with Society of Jesus?",
+        "answer": [
+            "Uruguay",
+            "Corazon de America",
+            "Eastern Republic of Uruguay",
+            "Heart of America",
+            "Brazilian ",
+            "The Plurinational State of Bolivia",
+            "Oriental Republic of Uruguay",
+            "Rep\u00fablica Federativa do Brasil",
+            "Brazil",
+            "Bolivia",
+            "Republic East of the Uruguay",
+            "Republic of Paraguay",
+            "Brasil",
+            "Eastern Republic of the Uruguay",
+            "Chile",
+            "Republic of Chile",
+            "Coraz\u00f3n de Am\u00e9rica",
+            "Paraguay",
+            "Federative Republic of Brazil"
+        ],
+        "text": " not applicable. The passage does not mention any specific country or its neighboring countries.",
+        "eval_predict": "not applicable",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 205,
+        "question": "What architect who designed Red House, London inspired Antoni Gaudi?",
+        "answer": [
+            "W. Morris",
+            "William Morris"
+        ],
+        "text": "1859. The architect who designed Red House, London, which was co-designed by Philip",
+        "eval_predict": "1859",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 206,
+        "question": "Rick Levin is part of the organization with which mascot?",
+        "answer": [
+            "Yale University Handsome Dan"
+        ],
+        "text": "1927. Mascot Pictures Corporation was founded in 1927 by film producer",
+        "eval_predict": "1927",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 207,
+        "question": "What does the religion who worships at Yavuz Sultan Selim Mosque believe in?",
+        "answer": [
+            "Sharia",
+            "Masih ad-Dajjal",
+            "Entering Heaven alive",
+            "\u1e6c\u016bb\u0101",
+            "Dajjal",
+            "God in Islam",
+            "Islamic view of angels",
+            "Mahdi",
+            "Muhammad",
+            "Qiyamah",
+            "Predestination in Islam",
+            "Islamic holy books",
+            "Monotheism",
+            "Prophets in Islam",
+            "Imam Mahdi",
+            "Tawhid"
+        ],
+        "text": " Islam. This can be inferred from the passage which states that the Yavuz Sultan Selim Mosque",
+        "eval_predict": "Islam",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "1.0",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 208,
+        "question": "What EU country has Ward, Castleknock?",
+        "answer": [
+            "Irish Republic",
+            "the 26 counties",
+            "the twenty-six counties",
+            "Republic of Ireland",
+            "\u00c9ire",
+            "the Free State"
+        ],
+        "text": " not applicable as there is no mention of any EU country in the given passages. The Ward, Castle",
+        "eval_predict": "not applicable as there is no mention of any EU country in the given passages",
+        "em": "0",
+        "f1": "0.11764705882352941",
+        "prec": "0.07142857142857142",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 209,
+        "question": "Who was the president in 1980 of the nation that uses the Pakistani repuu as money?",
+        "answer": [
+            "Muhammad Zia-ul-Haq"
+        ],
+        "text": "1980's President of Pakistan. The passage mentions that President Obama (who served from January",
+        "eval_predict": "1980's President of Pakistan",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 210,
+        "question": "Who influenced the work of a notable person whose educational major field of study is Poster Design?",
+        "answer": [
+            "Man Ray (Emmanuel Radnitzky)",
+            "Touko Laaksonen",
+            "Jasper Johns",
+            "The Estate of Man Ray",
+            "Manny",
+            "Henri-Robert-Marcel Duchamp",
+            "SAMO",
+            "Capote, Truman",
+            "Emmanuel Radnitzky",
+            "Jean Michel Basquiat",
+            "Ben Shahn",
+            "Truman Capote",
+            "Tom",
+            "Tom of Finland",
+            "John Milton Cage",
+            "Duchamp, Marcel",
+            "Milton Ernest Rauschenberg",
+            "Frank Stella",
+            "Jean-Michel Basquiat",
+            "R. Mutt",
+            "John Milton Cage Jr.",
+            "Man-Ray",
+            "Robert Rauschenberg",
+            "Man Ray",
+            "Truman Garcia Capote",
+            "Marcel Duchamp",
+            "Jasper Johns, Jr.",
+            "Mr. Capote",
+            "Jack Smith",
+            "Truman Streckfus Persons",
+            "Bulldog",
+            "John Cage"
+        ],
+        "text": "1950s and through the 1980s Polish School of Posters.",
+        "eval_predict": "1950s and through the 1980s Polish School of Posters",
+        "em": "0",
+        "f1": "0.18181818181818182",
+        "prec": "0.125",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 211,
+        "question": "The person who is from Makoura College played which character on Despicable Me?",
+        "answer": [
+            "Jerry the Minion"
+        ],
+        "text": " Jemaine Clement. He is the former pupil of Makoura College who played a role in",
+        "eval_predict": "Jemaine Clement",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 212,
+        "question": "In what years has the team that won the 1995 NBA Finals win Championships?",
+        "answer": [
+            "1994 NBA Finals",
+            "1995 NBA Finals"
+        ],
+        "text": "2011. The passage states \"Until the Miami Heat defeated the San Antonio Spurs in the",
+        "eval_predict": "2011",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 213,
+        "question": "Which nation that has Hawar Islands within it also speaks the Arabic language?",
+        "answer": [
+            "Bahrain",
+            "Kingdom of Bahrain"
+        ],
+        "text": " Bahrain. According to Passage 1, the Hawar Islands are located in the Gulf of Bahrain and",
+        "eval_predict": "Bahrain",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 214,
+        "question": "A person who once lived in the White House would have what prior occupation?",
+        "answer": [
+            "Pol\u00edtico",
+            "Lawyer",
+            "Solicitor",
+            "international lawyer",
+            "Barrister",
+            "Writer",
+            "Scribe",
+            "Counsel",
+            "Politician",
+            "Law professor",
+            "Attorney",
+            "Author"
+        ],
+        "text": "83 years old. According to Passage 1, Elizabeth White, who is identified as the owner",
+        "eval_predict": "83 years old",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 215,
+        "question": "Copenhagen is in the country located where?",
+        "answer": [
+            "The Old Continent",
+            "Europe"
+        ],
+        "text": " Denmark. According to Passage 1, \"Copenhagen Municipality () , also known in English as",
+        "eval_predict": "Denmark",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 216,
+        "question": "Where are the people who speak Arabic from, the country that contains the Emirate of Ajman?",
+        "answer": [
+            "Emirates",
+            "UAE",
+            "United Arab Emirates"
+        ],
+        "text": " UAE.",
+        "eval_predict": "UAE",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 217,
+        "question": "Where is the location of the school where Hamilton G. Ewart is a grad student?",
+        "answer": [
+            "Estats Units d'Am\u00e8rica",
+            "America",
+            "Columbia",
+            "USA",
+            "U.S.",
+            "US",
+            "United States of America",
+            "U.S. of A.",
+            "South Carolina",
+            "Columbia, SC",
+            "Columbia, South Carolina",
+            "The States",
+            "U.S.A.",
+            "Palmetto State",
+            "SC",
+            "United States",
+            "Richland County / Columbia city"
+        ],
+        "text": " Studentski Grad, which is an urban neighborhood of Belgrade, the capital of Serbia.",
+        "eval_predict": "Studentski Grad",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 218,
+        "question": "What is the name of the money used in the country where Oranjestad is the capital?",
+        "answer": [
+            "Aruban florin"
+        ],
+        "text": " Oranjestad is the capital of the island of Aruba in the Caribbean Netherlands. As for",
+        "eval_predict": "Oranjestad is the capital of the island of Aruba in the Caribbean Netherlands",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 219,
+        "question": "What are the bordering countries of the country with Argentine National Anthem?",
+        "answer": [
+            "Heart of America",
+            "Rep\u00fablica Federativa do Brasil",
+            "Republic of Paraguay",
+            "Bolivia",
+            "Eastern Republic of Uruguay",
+            "Chile",
+            "Federative Republic of Brazil",
+            "Brazil",
+            "The Plurinational State of Bolivia",
+            "Republic of Chile",
+            "Uruguay",
+            "Eastern Republic of the Uruguay",
+            "Republic East of the Uruguay",
+            "Paraguay",
+            "Corazon de America",
+            "Brazilian ",
+            "Oriental Republic of Uruguay",
+            "Coraz\u00f3n de Am\u00e9rica",
+            "Brasil"
+        ],
+        "text": "5 countries. They are Bolivia, Chile, Brazil, Uruguay, and Paraguay.",
+        "eval_predict": "5 countries",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 220,
+        "question": "What country using the CFP Franc currency did Picasso live in?",
+        "answer": [
+            "l'Hexagone",
+            "France",
+            "R\u00e9publique fran\u00e7aise",
+            "French Republic"
+        ],
+        "text": " not clear from the passage provided. The text does not mention any connection between Picasso and the CFP",
+        "eval_predict": "not clear from the passage provided",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 221,
+        "question": "What Western African country is at once home to the Niger river and the capital city of Conakry?",
+        "answer": [
+            "Guinea"
+        ],
+        "text": " Guinea. Conakry is the capital and largest city of Guinea, which is located in West Africa",
+        "eval_predict": "Guinea",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 222,
+        "question": "WHat is the state slogan of the US state that has a capital of Frankfort?",
+        "answer": [
+            "United we stand, divided we fall"
+        ],
+        "text": " \"State Capitalism\". This can be found in Passage 3 where it states \"The most recent",
+        "eval_predict": "\"State Capitalism\"",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 223,
+        "question": "Which nation that has Montserrat within its borders also contains Midlothian Scotland?",
+        "answer": [
+            "United Kingdom, with Dependencies and Territories"
+        ],
+        "text": "15. The nation that has Montserrat within its borders is Saint Vincent and the Grenadines",
+        "eval_predict": "15",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 224,
+        "question": "Which languages do the people speak in the country, that includes the location of Al Sharqia Governorate?",
+        "answer": [
+            "Modern Literary Arabic",
+            "Fiadidja",
+            "Nobiin Language",
+            "Nobiin",
+            "Nile Nubian",
+            "Tsigene",
+            "Arabic, Sudanese Spoken",
+            "Levantine Bedawi Arabic",
+            "Siwi",
+            "Arabic",
+            "\u0639\u0631\u0628\u064a",
+            "Bedawi Arabic",
+            "Arabic Bedawi language",
+            "Domra Magu Hiya",
+            "Mahas",
+            "Middle Eastern Romani",
+            "Sioua",
+            "Al Arabiya",
+            "Massry",
+            "Sukot",
+            "Fadija",
+            "Kurbat",
+            "Siwa",
+            "Arabic, Sudanese Spoken Language",
+            "Fadicca",
+            "Arabic, Levantine Bedawi Spoken",
+            "Nawari",
+            "Oasis Berber",
+            "Upper Egypt Arabic",
+            "Khartoum Arabic",
+            "Near-eastern Gypsy",
+            "Barake",
+            "Sa`idi",
+            "Mehtar",
+            "Al Fus-ha",
+            "Fasih",
+            "Sa<idi",
+            "Fedija",
+            "Modern Standard Arabic",
+            "Arabic, Standard",
+            "Arabic, Egyptian Spoken",
+            "Domari",
+            "Bedawi",
+            "Siwi Language",
+            "High Arabic",
+            "Luti",
+            "Bedawi Arabic language",
+            "Arabic, Egyptian Spoken Language",
+            "Gypsy",
+            "Nawar",
+            "Dom",
+            "Fadicha",
+            "Eastern Egyptian Bedawi Arabic language",
+            "Arabic Language",
+            "Egyptian Arabic",
+            "Arabic, Eastern Egyptian Bedawi Spoken Language",
+            "Mahas-fiadidja",
+            "Zenati",
+            "Domari Language",
+            "\u0627\u0644\u0644\u063a\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629",
+            "Fiadidja-mahas",
+            "Sa'idi Arabic",
+            "Lower Egypt Arabic",
+            "Fiyadikkya",
+            "Fedicca",
+            "Mahas-fiyadikkya",
+            "/m/0jzc",
+            "Normal Egyptian Arabic"
+        ],
+        "text": "4 languages. In Al Sharqia Governorate, the people speak Arabic, which is the official",
+        "eval_predict": "4 languages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 225,
+        "question": "Which country on the Mediterranean has Paris as a capital?",
+        "answer": [
+            "l'Hexagone",
+            "France",
+            "R\u00e9publique fran\u00e7aise",
+            "French Republic"
+        ],
+        "text": " France.",
+        "eval_predict": "France",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 226,
+        "question": "Which state has Jim Edgar as a government member and includes the Ilinois River as a landmark?",
+        "answer": [
+            "Ill",
+            "Land of Lincoln",
+            "Illinois",
+            "IL, Ill.",
+            "IL"
+        ],
+        "text": " Illinois. Jim Edgar served as the 38th Governor of Illinois from 1991",
+        "eval_predict": "Illinois",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 227,
+        "question": "What National People's Congress location appointed Samuel Pepys to a governmental position?",
+        "answer": [
+            "People's Republic of China",
+            "China"
+        ],
+        "text": "1903. According to Passage 3, the Samuel Pepys Club was founded in ",
+        "eval_predict": "1903",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 228,
+        "question": "What countries border the place where Krasnodar Krai is located?",
+        "answer": [
+            "Respublika Belarus\u2019",
+            "Az\u0259rbaycan Respublikas\u0131",
+            "Kazakhstan",
+            "Republic of Georgia",
+            "Georgia",
+            "Belarus",
+            "Norge",
+            "Estland",
+            "Polska",
+            "Kingdom of Norway",
+            "Latvia",
+            "Republic of Belarus",
+            "Lietuva",
+            "Estonia",
+            "Republic of Azerbaijan",
+            "DPRK",
+            "Ukraine",
+            "People's Republic of China",
+            "Finland",
+            "Norway",
+            "Lettland",
+            "North Korea",
+            "Republic of Finland",
+            "Democratic People's Republic of Korea",
+            "Republic of Poland",
+            "Suomi",
+            "Republic of Estonia",
+            "Mongolia",
+            "Poland",
+            "Lietuvos Respublika",
+            "Lithuania",
+            "Litauen",
+            "China",
+            "Republic of Lithuania",
+            "Bellarussiya",
+            "Azerbaijan",
+            "Ukraine Region",
+            "Bielaru\u015b",
+            "Republic of Latvia"
+        ],
+        "text": "5 countries border the place where Krasnodar Krai is located:\n- Georgia to the south",
+        "eval_predict": "5 countries border the place where Krasnodar Krai is located:",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 229,
+        "question": "What country with religious leader Pope Francis does Bolivia border?",
+        "answer": [
+            "Argentine Republic",
+            "The Argentine",
+            "Argentina",
+            "Agrentina "
+        ],
+        "text": " not applicable. The passage you have shared does not mention any country that borders Bolivia or any religious leader",
+        "eval_predict": "not applicable",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 230,
+        "question": "What country with the capital of Hag\u00c3\u00a5t\u00c3\u00b1a is where Sam Shepard lives?",
+        "answer": [
+            "Guam"
+        ],
+        "text": " Iceland. Sam Shepard lived in Iceland during his later years. He passed away on July 27",
+        "eval_predict": "Iceland",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 231,
+        "question": "What was the cause of death of the person who once lived in Cambrian Park, California?",
+        "answer": [
+            "Cancer",
+            "Malignant neoplasm",
+            "Brain tumour",
+            "Brain tumor",
+            "Brain Tumors"
+        ],
+        "text": " not provided in the given passages.",
+        "eval_predict": "not provided in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 232,
+        "question": "Which current Maryland Senators held their governmental position from January 1, 1987?",
+        "answer": [
+            "Barbara Mikulski",
+            "Barbara A. Mikulski",
+            "Barbara Ann Mikulski"
+        ],
+        "text": "1987 Maryland train collision.",
+        "eval_predict": "1987 Maryland train collision",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 233,
+        "question": "What is the currency used in the country with national anthem Humat al-Hima?",
+        "answer": [
+            "Tunisian dinar"
+        ],
+        "text": " dinar.",
+        "eval_predict": "dinar",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 234,
+        "question": "What celbrity as suffered from hearing loss and Played Captain Kirk in the Star Trek Original series?",
+        "answer": [
+            "Bill Shatner",
+            "Bill",
+            "William Shanter",
+            "William Shatner",
+            "Billy",
+            "The Shat",
+            "Fear of Pop",
+            "William Alan Shatner",
+            "William Schattner"
+        ],
+        "text": " William Shatner who suffered from hearing loss and played Captain Kirk in the Star Trek Original series.",
+        "eval_predict": "William Shatner who suffered from hearing loss and played Captain Kirk in the Star Trek Original series",
+        "em": "0",
+        "f1": "0.2222222222222222",
+        "prec": "0.125",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 235,
+        "question": "Which type of currency should you take to the country that has the national anthem, Ti\u00e1\u00ba\u00bfn Qu\u00c3\u00a2n Ca?",
+        "answer": [
+            "Vietnamese \u0111\u1ed3ng (Remonetized)",
+            "Vietnamese dong"
+        ],
+        "text": "500 Peruvian Sol (S/500). This is because Peru uses the Sol",
+        "eval_predict": "500 Peruvian Sol (S/500)",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 236,
+        "question": "What languge is used where Oulu is located?",
+        "answer": [
+            "Finnish Language",
+            "Saami, North Language",
+            "Finnish Lapp",
+            "Northern Lappish",
+            "Northern Saami",
+            "Swedish",
+            "Anar",
+            "Saami, Inari",
+            "Norwegian Saami",
+            "Swedish Language",
+            "Norwegian Lapp",
+            "Sami, Northern",
+            "Suomea",
+            "Saami, North",
+            "Lapp",
+            "Saame",
+            "Finnish",
+            "S\u00e1mi",
+            "Same",
+            "Saami, Inari Language",
+            "Davvin",
+            "Northern Lapp",
+            "Svenska",
+            "Ruotsi",
+            "Inari \"Lappish\"",
+            "Saam",
+            "Saami",
+            "Samic"
+        ],
+        "text": " Finnish.",
+        "eval_predict": "Finnish",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 237,
+        "question": "The artist with the concert tour named LIve & More Encore died from what type of cancer?",
+        "answer": [
+            "Lung cancer"
+        ],
+        "text": "\u4e73\u817a\u764c (breast cancer).\nAccording to Passage 1, Anastacia's third studio album was",
+        "eval_predict": "\u4e73\u817a\u764c (breast cancer)",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.3333333333333333",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 238,
+        "question": "Who are the famous athletes from the country that uses Kenyan Shilling?",
+        "answer": [
+            "Linet Masai",
+            "Mercy Cherono",
+            "Janeth Jepkosgei",
+            "Milcah Chemos Cheywa",
+            "Janeth Jepkosgei Busienei",
+            "Geoffrey Mutai",
+            "Pocket Rocket",
+            "Caroline Kilel",
+            "Alfred Kirwa Yego",
+            "Vivian Cheruiyot",
+            "Sylvia Jebiwott Kibet",
+            "Josphat Bett Kipkoech",
+            "Eldoret Express",
+            "David Lekuta Rudisha",
+            "Ezekiel Kemboi",
+            "Abel Kirui",
+            "Emmanuel Kipchirchir Mutai",
+            "Vivian Jepkemoi Cheruiyot",
+            "Moses Ndiema Masai",
+            "Richard Mateelong",
+            "Ezekiel Kemboi Cheboi",
+            "David Rudisha"
+        ],
+        "text": "1988 Olympic gold medalist in men's high jump, David Rudisha. He has",
+        "eval_predict": "1988 Olympic gold medalist in men's high jump",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 239,
+        "question": "Which religions are practiced by those who worship in Masjid Hamza and Valley Stream?",
+        "answer": [
+            "Sharia",
+            "Masih ad-Dajjal",
+            "Entering Heaven alive",
+            "\u1e6c\u016bb\u0101",
+            "Dajjal",
+            "God in Islam",
+            "Islamic view of angels",
+            "Mahdi",
+            "Muhammad",
+            "Qiyamah",
+            "Predestination in Islam",
+            "Islamic holy books",
+            "Monotheism",
+            "Prophets in Islam",
+            "Imam Mahdi",
+            "Tawhid"
+        ],
+        "text": " Islam.",
+        "eval_predict": "Islam",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "1.0",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 240,
+        "question": "What are European Union country used the Hungarian forint as its main currency?",
+        "answer": [
+            "Hungary",
+            "Hungary, Europe",
+            "Magyarorsz\u00e1g"
+        ],
+        "text": "1325. The passage states that \"In Hungary, 'florentinus' (later",
+        "eval_predict": "1325",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 241,
+        "question": "Which man who held a post in the government since 1847-03-04 influenced the poetry of Walt Whitman?",
+        "answer": [
+            "Abraham Lincoln",
+            "The Tyrany",
+            "Caesar",
+            "Man of the People",
+            "The Jester",
+            "The Martyr President",
+            "The Great Emancipator",
+            "The Buffoon",
+            "The Sage of Springfield",
+            "Honest Abe",
+            "The Illinois Baboon",
+            "Father Abraham",
+            "The Railsplitter",
+            "Long 'Un",
+            "The Tycoon",
+            "Ancient Abe",
+            "The Flatboat Man",
+            "Abe Lincoln",
+            "Uncle Abe",
+            "The Sectional President",
+            "The Grand Wrestler"
+        ],
+        "text": "1847-03-04, which refers to the birth year of Walt Whit",
+        "eval_predict": "1847-03-04",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 242,
+        "question": "What was the ethnicity of the Hispanic artist who went on a tour titled the Stars Dance Tour?",
+        "answer": [
+            "Italian American",
+            "Italian-American",
+            "Mexican",
+            "Mexicans"
+        ],
+        "text": " Hispanic. The passage states that the Stars Dance Tour was organized by an American recording solo artist named Sel",
+        "eval_predict": "Hispanic",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 243,
+        "question": "What Mediterranean countries that locate in the Central European Time Zone?",
+        "answer": [
+            "Espa\u00f1a",
+            "Spain",
+            "Principality of Monaco",
+            "Monaco",
+            "French Republic",
+            "Monte Carlo",
+            "Furija",
+            "France",
+            "R\u00e9publique fran\u00e7aise",
+            "l'Hexagone",
+            "Kingdom of Spain"
+        ],
+        "text": "0. The passage does not mention any Mediterranean countries that are located in the Central European Time Zone.",
+        "eval_predict": "0",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 244,
+        "question": "What major UK Religion has a notable figure named Eve?",
+        "answer": [
+            "Jewish",
+            "Judaism"
+        ],
+        "text": " Christianity. The passage mentions that Eve is a significant figure in both the Jewish and Christian traditions, particularly",
+        "eval_predict": "Christianity",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 245,
+        "question": "Who invented the organization that has someone named William Clay Ford, Jr. in leadership?",
+        "answer": [
+            "Henry Ford",
+            "Henry Sr."
+        ],
+        "text": "1988 when William Clay Ford Jr. joined the board of Ford Motor Company. This information",
+        "eval_predict": "1988 when William Clay Ford Jr",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.16666666666666666",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 246,
+        "question": "What are the bordering countries to the country where The Bride with White Hair was filmed?",
+        "answer": [
+            "\ub77c\uc624\uc2a4",
+            "Japan",
+            "Nihon",
+            "Nihon-koku",
+            "NTSC J",
+            "Bharat Ganrajya",
+            "Federal Democratic Republic of Nepal",
+            "Kazakhstan",
+            "Laos",
+            "Kyrgyzstan",
+            "The Republic of India",
+            "Taiwan, Republic of China",
+            "Vietnam",
+            "Dai-Nippon",
+            "Chinese Taipei",
+            "Islamic Republic of Afghanistan",
+            "Hindustan",
+            "DPRK",
+            "Kirgisistan",
+            "Burma",
+            "Bhutan",
+            "State of Japan",
+            "\u0420\u043e\u0441\u0441\u0438\u044f",
+            "Socialist Republic of Vietnam",
+            "Annam",
+            "Republic of India",
+            "Russia",
+            "Federation of Pakistan",
+            "Afghanistan",
+            "North Korea",
+            "ROC",
+            "Islamic Republic of Pakistan",
+            "Afganistan",
+            "Myanmar (Burma)",
+            "Nepal",
+            "\u042f\u043f\u043e\u043d\u0438\u044f",
+            "Democratic People's Republic of Korea",
+            "Land of the Rising Sun",
+            "Nippon",
+            "JPN",
+            "Republic of Vietnam",
+            "India",
+            "Mongolia",
+            "Taiwan",
+            "Tajikistan",
+            "Pakistan",
+            "Lao People's Democratic Republic",
+            "Myanmar",
+            "Democratic Republic of Nepal",
+            "\u30df\u30e3\u30f3\u30de\u30fc\u9023\u90a6\u5171\u548c\u56fd",
+            "JAP",
+            "Bharat",
+            "Republic of the Union of Myanmar",
+            "Russian Federation",
+            "Nippon-koku",
+            "Viet nam"
+        ],
+        "text": " China.",
+        "eval_predict": "China",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "1.0",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 247,
+        "question": "What dialects are spoken in the nation where the Guyanese dollar is used for money?",
+        "answer": [
+            "Acewaio",
+            "Warao",
+            "Sekgoa",
+            "Patamona",
+            "Akawaio",
+            "English language",
+            "Carib Language",
+            "Macussi",
+            "Castilian",
+            "Caribe",
+            "Carib language",
+            "Waiwai Language",
+            "Teweya",
+            "Wapixiana",
+            "Marworno",
+            "Galib\u00ed",
+            "Parukota",
+            "Teueia",
+            "Wapitxana",
+            "Castillian",
+            "Warrau",
+            "Guarauno",
+            "Kali'na",
+            "Wapixana",
+            "Wapichan",
+            "Wapisana",
+            "Akawaio Language",
+            "Spanish Language",
+            "Akawai",
+            "Waic\u00e1",
+            "Uapixana",
+            "Patamona language",
+            "Castillan",
+            "Portuguese",
+            "Macushi",
+            "Wapishana Language",
+            "Ingariko",
+            "Patamona Language",
+            "Wapishana",
+            "Cari\u00f1a",
+            "Espa\u00f1ol",
+            "Wapichana",
+            "Spanish language",
+            "Acawayo",
+            "Eremagok",
+            "Maraworno",
+            "Wapisiana",
+            "Uaiuai",
+            "Ouayeone",
+            "Wapishshiana",
+            "Portugu\u00eas",
+            "Warao Language",
+            "Makushi",
+            "Kalihna",
+            "Kapon",
+            "Guarao",
+            "Vapidiana",
+            "Macushi Language",
+            "Anglit",
+            "Makusi",
+            "Wapishiana",
+            "Makuxi",
+            "The language of Cervantes",
+            "Wapixi\u00e1na",
+            "English Language",
+            "Uaieue",
+            "English",
+            "Portuguese language",
+            "Ingarik\u00f3",
+            "Acahuayo",
+            "Spanish",
+            "Castellano",
+            "Galibi",
+            "Warau",
+            "Macusi",
+            "Portuguese Language",
+            "Arawak",
+            "Kalinya",
+            "Carib",
+            "Waiwai",
+            "Portugese"
+        ],
+        "text": " Guyanese Creole. According to Passage 1, Guyanese Creole is an English",
+        "eval_predict": "Guyanese Creole",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 248,
+        "question": "The team that won the 2007 AFC Championship Game championship is in what league?",
+        "answer": [
+            "National Football League",
+            "AFC",
+            "NFL",
+            "AFC South",
+            "American Football Conference"
+        ],
+        "text": " **the AFC**. According to Passage 2, the AFC Championship Game is one of the two",
+        "eval_predict": "**the AFC**",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 249,
+        "question": "What is the currency used in the region that has the time zone Central Western Time Zone?",
+        "answer": [
+            "Australian dollar",
+            "AUD"
+        ],
+        "text": " Not specified.",
+        "eval_predict": "Not specified",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 250,
+        "question": "Which countries includes the region of Goias and shares a border with Argentina?",
+        "answer": [
+            "Federative Republic of Brazil",
+            "Brazil",
+            "Rep\u00fablica Federativa do Brasil",
+            "Brazilian ",
+            "Brasil"
+        ],
+        "text": "15 countries that Goias has performed in according to the passage. These include:\n\n- United States",
+        "eval_predict": "15 countries that Goias has performed in according to the passage",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 251,
+        "question": "What country bordering Argentina has Brasilia as its capital?",
+        "answer": [
+            "Federative Republic of Brazil",
+            "Brazil",
+            "Rep\u00fablica Federativa do Brasil",
+            "Brazilian ",
+            "Brasil"
+        ],
+        "text": "1346 kilometers away from Brasilia, the country's capital, and 324",
+        "eval_predict": "1346 kilometers away from Brasilia",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 252,
+        "question": "Who inspired the architect who designed Bellesguard?",
+        "answer": [
+            "Eug\u00e8ne Emmanuel Viollet-le-Duc",
+            "Eugene Viollet-le-Duc",
+            "W. Morris",
+            "Eug\u00e8ne Viollet-le-Duc",
+            "Eugene-Emmanuel Viollet-Le-Duc",
+            "William Morris",
+            "Euge\u0300ne-Emmanuel Viollet-le-Duc"
+        ],
+        "text": " Antoni Gaud\u00ed. According to Passage 1, Antoni Gaud\u00ed drew inspiration for",
+        "eval_predict": "Antoni Gaud\u00ed",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 253,
+        "question": "What type of government is used in the country that uses Fijian dollar?",
+        "answer": [
+            "Parliamentary republic",
+            "Military junta",
+            "Parliamentary",
+            "Military dictatorship"
+        ],
+        "text": "7's rugby team's victory at the 2016 Olympic Games.",
+        "eval_predict": "7's rugby team's victory at the 2016 Olympic Games",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 254,
+        "question": "The person from Jeremiah E Burke HIgh School died from what?",
+        "answer": [
+            "Cancer",
+            "Lung cancer",
+            "Malignant neoplasm"
+        ],
+        "text": "1989. Marion E. Burks, who attended Jeremiah E. Burke High School,",
+        "eval_predict": "1989",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 255,
+        "question": "What is the name of the main train station of the city that Diane Feinstein was appointed for a governmental position?",
+        "answer": [
+            "4th & King, San Francisco",
+            "San Francisco 4th and King Street Station"
+        ],
+        "text": "10988 Feinstein. This asteroid is named after Argentine astronomer Alejandro Feinstein, who discovered",
+        "eval_predict": "10988 Feinstein",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 256,
+        "question": "I the country that contains Soufri\u00c3\u00a8re, what airport is closest to Sandals Grande?",
+        "answer": [
+            "George F. L. Charles Airport"
+        ],
+        "text": "74 miles away from Sandals Grande Airport.",
+        "eval_predict": "74 miles away from Sandals Grande Airport",
+        "em": "0",
+        "f1": "0.16666666666666666",
+        "prec": "0.14285714285714285",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 257,
+        "question": "What museum is established latest and a fun thing to do in Seattle, WA?",
+        "answer": [
+            "Experience Music Project",
+            "EMP Museum",
+            "EMP|SFM",
+            "Experience Music Project Museum",
+            "Seattle Center: Experience Music Project",
+            "Experience Music Project and Science Fiction Museum and Hall of Fame"
+        ],
+        "text": "2010. The Maui Arts and Cultural Center in Maui, HI hosted a gallery exhibition of",
+        "eval_predict": "2010",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 258,
+        "question": "The person who attended Emsley A. Laney High School started  their career in what year?",
+        "answer": [
+            "1984 NBA draft"
+        ],
+        "text": "1949. According to Passage 3, Lucy Craft Laney High School, which is",
+        "eval_predict": "1949",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 259,
+        "question": "What is the religion in Eastern Europe that has a sacred site called Safed?",
+        "answer": [
+            "Jewish",
+            "Judaism"
+        ],
+        "text": "10th century Jewish mystic Hasidism.",
+        "eval_predict": "10th century Jewish mystic Hasidism",
+        "em": "0",
+        "f1": "0.33333333333333337",
+        "prec": "0.2",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 260,
+        "question": "What state is the school where Harris C. Hartwell is a grad student located?",
+        "answer": [
+            "The Codfish State",
+            "Mass.",
+            "The Old Colony State",
+            "Massachusetts",
+            "MA",
+            "Bay State",
+            "US-MA",
+            "Commonwealth of Massachusetts",
+            "Mass"
+        ],
+        "text": " Georgia. The passage states that Hartwell is a city in Hart County, Georgia, United States.",
+        "eval_predict": "Georgia",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 261,
+        "question": "What zoo that opened August 1, 1931 is there to see in Salt Lake City Utah?",
+        "answer": [
+            "Hogle Zoo"
+        ],
+        "text": " Hogle Zoo. According to Passage 1, Hogle Zoo, located in Salt Lake City,",
+        "eval_predict": "Hogle Zoo",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 262,
+        "question": "Which team with Stamford the Lion as its mascot had Drogba as a player?",
+        "answer": [
+            "Chelsea F.C.",
+            "The Blues",
+            "Chelsea Football Club",
+            "Blue Lions",
+            "Chelsea",
+            "Chelsea fc",
+            "Chelsea London",
+            "The Pensioners"
+        ],
+        "text": " Chelsea. In Passage 1, it states that Drogba scored two goals in the second leg",
+        "eval_predict": "Chelsea",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 263,
+        "question": "Which country whose capital is Cario is where the Pyramids of Giza are located?",
+        "answer": [
+            "Egypt",
+            "Arab Republic of Egypt"
+        ],
+        "text": " Egypt. The passage states that the Giza pyramid complex is located on the Giza Plateau,",
+        "eval_predict": "Egypt",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 264,
+        "question": "What's the main religion in eastern Europe, where the main religious sacred site is in Jerusalem?",
+        "answer": [
+            "Islam",
+            "Jewish",
+            "Judaism"
+        ],
+        "text": " Christianity. The passage mentions that Jerusalem is sacred to the Abrahamic religions - Judaism, Christianity,",
+        "eval_predict": "Christianity",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 265,
+        "question": "What country, whose capital is Beijing, speaks Tibetan?",
+        "answer": [
+            "People's Republic of China",
+            "China"
+        ],
+        "text": " China. The passage mentions that the capital of the Yuan dynasty, Dadu, is now known as",
+        "eval_predict": "China",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 266,
+        "question": "What is the language where the National People's Congress is?",
+        "answer": [
+            "Qotong",
+            "Chinese, Mandarin Language",
+            "Mandarin Chinese",
+            "Guanhua",
+            "Standard Mandarin",
+            "Beifang Fangyan",
+            "Hui-zu",
+            "Hytad",
+            "Huayu",
+            "Guoyu",
+            "Northern Chinese",
+            "Hanyu",
+            "Kuoyu",
+            "Standard Chinese",
+            "Mandarin",
+            "Hoton",
+            "Hui",
+            "Chinese, Mandarin",
+            "Putonghua",
+            "Xui"
+        ],
+        "text": " Chinese.",
+        "eval_predict": "Chinese",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 267,
+        "question": "What football club have the famous ahtlete from Llanera Asturias play for?",
+        "answer": [
+            "Dial Square",
+            "Spain national football",
+            "La Roja",
+            "The Gunners",
+            "Spain Mens Football Team",
+            "Spain Mens National Football Team",
+            "Villarreal CF B",
+            "Spain Men's National Football Team",
+            "Woolwich Arsenal",
+            "Spain National Football Team",
+            "Spain Men's Soccer Team",
+            "M\u00e1laga CF",
+            "Recreativo de Huelva",
+            "Spain national football team",
+            "Arsenal",
+            "Spain Mens National Soccer Team",
+            "La Furia Roja",
+            "Arsenal Gunners",
+            "Spain Men's National Soccer Team",
+            "Spain Football Team",
+            "Spain Mens Soccer Team",
+            "Spain Men's Football Team",
+            "Malaga CF",
+            "Spain Soccer Team",
+            "Villarreal CF",
+            "Arsenal FC",
+            "La Furia",
+            "El Submarino Amarillo",
+            "Spain National Soccer Team",
+            "Arsenal F.C.",
+            "Royal Arsenal",
+            "Arsenal Football Club"
+        ],
+        "text": " UD Llanera Uni\u00f3n Deportiva Llanera. According to Passage 2, this",
+        "eval_predict": "UD Llanera Uni\u00f3n Deportiva Llanera",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 268,
+        "question": "What is the currency used where the Trelawny Parish is?",
+        "answer": [
+            "Jamaican dollar"
+        ],
+        "text": " JAMAICA DOLLARS.",
+        "eval_predict": "JAMAICA DOLLARS",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 269,
+        "question": "Which football club that won the 2014 FA Cup Final championship did Santi Cazoria play for?",
+        "answer": [
+            "Arsenal F.C.",
+            "Dial Square",
+            "Woolwich Arsenal",
+            "Arsenal",
+            "Royal Arsenal",
+            "Arsenal Gunners",
+            "The Gunners",
+            "Arsenal FC",
+            "Arsenal Football Club"
+        ],
+        "text": " Arsenal Ladies. According to Passage 1, Arsenal Ladies won the 2014 FA Women",
+        "eval_predict": "Arsenal Ladies",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 270,
+        "question": "What religion in Eastern Europe that uses the text Shulchan Aruch?",
+        "answer": [
+            "Jewish",
+            "Judaism"
+        ],
+        "text": " Ashkenazi Judaism. The passage states that further in response to those who wished to force the rulings",
+        "eval_predict": "Ashkenazi Judaism",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 271,
+        "question": "Who are the deities of the Progressive Dawoodi Bohra?",
+        "answer": [
+            "Sharia",
+            "Masih ad-Dajjal",
+            "Entering Heaven alive",
+            "\u1e6c\u016bb\u0101",
+            "Dajjal",
+            "God in Islam",
+            "Islamic view of angels",
+            "Mahdi",
+            "Muhammad",
+            "Qiyamah",
+            "Predestination in Islam",
+            "Islamic holy books",
+            "Monotheism",
+            "Prophets in Islam",
+            "Imam Mahdi",
+            "Tawhid"
+        ],
+        "text": "51st Da'i Syedna Taher Saifuddin. According to Passage 2",
+        "eval_predict": "51st Da'i Syedna Taher Saifuddin",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 272,
+        "question": "What city is where Joey King resides and is hoke to a well known pro athlete who began his career in 1999?",
+        "answer": [
+            "Los Angeles",
+            "LA",
+            "Los Angeles, CA",
+            "Los Angeles, California",
+            "City of Angels",
+            "Los Angeles, California, USA",
+            "Los Angeles County / Los Angeles city",
+            "L.A.",
+            "Los Angeles, USA"
+        ],
+        "text": "1999. Joey King resides in Los Angeles, California. She has been associated with several",
+        "eval_predict": "1999",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 273,
+        "question": "Who is the leader of France is 2012 who had the governmental position from 5-16-2007 on?",
+        "answer": [
+            "Francois Hollande",
+            "Fran\u00e7ois Hollande",
+            "Mayor Fran\u00e7ois Hollande",
+            "Fran\u00e7ois G\u00e9rard Georges Hollande"
+        ],
+        "text": " Dominique Strauss-Kahn. He served as the Managing Director of the International Monetary Fund from 2",
+        "eval_predict": "Dominique Strauss-Kahn",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 274,
+        "question": "Which currency does the country that includes the location of KwaZulu-Natal, have?",
+        "answer": [
+            "Rand",
+            "South African rand"
+        ],
+        "text": " South African Rand (ZAR). The passage mentions that KwaZulu-Natal is a province",
+        "eval_predict": "South African Rand (ZAR)",
+        "em": "0",
+        "f1": "0.8571428571428571",
+        "prec": "0.75",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 275,
+        "question": "Which eu country appointed Charles Haughey as a government leader?",
+        "answer": [
+            "the twenty-six counties",
+            "the Free State",
+            "the 26 counties",
+            "Republic of Ireland",
+            "\u00c9ire",
+            "Irish Republic"
+        ],
+        "text": " Ireland. Charles Haughey served as Taoiseach (Prime Minister) for three separate periods in",
+        "eval_predict": "Ireland",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "1.0",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 276,
+        "question": "What fun things are there to do in Seattle, Washington in the Pacific Time Zone?",
+        "answer": [
+            "Tillicum Village",
+            "Tillicum"
+        ],
+        "text": "1. There are no specific fun things mentioned for doing in Seattle, Washington in the Pacific Time Zone",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 277,
+        "question": "People from the country with the Bahamian Dollar as currency speak what language(s)?",
+        "answer": [
+            "Bahamas Creole English",
+            "Bahamas Creole English Language",
+            "Sekgoa",
+            "English Language",
+            "Anglit",
+            "English",
+            "Bahamian Creole English",
+            "Bahamian Dialect",
+            "English language"
+        ],
+        "text": " English. The passage mentions that the Bahamian dollar is used as currency in The Bahamas, which",
+        "eval_predict": "English",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 278,
+        "question": "What is the capital city of the nation whose capital is Rabat?",
+        "answer": [
+            "Rabat"
+        ],
+        "text": " Morocco. According to Passage 3, \"Imperial cities of Morocco\" include Fez, Marr",
+        "eval_predict": "Morocco",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 279,
+        "question": "Where did Picasso live that appointed Louis-Eug\u00c3\u00a8ne Cavaignac to a governmental position?",
+        "answer": [
+            "l'Hexagone",
+            "France",
+            "R\u00e9publique fran\u00e7aise",
+            "French Republic"
+        ],
+        "text": "15 October 1802 in Paris. According to Passage 2, Louis-Eug",
+        "eval_predict": "15 October 1802 in Paris",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 280,
+        "question": "What state is the home of the sports franchise owned by the Rooney family?",
+        "answer": [
+            "Pittsburg [Pa.",
+            "Iron City",
+            "Pittsburgh, Pennsylvania",
+            "Pgh",
+            "Pittsburgh Pennsylvania",
+            "Pittsburgh",
+            "Allegheny County / Pittsburgh city",
+            "Pittsburgh, PA"
+        ],
+        "text": " Pennsylvania. According to Passage 1, \"the Rooney family established its American roots in Pittsburgh, Pennsylvania",
+        "eval_predict": "Pennsylvania",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 281,
+        "question": "What club owned by Alisher Usmanov did Santi Cazorla played for?",
+        "answer": [
+            "Arsenal F.C.",
+            "Dial Square",
+            "Woolwich Arsenal",
+            "Arsenal",
+            "Royal Arsenal",
+            "Arsenal Gunners",
+            "The Gunners",
+            "Arsenal FC",
+            "Arsenal Football Club"
+        ],
+        "text": " not mentioned in the given passages.",
+        "eval_predict": "not mentioned in the given passages",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 282,
+        "question": "East Berbice-Corentyne is part of the country where people speak what languages?",
+        "answer": [
+            "Acewaio",
+            "Warao",
+            "Sekgoa",
+            "Patamona",
+            "Akawaio",
+            "English language",
+            "Carib Language",
+            "Macussi",
+            "Castilian",
+            "Caribe",
+            "Carib language",
+            "Waiwai Language",
+            "Teweya",
+            "Wapixiana",
+            "Marworno",
+            "Galib\u00ed",
+            "Parukota",
+            "Teueia",
+            "Wapitxana",
+            "Castillian",
+            "Warrau",
+            "Guarauno",
+            "Kali'na",
+            "Wapixana",
+            "Wapichan",
+            "Wapisana",
+            "Akawaio Language",
+            "Spanish Language",
+            "Akawai",
+            "Waic\u00e1",
+            "Uapixana",
+            "Patamona language",
+            "Castillan",
+            "Portuguese",
+            "Macushi",
+            "Wapishana Language",
+            "Ingariko",
+            "Patamona Language",
+            "Wapishana",
+            "Cari\u00f1a",
+            "Espa\u00f1ol",
+            "Wapichana",
+            "Spanish language",
+            "Acawayo",
+            "Eremagok",
+            "Maraworno",
+            "Wapisiana",
+            "Uaiuai",
+            "Ouayeone",
+            "Wapishshiana",
+            "Portugu\u00eas",
+            "Warao Language",
+            "Makushi",
+            "Kalihna",
+            "Kapon",
+            "Guarao",
+            "Vapidiana",
+            "Macushi Language",
+            "Anglit",
+            "Makusi",
+            "Wapishiana",
+            "Makuxi",
+            "The language of Cervantes",
+            "Wapixi\u00e1na",
+            "English Language",
+            "Uaieue",
+            "English",
+            "Portuguese language",
+            "Ingarik\u00f3",
+            "Acahuayo",
+            "Spanish",
+            "Castellano",
+            "Galibi",
+            "Warau",
+            "Macusi",
+            "Portuguese Language",
+            "Arawak",
+            "Kalinya",
+            "Carib",
+            "Waiwai",
+            "Portugese"
+        ],
+        "text": " Guyana. According to Passage 1, East Berbice-Corentyne is one of ten",
+        "eval_predict": "Guyana",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 283,
+        "question": "What country speaks German and contains Lejre Municipality?",
+        "answer": [
+            "Kingdom of Denmark",
+            "\u4e39\u9ea6",
+            "Denmark",
+            "Kongeriget Danmark",
+            "D\u00e4nemark"
+        ],
+        "text": " Germany. Lejre Municipality is located in Denmark but it is part of the Schleswig",
+        "eval_predict": "Germany",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 284,
+        "question": "The Gettysburgian is the school paper at which school Jerry Spinelli attended college?",
+        "answer": [
+            "Gettysburg",
+            "Gettysburg College",
+            "Gettysburg College, main campus"
+        ],
+        "text": "16th Street High School. This can be inferred from the passage where it states \"At the",
+        "eval_predict": "16th Street High School",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 285,
+        "question": "Where can you go to vacation in the US with a capital named Tallahassee?",
+        "answer": [
+            "Legoland Florida, Winter Haven",
+            "Downey",
+            "Westland Mall",
+            "Westfield Westland",
+            "Downey Park",
+            "Legoland Florida",
+            "Dry Tortugas National",
+            "Dry Tortugas National Park"
+        ],
+        "text": "1) Tallahassee, Florida.",
+        "eval_predict": "1) Tallahassee",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 286,
+        "question": "What famous athletes are from Nairobi Province's country?",
+        "answer": [
+            "Linet Masai",
+            "Mercy Cherono",
+            "Janeth Jepkosgei",
+            "Milcah Chemos Cheywa",
+            "Janeth Jepkosgei Busienei",
+            "Geoffrey Mutai",
+            "Pocket Rocket",
+            "Caroline Kilel",
+            "Alfred Kirwa Yego",
+            "Vivian Cheruiyot",
+            "Sylvia Jebiwott Kibet",
+            "Josphat Bett Kipkoech",
+            "Eldoret Express",
+            "David Lekuta Rudisha",
+            "Ezekiel Kemboi",
+            "Abel Kirui",
+            "Emmanuel Kipchirchir Mutai",
+            "Vivian Jepkemoi Cheruiyot",
+            "Moses Ndiema Masai",
+            "Richard Mateelong",
+            "Ezekiel Kemboi Cheboi",
+            "David Rudisha"
+        ],
+        "text": "1. Kenya Kongonis and Kanbis Tigers.",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 287,
+        "question": "Where was the place of death of the person who attended Bundesrealgymnasium Linz?",
+        "answer": [
+            "Land Berlin",
+            "Berlin",
+            "Berlin, Germany"
+        ],
+        "text": "1909. The passage states that the Zeppelin Estaric I took off from the",
+        "eval_predict": "1909",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 288,
+        "question": "What team that won the Super Bowl XLIV championship was Reggie Bush in 2011?",
+        "answer": [
+            "New Orleans Saints"
+        ],
+        "text": "2010. According to Passage 1, Reggie Bush won Super Bowl XLIV in ",
+        "eval_predict": "2010",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 289,
+        "question": "Where is the country with Imperial national Anthems of the Ottoman Empire located?",
+        "answer": [
+            "Near East"
+        ],
+        "text": " Turkey.",
+        "eval_predict": "Turkey",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 290,
+        "question": "What other country shares a border with china contains a disputed territory named the Republic of Crimea?",
+        "answer": [
+            "\u0420\u043e\u0441\u0441\u0438\u044f",
+            "Russian Federation",
+            "Russia"
+        ],
+        "text": " Ukraine. According to Passage 2, the State Council of Crimea is the parliament of the Republic of",
+        "eval_predict": "Ukraine",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 291,
+        "question": "What is the currency used where Kef Governorate is?",
+        "answer": [
+            "Tunisian dinar"
+        ],
+        "text": " Tunisian dinar.",
+        "eval_predict": "Tunisian dinar",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 292,
+        "question": "What Eastern Europe religion has places of worship named Churches?",
+        "answer": [
+            "Roman Catholic convert",
+            "Roman Catholic",
+            "Catholicism"
+        ],
+        "text": "11th Church of Christ.",
+        "eval_predict": "11th Church of Christ",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 293,
+        "question": "What geographic region is the country that used the Ottoman Lira used?",
+        "answer": [
+            "Near East"
+        ],
+        "text": " Turkey. The passage mentions that the Ottoman lira was used in the Ottoman Empire, which included parts",
+        "eval_predict": "Turkey",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 294,
+        "question": "What is the mascot of the child organization of Jonathan Edwards College?",
+        "answer": [
+            "Yale University Handsome Dan"
+        ],
+        "text": " spider.",
+        "eval_predict": "spider",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 295,
+        "question": "What type of government does Northern Division, Fiji have?",
+        "answer": [
+            "Parliamentary republic",
+            "Military junta",
+            "Parliamentary",
+            "Military dictatorship"
+        ],
+        "text": "4-level government structure.",
+        "eval_predict": "4-level government structure",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 296,
+        "question": "What form of government does the country that has Central Division, Fiji have?",
+        "answer": [
+            "Parliamentary republic",
+            "Military junta",
+            "Parliamentary",
+            "Military dictatorship"
+        ],
+        "text": "4-tiered local government system.",
+        "eval_predict": "4-tiered local government system",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 297,
+        "question": "What part of Oregon was the movie with a character named Billy Tessio filmed in?",
+        "answer": [
+            "Beaver State",
+            "Oreg",
+            "OR",
+            "Oregon"
+        ],
+        "text": " not mentioned in the passages provided.",
+        "eval_predict": "not mentioned in the passages provided",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 298,
+        "question": "What religion in Australia that the notable figure is Ali?",
+        "answer": [
+            "Islam"
+        ],
+        "text": " Islam. According to Passage 2, Ali's questioning led to a three-year struggle through the Christian",
+        "eval_predict": "Islam",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 299,
+        "question": "What country using the Argentenian Peso does Bolivia border?",
+        "answer": [
+            "Argentine Republic",
+            "The Argentine",
+            "Argentina",
+            "Agrentina "
+        ],
+        "text": " Argentina. According to Passage 1, Bolivia borders Argentina to the east.",
+        "eval_predict": "Argentina",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    }
+]

@@ -1,0 +1,2 @@
+# needs: ! squeue -u stud108 -h -o %j | grep -q ^tune && ! ls ~/prag_queue/pending ~/prag_queue/running | grep -q tune && test -f ~/PRAG/data_aug/wiki2026/qwen2.5-1.5b-instruct/total.json
+python3 ~/prag_ext/launch_finals.py

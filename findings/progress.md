@@ -206,6 +206,17 @@ One short entry per experiment, newest last. Details are in each experiment's `R
   - Small LoRA at 3e-4: 19 of 70 test phrasings while fitting 27% of its training pairs; undertrained. At 1e-3 it diverged.
   - Held-out facts: 1 and 0 of 90, as intended. One seed, unmatched optimisers.
 
+## 19. Vectors vs PRAG inside PRAG's own pipeline (2026-11-28/30, branch `document-interventions`, TCML cluster)
+
+[`2026-11-30_qwen2.5-1.5b_prag_comparison`](2026-11-30_qwen2.5-1.5b_prag_comparison/README.md) · commit `c2dcb20`
+
+- **Changed from 18:** PRAG's official code, data and settings on Qwen2.5-1.5B-Instruct, reproduced against the paper. Vectors (8 layers, 12,288 numbers per passage) and a small LoRA (83,968) trained inside that pipeline on the same data, loss and optimiser as PRAG's LoRA (2.65 M); each arm tuned with 6 settings on ComplexWebQuestions; finals on PopQA, 2Wiki (comparison, compositional) and wiki2026 in PRAG's format; LoRA seeds on PopQA and wiki2026; controls without passages (unchanged model, another question's LoRAs).
+- **Results:**
+  - Reproduction: standard RAG matches the paper exactly on all 10 columns, PRAG and combine within 3.4 F1 points in both directions. PRAG's `encode.py` silently saves unusable LoRAs in the run that creates its starting weights.
+  - Controls: on ComplexWebQuestions another question's LoRAs reach 0.302 of PRAG's 0.308, and on 2Wiki comparison the unchanged model is best. Stored knowledge shows on PopQA (PRAG 0.216 vs 0.074) and wiki2026 (0.175 vs 0.096).
+  - Without passages, vectors store least: PopQA 0.037 (small LoRA 0.044, tuned PRAG LoRA 0.091, PRAG at paper settings 0.216), wiki2026 0.102 (0.123, 0.124, 0.175). Vectors vs small LoRA: −0.019 on PopQA (interval excludes 0), −0.023 on wiki2026 (includes 0).
+  - Tuning on ComplexWebQuestions picked settings that store little (PRAG's LoRA 0.091 instead of 0.216 on PopQA). With passages the arms are close on wiki2026 (0.557–0.594, standard RAG 0.528).
+
 ## Next
 
-A validated PRAG baseline: run PRAG's official code on its own benchmarks on the TCML cluster and match the paper's numbers; then train the vectors in that pipeline on the same data, with equal tuning and several seeds. Later: questions that ask for every fact of a sentence (answer-first generation). See the README of experiment 18.
+Tune on a dataset that measures storage (a tuning split of wiki2026-style documents, selected by the gain over the wrong-LoRA control) and rerun the finals; vectors with more layers or earlier layers and higher learning rates. See the README of experiment 19.

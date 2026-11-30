@@ -1,0 +1,22 @@
+worker 2434245 on tcml-node19, Sun Nov 29 03:01:27 PM CET 2026
+{"lora": [["0.0001", "2"], [0.3277, 0.3234]], "small_lora": [["0.001", "1"], [0.3222, 0.3156]], "vectors": [["0.003", "1"], [0.2851, 0.2901]]}
+queued t40_1_vectors_popqa_s42 export DATA_TYPE= | bash /home/stud108/prag_ext/final.sbatch vectors popqa 0.003 1 20 42  | 
+queued t40_0_vectors_2wikimultihopqa_comparison_s42 export DATA_TYPE=comparison | bash /home/stud108/prag_ext/final.sbatch vectors 2wikimultihopqa 0.003 1 128 42 --with_cot | 
+queued t40_0_vectors_2wikimultihopqa_compositional_s42 export DATA_TYPE=compositional | bash /home/stud108/prag_ext/final.sbatch vectors 2wikimultihopqa 0.003 1 128 42 --with_cot | 
+queued t40_2_vectors_wiki2026_s42 export DATA_TYPE= | bash /home/stud108/prag_ext/final.sbatch vectors wiki2026 0.003 1 20 42  | 
+queued t40_1_small_lora_popqa_s42 export DATA_TYPE= | bash /home/stud108/prag_ext/final.sbatch small_lora popqa 0.001 1 20 42  | 
+queued t40_4_small_lora_popqa_s1 export DATA_TYPE= | bash /home/stud108/prag_ext/final.sbatch small_lora popqa 0.001 1 20 1  | 
+queued t40_4_small_lora_popqa_s2 export DATA_TYPE= | bash /home/stud108/prag_ext/final.sbatch small_lora popqa 0.001 1 20 2  | 
+queued t40_0_small_lora_2wikimultihopqa_comparison_s42 export DATA_TYPE=comparison | bash /home/stud108/prag_ext/final.sbatch small_lora 2wikimultihopqa 0.001 1 128 42 --with_cot | 
+queued t40_0_small_lora_2wikimultihopqa_compositional_s42 export DATA_TYPE=compositional | bash /home/stud108/prag_ext/final.sbatch small_lora 2wikimultihopqa 0.001 1 128 42 --with_cot | 
+queued t40_2_small_lora_wiki2026_s42 export DATA_TYPE= | bash /home/stud108/prag_ext/final.sbatch small_lora wiki2026 0.001 1 20 42  | 
+queued t40_5_small_lora_wiki2026_s1 export DATA_TYPE= | bash /home/stud108/prag_ext/final.sbatch small_lora wiki2026 0.001 1 20 1  | 
+queued t40_5_small_lora_wiki2026_s2 export DATA_TYPE= | bash /home/stud108/prag_ext/final.sbatch small_lora wiki2026 0.001 1 20 2  | 
+queued t40_1_lora_popqa_s42 export DATA_TYPE= | bash /home/stud108/prag_ext/final.sbatch lora popqa 0.0001 2 20 42  | 
+queued t40_4_lora_popqa_s1 export DATA_TYPE= | bash /home/stud108/prag_ext/final.sbatch lora popqa 0.0001 2 20 1  | 
+queued t40_4_lora_popqa_s2 export DATA_TYPE= | bash /home/stud108/prag_ext/final.sbatch lora popqa 0.0001 2 20 2  | 
+queued t40_0_lora_2wikimultihopqa_comparison_s42 export DATA_TYPE=comparison | bash /home/stud108/prag_ext/final.sbatch lora 2wikimultihopqa 0.0001 2 128 42 --with_cot | 
+queued t40_0_lora_2wikimultihopqa_compositional_s42 export DATA_TYPE=compositional | bash /home/stud108/prag_ext/final.sbatch lora 2wikimultihopqa 0.0001 2 128 42 --with_cot | 
+queued t40_2_lora_wiki2026_s42 export DATA_TYPE= | bash /home/stud108/prag_ext/final.sbatch lora wiki2026 0.0001 2 20 42  | 
+queued t40_5_lora_wiki2026_s1 export DATA_TYPE= | bash /home/stud108/prag_ext/final.sbatch lora wiki2026 0.0001 2 20 1  | 
+queued t40_5_lora_wiki2026_s2 export DATA_TYPE= | bash /home/stud108/prag_ext/final.sbatch lora wiki2026 0.0001 2 20 2  | 

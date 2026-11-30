@@ -1,0 +1,40 @@
+[
+    {
+        "test_id": 0,
+        "question": "Which film came out first, Blind Shaft or The Mask Of Fu Manchu?",
+        "answer": [
+            "Mask of Fu Manchu",
+            "The Mask of Fu Manchu"
+        ],
+        "text": "1932. Blind Shaft was released in 1932, while The Mask of Fu Manchu was released in 1932. Therefore, Blind Shaft came out first. So the answer is Blind Shaft.",
+        "eval_predict": "Blind Shaft",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 1,
+        "question": "Are North Marion High School (Oregon) and Seoul High School both located in the same country?",
+        "answer": "no",
+        "text": " North Marion High School (Oregon) is located in the United States, while Seoul High School is located in South Korea. Therefore, they are not located in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 2,
+        "question": "Who died first, Fleetwood Sheppard or George William Whitaker?",
+        "answer": [
+            "Fleetwood Sheppard"
+        ],
+        "text": "1634 - 25 August 1698\n\nFleetwood Sheppard was born on January 1, 1634, while George William Whitaker was born on March 1, 1850. Therefore, Fleetwood Sheppard died first. So the answer is Fleetwood Sheppard.",
+        "eval_predict": "Fleetwood Sheppard",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    }
+]

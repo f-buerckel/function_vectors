@@ -1,0 +1,124 @@
+Namespace(model_name='qwen2.5-1.5b-instruct', augment_model='qwen2.5-1.5b-instruct', dataset='complexwebquestions', data_type=None, with_cot=False, sample=40, num_train_epochs=1, learning_rate=0.001, max_new_tokens=20, layers=[18, 20, 22, 23, 24, 25, 26, 27], methods=['prag', 'combine'], tag='smoke_lr0.001')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+### Solving total ###
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 6s loss first step 2.713 last step 3.842 | prag f1 0.0000 combine f1 0.0000
+20 99s loss first step 2.819 last step 4.003 | prag f1 0.2438 combine f1 0.3730
+== /home/stud108/PRAG/output_vectors/smoke_lr0.001/complexwebquestions/prag/total
+em	0.15
+f1	0.2691
+prec	0.269
+recall	0.3146
+loss_first_step	2.8071
+loss_last_step	3.9841
+
+== /home/stud108/PRAG/output_vectors/smoke_lr0.001/complexwebquestions/combine/total
+em	0.175
+f1	0.346
+prec	0.3391
+recall	0.4333
+loss_first_step	2.8071
+loss_last_step	3.9841
+
+Namespace(model_name='qwen2.5-1.5b-instruct', augment_model='qwen2.5-1.5b-instruct', dataset='complexwebquestions', data_type=None, with_cot=False, sample=40, num_train_epochs=1, learning_rate=0.003, max_new_tokens=20, layers=[18, 20, 22, 23, 24, 25, 26, 27], methods=['prag', 'combine'], tag='smoke_lr0.003')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+### Solving total ###
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 6s loss first step 2.713 last step 3.578 | prag f1 0.0000 combine f1 0.0000
+20 90s loss first step 2.819 last step 3.729 | prag f1 0.3064 combine f1 0.3873
+== /home/stud108/PRAG/output_vectors/smoke_lr0.003/complexwebquestions/prag/total
+em	0.175
+f1	0.3178
+prec	0.3157
+recall	0.3688
+loss_first_step	2.8071
+loss_last_step	3.7138
+
+== /home/stud108/PRAG/output_vectors/smoke_lr0.003/complexwebquestions/combine/total
+em	0.175
+f1	0.3535
+prec	0.3447
+recall	0.4333
+loss_first_step	2.8071
+loss_last_step	3.7138
+
+Namespace(model_name='qwen2.5-1.5b-instruct', augment_model='qwen2.5-1.5b-instruct', dataset='complexwebquestions', data_type=None, with_cot=False, sample=40, num_train_epochs=1, learning_rate=0.01, max_new_tokens=20, layers=[18, 20, 22, 23, 24, 25, 26, 27], methods=['prag', 'combine'], tag='smoke_lr0.01')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+### Solving total ###
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 5s loss first step 2.713 last step 2.958 | prag f1 0.0000 combine f1 0.0000
+20 79s loss first step 2.819 last step 3.086 | prag f1 0.2476 combine f1 0.3079
+== /home/stud108/PRAG/output_vectors/smoke_lr0.01/complexwebquestions/prag/total
+em	0.15
+f1	0.2838
+prec	0.28
+recall	0.3187
+loss_first_step	2.8071
+loss_last_step	3.0789
+
+== /home/stud108/PRAG/output_vectors/smoke_lr0.01/complexwebquestions/combine/total
+em	0.15
+f1	0.2827
+prec	0.2839
+recall	0.3521
+loss_first_step	2.8071
+loss_last_step	3.0789
+
+Namespace(model_name='qwen2.5-1.5b-instruct', augment_model='qwen2.5-1.5b-instruct', dataset='complexwebquestions', data_type=None, with_cot=False, sample=40, num_train_epochs=1, learning_rate=0.03, max_new_tokens=20, layers=[18, 20, 22, 23, 24, 25, 26, 27], methods=['prag', 'combine'], tag='smoke_lr0.03')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+### Solving total ###
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 5s loss first step 2.713 last step 2.139 | prag f1 0.0000 combine f1 0.0000
+20 63s loss first step 2.819 last step 2.252 | prag f1 0.2063 combine f1 0.1587
+== /home/stud108/PRAG/output_vectors/smoke_lr0.03/complexwebquestions/prag/total
+em	0.15
+f1	0.2056
+prec	0.22
+recall	0.2
+loss_first_step	2.8071
+loss_last_step	2.2514
+
+== /home/stud108/PRAG/output_vectors/smoke_lr0.03/complexwebquestions/combine/total
+em	0.1
+f1	0.1458
+prec	0.1625
+recall	0.1375
+loss_first_step	2.8071
+loss_last_step	2.2514
+

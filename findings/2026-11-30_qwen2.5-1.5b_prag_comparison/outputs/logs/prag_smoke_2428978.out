@@ -1,0 +1,200 @@
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+name, memory.total [MiB]
+NVIDIA GeForce GTX 1080 Ti, 11264 MiB
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+2.1.0+cu121 True NVIDIA GeForce GTX 1080 Ti
+You are offline and the cache for model files in Transformers v4.22.0 has been updated while your local cache seems to be the one of a previous version. It is very likely that all your calls to any `from_pretrained()` method will fail. Remove the offline mode and enable internet connection to have your cache be updated automatically, then you can go back to offline mode.
+0it [00:00, ?it/s]0it [00:00, ?it/s]
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/home/stud108/venvs/prag/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in Qwen/Qwen2.5-1.5B-Instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+Namespace(model_name='qwen2.5-1.5b-instruct', dataset='popqa', data_type=None, with_cot=False, sample=5, augment_model='qwen2.5-1.5b-instruct', per_device_train_batch_size=1, num_train_epochs=2, learning_rate=0.0003, lora_rank=2, lora_alpha=32)
+No LoRA base weight, creating...
+Save LoRA base weight to /mnt/beegfs/home/stud108/PRAG/offline/qwen2.5-1.5b-instruct/rank=2_alpha=32/base_weight
+### Solving total ###
+  0%|          | 0/5 [00:00<?, ?it/s]We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+  0%|          | 0/5 [00:03<?, ?it/s]
+Traceback (most recent call last):
+  File "/mnt/beegfs/home/stud108/PRAG/src/encode.py", line 202, in <module>
+    main(args)
+  File "/mnt/beegfs/home/stud108/PRAG/src/encode.py", line 178, in main
+    model = train(data["question"], [augment[pid]], args, model, tokenizer, 
+  File "/mnt/beegfs/home/stud108/PRAG/src/encode.py", line 112, in train
+    outputs = model(**batch)
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/peft/peft_model.py", line 1644, in forward
+    return self.base_model(
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/peft/tuners/tuners_utils.py", line 197, in forward
+    return self.model.forward(*args, **kwargs)
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/peft/peft_model.py", line 1644, in forward
+    return self.base_model(
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/peft/tuners/tuners_utils.py", line 197, in forward
+    return self.model.forward(*args, **kwargs)
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/transformers/models/qwen2/modeling_qwen2.py", line 1104, in forward
+    outputs = self.model(
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/transformers/models/qwen2/modeling_qwen2.py", line 915, in forward
+    layer_outputs = decoder_layer(
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/transformers/models/qwen2/modeling_qwen2.py", line 655, in forward
+    hidden_states, self_attn_weights, present_key_value = self.self_attn(
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/transformers/models/qwen2/modeling_qwen2.py", line 322, in forward
+    attn_weights = torch.matmul(query_states, key_states.transpose(2, 3)) / math.sqrt(self.head_dim)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 412.00 MiB. GPU 0 has a total capacty of 10.90 GiB of which 19.25 MiB is free. Including non-PyTorch memory, this process has 10.88 GiB memory in use. Of the allocated memory 10.48 GiB is allocated by PyTorch, and 248.86 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+encode: 29 s for 15 passage LoRAs
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+memory.used [MiB]
+3 MiB
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+Namespace(model_name='qwen2.5-1.5b-instruct', max_new_tokens=20, dataset='popqa', data_type=None, with_cot=False, sample=5, augment_model='qwen2.5-1.5b-instruct', num_train_epochs=2, learning_rate=0.0003, inference_method='icl', lora_rank=2, lora_alpha=32)
+### Solving total ###
+  0%|          | 0/5 [00:00<?, ?it/s]/home/stud108/venvs/prag/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:567: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/home/stud108/venvs/prag/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:572: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/home/stud108/venvs/prag/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:589: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+ 20%|██        | 1/5 [00:02<00:10,  2.62s/it] 40%|████      | 2/5 [00:03<00:05,  1.72s/it] 60%|██████    | 3/5 [00:04<00:02,  1.32s/it] 80%|████████  | 4/5 [00:05<00:01,  1.16s/it]100%|██████████| 5/5 [00:06<00:00,  1.13s/it]100%|██████████| 5/5 [00:06<00:00,  1.31s/it]
+inference icl: 26 s
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+Namespace(model_name='qwen2.5-1.5b-instruct', max_new_tokens=20, dataset='popqa', data_type=None, with_cot=False, sample=5, augment_model='qwen2.5-1.5b-instruct', num_train_epochs=2, learning_rate=0.0003, inference_method='prag', lora_rank=2, lora_alpha=32)
+### Solving total ###
+  0%|          | 0/5 [00:00<?, ?it/s]  0%|          | 0/5 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/peft/config.py", line 205, in _get_peft_type
+    config_file = hf_hub_download(
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 106, in _inner_fn
+    validate_repo_id(arg_value)
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 154, in validate_repo_id
+    raise HFValidationError(
+huggingface_hub.errors.HFValidationError: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/mnt/beegfs/home/stud108/PRAG/offline/qwen2.5-1.5b-instruct/rank=2_alpha=32/popqa/lr=0.0003_epoch=2_direct/aug_model=qwen2.5-1.5b-instruct/total/data_0/passage_0'. Use `repo_type` argument if needed.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/beegfs/home/stud108/PRAG/src/inference.py", line 138, in <module>
+    main(args)
+  File "/mnt/beegfs/home/stud108/PRAG/src/inference.py", line 81, in main
+    model = PeftModel.from_pretrained(
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/peft/peft_model.py", line 484, in from_pretrained
+    PeftConfig._get_peft_type(
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/peft/config.py", line 211, in _get_peft_type
+    raise ValueError(f"Can't find '{CONFIG_NAME}' at '{model_id}'")
+ValueError: Can't find 'adapter_config.json' at '/mnt/beegfs/home/stud108/PRAG/offline/qwen2.5-1.5b-instruct/rank=2_alpha=32/popqa/lr=0.0003_epoch=2_direct/aug_model=qwen2.5-1.5b-instruct/total/data_0/passage_0'
+inference prag: 20 s
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+Namespace(model_name='qwen2.5-1.5b-instruct', max_new_tokens=20, dataset='popqa', data_type=None, with_cot=False, sample=5, augment_model='qwen2.5-1.5b-instruct', num_train_epochs=2, learning_rate=0.0003, inference_method='combine', lora_rank=2, lora_alpha=32)
+### Solving total ###
+  0%|          | 0/5 [00:00<?, ?it/s]  0%|          | 0/5 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/peft/config.py", line 205, in _get_peft_type
+    config_file = hf_hub_download(
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 106, in _inner_fn
+    validate_repo_id(arg_value)
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 154, in validate_repo_id
+    raise HFValidationError(
+huggingface_hub.errors.HFValidationError: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/mnt/beegfs/home/stud108/PRAG/offline/qwen2.5-1.5b-instruct/rank=2_alpha=32/popqa/lr=0.0003_epoch=2_direct/aug_model=qwen2.5-1.5b-instruct/total/data_0/passage_0'. Use `repo_type` argument if needed.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/beegfs/home/stud108/PRAG/src/inference.py", line 138, in <module>
+    main(args)
+  File "/mnt/beegfs/home/stud108/PRAG/src/inference.py", line 81, in main
+    model = PeftModel.from_pretrained(
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/peft/peft_model.py", line 484, in from_pretrained
+    PeftConfig._get_peft_type(
+  File "/home/stud108/venvs/prag/lib/python3.10/site-packages/peft/config.py", line 211, in _get_peft_type
+    raise ValueError(f"Can't find '{CONFIG_NAME}' at '{model_id}'")
+ValueError: Can't find 'adapter_config.json' at '/mnt/beegfs/home/stud108/PRAG/offline/qwen2.5-1.5b-instruct/rank=2_alpha=32/popqa/lr=0.0003_epoch=2_direct/aug_model=qwen2.5-1.5b-instruct/total/data_0/passage_0'
+inference combine: 20 s
+== output/qwen2.5-1.5b-instruct/rank=2_alpha=32/popqa/lr=0.0003_epoch=2_direct/aug_model=qwen2.5-1.5b-instruct/icl/total/result.txt
+em	0.0
+f1	0.0333
+prec	0.0182
+recall	0.2
+6.8M	offline

@@ -1,0 +1,20 @@
+Sun Nov 29 12:31:28 PM CET 2026 worker 2433907 on tcml-node19
+sbatch: error: Batch job submission failed: Access/permission denied
+Sun Nov 29 12:31:28 PM CET 2026 spawning a worker: 
+Sun Nov 29 12:31:28 PM CET 2026 start t05_vec_cot_smoke
+Sun Nov 29 12:32:47 PM CET 2026 end t05_vec_cot_smoke rc=0 79 s
+sbatch: error: Batch job submission failed: Access/permission denied
+Sun Nov 29 12:32:47 PM CET 2026 spawning a worker: 
+Sun Nov 29 12:32:47 PM CET 2026 start t10_tune_lora2
+Sun Nov 29 02:25:30 PM CET 2026 end t10_tune_lora2 rc=0 6763 s
+Sun Nov 29 02:25:30 PM CET 2026 start t20_wiki_paper
+Sun Nov 29 02:49:52 PM CET 2026 end t20_wiki_paper rc=0 1462 s
+sbatch: error: Batch job submission failed: Access/permission denied
+Sun Nov 29 03:04:52 PM CET 2026 spawning a worker: 
+Sun Nov 29 03:04:52 PM CET 2026 start t40_0_lora_2wikimultihopqa_compositional_s42
+Sun Nov 29 06:51:15 PM CET 2026 end t40_0_lora_2wikimultihopqa_compositional_s42 rc=1 13583 s
+Sun Nov 29 06:51:15 PM CET 2026 start t40_4_small_lora_popqa_s2
+Sun Nov 29 07:18:58 PM CET 2026 end t40_4_small_lora_popqa_s2 rc=0 1663 s
+Sun Nov 29 07:18:58 PM CET 2026 start t40_5_lora_wiki2026_s2
+Sun Nov 29 07:38:54 PM CET 2026 end t40_5_lora_wiki2026_s2 rc=0 1196 s
+Sun Nov 29 07:38:54 PM CET 2026 queue empty, exiting

@@ -1,0 +1,14 @@
+{
+    "model_name": "qwen2.5-1.5b-instruct",
+    "max_new_tokens": 20,
+    "dataset": "wiki2026",
+    "data_type": null,
+    "with_cot": false,
+    "sample": 300,
+    "augment_model": "qwen2.5-1.5b-instruct",
+    "num_train_epochs": 2,
+    "learning_rate": 0.0003,
+    "inference_method": "prag",
+    "lora_rank": 2,
+    "lora_alpha": 32
+}

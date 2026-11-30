@@ -1,0 +1,14 @@
+{
+    "model_name": "qwen2.5-1.5b-instruct",
+    "max_new_tokens": 128,
+    "dataset": "hotpotqa",
+    "data_type": "bridge",
+    "with_cot": true,
+    "sample": 300,
+    "augment_model": "qwen2.5-1.5b-instruct",
+    "num_train_epochs": 2,
+    "learning_rate": 0.0003,
+    "inference_method": "prag",
+    "lora_rank": 2,
+    "lora_alpha": 32
+}

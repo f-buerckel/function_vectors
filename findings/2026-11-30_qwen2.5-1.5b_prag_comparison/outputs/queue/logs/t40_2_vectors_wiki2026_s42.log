@@ -1,0 +1,48 @@
+worker 2434246 on tcml-node18, Sun Nov 29 06:34:17 PM CET 2026
+Sun Nov 29 06:34:17 PM CET 2026 job 2434246 on tcml-node18: arm=vectors wiki2026  lr=0.003 epochs=1 seed=42  root=/home/stud108/PRAG; PRAG 43d7e143383040cbe16f800cd2139575f154184b
+c3c937998d6e87447678a7a2c42118c3  /home/stud108/prag_ext/augment_wiki2026.py
+6574e8cee44d0949115065e2adbe331f  /home/stud108/prag_ext/check_ckpt.py
+a527aad29d0965e614c30a59d3eb8e5c  /home/stud108/prag_ext/check_cot_memory.py
+131809f011150b728017fffa91910269  /home/stud108/prag_ext/check_nopad.py
+d0d8ecc6796ea6132b06c21556b42464  /home/stud108/prag_ext/cmp_adapters.py
+6eb4d1e77e2eb1884eaec661d4a7da15  /home/stud108/prag_ext/control.py
+2b10203bbd949be4f525d3384ab67a0f  /home/stud108/prag_ext/encode_nopad.py
+74c13f4f17829d924228c126b9be6cc3  /home/stud108/prag_ext/launch_finals.py
+fb969b85b4aa31564764eaafed2e9154  /home/stud108/prag_ext/make_base.py
+c91a609dd606db2ed0ad148f5fc072fa  /home/stud108/prag_ext/make_small_lora_base.py
+8cb953f865cef793caaeac8a05f6a4ef  /home/stud108/prag_ext/prepare_wiki2026.py
+4d38e27416b65b42870c8e9e07eff3b5  /home/stud108/prag_ext/vectors.py
+Namespace(model_name='qwen2.5-1.5b-instruct', augment_model='qwen2.5-1.5b-instruct', dataset='wiki2026', data_type=None, with_cot=False, sample=300, num_train_epochs=1, learning_rate=0.003, max_new_tokens=20, layers=[18, 20, 22, 23, 24, 25, 26, 27], methods=['prag', 'combine'], tag='layers=18-20-22-23-24-25-26-27_lr=0.003_epoch=1')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+### Solving total ###
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 5s loss first step 2.991 last step 4.287 | prag f1 0.2857 combine f1 1.0000
+20 82s loss first step 3.054 last step 4.113 | prag f1 0.0599 combine f1 0.6046
+40 167s loss first step 2.988 last step 3.971 | prag f1 0.0659 combine f1 0.5901
+60 251s loss first step 2.903 last step 3.881 | prag f1 0.0809 combine f1 0.5737
+80 336s loss first step 3.014 last step 3.929 | prag f1 0.0947 combine f1 0.5597
+== /home/stud108/PRAG/output_vectors/layers=18-20-22-23-24-25-26-27_lr=0.003_epoch=1/wiki2026/prag/total
+em	0.03
+f1	0.1017
+prec	0.0975
+recall	0.1133
+loss_first_step	2.9980
+loss_last_step	3.9464
+
+== /home/stud108/PRAG/output_vectors/layers=18-20-22-23-24-25-26-27_lr=0.003_epoch=1/wiki2026/combine/total
+em	0.46
+f1	0.5575
+prec	0.5425
+recall	0.5945
+loss_first_step	2.9980
+loss_last_step	3.9464
+

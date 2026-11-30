@@ -1,0 +1,2 @@
+export DATA_TYPE=compositional
+bash /home/stud108/prag_ext/final.sbatch vectors 2wikimultihopqa 0.003 1 128 42 --with_cot

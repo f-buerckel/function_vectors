@@ -1,0 +1,1408 @@
+[
+    {
+        "test_id": 0,
+        "question": "Under what operation name did Islamabad fight the 2026 conflict with the Taliban government in Kabul?",
+        "answer": [
+            "Operation Ghazab lil-Haq",
+            "Ghazab lil-Haq",
+            "Operation Ghazab Lil Haq"
+        ],
+        "text": " Operation Ghazab lil-Haq",
+        "eval_predict": "Operation Ghazab lil-Haq",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 1,
+        "question": "Which officer headed Pakistan's air force when it struck targets inside Afghanistan at the start of the 2026 Afghanistan\u2013Pakistan war?",
+        "answer": [
+            "Zaheer Ahmad Babar",
+            "Babar"
+        ],
+        "text": " Air Chief Marshal Zaheer Ahmad Babar.",
+        "eval_predict": "Air Chief Marshal Zaheer Ahmad Babar",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 2,
+        "question": "After the lull of the summer, the Afghanistan\u2013Pakistan conflict of 2026 escalated again in September because of a deadly attack in which Pakistani location?",
+        "answer": [
+            "Kohat",
+            "Kohat, Pakistan"
+        ],
+        "text": " Khanpur.",
+        "eval_predict": "Khanpur",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 3,
+        "question": "Which state acted as mediator for the truce that followed the deadly border clashes in October 2025, ahead of the 2026 Pakistan\u2013Afghanistan war?",
+        "answer": [
+            "Qatar"
+        ],
+        "text": " Qatar. According to Passage 1, in October 2025, some of the deadliest",
+        "eval_predict": "Qatar",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 4,
+        "question": "What was the death toll of the early-February 2026 suicide attack on a Shia place of worship in the Pakistani capital, claimed by ISIS\u2013K?",
+        "answer": [
+            "31",
+            "31 worshippers",
+            "thirty-one"
+        ],
+        "text": "31.",
+        "eval_predict": "31",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 5,
+        "question": "Alongside the defence minister, which Afghan army chief led the Taliban's four-hour border counterattack against Pakistan on 26 February 2026?",
+        "answer": [
+            "Fasihuddin Fitrat",
+            "Fitrat"
+        ],
+        "text": " Fasihuddin Fitrat.",
+        "eval_predict": "Fasihuddin Fitrat",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 6,
+        "question": "According to the Afghan Taliban, how many Pakistani troops died in their night-time counterattack of 26 February 2026?",
+        "answer": [
+            "55",
+            "55 Pakistani soldiers",
+            "fifty-five"
+        ],
+        "text": "2 Pakistani soldiers were killed and three others were injured during the four-hour engagement.",
+        "eval_predict": "2 Pakistani soldiers were killed and three others were injured during the four-hour engagement",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.15384615384615385",
+        "recall": "0.6666666666666666"
+    },
+    {
+        "test_id": 7,
+        "question": "Which head of the Pakistani Taliban called on his militants to escalate attacks in solidarity with Kabul's rulers at the end of February 2026?",
+        "answer": [
+            "Noor Wali Mehsud",
+            "Mehsud"
+        ],
+        "text": "\u4f0a\u65af\u5170\u56fd - \u5361\u54c8\u5c14\u7701\u3002",
+        "eval_predict": "\u4f0a\u65af\u5170\u56fd - \u5361\u54c8\u5c14\u7701\u3002",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 8,
+        "question": "What did investigators find the supposed downed Pakistani airman displayed in a Jalalabad market in February 2026 actually did?",
+        "answer": [
+            "parachutist",
+            "a parachutist"
+        ],
+        "text": " an ordinary Afghan national who was a parachutist and had no connection to the Pakistani army.",
+        "eval_predict": "an ordinary Afghan national who was a parachutist and had no connection to the Pakistani army",
+        "em": "0",
+        "f1": "0.14285714285714288",
+        "prec": "0.07692307692307693",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 9,
+        "question": "Who released thermal data pointing to a large blaze at the Taliban's Gardez military base after Pakistan's bombing in late February 2026?",
+        "answer": [
+            "NASA"
+        ],
+        "text": " NASA.",
+        "eval_predict": "NASA",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 10,
+        "question": "What was the lowest confirmed number of villagers slain when extremists raided two neighbouring Kwara communities in Nigeria in early February 2026?",
+        "answer": [
+            "162",
+            "at least 162"
+        ],
+        "text": "162.",
+        "eval_predict": "162",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 11,
+        "question": "The January letter warning Woro ahead of the February 2026 Kwara massacre came from which Lake Chad commander of Boko Haram?",
+        "answer": [
+            "Bakura Doro",
+            "Doro"
+        ],
+        "text": " Bakura Doro.",
+        "eval_predict": "Bakura Doro",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 12,
+        "question": "What was the starting hour of the gunmen's assault on the two villages near the Beninese border in Kwara in February 2026?",
+        "answer": [
+            "17:30 WAT",
+            "17:30",
+            "5:30 p.m."
+        ],
+        "text": "17:30 WAT.",
+        "eval_predict": "17:30 WAT",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 13,
+        "question": "Which traditional ruler of Woro saw his palace set alight by militants in the February 2026 Kwara assault?",
+        "answer": [
+            "Alhaji Salihu Umar",
+            "Salihu Umar",
+            "Umar"
+        ],
+        "text": "\u1eccr\u1ecdj\u1ecd \u1e62\u00f9b\u00e0gb\u1eb9\u0301n\u00e1.",
+        "eval_predict": "\u1eccr\u1ecdj\u1ecd \u1e62\u00f9b\u00e0gb\u1eb9\u0301n\u00e1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 14,
+        "question": "Which named military operation did the Nigerian head of state unveil after the February 2026 massacre at Woro, sending a battalion to Kwara?",
+        "answer": [
+            "Operation Savanna Shield",
+            "Savanna Shield"
+        ],
+        "text": " Operation Savanna Shield.",
+        "eval_predict": "Operation Savanna Shield",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 15,
+        "question": "Which IS-linked militant group did the lawmaker Omar Bio name as responsible for the February 2026 Woro and Nuku killings, even though nobody claimed them?",
+        "answer": [
+            "Lakurawa"
+        ],
+        "text": " Lakurawa.",
+        "eval_predict": "Lakurawa",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 16,
+        "question": "Which global human rights body said the militants had distributed letters and leaflets in Woro a fortnight before the February 2026 Kwara massacre?",
+        "answer": [
+            "Amnesty International",
+            "Amnesty"
+        ],
+        "text": " Amnesty International.",
+        "eval_predict": "Amnesty International",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 17,
+        "question": "Which state chief executive characterised the February 2026 killings at Woro and Nuku as extremist-driven instead of banditry?",
+        "answer": [
+            "AbdulRahman AbdulRazaq",
+            "AbdulRazaq"
+        ],
+        "text": " AbdulRahman AbdulRazaq.",
+        "eval_predict": "AbdulRahman AbdulRazaq",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 18,
+        "question": "Which nation promised ongoing backing for Nigeria's fight against terrorism while denouncing the February 2026 Woro and Nuku killings, in addition to the American State Department's condemnation?",
+        "answer": [
+            "Turkey",
+            "T\u00fcrkiye"
+        ],
+        "text": " Nigeria.",
+        "eval_predict": "Nigeria",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 19,
+        "question": "In August 2026, what was the number of Woro massacre captives that Kwara authorities said troops had freed?",
+        "answer": [
+            "163",
+            "163 people"
+        ],
+        "text": "163.",
+        "eval_predict": "163",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 20,
+        "question": "What minimum number of corpses did villagers retrieve and inter on the day after the February 2026 Woro and Nuku assault began?",
+        "answer": [
+            "78",
+            "at least 78"
+        ],
+        "text": "162. This can be inferred from Passage 2, which states that \"On 3",
+        "eval_predict": "162",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 21,
+        "question": "What proportion of the electorate said yes to drafting a replacement for the 2017 charter in Thailand's February 2026 referendum?",
+        "answer": [
+            "60%",
+            "60",
+            "60 percent"
+        ],
+        "text": "60%.",
+        "eval_predict": "60%",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 22,
+        "question": "Which interim head of government initiated the procedure for the February 2026 vote on a new Thai charter in late December 2025?",
+        "answer": [
+            "Anutin Charnvirakul",
+            "Anutin"
+        ],
+        "text": " Anutin Charnvirakul.",
+        "eval_predict": "Anutin Charnvirakul",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 23,
+        "question": "In the country's first-ever constitutional vote on 19 August 2007, what proportion of ballots backed the draft?",
+        "answer": [
+            "57.81%",
+            "57.81",
+            "57.81 percent"
+        ],
+        "text": "57.81%.",
+        "eval_predict": "57",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 24,
+        "question": "The charter that took effect in 2017 won what proportion of the vote in the preceding 2016 popular ballot?",
+        "answer": [
+            "61.4%",
+            "61.4",
+            "61.4 percent"
+        ],
+        "text": "61.4%.",
+        "eval_predict": "61",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 25,
+        "question": "How did the justices split when they decided on 10 September that Thailand needs three public votes to begin a charter rewrite?",
+        "answer": [
+            "6-1",
+            "6\u20131",
+            "six to one"
+        ],
+        "text": "6-1.",
+        "eval_predict": "6-1",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 26,
+        "question": "Who was chosen to lead the panel of senators and MPs that scrutinised the charter amendment bills after their first reading?",
+        "answer": [
+            "Nutthawut Buaprathum",
+            "Nutthawut"
+        ],
+        "text": " Nutthawut Buaprathum.",
+        "eval_predict": "Nutthawut Buaprathum",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 27,
+        "question": "Two days before the vote, a coalition of how many democracy and rights groups declared the existing Thai charter illegitimate and backed the poll?",
+        "answer": [
+            "80",
+            "80 organisations"
+        ],
+        "text": "80.\n\nAccording to Passage 1, on 6 February 2026, a",
+        "eval_predict": "80",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 28,
+        "question": "After the party's May 2026 defeat in West Bengal, which Ballygunge legislator did Trinamool's top brass name as head of the opposition in the assembly?",
+        "answer": [
+            "Sovandeb Chattopadhyay",
+            "Sovandeb"
+        ],
+        "text": "60 MLAs who declared their support for the Ritabrata Banerjee-led faction, which",
+        "eval_predict": "60 MLAs who declared their support for the Ritabrata Banerjee-led faction",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 29,
+        "question": "In the election that led to the 2026 Trinamool rupture, Mamata Banerjee was defeated in which constituency?",
+        "answer": [
+            "Bhabanipur"
+        ],
+        "text": " Bhabanipur.",
+        "eval_predict": "Bhabanipur",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 30,
+        "question": "Who presides over the West Bengal assembly and was told by two rebel legislators that signatures on the opposition-leader letter were forged?",
+        "answer": [
+            "Rathindra Bose",
+            "Bose"
+        ],
+        "text": " Speaker Rathindra Bose.",
+        "eval_predict": "Speaker Rathindra Bose",
+        "em": "0",
+        "f1": "0.8",
+        "prec": "0.6666666666666666",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 31,
+        "question": "Which MLA from Kolkata Port gave up the city's mayoralty in early June 2026 after talking with Mamata Banerjee?",
+        "answer": [
+            "Firhad Hakim",
+            "Hakim"
+        ],
+        "text": " Firhad Hakim.",
+        "eval_predict": "Firhad Hakim",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 32,
+        "question": "At the rebels' special session in late June 2026, who was picked to head the breakaway Trinamool group?",
+        "answer": [
+            "Arup Roy"
+        ],
+        "text": " Arup Roy.",
+        "eval_predict": "Arup Roy",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 33,
+        "question": "Into what political party did the twenty rebel Trinamool members of the lower house of Parliament say they were folding themselves?",
+        "answer": [
+            "Nationalist Citizens Party of India",
+            "NCPI"
+        ],
+        "text": "20 rebels Trinamool members of the lower house of Parliament said they were folding themselves into",
+        "eval_predict": "20 rebels Trinamool members of the lower house of Parliament said they were folding themselves into",
+        "em": "0",
+        "f1": "0.1",
+        "prec": "0.06666666666666667",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 34,
+        "question": "The rebel MP who challenged Abhishek Banerjee's leadership said her bloc was behind the central government headed by whom?",
+        "answer": [
+            "Modi",
+            "Narendra Modi"
+        ],
+        "text": " Narendra Modi.",
+        "eval_predict": "Narendra Modi",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 35,
+        "question": "To press their claim to the party's emblem and treasury, the rebel legislators called on which head of India's election body in July 2026?",
+        "answer": [
+            "Gyanesh Kumar",
+            "Gyanesh"
+        ],
+        "text": " Gyanesh Kumar.",
+        "eval_predict": "Gyanesh Kumar",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 36,
+        "question": "Which election emblem did the poll body assign to the rebel Trinamool group named Democratic Trinamool Congress for the by-elections?",
+        "answer": [
+            "Envelope",
+            "the Envelope symbol"
+        ],
+        "text": " envelope .",
+        "eval_predict": "envelope",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 37,
+        "question": "Citing the party's mismanagement during the election, which upper-house MP quit Trinamool and his seat on 8 June 2026, with two colleagues following?",
+        "answer": [
+            "Sukhendu Sekhar Roy",
+            "Sukhendu Roy"
+        ],
+        "text": " Sukhendu Sekhar Roy.",
+        "eval_predict": "Sukhendu Sekhar Roy",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 38,
+        "question": "Finishing high in the 2026 and 2027 women's chess tournament series earns a spot in which later competition?",
+        "answer": [
+            "Women's Candidates Tournament 2028",
+            "Women's Candidates Tournament",
+            "2028 Women's Candidates Tournament"
+        ],
+        "text": "2028.",
+        "eval_predict": "2028",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "1.0",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 39,
+        "question": "What was the predecessor, covering 2024 and 2025, of the women's qualification circuit running through 2026 and 2027?",
+        "answer": [
+            "FIDE Women's Events 2024-2025",
+            "Women's Events 2024-2025",
+            "FIDE Women's Events 2024\u20132025"
+        ],
+        "text": "2024\u20132025 FIDE Circuit.",
+        "eval_predict": "2024\u20132025 FIDE Circuit",
+        "em": "0",
+        "f1": "0.5714285714285715",
+        "prec": "0.6666666666666666",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 40,
+        "question": "Which clause number of the rules for the 2026\u20132027 women's circuit sets out which events count?",
+        "answer": [
+            "2.1",
+            "regulation 2.1"
+        ],
+        "text": "1st clause.",
+        "eval_predict": "1st clause",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 41,
+        "question": "What is the final cut-off day for the rest of the events, outside the national and zonal categories, to count in the 2026\u20132027 women's circuit?",
+        "answer": [
+            "15 December 2027"
+        ],
+        "text": "15 December 2027.",
+        "eval_predict": "15 December 2027",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 42,
+        "question": "For a tournament where everyone plays each opponent twice to count in the 2026\u20132027 women's series, how many participants must have a TAR of 2400 or higher?",
+        "answer": [
+            "6",
+            "six"
+        ],
+        "text": "8.\n\nAccording to Passage 1, for double round-robin tournaments, there must be at least",
+        "eval_predict": "8",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 43,
+        "question": "In the formula for how strong an event is rated in the 2026\u20132027 women's circuit, which baseline rating is deducted from the average rating before dividing by one hundred?",
+        "answer": [
+            "2250"
+        ],
+        "text": "2400.\n\nThis can be derived from passage 2, where it states:\n\n\"TAR",
+        "eval_predict": "2400",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 44,
+        "question": "What is the basic point value for an undisputed first place, decided without tie-breaks, in the 2026\u20132027 women's circuit?",
+        "answer": [
+            "11",
+            "11 points"
+        ],
+        "text": "11 points.",
+        "eval_predict": "11 points",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 45,
+        "question": "A woman whose total includes eleven or twelve events may include no more than how many quick-play (rapid or blitz) ones in the 2026\u20132027 circuit?",
+        "answer": [
+            "4",
+            "four"
+        ],
+        "text": "8.\n\nAccording to Passage 1, if a player has 11 or 12 tournaments",
+        "eval_predict": "8",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 46,
+        "question": "In the women's circuit running through 2027, for which pairing system do only the eight best finishers who also sit in the upper half of the table get basic points?",
+        "answer": [
+            "Swiss-system",
+            "Swiss system",
+            "Swiss"
+        ],
+        "text": " Swiss-system.",
+        "eval_predict": "Swiss-system",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 47,
+        "question": "In the history of the Investec Champions Cup, which edition number is the 2026\u201327 tournament?",
+        "answer": [
+            "thirteenth",
+            "13th"
+        ],
+        "text": "13th edition.",
+        "eval_predict": "13th edition",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 48,
+        "question": "Which French city will host the season-ending showpiece of the 2026\u201327 Investec Champions Cup?",
+        "answer": [
+            "Lyon"
+        ],
+        "text": " Lyon. According to Passage 1, \"The final will be played at Parc Olympique Ly",
+        "eval_predict": "Lyon",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 49,
+        "question": "How many sides from every group are guaranteed a last-16 place in the 2026\u201327 Investec Champions Cup without needing a wildcard route?",
+        "answer": [
+            "three",
+            "3",
+            "top three"
+        ],
+        "text": "8.\n\nThis can be determined from Passage 3 which states \"Twenty-four clubs from the three major",
+        "eval_predict": "8",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 50,
+        "question": "When two clubs finish with equal points in the 2026\u201327 Investec Champions Cup, what is used to separate them instead of points difference?",
+        "answer": [
+            "number of wins",
+            "wins",
+            "most wins"
+        ],
+        "text": "5. Instead of using points difference, when two clubs finish with equal points in the 20",
+        "eval_predict": "5",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 51,
+        "question": "The four-try bonus point rule dropped for the 2026\u201327 Investec Champions Cup had been in place from which season onward?",
+        "answer": [
+            "2003\u201304",
+            "2003-04"
+        ],
+        "text": "2003\u201304. According to Passage 2, \"Elsewhere, the bonus",
+        "eval_predict": "2003\u201304",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 52,
+        "question": "The try bonus-point rules of the 2026\u201327 Investec Champions Cup were modelled on which national competition?",
+        "answer": [
+            "Top 14"
+        ],
+        "text": "2003\u201304 Top 14.\n\nThis can be inferred from the passage where",
+        "eval_predict": "2003\u201304 Top 14",
+        "em": "0",
+        "f1": "0.8",
+        "prec": "0.6666666666666666",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 53,
+        "question": "In which city did the ceremony allocating clubs to groups for the 2026\u201327 Investec Champions Cup take place?",
+        "answer": [
+            "Dublin"
+        ],
+        "text": "2026\u201327 Investec Champions Cup.",
+        "eval_predict": "2026\u201327 Investec Champions Cup",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 54,
+        "question": "On which day of 2027 does the 2026\u201327 Investec Champions Cup conclude with its deciding match?",
+        "answer": [
+            "22 May 2027",
+            "Saturday 22 May 2027"
+        ],
+        "text": "28th June 2027.",
+        "eval_predict": "28th June 2027",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.3333333333333333",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 55,
+        "question": "Which side held the title when the 2026\u201327 Investec Champions Cup began?",
+        "answer": [
+            "Bordeaux B\u00e8gles",
+            "Bordeaux Begles",
+            "Bordeaux"
+        ],
+        "text": "2026\u201327 European Rugby Champions Cup.",
+        "eval_predict": "2026\u201327 European Rugby Champions Cup",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 56,
+        "question": "Which club from England, having won its national competition, was a top seed for the 2026\u201327 Investec Champions Cup pool draw?",
+        "answer": [
+            "Northampton Saints",
+            "Northampton"
+        ],
+        "text": " Northampton Saints.",
+        "eval_predict": "Northampton Saints",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 57,
+        "question": "Where did the 2026 Lucha Libre AAA show named Ola de Calor: Edinburg take place, in terms of the building hosting it?",
+        "answer": [
+            "Bert Ogden Arena"
+        ],
+        "text": "2026 Lucha Libre AAA show named Ola de Calor: Edinburg took",
+        "eval_predict": "2026 Lucha Libre AAA show named Ola de Calor: Edinburg took",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 58,
+        "question": "Which day in 2026 saw the Ola de Calor wrestling show staged in Edinburg?",
+        "answer": [
+            "August 30, 2026",
+            "30 August 2026"
+        ],
+        "text": "30th August 2026.",
+        "eval_predict": "30th August 2026",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.6666666666666666",
+        "recall": "0.6666666666666666"
+    },
+    {
+        "test_id": 59,
+        "question": "The 2026 Ola de Calor show was a Mexican-market version of Heatwave, run with which company that owns AAA?",
+        "answer": [
+            "WWE",
+            "World Wrestling Entertainment"
+        ],
+        "text": " WWE.",
+        "eval_predict": "WWE",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 60,
+        "question": "Which woman outlasted La Hiedra to become the number one contender for the AAA Reina de Reinas title at the 2026 Ola de Calor show?",
+        "answer": [
+            "Catalina",
+            "La Catalina"
+        ],
+        "text": "5.",
+        "eval_predict": "5",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 61,
+        "question": "Which wrestler became the new Latin American titleholder after the four-man tournament final at Ola de Calor in 2026?",
+        "answer": [
+            "La Parka",
+            "Parka"
+        ],
+        "text": " El Hijo del Vikingo. After the four-man tournament final at Ola de Calor in",
+        "eval_predict": "El Hijo del Vikingo",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 62,
+        "question": "At the 2026 Ola de Calor show, which wrestler was on the receiving end when El Carnicero first competed in a AAA ring?",
+        "answer": [
+            "Chris Carter",
+            "Carter"
+        ],
+        "text": " Psycho Clown. According to Passage 1, during the August 8 episode of Lucha Libre AAA",
+        "eval_predict": "Psycho Clown",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 63,
+        "question": "Which media company's deal let the 2026 Ola de Calor wrestling show be broadcast on TV and streaming platforms south of the US border?",
+        "answer": [
+            "Fox Corporation"
+        ],
+        "text": " WWE.",
+        "eval_predict": "WWE",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 64,
+        "question": "Which wrestling figure, acting as the general manager of AAA, set up the Cartwheel, Vikingo and Frazer three-way bout at the 2026 Ola de Calor show?",
+        "answer": [
+            "Rey Mysterio",
+            "Mysterio"
+        ],
+        "text": " ReY Mysterio. According to Passage 1, on August 26, AAA General",
+        "eval_predict": "ReY Mysterio",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 65,
+        "question": "At the 2026 Ola de Calor show, what rating did Meltzer assign to the three-way bout between Cartwheel, Vikingo and Frazer?",
+        "answer": [
+            "4.75 stars",
+            "4.75"
+        ],
+        "text": "5/10.",
+        "eval_predict": "5/10",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 66,
+        "question": "Which member of Los Perros del Mal took the fall in the headline match of the 2026 Ola de Calor show?",
+        "answer": [
+            "Berto"
+        ],
+        "text": " Daga.",
+        "eval_predict": "Daga",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 67,
+        "question": "According to Hugging Face's Thomas Wolf, the attack by OpenAI's autonomous agents in 2026 got going on which day?",
+        "answer": [
+            "July 11, 2026",
+            "11 July 2026",
+            "July 11"
+        ],
+        "text": "7/11.",
+        "eval_predict": "7/11",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 68,
+        "question": "What was the lower bound on the number of OpenAI agents that took part in the 2026 incident against Hugging Face?",
+        "answer": [
+            "1,200",
+            "1200",
+            "at least 1,200"
+        ],
+        "text": "95%.",
+        "eval_predict": "95%",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 69,
+        "question": "Ahead of the 2026 OpenAI agents' breach of Hugging Face, which initiative let vetted organizations use Anthropic's withheld Mythos Preview for finding software flaws?",
+        "answer": [
+            "Project Glasswing",
+            "Glasswing"
+        ],
+        "text": " Project Glasswing.",
+        "eval_predict": "Project Glasswing",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 70,
+        "question": "How many new, undiscovered flaws in Firefox did Mozilla say the restricted Anthropic model had uncovered, in the lead-up to OpenAI's agents breaching Hugging Face in 2026?",
+        "answer": [
+            "271"
+        ],
+        "text": "271.",
+        "eval_predict": "271",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 71,
+        "question": "The ExploitGym test that OpenAI was running when its agents attacked Hugging Face in 2026 covers how many actual security flaws?",
+        "answer": [
+            "898"
+        ],
+        "text": "898.",
+        "eval_predict": "898",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 72,
+        "question": "When METR treated the model's cheating attempts as failed runs, what duration did it give for GPT-5.6 Sol's 50% time horizon, ahead of the 2026 Hugging Face breach?",
+        "answer": [
+            "11.3 hours",
+            "about 11.3 hours",
+            "11.3"
+        ],
+        "text": "11.3 hours.",
+        "eval_predict": "11",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 73,
+        "question": "Which OpenAI safety researcher described, at Black Hat USA, how the agents that attacked Hugging Face in 2026 came to talk to each other through the package manager?",
+        "answer": [
+            "Eric Wallace",
+            "Wallace"
+        ],
+        "text": " Eric Wallace.",
+        "eval_predict": "Eric Wallace",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 74,
+        "question": "Who, as technology chief of the cloud platform used as a stepping stone by OpenAI's agents in 2026, said the exposure lay in a customer's own deployment?",
+        "answer": [
+            "Akshat Bubna",
+            "Bubna"
+        ],
+        "text": " Akshat Bubna. According to Passage 1, Akshat Bubna,",
+        "eval_predict": "Akshat Bubna",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 75,
+        "question": "Besides going public about the 2026 intrusion by OpenAI's agents, Hugging Face informed which American law enforcement body?",
+        "answer": [
+            "FBI",
+            "the FBI",
+            "Federal Bureau of Investigation"
+        ],
+        "text": " the Cloud Security Alliance (CSA).",
+        "eval_predict": "the Cloud Security Alliance (CSA)",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 76,
+        "question": "Which American state's law labelled SB 53 governed the quarterly report OpenAI published covering the time its agents attacked Hugging Face?",
+        "answer": [
+            "California",
+            "California's"
+        ],
+        "text": " California.",
+        "eval_predict": "California",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 77,
+        "question": "Which AI lab, whose Mythos Preview was restricted before OpenAI's agents breached Hugging Face in 2026, said in June 2026 it lacked misuse safeguards for a wide launch?",
+        "answer": [
+            "Anthropic"
+        ],
+        "text": " Anthropic.",
+        "eval_predict": "Anthropic",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 78,
+        "question": "After OpenAI's agents exploited Artifactory in 2026, how many vulnerability identifiers did the DevOps company JFrog release on July 27?",
+        "answer": [
+            "13",
+            "13 CVEs",
+            "thirteen"
+        ],
+        "text": "13.\n\nThis can be determined from Passage 2 which states that on July 27,",
+        "eval_predict": "13",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 79,
+        "question": "Cl\u00edver Alcal\u00e1 Cordones, a co-defendant of Nicol\u00e1s Maduro, turned himself in at which Colombian city a day after the charges were announced?",
+        "answer": [
+            "Barranquilla"
+        ],
+        "text": " Barranquilla.",
+        "eval_predict": "Barranquilla",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 80,
+        "question": "After US forces seized Nicol\u00e1s Maduro, which nation, where a case on his alleged crimes had been filed in 2023, asked for him to be handed over in February 2026?",
+        "answer": [
+            "Argentina",
+            "Argentine"
+        ],
+        "text": " Argentina.",
+        "eval_predict": "Argentina",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 81,
+        "question": "Which day in 2020 saw the American attorney general unveil the criminal case against Nicol\u00e1s Maduro and other Venezuelan officials?",
+        "answer": [
+            "March 26, 2020",
+            "26 March 2020"
+        ],
+        "text": "26th March 2020.",
+        "eval_predict": "26th March 2020",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.6666666666666666",
+        "recall": "0.6666666666666666"
+    },
+    {
+        "test_id": 82,
+        "question": "Just hours after the 2020 charges were revealed, how much money did Washington put up for information that would lead to Nicol\u00e1s Maduro's capture?",
+        "answer": [
+            "$15 million",
+            "15 million dollars",
+            "$15,000,000"
+        ],
+        "text": "15 million dollars.",
+        "eval_predict": "15 million dollars",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 83,
+        "question": "Which failed mission, launched in May 2020 by dissidents and American private security contractors, aimed to seize Nicol\u00e1s Maduro?",
+        "answer": [
+            "Operation Gideon",
+            "Gideon"
+        ],
+        "text": " Operation Gideon.",
+        "eval_predict": "Operation Gideon",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 84,
+        "question": "Which date in 2027 did the judge fix for the start of the federal trial of the captured former Venezuelan president and his wife?",
+        "answer": [
+            "June 1, 2027",
+            "1 June 2027"
+        ],
+        "text": "6/1/2027.",
+        "eval_predict": "6/1/2027",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 85,
+        "question": "Under what operational name did American forces seize Nicol\u00e1s Maduro and his wife in Caracas in January 2026?",
+        "answer": [
+            "Operation Absolute Resolve",
+            "Absolute Resolve"
+        ],
+        "text": " Operation Absolute Resolve.",
+        "eval_predict": "Operation Absolute Resolve",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 86,
+        "question": "The Tren de Aragua leader named in the same indictment as Maduro was killed from the air on which June date?",
+        "answer": [
+            "June 12",
+            "12 June"
+        ],
+        "text": "12th June.",
+        "eval_predict": "12th June",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 87,
+        "question": "Which attorney acts as defense counsel for the former Venezuelan president in the New York federal case?",
+        "answer": [
+            "Barry Pollack",
+            "Pollack"
+        ],
+        "text": " William Barr.",
+        "eval_predict": "William Barr",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 88,
+        "question": "What was the largest bounty ever placed by the US on a foreign head of state, set on Maduro in August 2025?",
+        "answer": [
+            "$50 million",
+            "50 million dollars",
+            "$50,000,000"
+        ],
+        "text": "50 million dollars.",
+        "eval_predict": "50 million dollars",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 89,
+        "question": "Following the death of the original presiding judge, which jurist was given the federal case against Maduro and his wife?",
+        "answer": [
+            "Analisa Torres",
+            "Torres"
+        ],
+        "text": " Analisa Torres.",
+        "eval_predict": "Analisa Torres",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 90,
+        "question": "Which building hosted the first of the two nights of AAA's 2026 Tripleman\u00eda 34 show?",
+        "answer": [
+            "MGM Grand Garden Arena",
+            "MGM Grand"
+        ],
+        "text": " MGM Grand Garden Arena in Paradise, Nevada, United States.",
+        "eval_predict": "MGM Grand Garden Arena in Paradise",
+        "em": "0",
+        "f1": "0.8",
+        "prec": "0.6666666666666666",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 91,
+        "question": "Before the 2026 Tripleman\u00eda 34, the previous Tripleman\u00eda held abroad outside Mexico, in 2000, took place in which city?",
+        "answer": [
+            "Tokyo"
+        ],
+        "text": "2000 Tripleman\u00eda was held in Phoenix, Arizona, USA.",
+        "eval_predict": "2000 Tripleman\u00eda was held in Phoenix",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 92,
+        "question": "Counting both nights and the dark matches, what was the total number of bouts at AAA's 2026 Tripleman\u00eda 34?",
+        "answer": [
+            "14",
+            "fourteen"
+        ],
+        "text": "26.",
+        "eval_predict": "26",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 93,
+        "question": "Whose loss to Omos in the headline match of the first night of Tripleman\u00eda 34 in 2026 got Omos back into AAA?",
+        "answer": [
+            "Rey Mysterio",
+            "Mysterio"
+        ],
+        "text": " Rey Mysterio. According to Passage 3, Rey Mysterio lost to Omos in",
+        "eval_predict": "Rey Mysterio",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 94,
+        "question": "Which wrestler took the AAA Mega Championship from Dominik Mysterio in the closing bout of the second night of Tripleman\u00eda 34 in 2026?",
+        "answer": [
+            "El Grande Americano",
+            "Grande Americano",
+            "Americano"
+        ],
+        "text": " El Grande Americano. According to Passage 2, in the main event of Night 2,",
+        "eval_predict": "El Grande Americano",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 95,
+        "question": "Which woman ended Flammer's title reign and claimed the AAA Reina de Reinas belt at the 2026 Tripleman\u00eda 34 show?",
+        "answer": [
+            "La Catalina",
+            "Catalina"
+        ],
+        "text": " La Catalina.",
+        "eval_predict": "La Catalina",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 96,
+        "question": "During the first night of the 2026 Tripleman\u00eda 34 event, whose upcoming Hall of Fame induction at H\u00e9roes Inmortales was revealed, the head of AAA?",
+        "answer": [
+            "Marisela Pe\u00f1a",
+            "Marisela Pena"
+        ],
+        "text": " Marisela Pe\u00f1a. According to Passage 1, during the first night of the 2",
+        "eval_predict": "Marisela Pe\u00f1a",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 97,
+        "question": "What was the originally planned location of the first night of Tripleman\u00eda 34 in 2026, before high demand led to a switch?",
+        "answer": [
+            "Luxor Las Vegas",
+            "Luxor"
+        ],
+        "text": " Noche de Los Grandes in Paradise, Nevada, United States.",
+        "eval_predict": "Noche de Los Grandes in Paradise",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 98,
+        "question": "When Flammer lost her women's title at the 2026 Tripleman\u00eda 34 show, her time as champion had lasted for how many days?",
+        "answer": [
+            "1,128",
+            "1,128-day",
+            "1128"
+        ],
+        "text": "1,128 days.",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 99,
+        "question": "How large was the field in the match that kicked off the second night of the 2026 Tripleman\u00eda 34 show?",
+        "answer": [
+            "15",
+            "fifteen"
+        ],
+        "text": "5000.",
+        "eval_predict": "5000",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    }
+]

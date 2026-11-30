@@ -1,0 +1,278 @@
+Sun Nov 29 10:21:34 AM CET 2026 job 2433677 on tcml-node18: arm=vectors settings='0.0003:1 0.001:1 0.003:1 0.0003:2 0.001:2 0.003:2'; PRAG 43d7e143383040cbe16f800cd2139575f154184b
+6574e8cee44d0949115065e2adbe331f  /home/stud108/prag_ext/check_ckpt.py
+a527aad29d0965e614c30a59d3eb8e5c  /home/stud108/prag_ext/check_cot_memory.py
+131809f011150b728017fffa91910269  /home/stud108/prag_ext/check_nopad.py
+d0d8ecc6796ea6132b06c21556b42464  /home/stud108/prag_ext/cmp_adapters.py
+2b10203bbd949be4f525d3384ab67a0f  /home/stud108/prag_ext/encode_nopad.py
+c91a609dd606db2ed0ad148f5fc072fa  /home/stud108/prag_ext/make_small_lora_base.py
+4d38e27416b65b42870c8e9e07eff3b5  /home/stud108/prag_ext/vectors.py
+Namespace(model_name='qwen2.5-1.5b-instruct', augment_model='qwen2.5-1.5b-instruct', dataset='complexwebquestions', data_type=None, with_cot=False, sample=300, num_train_epochs=1, learning_rate=0.0003, max_new_tokens=20, layers=[18, 20, 22, 23, 24, 25, 26, 27], methods=['prag', 'combine'], tag='layers=18-20-22-23-24-25-26-27_lr=0.0003_epoch=1')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+### Solving total ###
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 6s loss first step 2.713 last step 3.959 | prag f1 0.0000 combine f1 0.0000
+20 85s loss first step 2.819 last step 4.124 | prag f1 0.2200 combine f1 0.3730
+40 166s loss first step 2.807 last step 4.099 | prag f1 0.2747 combine f1 0.3620
+60 246s loss first step 2.805 last step 4.085 | prag f1 0.2734 combine f1 0.3740
+80 326s loss first step 2.826 last step 4.106 | prag f1 0.2841 combine f1 0.3772
+100 406s loss first step 2.836 last step 4.123 | prag f1 0.2810 combine f1 0.3611
+120 489s loss first step 2.840 last step 4.116 | prag f1 0.2522 combine f1 0.3317
+140 574s loss first step 2.839 last step 4.116 | prag f1 0.2557 combine f1 0.3289
+160 656s loss first step 2.842 last step 4.121 | prag f1 0.2727 combine f1 0.3170
+180 738s loss first step 2.828 last step 4.116 | prag f1 0.2735 combine f1 0.3078
+200 821s loss first step 2.821 last step 4.117 | prag f1 0.2773 combine f1 0.2989
+220 903s loss first step 2.824 last step 4.122 | prag f1 0.2718 combine f1 0.2891
+240 985s loss first step 2.817 last step 4.124 | prag f1 0.2742 combine f1 0.2891
+260 1067s loss first step 2.817 last step 4.126 | prag f1 0.2707 combine f1 0.2752
+280 1154s loss first step 2.811 last step 4.125 | prag f1 0.2731 combine f1 0.2877
+== /home/stud108/PRAG/output_vectors/layers=18-20-22-23-24-25-26-27_lr=0.0003_epoch=1/complexwebquestions/prag/total
+em	0.1833
+f1	0.268
+prec	0.2698
+recall	0.2886
+loss_first_step	2.8068
+loss_last_step	4.1307
+
+== /home/stud108/PRAG/output_vectors/layers=18-20-22-23-24-25-26-27_lr=0.0003_epoch=1/complexwebquestions/combine/total
+em	0.1833
+f1	0.2795
+prec	0.2977
+recall	0.2973
+loss_first_step	2.8068
+loss_last_step	4.1307
+
+setting 0.0003:1 done in 1254 s
+Namespace(model_name='qwen2.5-1.5b-instruct', augment_model='qwen2.5-1.5b-instruct', dataset='complexwebquestions', data_type=None, with_cot=False, sample=300, num_train_epochs=1, learning_rate=0.001, max_new_tokens=20, layers=[18, 20, 22, 23, 24, 25, 26, 27], methods=['prag', 'combine'], tag='layers=18-20-22-23-24-25-26-27_lr=0.001_epoch=1')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+### Solving total ###
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 6s loss first step 2.713 last step 3.842 | prag f1 0.0000 combine f1 0.0000
+20 85s loss first step 2.819 last step 4.003 | prag f1 0.2438 combine f1 0.3730
+40 164s loss first step 2.807 last step 3.980 | prag f1 0.2869 combine f1 0.3620
+60 242s loss first step 2.805 last step 3.966 | prag f1 0.2816 combine f1 0.3740
+80 321s loss first step 2.826 last step 3.987 | prag f1 0.2902 combine f1 0.3772
+100 399s loss first step 2.836 last step 4.004 | prag f1 0.2859 combine f1 0.3611
+120 481s loss first step 2.840 last step 3.998 | prag f1 0.2577 combine f1 0.3317
+140 560s loss first step 2.839 last step 3.997 | prag f1 0.2675 combine f1 0.3289
+160 640s loss first step 2.842 last step 4.002 | prag f1 0.2831 combine f1 0.3170
+180 722s loss first step 2.828 last step 3.997 | prag f1 0.2827 combine f1 0.3078
+200 802s loss first step 2.821 last step 3.998 | prag f1 0.2856 combine f1 0.2995
+220 882s loss first step 2.824 last step 4.004 | prag f1 0.2789 combine f1 0.2896
+240 960s loss first step 2.817 last step 4.006 | prag f1 0.2806 combine f1 0.2879
+260 1041s loss first step 2.817 last step 4.007 | prag f1 0.2766 combine f1 0.2741
+280 1127s loss first step 2.811 last step 4.007 | prag f1 0.2786 combine f1 0.2867
+== /home/stud108/PRAG/output_vectors/layers=18-20-22-23-24-25-26-27_lr=0.001_epoch=1/complexwebquestions/prag/total
+em	0.1867
+f1	0.2732
+prec	0.274
+recall	0.2986
+loss_first_step	2.8068
+loss_last_step	4.0122
+
+== /home/stud108/PRAG/output_vectors/layers=18-20-22-23-24-25-26-27_lr=0.001_epoch=1/complexwebquestions/combine/total
+em	0.1833
+f1	0.2785
+prec	0.2966
+recall	0.2964
+loss_first_step	2.8068
+loss_last_step	4.0122
+
+setting 0.001:1 done in 1231 s
+Namespace(model_name='qwen2.5-1.5b-instruct', augment_model='qwen2.5-1.5b-instruct', dataset='complexwebquestions', data_type=None, with_cot=False, sample=300, num_train_epochs=1, learning_rate=0.003, max_new_tokens=20, layers=[18, 20, 22, 23, 24, 25, 26, 27], methods=['prag', 'combine'], tag='layers=18-20-22-23-24-25-26-27_lr=0.003_epoch=1')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+### Solving total ###
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 6s loss first step 2.713 last step 3.578 | prag f1 0.0000 combine f1 0.0000
+20 86s loss first step 2.819 last step 3.729 | prag f1 0.3064 combine f1 0.3873
+40 162s loss first step 2.807 last step 3.710 | prag f1 0.3344 combine f1 0.3693
+60 238s loss first step 2.805 last step 3.696 | prag f1 0.3131 combine f1 0.3669
+80 310s loss first step 2.826 last step 3.718 | prag f1 0.3140 combine f1 0.3719
+100 385s loss first step 2.836 last step 3.734 | prag f1 0.3149 combine f1 0.3568
+120 464s loss first step 2.840 last step 3.728 | prag f1 0.2819 combine f1 0.3391
+140 539s loss first step 2.839 last step 3.728 | prag f1 0.2832 combine f1 0.3369
+160 616s loss first step 2.842 last step 3.734 | prag f1 0.2968 combine f1 0.3240
+180 694s loss first step 2.828 last step 3.729 | prag f1 0.2930 combine f1 0.3084
+200 772s loss first step 2.821 last step 3.730 | prag f1 0.2949 combine f1 0.3011
+220 847s loss first step 2.824 last step 3.735 | prag f1 0.2886 combine f1 0.2973
+240 923s loss first step 2.817 last step 3.737 | prag f1 0.2903 combine f1 0.3024
+260 1000s loss first step 2.817 last step 3.739 | prag f1 0.2857 combine f1 0.2900
+280 1080s loss first step 2.811 last step 3.739 | prag f1 0.2895 combine f1 0.2991
+== /home/stud108/PRAG/output_vectors/layers=18-20-22-23-24-25-26-27_lr=0.003_epoch=1/complexwebquestions/prag/total
+em	0.1933
+f1	0.2851
+prec	0.2851
+recall	0.3148
+loss_first_step	2.8068
+loss_last_step	3.7439
+
+== /home/stud108/PRAG/output_vectors/layers=18-20-22-23-24-25-26-27_lr=0.003_epoch=1/complexwebquestions/combine/total
+em	0.1967
+f1	0.2901
+prec	0.3121
+recall	0.3012
+loss_first_step	2.8068
+loss_last_step	3.7439
+
+setting 0.003:1 done in 1174 s
+Namespace(model_name='qwen2.5-1.5b-instruct', augment_model='qwen2.5-1.5b-instruct', dataset='complexwebquestions', data_type=None, with_cot=False, sample=300, num_train_epochs=2, learning_rate=0.0003, max_new_tokens=20, layers=[18, 20, 22, 23, 24, 25, 26, 27], methods=['prag', 'combine'], tag='layers=18-20-22-23-24-25-26-27_lr=0.0003_epoch=2')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+### Solving total ###
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 8s loss first step 2.713 last step 3.900 | prag f1 0.0000 combine f1 0.0000
+20 134s loss first step 2.819 last step 4.063 | prag f1 0.2438 combine f1 0.3730
+40 260s loss first step 2.807 last step 4.039 | prag f1 0.2869 combine f1 0.3620
+60 385s loss first step 2.805 last step 4.024 | prag f1 0.2816 combine f1 0.3740
+80 510s loss first step 2.826 last step 4.046 | prag f1 0.2902 combine f1 0.3772
+100 637s loss first step 2.836 last step 4.063 | prag f1 0.2859 combine f1 0.3611
+120 767s loss first step 2.840 last step 4.056 | prag f1 0.2564 combine f1 0.3317
+140 895s loss first step 2.839 last step 4.056 | prag f1 0.2663 combine f1 0.3289
+160 1022s loss first step 2.842 last step 4.061 | prag f1 0.2820 combine f1 0.3170
+180 1150s loss first step 2.828 last step 4.056 | prag f1 0.2818 combine f1 0.3078
+200 1277s loss first step 2.821 last step 4.057 | prag f1 0.2848 combine f1 0.2995
+220 1404s loss first step 2.824 last step 4.062 | prag f1 0.2786 combine f1 0.2896
+240 1532s loss first step 2.817 last step 4.064 | prag f1 0.2804 combine f1 0.2879
+260 1662s loss first step 2.817 last step 4.066 | prag f1 0.2764 combine f1 0.2741
+280 1797s loss first step 2.811 last step 4.066 | prag f1 0.2784 combine f1 0.2867
+== /home/stud108/PRAG/output_vectors/layers=18-20-22-23-24-25-26-27_lr=0.0003_epoch=2/complexwebquestions/prag/total
+em	0.1867
+f1	0.273
+prec	0.2742
+recall	0.2953
+loss_first_step	2.8068
+loss_last_step	4.0708
+
+== /home/stud108/PRAG/output_vectors/layers=18-20-22-23-24-25-26-27_lr=0.0003_epoch=2/complexwebquestions/combine/total
+em	0.1833
+f1	0.2785
+prec	0.2966
+recall	0.2964
+loss_first_step	2.8068
+loss_last_step	4.0708
+
+setting 0.0003:2 done in 1948 s
+Namespace(model_name='qwen2.5-1.5b-instruct', augment_model='qwen2.5-1.5b-instruct', dataset='complexwebquestions', data_type=None, with_cot=False, sample=300, num_train_epochs=2, learning_rate=0.001, max_new_tokens=20, layers=[18, 20, 22, 23, 24, 25, 26, 27], methods=['prag', 'combine'], tag='layers=18-20-22-23-24-25-26-27_lr=0.001_epoch=2')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+### Solving total ###
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 10s loss first step 2.713 last step 3.673 | prag f1 0.0000 combine f1 0.0000
+20 135s loss first step 2.819 last step 3.828 | prag f1 0.2653 combine f1 0.3873
+40 259s loss first step 2.807 last step 3.807 | prag f1 0.3125 combine f1 0.3693
+60 383s loss first step 2.805 last step 3.793 | prag f1 0.2988 combine f1 0.3778
+80 505s loss first step 2.826 last step 3.815 | prag f1 0.3032 combine f1 0.3801
+100 626s loss first step 2.836 last step 3.831 | prag f1 0.2964 combine f1 0.3634
+120 753s loss first step 2.840 last step 3.825 | prag f1 0.2688 combine f1 0.3309
+140 877s loss first step 2.839 last step 3.825 | prag f1 0.2770 combine f1 0.3298
+160 1003s loss first step 2.842 last step 3.830 | prag f1 0.2914 combine f1 0.3178
+180 1129s loss first step 2.828 last step 3.825 | prag f1 0.2881 combine f1 0.3093
+200 1254s loss first step 2.821 last step 3.826 | prag f1 0.2905 combine f1 0.3025
+220 1378s loss first step 2.824 last step 3.832 | prag f1 0.2846 combine f1 0.2923
+240 1501s loss first step 2.817 last step 3.834 | prag f1 0.2859 combine f1 0.2904
+260 1627s loss first step 2.817 last step 3.836 | prag f1 0.2815 combine f1 0.2791
+280 1759s loss first step 2.811 last step 3.835 | prag f1 0.2831 combine f1 0.2913
+== /home/stud108/PRAG/output_vectors/layers=18-20-22-23-24-25-26-27_lr=0.001_epoch=2/complexwebquestions/prag/total
+em	0.19
+f1	0.2774
+prec	0.2778
+recall	0.3058
+loss_first_step	2.8068
+loss_last_step	3.8405
+
+== /home/stud108/PRAG/output_vectors/layers=18-20-22-23-24-25-26-27_lr=0.001_epoch=2/complexwebquestions/combine/total
+em	0.1867
+f1	0.2829
+prec	0.3018
+recall	0.2976
+loss_first_step	2.8068
+loss_last_step	3.8405
+
+setting 0.001:2 done in 1903 s
+Namespace(model_name='qwen2.5-1.5b-instruct', augment_model='qwen2.5-1.5b-instruct', dataset='complexwebquestions', data_type=None, with_cot=False, sample=300, num_train_epochs=2, learning_rate=0.003, max_new_tokens=20, layers=[18, 20, 22, 23, 24, 25, 26, 27], methods=['prag', 'combine'], tag='layers=18-20-22-23-24-25-26-27_lr=0.003_epoch=2')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+### Solving total ###
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 8s loss first step 2.713 last step 3.210 | prag f1 0.0000 combine f1 0.0000
+20 123s loss first step 2.819 last step 3.349 | prag f1 0.2451 combine f1 0.3033
+40 238s loss first step 2.807 last step 3.335 | prag f1 0.2941 combine f1 0.3133
+60 354s loss first step 2.805 last step 3.322 | prag f1 0.2954 combine f1 0.3292
+80 462s loss first step 2.826 last step 3.344 | prag f1 0.3007 combine f1 0.3497
+100 573s loss first step 2.836 last step 3.359 | prag f1 0.3042 combine f1 0.3489
+120 690s loss first step 2.840 last step 3.355 | prag f1 0.2866 combine f1 0.3326
+140 804s loss first step 2.839 last step 3.355 | prag f1 0.2865 combine f1 0.3312
+160 921s loss first step 2.842 last step 3.360 | prag f1 0.3017 combine f1 0.3253
+180 1037s loss first step 2.828 last step 3.355 | prag f1 0.2990 combine f1 0.3197
+200 1151s loss first step 2.821 last step 3.356 | prag f1 0.2959 combine f1 0.3113
+220 1266s loss first step 2.824 last step 3.362 | prag f1 0.2882 combine f1 0.3152
+240 1385s loss first step 2.817 last step 3.364 | prag f1 0.2907 combine f1 0.3229
+260 1504s loss first step 2.817 last step 3.366 | prag f1 0.2862 combine f1 0.3128
+280 1626s loss first step 2.811 last step 3.367 | prag f1 0.2900 combine f1 0.3203
+== /home/stud108/PRAG/output_vectors/layers=18-20-22-23-24-25-26-27_lr=0.003_epoch=2/complexwebquestions/prag/total
+em	0.1967
+f1	0.2845
+prec	0.2865
+recall	0.3078
+loss_first_step	2.8068
+loss_last_step	3.3714
+
+== /home/stud108/PRAG/output_vectors/layers=18-20-22-23-24-25-26-27_lr=0.003_epoch=2/complexwebquestions/combine/total
+em	0.2233
+f1	0.31
+prec	0.3327
+recall	0.3162
+loss_first_step	2.8068
+loss_last_step	3.3714
+
+setting 0.003:2 done in 1754 s

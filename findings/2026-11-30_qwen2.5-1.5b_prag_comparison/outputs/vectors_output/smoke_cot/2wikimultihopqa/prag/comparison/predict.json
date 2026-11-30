@@ -1,0 +1,40 @@
+[
+    {
+        "test_id": 0,
+        "question": "Which film came out first, Blind Shaft or The Mask Of Fu Manchu?",
+        "answer": [
+            "Mask of Fu Manchu",
+            "The Mask of Fu Manchu"
+        ],
+        "text": " The film Blind Shaft was released in 1927. The film The Mask Of Fu Manchu was released in 1932. Therefore, Blind Shaft came out first. So the answer is Blind Shaft.",
+        "eval_predict": "Blind Shaft",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 1,
+        "question": "Are North Marion High School (Oregon) and Seoul High School both located in the same country?",
+        "answer": "no",
+        "text": " North Marion High School is located in Oregon, United States. Seoul High School is located in South Korea. Therefore, these schools are not located in the same country. So the answer is no.",
+        "eval_predict": "no",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 2,
+        "question": "Who died first, Fleetwood Sheppard or George William Whitaker?",
+        "answer": [
+            "Fleetwood Sheppard"
+        ],
+        "text": " To determine who died first between Fleetwood Sheppard and George William Whitaker, we need to find their respective dates of death. \n\nFirstly, let's look at Fleetwood Sheppard:\nFleetwood Sheppard passed away on April 17, 1982.\n\nNext, let's examine George William Whitaker:\nGeorge William Whitaker died on October 15, 1982.\n\nComparing these dates, we can see that Fleetwood Sheppard died earlier than George William Whitaker. Therefore, the answer is Fleetwood Sheppard.",
+        "eval_predict": "Fleetwood Sheppard",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    }
+]

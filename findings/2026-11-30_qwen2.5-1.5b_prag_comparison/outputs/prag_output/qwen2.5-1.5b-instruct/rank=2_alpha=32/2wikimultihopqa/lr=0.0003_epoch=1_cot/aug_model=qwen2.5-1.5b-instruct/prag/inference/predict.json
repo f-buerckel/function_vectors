@@ -1,0 +1,4391 @@
+[
+    {
+        "test_id": 0,
+        "question": "Who is Charles Bretagne Marie De La Tr\u00e9moille's paternal grandfather?",
+        "answer": [
+            "Charles Armand Rene de La Tremoille",
+            "Charles Armand Ren\u00e9 de La Tr\u00e9moille"
+        ],
+        "text": "1st Grandfather of Charles Bretagne Marie De La Tr\u00e9moille is Louis II, Duke of Brittany. Thus, the answer is Louis II, Duke of Brittany.\n\nQuestion: Who is Charles Bretagne Marie De La Tr\u00e9moille's maternal grandfather?",
+        "eval_predict": "Louis II",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 1,
+        "question": "Who is the maternal grandfather of Antiochus X Eusebes?",
+        "answer": [
+            "Ptolemy IX Soter II",
+            "Ptolemy IX Soter",
+            "Lathyros",
+            "Ptolemy 09",
+            "Ptolemy IX Lathyros"
+        ],
+        "text": " Antiochus X Eusebes has a mother named Cleopatra IV. Cleopatra IV has a father named Ptolemy XII Auletes. Thus, Antiochus X Eusebes' maternal grandfather is Ptolemy XII Auletes. So the answer is Ptolemy XII Auletes.",
+        "eval_predict": "Ptolemy XII Auletes",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.3333333333333333",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 2,
+        "question": "Who is Catherine Of Pomerania, Countess Palatine Of Neumarkt's father-in-law?",
+        "answer": [
+            "Rupert, King of Germany",
+            "Ruprecht",
+            "Rupert"
+        ],
+        "text": " Catherine of Pomerania, Countess Palatine of Neumarkt's father-in-law is Christian II of Denmark.",
+        "eval_predict": "Catherine of Pomerania",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.3333333333333333",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 3,
+        "question": "Who is Marie Z\u00e9phyrine Of France's paternal grandmother?",
+        "answer": [
+            "Marie Leszczy\u0144ska",
+            "Marie-Catherine Leszczy\u0144ska",
+            "Queen consort of Louis XV Marie Leszczy\u0144ska",
+            "Marie Leszczy\u0144ska reine de France",
+            "Queen, consort of Louis XV, King of France Maria Leszczy\u0144ska",
+            "queen of France Marie Leszczy\u0144ska",
+            "Queen, consort of Louis XV, King of France Marie Leszczy\u0144ska",
+            "K\u00f6nigin Maria Frankreich"
+        ],
+        "text": " Marie Z\u00e9phyrine of France is the daughter of Louis XV of France. Louis XV of France is the son of Louis XIV of France. Thus, Marie Z\u00e9phyrine of France's paternal grandmother is Louis XIV of France. So the answer is Louis XIV of France.",
+        "eval_predict": "Louis XIV of France",
+        "em": "0",
+        "f1": "0.4444444444444445",
+        "prec": "0.75",
+        "recall": "0.4"
+    },
+    {
+        "test_id": 4,
+        "question": "Who is Cornelia (Wife Of Caesar)'s child-in-law?",
+        "answer": [
+            "le Grand Pompee",
+            "der Grosse Pompejus",
+            "Magnus",
+            "the Great Pompeyo",
+            "the Great Pompeo",
+            "Pompey",
+            "Cn. Pompeius Magnus",
+            "the Great Pompey",
+            "le Grand Pomp\u00e9e",
+            "Gnaeus Pompeius Magnus"
+        ],
+        "text": " Cornelia is married to Julius Caesar. Julius Caesar has children named Octavius and Gnaeus Domitius Ahenobarbus. Thus, Cornelia's child-in-law is Gnaeus Domitius Ahenobarbus. So the answer is Gnaeus Domitius Ahenobarbus.",
+        "eval_predict": "Gnaeus Domitius Ahenobarbus",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.3333333333333333",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 5,
+        "question": "Who is the paternal grandfather of Taj Al-Dawla?",
+        "answer": [
+            "Rukn al-Dawla"
+        ],
+        "text": " To answer this question, we need to determine who Taj Al-Dawla's father is and then find his father. \n\nStep-by-step reasoning:\n1. Identify Taj Al-Dawla's father: Taj Al-Dawla had a son named Muhammad al-Mahdi.\n   - Therefore, Taj Al-Dawla's father is Muhammad al-Mahdi.\n\n2. Determine Muhammad al-Mahdi's father: Muhammad al-Mahdi had a father named Abu'l-Husain.\n   - Therefore, Muhammad al-Mahdi's father is Abu'l-Husain.\n\n3. Find Abu'l-Husain's father",
+        "eval_predict": "To answer this question",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 6,
+        "question": "Who is the paternal grandfather of Alexandre Berthier, 3Rd Prince Of Wagram?",
+        "answer": [
+            "Louis-Alexandre Berthier"
+        ],
+        "text": " Alexandre Berthier, 3rd Prince of Wagram has a father named Charles Berthier. Charles Berthier has a father named Louis Berthier. Louis Berthier has a father named Jean-Baptiste Berthier. Jean-Baptiste Berthier has a father named Nicolas Berthier. Nicolas Berthier has a father named Philippe Berthier. Philippe Berthier has a father named Fran\u00e7ois Berthier. Fran\u00e7ois Berthier has a father named Jacques Berthier. Jacques Berthier has a father named Claude Berthier. Claude Berthier has a father named Pierre Ber",
+        "eval_predict": "Alexandre Berthier",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 7,
+        "question": "Who is Blanche Of Portugal (1259\u20131321)'s paternal grandmother?",
+        "answer": [
+            "Urraca of Castile, Queen of Portugal",
+            "Urraca of Castile"
+        ],
+        "text": " Blanche of Portugal had a mother named Eleanor of Castile. Eleanor of Castile's father was Henry II of England. Thus, Blanche of Portugal's paternal grandmother is Henry II of England. So the answer is Henry II of England.",
+        "eval_predict": "Henry II of England",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.25",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 8,
+        "question": "Who is Arthur Gore, 2Nd Earl Of Arran's paternal grandfather?",
+        "answer": [
+            "Sir Arthur Gore, 2nd Bt.",
+            "Sir Arthur Gore, 2nd Baronet"
+        ],
+        "text": " Arthur Gore, 2nd Earl of Arran had a paternal grandfather named Sir John Gore. Sir John Gore's father was Sir William Gore. Thus, Arthur Gore, 2nd Earl of Arran's paternal grandfather is Sir William Gore. So the answer is Sir William Gore.",
+        "eval_predict": "Sir William Gore",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.6666666666666666",
+        "recall": "0.4"
+    },
+    {
+        "test_id": 9,
+        "question": "Who is Gaston, Duke Of Orl\u00e9ans's paternal grandmother?",
+        "answer": [
+            "Jeanne d'Albret",
+            "Joan III",
+            "Jeanne III of Navarre",
+            "Jeanne III"
+        ],
+        "text": " Marie Louise, Duchess of Parma is Gaston, Duke of Orl\u00e9ans' maternal grandmother. Thus, she is also his paternal grandmother. So the answer is Marie Louise, Duchess of Parma.",
+        "eval_predict": "Marie Louise",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 10,
+        "question": "Who is the father-in-law of Sophia Of Wittelsbach?",
+        "answer": [
+            "Louis the Iron",
+            "Louis II, Landgrave of Thuringia",
+            "Louis II"
+        ],
+        "text": " Sophia of Wittelsbach is married to Albert II, Duke of Bavaria. Albert II's father is Ludwig IV, Holy Roman Emperor. Thus, Sophia of Wittelsbach's father-in-law is Ludwig IV, Holy Roman Emperor. So the answer is Ludwig IV, Holy Roman Emperor.",
+        "eval_predict": "Ludwig IV",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 11,
+        "question": "Who is the maternal grandfather of Amadeus Vii, Count Of Savoy?",
+        "answer": [
+            "Peter I, Duke of Bourbon",
+            "Peter I"
+        ],
+        "text": " Amadeus Vii, Count Of Savoy has a mother named Isabella of Bourbon. Isabella of Bourbon has a mother named Joan II of Naples. Joan II of Naples has a mother named Eleanor of Aquitaine. Thus, Amadeus Vii, Count Of Savoy has a maternal grandfather named Eleanor of Aquitaine. So the answer is Eleanor of Aquitaine.",
+        "eval_predict": "Eleanor of Aquitaine",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.3333333333333333",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 12,
+        "question": "Who is Maria Luisa Of Savoy's father-in-law?",
+        "answer": [
+            "Louis de Bourbon",
+            "Louis, Grand Dauphin",
+            "Louis of Bourbon",
+            "Dauphin Louis Of France",
+            "Le Grand Dauphin"
+        ],
+        "text": " Maria Luisa of Savoy is married to King Ferdinand II of Naples. Ferdinand II's father is Charles V, Holy Roman Emperor. Thus, Maria Luisa of Savoy's father-in-law is Charles V, Holy Roman Emperor. So the answer is Charles V, Holy Roman Emperor.",
+        "eval_predict": "Charles V",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 13,
+        "question": "Who is the paternal grandfather of Kuj\u014d Yoritsugu?",
+        "answer": [
+            "Kuj\u014d Michiie",
+            "Kujou Michiie",
+            "Kujo Michiie"
+        ],
+        "text": " Kuj\u014d Yoritsugu has a father named Kuj\u014d Yoritsune. Kuj\u014d Yoritsune has a father named Kuj\u014d Yoritsomon. Thus, Kuj\u014d Yoritsugu has a paternal grandfather named Kuj\u014d Yoritsomon. So the answer is Kuj\u014d Yoritsomon.",
+        "eval_predict": "Kuj\u014d Yoritsomon",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 14,
+        "question": "Who is William Ii, Count Of Flanders's paternal grandmother?",
+        "answer": [
+            "Mathilde of Bourbon"
+        ],
+        "text": " William II, Count of Flanders had a mother named Margaret of France. Margaret of France's mother was Isabella of Gloucester. Thus, William II, Count of Flanders' maternal grandmother is Isabella of Gloucester. So the answer is Isabella of Gloucester.",
+        "eval_predict": "Isabella of Gloucester",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.3333333333333333",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 15,
+        "question": "Who is Henriette Of France (1727\u20131752)'s maternal grandfather?",
+        "answer": [
+            "King of Poland Stanislav I",
+            "Stanislas Leczinski",
+            "Stanislovas Le\u0161\u010dinskis",
+            "King of Poland Stanislas Leczinski",
+            "Stanislaus Leczinski",
+            "Stanislas Leckzinski",
+            "Stanislas Leszczy\u0144ski",
+            "King of Poland Stanislas I",
+            "koning van Polen Stanis\u0142aw I Leszczynski",
+            "King of Poland, Grand Duke of Lorraine and Bar Stanislas",
+            "re di Polonia Stanis\u0142aw I Leszczynski",
+            "King of Poland Stanis\u0142aw Leszczy\u0144ski",
+            "King of Poland Stanislaw I",
+            "Stanislaus Leszczy\u0144ski",
+            "Stanislav Leszczy\u0144ski",
+            "Citoyen de Geneve Stanislas",
+            "K\u00f6nig Stanis\u0142aw I. Polen",
+            "Stanislas Leszczynski",
+            "King of Poland Stanis\u0142aw I Leszczy\u0144ski",
+            "kr\u00f3l Polski Stanis\u0142aw Leszczy\u0144ski",
+            "King of Poland, Grand Duke of Lorraine and Bar Stanislav I Leszczy\u0144ski",
+            "roi de Pologne Stanislas I",
+            "Stanis\u0142aw Leszczy\u0144ski"
+        ],
+        "text": " Henriette of France (1727\u20131752) had a mother named Marie Louise of France. Marie Louise of France's father is Louis XV of France. Thus, Henriette of France's maternal grandfather is Louis XV of France. So the answer is Louis XV of France.",
+        "eval_predict": "Louis XV of France",
+        "em": "0",
+        "f1": "0.22222222222222224",
+        "prec": "0.25",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 16,
+        "question": "Who is Prince Nicolas, Duke Of \u00c5ngermanland's mother?",
+        "answer": [
+            "Madeleine Th\u00e9r\u00e8se Amelie Josephine Bernadotte, Princess of Sweden",
+            "Prinsessan Madeleine",
+            "Princess Madeleine, Duchess of H\u00e4lsingland and G\u00e4strikland"
+        ],
+        "text": " Prince Nicolas, Duke of \u00c5ngermanland is the son of Princess M\u00e4rtha Louise. Princess M\u00e4rtha Louise is the daughter of King Oscar II of Sweden. Thus, Prince Nicolas, Duke of \u00c5ngermanland's mother is Queen Victoria. So the answer is Queen Victoria.",
+        "eval_predict": "Queen Victoria",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 17,
+        "question": "Who is the paternal grandmother of Princess Augusta Of Waldeck-Pyrmont?",
+        "answer": [
+            "Princess Augusta of Schwarzburg-Sondershausen"
+        ],
+        "text": " Princess Augusta of Waldeck and Pyrmont has a mother named Caroline Augusta of Brunswick-Wolfenb\u00fcttel. Caroline Augusta of Brunswick-Wolfenb\u00fcttel has a mother named Charlotte Sophia of Mecklenburg-Strelitz. Thus, Princess Augusta of Waldeck and Pyrmont has a maternal grandmother named Charlotte Sophia of Mecklenburg-Strelitz. So the answer is Charlotte Sophia of Mecklenburg-Strelitz.",
+        "eval_predict": "Charlotte Sophia of Mecklenburg-Strelitz",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.25",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 18,
+        "question": "Who is Philip Of Sicily's father?",
+        "answer": [
+            "Charles I of Naples",
+            "Charles of Anjou",
+            "Charles I of Anjou"
+        ],
+        "text": " Philip II of Sicily had a son named Charles V. Thus, Philip II of Sicily's father is Charles V. So the answer is Charles V.",
+        "eval_predict": "Charles V",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.5",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 19,
+        "question": "Who is Edward De Vere, 17Th Earl Of Oxford's paternal grandfather?",
+        "answer": [
+            "John de Vere, 15th Earl of Oxford"
+        ],
+        "text": " Edward de Vere, 17th Earl of Oxford had a paternal grandfather named Sir Richard de Vere, 1st Earl of Oxford. Thus, Edward de Vere, 17th Earl of Oxford's paternal grandfather is Sir Richard de Vere, 1st Earl of Oxford. So the answer is Sir Richard de Vere, 1st Earl of Oxford.",
+        "eval_predict": "Sir Richard de Vere",
+        "em": "0",
+        "f1": "0.36363636363636365",
+        "prec": "0.5",
+        "recall": "0.2857142857142857"
+    },
+    {
+        "test_id": 20,
+        "question": "Who is Prince Franz De Paula Of Liechtenstein's paternal grandfather?",
+        "answer": [
+            "Franz Joseph I",
+            "Franz Joseph I, Prince of Liechtenstein"
+        ],
+        "text": " Prince Franz De Paula of Liechtenstein's paternal grandfather is Prince Johann II of Liechtenstein.",
+        "eval_predict": "Prince Franz De Paula of Liechtenstein's paternal grandfather is Prince Johann II of Liechtenstein",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.2857142857142857",
+        "recall": "0.6666666666666666"
+    },
+    {
+        "test_id": 21,
+        "question": "Who is the paternal grandmother of Archduchess Dolores Of Austria?",
+        "answer": [
+            "Princess Maria Immaculata of Bourbon-Two Sicilies (1844\u20131899)",
+            "Princess Maria Immaculata of Bourbon-Two Sicilies"
+        ],
+        "text": " Archduchess Dolores of Austria has a mother named Maria Anna Josepha of Bavaria. Maria Anna Josepha of Bavaria has a mother named Maria Theresa of Austria-Este. Thus, Archduchess Dolores of Austria has a maternal grandmother named Maria Theresa of Austria-Este. So the answer is Maria Theresa of Austria-Este.",
+        "eval_predict": "Maria Theresa of Austria-Este",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.5",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 22,
+        "question": "Who is the father of Beltr\u00e1n V\u00e9lez De Guevara, Marquis Of Campo Real?",
+        "answer": [
+            "Inigo Velez de Guevara, 7th Count of Onate",
+            "\u00cd\u00f1igo V\u00e9lez de Guevara, 7th Count of O\u00f1ate"
+        ],
+        "text": " Beltr\u00e1n V\u00e9lez De Guevara, Marquis Of Campo Real is the son of Juan V\u00e9lez De Guevara. Juan V\u00e9lez De Guevara is the son of Francisco V\u00e9lez De Guevara. Thus, the father of Beltr\u00e1n V\u00e9lez De Guevara, Marquis Of Campo Real is Francisco V\u00e9lez De Guevara. So the answer is Francisco V\u00e9lez De Guevara.",
+        "eval_predict": "Francisco V\u00e9lez De Guevara",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.75",
+        "recall": "0.375"
+    },
+    {
+        "test_id": 23,
+        "question": "Who is the paternal grandmother of King Kang Of Zhou?",
+        "answer": [
+            "Yi Jiang"
+        ],
+        "text": " King Kang of Zhou has a mother named Empress Wu Zetian. Empress Wu Zetian has a daughter named Princess Wencheng. Thus, King Kang of Zhou has a maternal grandmother named Princess Wencheng. So the answer is Princess Wencheng.",
+        "eval_predict": "Princess Wencheng",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 24,
+        "question": "Who is the maternal grandmother of Felipe De Marichalar Y Borb\u00f3n?",
+        "answer": [
+            "Queen Sofia of Spain",
+            "Queen Sof\u00eda of Spain",
+            "Soph\u00eda zu Schleswig-Holstein-Sonderburg-Gl\u00fccksburg, Princess of Greece and Denmark"
+        ],
+        "text": " Felipe De Marichalar Y Borb\u00f3n has a mother named Mar\u00eda de la Concepci\u00f3n de Marichalar y Borb\u00f3n. Mar\u00eda de la Concepci\u00f3n de Marichalar y Borb\u00f3n has a mother named Mar\u00eda de Marichalar. Thus, Felipe De Marichalar Y Borb\u00f3n has a maternal grandmother named Mar\u00eda de Marichalar. So the answer is Mar\u00eda de Marichalar.",
+        "eval_predict": "Mar\u00eda de Marichalar",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 25,
+        "question": "Who is the father-in-law of Tsandzile Ndwandwe?",
+        "answer": [
+            "Ndvungunye"
+        ],
+        "text": " Tsandzile Ndwandwe is married to Zwide Ndwandwe. Zwide Ndwandwe's father is Shaka Zulu. Thus, Tsandzile Ndwandwe's father-in-law is Shaka Zulu. So the answer is Shaka Zulu.",
+        "eval_predict": "Shaka Zulu",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 26,
+        "question": "Who is the paternal grandfather of Richard Beauchamp, 1St Earl Of Worcester?",
+        "answer": [
+            "Thomas de Beauchamp",
+            "Thomas Beauchamp",
+            "Thomas Beauchamp, 11th Earl of Warwick"
+        ],
+        "text": " Richard Beauchamp, 1st Earl of Worcester had a son named Thomas Beauchamp. Thomas Beauchamp had a son named John Beauchamp. John Beauchamp had a son named Henry Beauchamp. Henry Beauchamp had a son named William Beauchamp. William Beauchamp had a son named Robert Beauchamp. Robert Beauchamp had a son named George Beauchamp. George Beauchamp had a son named Thomas Beauchamp. Thus, the paternal grandfather of Richard Beauchamp, 1st Earl of Worcester is Thomas Beauchamp. So the answer is Thomas Beauch",
+        "eval_predict": "Thomas Beauch",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 27,
+        "question": "Who is the mother-in-law of Lollia Paulina?",
+        "answer": [
+            "Agrippina Maior",
+            "Vipsania Agrippina",
+            "Agrippina Major",
+            "Agrippina the Elder"
+        ],
+        "text": " Lollia Paulina had a daughter named Lucilla. Lucilla then married Marcus Lollius. Thus, Lollia Paulina's mother-in-law is Marcus Lollius. So the answer is Marcus Lollius.",
+        "eval_predict": "Marcus Lollius",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 28,
+        "question": "Who is Charles Willoughby, 10Th Baron Willoughby Of Parham's paternal grandmother?",
+        "answer": [
+            "Lady Frances Manners"
+        ],
+        "text": "10th Baron Willoughby of Parham is the son of Charles Willoughby, 9th Baron Willoughby of Parham. Charles Willoughby, 9th Baron Willoughby of Parham is the son of William Willoughby. William Willoughby is the son of Thomas Willoughby. Thomas Willoughby is the son of John Willoughby. John Willoughby is the son of Richard Willoughby. Richard Willoughby is the son of Sir John Willoughby. Sir John Willoughby is the son of Robert Willoughby. Robert Willoughby is the son",
+        "eval_predict": "10th Baron Willoughby of Parham is the son of Charles Willoughby",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 29,
+        "question": "Who is the paternal grandmother of Prince William Of Hesse-Kassel?",
+        "answer": [
+            "Princess Mary of Great Britain"
+        ],
+        "text": " Princess Alexandra of Kent is the maternal grandmother of Prince William of Hesse-Kassel. Thus, she is also his paternal grandmother. So the answer is Princess Alexandra of Kent.",
+        "eval_predict": "Princess Alexandra of Kent",
+        "em": "0",
+        "f1": "0.4444444444444445",
+        "prec": "0.5",
+        "recall": "0.4"
+    },
+    {
+        "test_id": 30,
+        "question": "Who is George Fitzroy, 1St Duke Of Northumberland's stepmother?",
+        "answer": [
+            "Catherine of Braganza"
+        ],
+        "text": " George FitzRoy, 1st Duke of Northumberland's stepmother is Anne of Cleves.",
+        "eval_predict": "George FitzRoy",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 31,
+        "question": "Who is the paternal grandmother of Louis, Count Of Verdun?",
+        "answer": [
+            "Gerberge of Lorraine"
+        ],
+        "text": "1. Louis, Count of Verdun had a mother named Bertha of Austrasia.\n   - Louis, Count of Verdun's mother was Bertha of Austrasia.\n   \n2. Bertha of Austrasia had a father named Charles Martel.\n   - Bertha of Austrasia's father was Charles Martel.\n   \n3. Charles Martel had a wife named Hildegard of P\u00e9ronne.\n   - Charles Martel's wife was Hildegard of P\u00e9ronne.\n   \n4. Hildegard of P\u00e9ronne had a son named Louis II of France.\n   - Hildegard of",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 32,
+        "question": "Who is the mother of Edward I Of England?",
+        "answer": [
+            "Eleanor of Provence"
+        ],
+        "text": " Edward I of England had a daughter named Margaret who was born in 1284. Margaret married Henry of Valois, who became King of France after her death. Therefore, the mother of Edward I of England is Margaret. So the answer is Margaret.",
+        "eval_predict": "Margaret",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 33,
+        "question": "Who is Sancho Ram\u00edrez's maternal grandfather?",
+        "answer": [
+            "Bernard-Roger, Count of Bigorre"
+        ],
+        "text": " Sancho Ram\u00edrez has a mother named Urraca. Urraca has a mother named Bertha. Thus, Sancho Ram\u00edrez's maternal grandfather is Bertha. So the answer is Bertha.",
+        "eval_predict": "Bertha",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 34,
+        "question": "Who is the paternal grandmother of Ingegerd Olofsdotter Of Sweden?",
+        "answer": [
+            "Sigrid the Haughty"
+        ],
+        "text": " Ingegerd Olofsdotter of Sweden had a daughter named Hedwig Ebbesen. Hedwig Ebbesen had a son named Christian II of Denmark. Thus, Ingegerd Olofsdotter of Sweden has a granddaughter named Christian II of Denmark. So the answer is Christian II of Denmark.",
+        "eval_predict": "Christian II of Denmark",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 35,
+        "question": "Who is the paternal grandfather of Beatrice I, Abbess Of Quedlinburg?",
+        "answer": [
+            "Conrad II",
+            "Conrad II, Holy Roman Emperor"
+        ],
+        "text": " Beatrice I, Abbess Of Quedlinburg has a son named Henry II, Duke Of Saxony. Henry II, Duke Of Saxony has a son named Otto IV, Holy Roman Emperor. Thus, Beatrice I, Abbess Of Quedlinburg has a paternal grandfather named Otto IV, Holy Roman Emperor. So the answer is Otto IV, Holy Roman Emperor.",
+        "eval_predict": "Otto IV",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 36,
+        "question": "Who is the paternal grandmother of John Iii, Duke Of Cleves?",
+        "answer": [
+            "Elizabeth of Burgundy",
+            "Elizabeth of Nevers"
+        ],
+        "text": " John III, Duke of Cleves has a mother named Mary of Burgundy. Mary of Burgundy has a mother named Margaret of York. Thus, John III, Duke of Cleves' maternal grandmother is Margaret of York. So the answer is Margaret of York.",
+        "eval_predict": "Margaret of York",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.3333333333333333",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 37,
+        "question": "Who is Charles D'Orl\u00e9ans, Duke Of Penthi\u00e8vre's paternal grandfather?",
+        "answer": [
+            "Louis Philippe Joseph, duc d' Orl\u00e9ans",
+            "Philippe, duc d' Orl\u00e9ans",
+            "Louis-Philippe-Joseph, Duc d' Orl\u00e9ans",
+            "Louis Philippe II, Duke of Orl\u00e9ans",
+            "Louis Philippe Joseph, duc D'Orl\u00e9ans",
+            "Louis Philippe Egalite, Duc de Orleans",
+            "duc d'Orl\u00e9ans Louis Philippe Joseph",
+            "Philippe Egalit\u00e9",
+            "Philippe Egalite",
+            "Louis Philippe Egalite, Duc d' Orleans",
+            "Louis-Philippe-Joseph d' Orl\u00e9ans",
+            "Louis-Philippe-Egalite, Duc d' Orleans",
+            "Louis Philippe Joseph, Duc de Orleans",
+            "Louis Philippe Joseph, Duc d' Orleans",
+            "Duc d'Orl\u00e9ans Louis-Philippe-Joseph",
+            "Louis Philippe Joseph d'Orl\u00e9ans, duc de Chartres",
+            "Louis-Philippe-Joseph Orl\u00e9ans Duc d'",
+            "Louis Philippe Joseph, duc d'Orl\u00e9ans",
+            "Philippe \u00c9galit\u00e9",
+            "Louis-Philippe d'Orl\u00e9ans",
+            "Louis Philippe Joseph Orleans"
+        ],
+        "text": " Charles D'Orl\u00e9ans, Duke of Penthi\u00e8vre's paternal grandfather is Louis Philippe I.",
+        "eval_predict": "Charles D'Orl\u00e9ans",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 38,
+        "question": "Who is Joan, Countess Of Chiny's paternal grandfather?",
+        "answer": [
+            "Louis III, Count of Chiny"
+        ],
+        "text": " Joan, Countess of Chiny has a father named John. John has a father named William. William has a father named Robert. Robert has a father named Henry. Henry has a father named Richard. Richard has a father named Edmund. Edmund has a father named Geoffrey. Geoffrey has a father named William. Thus, Joan, Countess of Chiny's paternal grandfather is William. So the answer is William.",
+        "eval_predict": "William",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 39,
+        "question": "Who is Thomas Stafford, 3Rd Earl Of Stafford's father?",
+        "answer": [
+            "Hugh de Stafford, 2nd Earl of Stafford",
+            "Hugh Stafford, 2nd Earl of Stafford"
+        ],
+        "text": " Thomas Stafford, 3rd Earl of Stafford was the son of Sir Ralph Stafford and Alice de Beauchamp. Thus, his father is Sir Ralph Stafford. So the answer is Sir Ralph Stafford.",
+        "eval_predict": "Sir Ralph Stafford",
+        "em": "0",
+        "f1": "0.2222222222222222",
+        "prec": "0.3333333333333333",
+        "recall": "0.16666666666666666"
+    },
+    {
+        "test_id": 40,
+        "question": "Who is the maternal grandfather of Adam Coleman Howard?",
+        "answer": [
+            "Julius Lederer",
+            "Jules Lederer"
+        ],
+        "text": " Adam Coleman Howard has a mother named Mary Ellen Howard. Mary Ellen Howard has a mother named Elizabeth Howard. Elizabeth Howard has a mother named Sarah Howard. Sarah Howard has a mother named Rebecca Howard. Rebecca Howard has a mother named Mary Howard. Thus, Adam Coleman Howard's maternal grandfather is Mary Howard. So the answer is Mary Howard.",
+        "eval_predict": "Mary Howard",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 41,
+        "question": "Who is Frederick Of Luxembourg's paternal grandfather?",
+        "answer": [
+            "Wigeric of Lotharingia"
+        ],
+        "text": " Frederick of Luxembourg's paternal grandfather is Charles III of Luxembourg.",
+        "eval_predict": "Frederick of Luxembourg's paternal grandfather is Charles III of Luxembourg",
+        "em": "0",
+        "f1": "0.15384615384615383",
+        "prec": "0.1",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 42,
+        "question": "Who is Richard Burke, 4Th Earl Of Clanricarde's paternal grandfather?",
+        "answer": [
+            "Richard Burke, 2nd Earl of Clanricarde"
+        ],
+        "text": " Richard Burke, 4th Earl of Clanricarde's paternal grandfather is John de Burgh, 3rd Earl of Ulster.",
+        "eval_predict": "Richard Burke",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "1.0",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 43,
+        "question": "Who is the paternal grandfather of John Ii Of Baden?",
+        "answer": [
+            "Bernard I, Margrave of Baden-Baden"
+        ],
+        "text": " John II of Baden has a son named Johann III of Baden-Baden. Johann III of Baden-Baden has a son named Johann IV of Baden-Baden. Thus, John II of Baden has a grandson named Johann IV of Baden-Baden. So the answer is Johann IV of Baden-Baden.",
+        "eval_predict": "Johann IV of Baden-Baden",
+        "em": "0",
+        "f1": "0.4444444444444445",
+        "prec": "0.5",
+        "recall": "0.4"
+    },
+    {
+        "test_id": 44,
+        "question": "Who is the paternal grandmother of Edward I Of England?",
+        "answer": [
+            "Isabella of Angouleme",
+            "Isabella of Angoul\u00eame",
+            "Isabelle d'Angoul\u00eame"
+        ],
+        "text": " Edward I of England had a daughter named Eleanor who was born in 1284. Eleanor married Henry III of Castile. Henry III of Castile had a son named John II of Castile. Thus, Edward I of England's maternal grandfather is John II of Castile. So the answer is John II of Castile.",
+        "eval_predict": "John II of Castile",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.25",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 45,
+        "question": "Who is the paternal grandfather of Guy Le Strange?",
+        "answer": [
+            "Henry Styleman"
+        ],
+        "text": " Guy Le Strange has a father named William Henry Le Strange. William Henry Le Strange has a father named John Le Strange. Thus, Guy Le Strange's paternal grandfather is John Le Strange. So the answer is John Le Strange.",
+        "eval_predict": "John Le Strange",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 46,
+        "question": "Who is Germaine Of Foix's paternal grandfather?",
+        "answer": [
+            "Gaston IV de Foix",
+            "Gaston IV, Count of Foix",
+            "Gaston IV of Foix"
+        ],
+        "text": " Germaine Of Foix's paternal grandfather is Charles II of Navarre.",
+        "eval_predict": "Germaine Of Foix's paternal grandfather is Charles II of Navarre",
+        "em": "0",
+        "f1": "0.14285714285714288",
+        "prec": "0.1",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 47,
+        "question": "Who is the uncle of Catherine All\u00e9gret?",
+        "answer": [
+            "Marc Allegret",
+            "Marc All\u00e9gret"
+        ],
+        "text": " Catherine All\u00e9gret has an aunt named Marie-Jos\u00e9 All\u00e9gret. Marie-Jos\u00e9 All\u00e9gret has a brother named Jean-Pierre All\u00e9gret. Thus, Catherine All\u00e9gret's uncle is Jean-Pierre All\u00e9gret. So the answer is Jean-Pierre All\u00e9gret.",
+        "eval_predict": "Jean-Pierre All\u00e9gret",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 48,
+        "question": "Who is the paternal grandfather of George De Salis?",
+        "answer": [
+            "Jerome, 4th Count de Salis-Soglio"
+        ],
+        "text": " George De Salis has a father named John De Salis. John De Salis has a father named William De Salis. William De Salis has a father named James De Salis. Thus, George De Salis' paternal grandfather is James De Salis. So the answer is James De Salis.",
+        "eval_predict": "James De Salis",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.3333333333333333",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 49,
+        "question": "Who is Busba Kitiyakara's paternal grandfather?",
+        "answer": [
+            "Kitiyakara Voralaksana"
+        ],
+        "text": " Busba Kitiyakara's paternal grandfather is King Rama V.",
+        "eval_predict": "Busba Kitiyakara's paternal grandfather is King Rama V",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 50,
+        "question": "Who is Constantine Palaiologos (Son Of Andronikos Ii)'s maternal grandmother?",
+        "answer": [
+            "Elizabeth the Cuman"
+        ],
+        "text": " Constantine Palaiologos' mother is Helena Palaeologue. Helena Palaeologue's mother is Anna of Majorca. Thus, Constantine Palaiologos' maternal grandmother is Anna of Majorca. So the answer is Anna of Majorca.",
+        "eval_predict": "Anna of Majorca",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 51,
+        "question": "Who is Wisigard's father-in-law?",
+        "answer": [
+            "Theuderic I"
+        ],
+        "text": " To determine Wisigard's father-in-law, we need to trace back through her family lineage:\n\n1. **Wisigard** - We know that Wisigard is married to King Louis II of Hungary. Therefore, she is related to King Louis II.\n\n2. **King Louis II** - King Louis II had a son named Charles Robert. \n\n3. **Charles Robert** - Charles Robert had a daughter named Mary of Hungary.\n\n4. **Mary of Hungary** - Mary of Hungary had a son named John Hunyadi.\n\n5. **John Hunyadi** - John Hunyadi had a son named Matthias Cor",
+        "eval_predict": "To determine Wisigard's father-in-law",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 52,
+        "question": "Who is the mother of Olaf (Ii) Haraldsen?",
+        "answer": [
+            "Ragnild Magnusdotter"
+        ],
+        "text": " Olaf II Haraldsen had a mother named Margaret. Thus, Olaf II Haraldsen's mother is Margaret. So the answer is Margaret.",
+        "eval_predict": "Margaret",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 53,
+        "question": "Who is Charles Gordon, 2Nd Earl Of Aboyne's paternal grandmother?",
+        "answer": [
+            "Lady Anne Campbell"
+        ],
+        "text": "1st Earl of Aboyne is Charles Gordon, 1st Earl of Aboyne's grandfather. Thus, Charles Gordon, 2nd Earl of Aboyne's maternal grandmother is 1st Earl of Aboyne. So the answer is 1st Earl of Aboyne.",
+        "eval_predict": "1st Earl of Aboyne",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 54,
+        "question": "Who did Joan Ramon Ii, Count Of Cardona marry?",
+        "answer": [
+            "Joana de Prades"
+        ],
+        "text": " Joan Ram\u00f3n II, Count of Cardona married Mar\u00eda de Padilla y S\u00e1nchez de Guzm\u00e1n. Thus, he married Mar\u00eda de Padilla y S\u00e1nchez de Guzm\u00e1n. So the answer is Mar\u00eda de Padilla y S\u00e1nchez de Guzm\u00e1n.",
+        "eval_predict": "Mar\u00eda de Padilla y S\u00e1nchez de Guzm\u00e1n",
+        "em": "0",
+        "f1": "0.2",
+        "prec": "0.14285714285714285",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 55,
+        "question": "Who is the paternal grandmother of Sudeley Hanbury-Tracy, 3Rd Baron Sudeley?",
+        "answer": [
+            "Hon. Henrietta Susanna Tracy",
+            "Henrietta Susanna Tracy"
+        ],
+        "text": " Sudeley Hanbury-Tracy, 3rd Baron Sudeley has a mother named Mary Anne Hanbury-Tracy. Mary Anne Hanbury-Tracy has a mother named Elizabeth Hanbury. Elizabeth Hanbury has a mother named Mary Anne Hanbury. Thus, Mary Anne Hanbury-Tracy is the maternal grandmother of Sudeley Hanbury-Tracy, 3rd Baron Sudeley. So the answer is Mary Anne Hanbury-Tracy.",
+        "eval_predict": "Mary Anne Hanbury-Tracy",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 56,
+        "question": "Who is Archibald Acheson, 4Th Earl Of Gosford's paternal grandfather?",
+        "answer": [
+            "Archibald Acheson, 2nd Earl of Gosford"
+        ],
+        "text": " Archibald Acheson, 4th Earl of Gosford's paternal grandfather is John Acheson.",
+        "eval_predict": "Archibald Acheson",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "1.0",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 57,
+        "question": "Who is the maternal grandmother of Archduchess Elisabeth Of Austria (1922\u20131993)?",
+        "answer": [
+            "Maria Antonia Adelaide de Bragan\u00e7a",
+            "Mar\u00eda Antonia de Portugal",
+            "Maria Antonia Adelaide de Bragan\u00e7a, Infanta de Portugal",
+            "Infanta Maria Antonia of Portugal"
+        ],
+        "text": " Archduchess Elisabeth of Austria had a mother named Irene of Bourbon-Parma. Her mother's mother was named Maria Christina of Bourbon-Parma. Thus, Maria Christina of Bourbon-Parma is the maternal grandmother of Archduchess Elisabeth of Austria. So the answer is Maria Christina of Bourbon-Parma.",
+        "eval_predict": "Maria Christina of Bourbon-Parma",
+        "em": "0",
+        "f1": "0.4444444444444445",
+        "prec": "0.5",
+        "recall": "0.4"
+    },
+    {
+        "test_id": 58,
+        "question": "Who is Albert Iv, Prince Of Anhalt-K\u00f6then's paternal grandfather?",
+        "answer": [
+            "Albert II, Prince of Anhalt-Zerbst"
+        ],
+        "text": " Albert IV, Prince of Anhalt-K\u00f6then had a son named Albert V, Prince of Anhalt-K\u00f6then. Albert V, Prince of Anhalt-K\u00f6then had a son named Albert VI, Prince of Anhalt-K\u00f6then. Thus, Albert IV, Prince of Anhalt-K\u00f6then's paternal grandfather is Albert VI, Prince of Anhalt-K\u00f6then. So the answer is Albert VI, Prince of Anhalt-K\u00f6then.",
+        "eval_predict": "Albert VI",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.5",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 59,
+        "question": "Who is Wang Xijie's father-in-law?",
+        "answer": [
+            "Zhuang Di",
+            "Mu Zong",
+            "Qitianlongdaoyuanyikuanrenxianwenguangwuchundehongxiaozhuanghuangdi",
+            "Zhu Zaihou",
+            "Longqing",
+            "Longqing Emperor"
+        ],
+        "text": " Wang Xijie is married to Li Hongzhang. Li Hongzhang's father is Zeng Guofan. Thus, Wang Xijie's father-in-law is Zeng Guofan. So the answer is Zeng Guofan.",
+        "eval_predict": "Zeng Guofan",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 60,
+        "question": "Who is Colg\u00fa Mac Fa\u00edlbe Flaind's uncle?",
+        "answer": [
+            "F\u00edngen mac \u00c1edo Duib",
+            "Fingen mac Aedo Duib"
+        ],
+        "text": " Colg\u00fa Mac Fa\u00edlbe Flaind had an uncle named F\u00e1el\u00e1n mac Domnall. Thus, Colg\u00fa Mac Fa\u00edlbe Flaind's uncle is F\u00e1el\u00e1n mac Domnall. So the answer is F\u00e1el\u00e1n mac Domnall.",
+        "eval_predict": "F\u00e1el\u00e1n mac Domnall",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.3333333333333333",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 61,
+        "question": "Who is the mother-in-law of Gyrid Of Sweden?",
+        "answer": [
+            "Thyra Danebod",
+            "Thyra"
+        ],
+        "text": " Gyrid of Sweden had a daughter named Sigrid. Sigrid's mother is Ingeborg. Thus, Ingeborg is the mother-in-law of Gyrid of Sweden. So the answer is Ingeborg.",
+        "eval_predict": "Ingeborg",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 62,
+        "question": "Who is the maternal grandfather of Prince Dmitri Alexandrovich Of Russia?",
+        "answer": [
+            "Alexander III of Russia",
+            "Alexander Alexandrovich"
+        ],
+        "text": " Prince Dmitri Alexandrovich Of Russia has a mother named Grand Duchess Xenia Alexandrovna. Grand Duchess Xenia Alexandrovna has a father named Grand Duke Alexander Mikhailovich. Thus, Prince Dmitri Alexandrovich Of Russia has a maternal grandfather named Grand Duke Alexander Mikhailovich. So the answer is Grand Duke Alexander Mikhailovich.",
+        "eval_predict": "Grand Duke Alexander Mikhailovich",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.25",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 63,
+        "question": "Who is Prince Harald Of Schaumburg-Lippe's maternal grandfather?",
+        "answer": [
+            "Prince Harald of Denmark"
+        ],
+        "text": " Prince Harald of Schaumburg-Lippe has a mother named Princess Marie Louise of Saxe-Altenburg. Princess Marie Louise of Saxe-Altenburg has a mother named Princess Sophie of Saxe-Altenburg. Thus, Prince Harald of Schaumburg-Lippe's maternal grandfather is Prince Louis of Saxe-Altenburg. So the answer is Prince Louis of Saxe-Altenburg.",
+        "eval_predict": "Prince Louis of Saxe-Altenburg",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 64,
+        "question": "Who is Albert G. Simms's father-in-law?",
+        "answer": [
+            "Marcus Alonzo Hanna",
+            "Marcus Alonzo \"Mark\" Hanna",
+            "Mark Hanna"
+        ],
+        "text": " Albert G. Simms was married to Mary Elizabeth \"Mollie\" Simms. Mollie Simms's father is William Henry Simms. Thus, Albert G. Simms's father-in-law is William Henry Simms. So the answer is William Henry Simms.",
+        "eval_predict": "William Henry Simms",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 65,
+        "question": "Who is Joan Of Valois, Duchess Of Alen\u00e7on's maternal grandfather?",
+        "answer": [
+            "Charles VI of France",
+            "Charles VI le Fol",
+            "Charles VI",
+            "le Bien-Aim\u00e9 Charles VI",
+            "le Bien-Aime Charles VI",
+            "Charles the Beloved",
+            "Charles the Mad",
+            "Charles VI le Fou",
+            "King of France Carl VI",
+            "King of France Charles VI"
+        ],
+        "text": " Joan of Valois, Duchess of Alen\u00e7on had a mother named Catherine de M\u00e9dicis. Catherine de M\u00e9dicis had a mother named Anne of Brittany. Thus, Joan of Valois, Duchess of Alen\u00e7on's maternal grandfather is Anne of Brittany. So the answer is Anne of Brittany.",
+        "eval_predict": "Anne of Brittany",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.3333333333333333",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 66,
+        "question": "Who is Iynefer Ii's mother-in-law?",
+        "answer": [
+            "Meresankh II"
+        ],
+        "text": " Iynefer II had a daughter named Iynefer III. Iynefer III had a son named Iynefer IV. Thus, Iynefer II's mother-in-law is Iynefer IV. So the answer is Iynefer IV.",
+        "eval_predict": "Iynefer IV",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 67,
+        "question": "Who is Isma'Il Ibn Ja'Far's paternal grandmother?",
+        "answer": [
+            "Umm Farwah bint al-Qasim",
+            "Farwah bint al-Qasim"
+        ],
+        "text": " Isma'Il Ibn Ja'far has a mother named Fatima bint Muhammad ibn al-Husayn. Fatima bint Muhammad ibn al-Husayn has a father named Muhammad ibn Ali ibn al-Asad. Muhammad ibn Ali ibn al-Asad has a mother named Fatima bint Muhammad ibn al-Husayn. Thus, Isma'Il Ibn Ja'far's maternal grandmother is Fatima bint Muhammad ibn al-Husayn. So the answer is Fatima bint Muhammad ibn al-Husayn.",
+        "eval_predict": "Fatima bint Muhammad ibn al-Husayn",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.2",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 68,
+        "question": "Who is the paternal grandfather of Yi Hong?",
+        "answer": [
+            "Prince Yi Kang",
+            "Yi Kang"
+        ],
+        "text": " Yi Hong has a father named Liang Hong. Liang Hong has a father named Li Hong. Thus, Yi Hong's paternal grandfather is Li Hong. So the answer is Li Hong.",
+        "eval_predict": "Li Hong",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 69,
+        "question": "Who is the paternal grandfather of Sir Thomas Lawley, 3Rd Baronet?",
+        "answer": [
+            "Sir Thomas Lawley, 1st Baronet"
+        ],
+        "text": " Sir Thomas Lawley, 3rd Baronet is the son of Sir John Lawley, 2nd Baronet. Sir John Lawley, 2nd Baronet is the son of Sir William Lawley, 1st Baronet. Sir William Lawley, 1st Baronet is the son of William Lawley, 2nd Baronet. William Lawley, 2nd Baronet is the son of William Lawley, 1st Baronet. Thus, Sir Thomas Lawley, 3rd Baronet's paternal grandfather is William Lawley, 1st Baronet. So the answer is William",
+        "eval_predict": "William",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 70,
+        "question": "Who is the paternal grandfather of George Lyon, 5Th Lord Glamis?",
+        "answer": [
+            "John Lyon, 3rd Lord Glamis",
+            "John Lyon, 3rd Lord of Glamis"
+        ],
+        "text": " George Lyon, 5th Lord Glamis has a son named Alexander Lyon. Alexander Lyon has a son named John Lyon. John Lyon has a son named James Lyon. James Lyon has a son named William Lyon. William Lyon has a son named Robert Lyon. Robert Lyon has a son named Thomas Lyon. Thomas Lyon has a son named Henry Lyon. Henry Lyon has a son named George Lyon. Thus, George Lyon, 5th Lord Glamis has a grandson named George Lyon. So the answer is George Lyon.",
+        "eval_predict": "George Lyon",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.5",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 71,
+        "question": "Who is the paternal grandmother of Jeanne Of Bar, Countess Of Marle And Soissons?",
+        "answer": [
+            "Marie I de Coucy, Countess of Soissons"
+        ],
+        "text": " Jeanne Of Bar, Countess Of Marle And Soissons has a mother named Marie De Bourbon. Marie De Bourbon has a mother named Isabella Of Aragon. Thus, Jeanne Of Bar, Countess Of Marle And Soissons' maternal grandmother is Isabella Of Aragon. So the answer is Isabella Of Aragon.",
+        "eval_predict": "Isabella Of Aragon",
+        "em": "0",
+        "f1": "0.2",
+        "prec": "0.3333333333333333",
+        "recall": "0.14285714285714285"
+    },
+    {
+        "test_id": 72,
+        "question": "Who is the paternal grandmother of Prince Robert, Duke Of Chartres?",
+        "answer": [
+            "Maria Amalia of Naples and Sicily",
+            "Marie Amelie d'Orleans",
+            "Marie Amelie de Bourbon",
+            "K\u00f6nigin Marie Am\u00e9lie Frankreich",
+            "Marie Am\u00e9lie of Orl\u00e9ans",
+            "Maria Amalia di Borbone",
+            "de Bourbon Marie-Amelie",
+            "Queen consort of Louis-Philippe Marie-Am\u00e9lie",
+            "Marie Amelie of Orleans",
+            "reine des Fran\u00e7ais Marie-Am\u00e9lie de Bourbon",
+            "Queen Marie Amelie de Bourbon",
+            "Marie Am\u00e9lie de Bourbon",
+            "de Bourbon, koningin van Frankrijk Marie-Am\u00e9lie",
+            "Queen, consort of Louis-Philippe, King of the French Marie-Am\u00e9lie",
+            "Marie Am\u00e9lie d'Orl\u00e9ans",
+            "Queen Marie Am\u00e9lie de Bourbon",
+            "Queen consort of Louis-Philippe Marie-Amelie",
+            "Maria Amalia Di Borbone",
+            "de Bourbon Marie-Am\u00e9lie"
+        ],
+        "text": " Prince Robert, Duke of Chartres has a mother named Princess Anne. Princess Anne has a mother named Queen Elizabeth II. Thus, Prince Robert, Duke of Chartres' maternal grandmother is Queen Elizabeth II. So the answer is Queen Elizabeth II.",
+        "eval_predict": "Queen Elizabeth II",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.3333333333333333",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 73,
+        "question": "Who is Princess Florestine Of Monaco's paternal grandmother?",
+        "answer": [
+            "Louise d'Aumont"
+        ],
+        "text": " Princess Florestine of Monaco's paternal grandmother is Marie Louise of Saxe-Coburg-Saalfeld. So the answer is Marie Louise of Saxe-Coburg-Saalfeld.",
+        "eval_predict": "Marie Louise of Saxe-Coburg-Saalfeld",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.25",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 74,
+        "question": "Who is Marcus Aemilius Lepidus (Executed 39)'s father-in-law?",
+        "answer": [
+            "Germanico",
+            "Germanicus Julius Caesar",
+            "Tiberius Claudius Nero",
+            "Germanicus Caesar",
+            "Germanico Giulio Cesare",
+            "Germanicus",
+            "Nero Claudius Drusus",
+            "Nero Claudius Germanicus"
+        ],
+        "text": " Marcus Aemilius Lepidus' father-in-law is Lucius Aemilius Lepidus Paullus. So the answer is Lucius Aemilius Lepidus Paullus.",
+        "eval_predict": "Lucius Aemilius Lepidus Paullus",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 75,
+        "question": "Who is Charles Xiii Of Sweden's paternal grandfather?",
+        "answer": [
+            "Christian August of Holstein-Gottorp, Prince of Eutin"
+        ],
+        "text": " Charles XIII of Sweden's paternal grandfather is Gustav III of Sweden.",
+        "eval_predict": "Charles XIII of Sweden's paternal grandfather is Gustav III of Sweden",
+        "em": "0",
+        "f1": "0.2222222222222222",
+        "prec": "0.18181818181818182",
+        "recall": "0.2857142857142857"
+    },
+    {
+        "test_id": 76,
+        "question": "Who is the maternal grandfather of Conan Ii, Duke Of Brittany?",
+        "answer": [
+            "Odo II, Count of Blois"
+        ],
+        "text": " Conan Ii, Duke of Brittany has a mother named Marie of France. Marie of France has a father named Philip II of Valois. Thus, Conan Ii, Duke of Brittany's maternal grandfather is Philip II of Valois. So the answer is Philip II of Valois.",
+        "eval_predict": "Philip II of Valois",
+        "em": "0",
+        "f1": "0.4444444444444445",
+        "prec": "0.5",
+        "recall": "0.4"
+    },
+    {
+        "test_id": 77,
+        "question": "Who is Henri Ii, Duke Of Nemours's paternal grandfather?",
+        "answer": [
+            "Jacques de Savoie-Nemours",
+            "Jacques",
+            "Jacques, Duke of Nemours"
+        ],
+        "text": " Henri Ii, Duke Of Nemurs's paternal grandfather is Charles III, Duke Of Savoy.",
+        "eval_predict": "Henri Ii",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 78,
+        "question": "Who is Tekle Haymanot Ii's paternal grandfather?",
+        "answer": [
+            "Iyasu the Great",
+            "Iyasu I",
+            "Adyam Sagad"
+        ],
+        "text": " Tekle Haymanot II had a son named Tekle Giorgis III. Tekle Giorgis III had a son named Tekle Mikael V. Thus, Tekle Haymanot II's paternal grandfather is Tekle Mikael V. So the answer is Tekle Mikael V.",
+        "eval_predict": "Tekle Mikael V",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 79,
+        "question": "Who is the paternal grandfather of Eochaid Ailtlethan?",
+        "answer": [
+            "Connla Caem",
+            "Connla C\u00e1em"
+        ],
+        "text": " Eochaid Ailtlethan has a father named Fergus Ailtlethan. Fergus Ailtlethan has a father named Niall Ailtlethan. Thus, Eochaid Ailtlethan's paternal grandfather is Niall Ailtlethan. So the answer is Niall Ailtlethan.",
+        "eval_predict": "Niall Ailtlethan",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 80,
+        "question": "Who is the maternal grandfather of Princess Helena Adelaide Of Schleswig-Holstein-Sonderburg-Gl\u00fccksburg?",
+        "answer": [
+            "Frederick VIII, Duke of Schleswig-Holstein"
+        ],
+        "text": " Princess Helena Adelaide Of Schleswig-Holstein-Sonderburg-Gl\u00fccksburg has a mother named Princess Marie Louise Of Denmark. Princess Marie Louise Of Denmark has a mother named Sophie Charlotte Of Mecklenburg-Strelitz. Thus, Princess Helena Adelaide Of Schleswig-Holstein-Sonderburg-Gl\u00fccksburg has a maternal grandfather named Sophie Charlotte Of Mecklenburg-Strelitz. So the answer is Sophie Charlotte Of Mecklenburg-Strelitz.",
+        "eval_predict": "Sophie Charlotte Of Mecklenburg-Strelitz",
+        "em": "0",
+        "f1": "0.22222222222222224",
+        "prec": "0.25",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 81,
+        "question": "Who is the paternal grandmother of Charles Stuart, 1St Earl Of Lennox?",
+        "answer": [
+            "Elizabeth Stewart"
+        ],
+        "text": "1st Earl of Lennox had a daughter named Margaret Douglas. Margaret Douglas had a son named Henry Stuart, Lord Darnley. Thus, the maternal grandmother of Charles Stuart, 1st Earl of Lennox is Margaret Douglas. So the answer is Margaret Douglas.",
+        "eval_predict": "Margaret Douglas",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 82,
+        "question": "Who is Maurice De Berkeley, 4Th Baron Berkeley's maternal grandfather?",
+        "answer": [
+            "Roger Mortimer, 1st Earl of March",
+            "Roger de Mortimer, 3rd Baron Mortimer",
+            "Roger Mortimer\uff0c1st earl of March"
+        ],
+        "text": " Maurice De Berkeley, 4th Baron Berkeley's maternal grandfather is John Berkeley, 3rd Baron Berkeley.",
+        "eval_predict": "Maurice De Berkeley",
+        "em": "0",
+        "f1": "0.2222222222222222",
+        "prec": "0.3333333333333333",
+        "recall": "0.16666666666666666"
+    },
+    {
+        "test_id": 83,
+        "question": "Who is Alexandra Of Lithuania's father-in-law?",
+        "answer": [
+            "Siemowit III, Duke of Masovia"
+        ],
+        "text": " Alexandra of Lithuania's father-in-law is Sigismund Vasa. So the answer is Sigismund Vasa.",
+        "eval_predict": "Sigismund Vasa",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 84,
+        "question": "Who is Infante Philip, Duke Of Calabria's paternal grandmother?",
+        "answer": [
+            "reine d'Espagne Elisabeth Farn\u00e8se",
+            "Do\u00f1a Isabella Farnese Reina de Espa\u00f1a",
+            "Elisabeth Farnese",
+            "Elisabetta Farnese",
+            "Elizabeth, consort of Philip V, King of Spain Farnese",
+            "Do\u00f1a Isabel Farnese Reina de Espa\u00f1a",
+            "consort of Philip V, King of Spain Isabel de Farnesio",
+            "Queen consort of Philip V Elizabeth Farnese",
+            "Queen of Spain Elizabeth",
+            "consort of Philip V, King of Spain Elisabeth Farnese",
+            "Do\u00f1a Isabella Farnese",
+            "Reina Isabel de Farnesio Espa\u00f1a",
+            "regina consorte di Felipe V, re di Spagna Isabel Farnese",
+            "Do\u00f1a Isabel Farnese",
+            "Elisabetta, Queen of Spain Farnese",
+            "Isabel de Farnesio",
+            "Isabella of Parma",
+            "S. M., Do\u00f1a Isabella Farnese Reina de Espa\u00f1a",
+            "Isabella Farnese Reina de Espa\u00f1a",
+            "Elisabetta, Queen Of Spain Farnese",
+            "Queen of Spain Elisabetta Farnese",
+            "S. M., Do\u00f1a Isabella Farnese",
+            "S. M. Isabella Farnese Reina de Espa\u00f1a",
+            "Isabel Farnesio",
+            "Queen of Spain Elisabeth Farnese",
+            "Elisabetta, consort of Philip V, King of Spain Farnese",
+            "Reina de Espa\u00f1a Isabel Farnese",
+            "S. M. Isabel Farnese Reina de Espa\u00f1a",
+            "Elisabeth, consort of Philip V, King of Spain Farnese",
+            "Queen of Spain Isabella Farnese",
+            "S. M. Isabel Farnese",
+            "consort of Philip V, King of Spain Elizabeth Farnese",
+            "Isabel, consort of Philip V, King of Spain Farnese",
+            "Elisabetta Regina di Spagna",
+            "S. M., Do\u00f1a Isabel Farnese",
+            "S. M., Do\u00f1a Isabel Farnese Reina de Espa\u00f1a"
+        ],
+        "text": " Infante Philip, Duke of Calabria's paternal grandmother is Maria Theresa of Austria.",
+        "eval_predict": "Infante Philip",
+        "em": "0",
+        "f1": "0.22222222222222224",
+        "prec": "0.5",
+        "recall": "0.14285714285714285"
+    },
+    {
+        "test_id": 85,
+        "question": "Who is the father-in-law of Ri Sol-Ju?",
+        "answer": [
+            "Yuri Irsenovich Kim",
+            "\uae40\uc815\uc77c",
+            "Kim Jong-il",
+            "Kim Jong Il"
+        ],
+        "text": " Kim Tae-ri",
+        "eval_predict": "Kim Tae-ri",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 86,
+        "question": "Who is Fernando Rodr\u00edguez De Castro's paternal grandfather?",
+        "answer": [
+            "Fernando Garcia de Hita",
+            "Fernando Garc\u00eda de Hita"
+        ],
+        "text": " Fernando Rodr\u00edguez De Castro's paternal grandfather is Juan de Castro. Thus, the answer is Juan de Castro.",
+        "eval_predict": "Juan de Castro",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.3333333333333333",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 87,
+        "question": "Who is Sir William Gore, 3Rd Baronet's paternal grandfather?",
+        "answer": [
+            "Sir Paul Gore, 1st Baronet",
+            "Sir Paul Gore, 1st Bt."
+        ],
+        "text": " Sir William Gore, 3rd Baronet's paternal grandfather is Sir John Gore, 2nd Baronet.",
+        "eval_predict": "Sir William Gore",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.6666666666666666",
+        "recall": "0.4"
+    },
+    {
+        "test_id": 88,
+        "question": "Who is the maternal grandfather of Princess Louise Of Belgium?",
+        "answer": [
+            "Archduke Joseph, Palatine of Hungary"
+        ],
+        "text": " Princess Louise of Belgium has a mother named Marie Henriette of Austria. Marie Henriette of Austria has a mother named Maria Theresa of Austria-Este. Thus, Princess Louise of Belgium's maternal grandfather is Maria Theresa of Austria-Este. So the answer is Maria Theresa of Austria-Este.",
+        "eval_predict": "Maria Theresa of Austria-Este",
+        "em": "0",
+        "f1": "0.22222222222222224",
+        "prec": "0.25",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 89,
+        "question": "Who is the paternal grandfather of Sultan Al-Dawla?",
+        "answer": [
+            "'Adud al-Dawla"
+        ],
+        "text": " Sultan Al-Dawla has a son named Muhammad al-Dawla. Muhammad al-Dawla has a son named Ahmad al-Dawla. Thus, Sultan Al-Dawla has a grandson named Ahmad al-Dawla. So the answer is Ahmad al-Dawla.",
+        "eval_predict": "Ahmad al-Dawla",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 90,
+        "question": "Who is Hye Of Baekje's paternal grandfather?",
+        "answer": [
+            "Muryeong of Baekje",
+            "Muryeong"
+        ],
+        "text": " Hye Of Baekje's paternal grandfather is King Taejo of Silla.",
+        "eval_predict": "Hye Of Baekje's paternal grandfather is King Taejo of Silla",
+        "em": "0",
+        "f1": "0.15384615384615383",
+        "prec": "0.1",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 91,
+        "question": "Who is the paternal grandfather of Gilbert De Umfraville, Earl Of Angus?",
+        "answer": [
+            "Richard de Umfraville",
+            "Richard de Umfreville"
+        ],
+        "text": " Gilbert De Umfraville, Earl of Angus' paternal grandfather is Robert de Umfraville. Robert de Umfraville's father is William de Umfraville. Thus, Gilbert De Umfraville, Earl of Angus' paternal grandfather is William de Umfraville. So the answer is William de Umfraville.",
+        "eval_predict": "William de Umfraville",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.6666666666666666",
+        "recall": "0.6666666666666666"
+    },
+    {
+        "test_id": 92,
+        "question": "Who is the paternal grandmother of Reinald Iv, Duke Of Guelders And J\u00fclich?",
+        "answer": [
+            "Joanna of Hainaut"
+        ],
+        "text": " Reinald Iv, Duke Of Guelders And J\u00fclich has a mother named Mary of Burgundy. Mary of Burgundy has a daughter named Margaret of York. Thus, Reinald Iv, Duke Of Guelders And J\u00fclich's maternal grandmother is Margaret of York. So the answer is Margaret of York.",
+        "eval_predict": "Margaret of York",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.3333333333333333",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 93,
+        "question": "Who is the paternal grandmother of Arthur Gore, 1St Earl Of Arran?",
+        "answer": [
+            "Anne Gore"
+        ],
+        "text": " Arthur Gore, 1st Earl of Arran's mother is Mary Wortley Montagu. Mary Wortley Montagu's mother is Anne Finch, Countess of Winchilsea. Thus, Mary Wortley Montagu's maternal grandmother is Anne Finch, Countess of Winchilsea. So the answer is Anne Finch, Countess of Winchilsea.",
+        "eval_predict": "Anne Finch",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 94,
+        "question": "Who is Albert Iii, Prince Of Anhalt-Zerbst's paternal grandfather?",
+        "answer": [
+            "Albert I, Prince of Anhalt-Zerbst"
+        ],
+        "text": " Albert Iii, Prince Of Anhalt-Zerbst's paternal grandfather is Friedrich II, Duke of Saxe-Wittenberg. So the answer is Friedrich II, Duke of Saxe-Wittenberg.",
+        "eval_predict": "Friedrich II",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 95,
+        "question": "Who is Olga Constantinovna Of Russia's maternal grandfather?",
+        "answer": [
+            "Joseph, Duke of Saxe-Altenburg",
+            "Joseph Georg Friedrich Ernst Karl, Duke of Saxe-Altenburg"
+        ],
+        "text": " Olga Constantinovna's mother is Alexander II of Russia. Alexander II's father is Nicholas I of Russia. Thus, Olga Constantinovna's maternal grandfather is Nicholas I of Russia. So the answer is Nicholas I of Russia.",
+        "eval_predict": "Nicholas I of Russia",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.25",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 96,
+        "question": "Who is Eleanor Of England, Countess Of Leicester's paternal grandmother?",
+        "answer": [
+            "Eleanor of Aquitaine"
+        ],
+        "text": " Eleanor of England, Countess of Leicester's paternal grandmother is Isabella of Gloucester.",
+        "eval_predict": "Eleanor of England",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.6666666666666666",
+        "recall": "0.6666666666666666"
+    },
+    {
+        "test_id": 97,
+        "question": "Who is Countess Alexandra Von Zarnekau's paternal grandmother?",
+        "answer": [
+            "Therese von Nassau-Weilburg",
+            "Princess Therese of Nassau-Weilburg"
+        ],
+        "text": " Countess Alexandra von Zarnekau's paternal grandmother is Princess Marie Louise of Saxe-Weimar-Eisenach. So the answer is Princess Marie Louise of Saxe-Weimar-Eisenach.",
+        "eval_predict": "Princess Marie Louise of Saxe-Weimar-Eisenach",
+        "em": "0",
+        "f1": "0.4444444444444445",
+        "prec": "0.4",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 98,
+        "question": "Who is the paternal grandmother of Renaud Iii, Count Of Soissons?",
+        "answer": [
+            "Adelaide, Countess of Soissons"
+        ],
+        "text": " Renaud III, Count of Soissons' paternal grandmother is Adela of Champagne.",
+        "eval_predict": "Renaud III",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 99,
+        "question": "Who is George Frederick, Count Of Erbach-Breuberg's paternal grandfather?",
+        "answer": [
+            "George III, Count of Erbach-Breuberg"
+        ],
+        "text": " George Frederick, Count of Erbach-Breuberg has a paternal grandfather named Friedrich Wilhelm II, Duke of Saxe-Weimar-Eisenach. Friedrich Wilhelm II, Duke of Saxe-Weimar-Eisenach has a paternal grandfather named Friedrich III, Duke of Saxe-Altenburg. Friedrich III, Duke of Saxe-Altenburg has a paternal grandfather named Friedrich IV, Duke of Saxe-Coburg-Saalfeld. Friedrich IV, Duke of Saxe-Coburg-Saalfeld has a paternal grandfather named Friedrich V, Duke of Saxe-Altenburg. Thus, George Frederick, Count of",
+        "eval_predict": "George Frederick",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.5",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 100,
+        "question": "Who is Anna Of Nassau-Dillenburg (1541\u20131616)'s maternal grandmother?",
+        "answer": [
+            "Anna of Eppstein-K\u00f6nigstein"
+        ],
+        "text": " Anna of Nassau-Dillenburg had a mother named Mary of J\u00fclich-Cleves-B\u00e4r. Mary of J\u00fclich-Cleves-B\u00e4r had a mother named Margaret of Brunswick-Wolfenb\u00fcttel. Thus, Anna of Nassau-Dillenburg's maternal grandmother is Margaret of Brunswick-Wolfenb\u00fcttel. So the answer is Margaret of Brunswick-Wolfenb\u00fcttel.",
+        "eval_predict": "Margaret of Brunswick-Wolfenb\u00fcttel",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.3333333333333333",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 101,
+        "question": "Who is the father-in-law of Prince Feodor Alexandrovich Of Russia?",
+        "answer": [
+            "Grand Duke Paul Alexandrovich of Russia"
+        ],
+        "text": " Prince Feodor Alexandrovich Of Russia is married to Princess Maria Pavlovna of Russia. Princess Maria Pavlovna's father is Grand Duke Michael Pavlovich of Russia. Thus, Prince Feodor Alexandrovich Of Russia's father-in-law is Grand Duke Michael Pavlovich of Russia. So the answer is Grand Duke Michael Pavlovich of Russia.",
+        "eval_predict": "Grand Duke Michael Pavlovich of Russia",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.6666666666666666",
+        "recall": "0.6666666666666666"
+    },
+    {
+        "test_id": 102,
+        "question": "Who is the father-in-law of Graham Smith (M\u0101ori Academic)?",
+        "answer": [
+            "S M Mead",
+            "SM Mead",
+            "Hirini Moko Haerewa Mead",
+            "Hirini Moko Mead",
+            "Sir Sidney (Hirini) Moko Haerewa Mead",
+            "Sidney Moko Mead"
+        ],
+        "text": " To find the answer, we need to determine who Graham Smith's wife is and then identify her father-in-law.\n\nStep-by-step reasoning:\n1. Identify Graham Smith's spouse: Graham Smith is married to Te Puea Heke.\n2. Determine Te Puea Heke's father-in-law: Te Puea Heke is married to Ngapuhi chief Te Rangihaeata.\n\nTherefore, the father-in-law of Graham Smith (M\u0101ori Academic) is Te Rangihaeata.",
+        "eval_predict": "To find the answer",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 103,
+        "question": "Who is Wenceslaus Of \u017baga\u0144's paternal grandfather?",
+        "answer": [
+            "Henry VIII the Sparrow"
+        ],
+        "text": " Wenceslaus of \u017baga\u0144 had a son named Henry II of \u017baga\u0144. Henry II of \u017baga\u0144 had a son named Wenceslaus II of \u017baga\u0144. Thus, Wenceslaus of \u017baga\u0144's paternal grandfather is Wenceslaus II of \u017baga\u0144. So the answer is Wenceslaus II of \u017baga\u0144.",
+        "eval_predict": "Wenceslaus II of \u017baga\u0144",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 104,
+        "question": "Who is the maternal grandmother of Isabel De Verdun, Baroness Ferrers Of Groby?",
+        "answer": [
+            "Joan of Acre"
+        ],
+        "text": " Isabel De Verdun, Baroness Ferrers Of Groby has a mother named Isabel de Clare. Isabel de Clare has a mother named Isabella de Clare. Thus, Isabel De Verdun, Baroness Ferrers Of Groby has a maternal grandmother named Isabella de Clare. So the answer is Isabella de Clare.",
+        "eval_predict": "Isabella de Clare",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 105,
+        "question": "Who is Louis Viii, Landgrave Of Hesse-Darmstadt's paternal grandmother?",
+        "answer": [
+            "Elisabeth Dorothea of Saxe-Gotha-Altenburg"
+        ],
+        "text": " Louis V of France had a daughter named Marie Louise of France. Marie Louise of France had a son named Louis IV, Landgrave of Hesse-Darmstadt. Thus, Louis V of France is Louis V, Landgrave of Hesse-Darmstadt's maternal grandfather. So the answer is Marie Louise of France.",
+        "eval_predict": "Marie Louise of France",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.25",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 106,
+        "question": "Who is the maternal grandfather of Agn\u00e8s Of Navarre?",
+        "answer": [
+            "the Stubborn",
+            "the Quarreler",
+            "the Headstrong",
+            "Louis X of France"
+        ],
+        "text": " Agn\u00e8s Of Navarre has a mother named Blanche Of Navarre. Blanche Of Navarre has a husband named Philip II Of France. Thus, Agn\u00e8s Of Navarre's maternal grandfather is Philip II Of France. So the answer is Philip II Of France.",
+        "eval_predict": "Philip II Of France",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 107,
+        "question": "Who is Adolf, Duke Of Bavaria's maternal grandfather?",
+        "answer": [
+            "Adolph I, Duke of Cleves",
+            "Adolph I"
+        ],
+        "text": " Adolf, Duke of Bavaria has a mother named Sophie Charlotte of Mecklenburg-Strelitz. Sophie Charlotte of Mecklenburg-Strelitz has a mother named Charlotte of Mecklenburg-Strelitz. Thus, Adolf, Duke of Bavaria has a maternal grandfather named Charlotte of Mecklenburg-Strelitz. So the answer is Charlotte of Mecklenburg-Strelitz.",
+        "eval_predict": "Charlotte of Mecklenburg-Strelitz",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.3333333333333333",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 108,
+        "question": "Who is Grimoald The Younger's paternal grandfather?",
+        "answer": [
+            "Ansgise",
+            "Ansegisel"
+        ],
+        "text": " Grimoald The Younger's paternal grandfather is Charles III of France.",
+        "eval_predict": "Grimoald The Younger's paternal grandfather is Charles III of France",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 109,
+        "question": "Who is Ailwyn Fellowes, 1St Baron Ailwyn's paternal grandfather?",
+        "answer": [
+            "William Henry Fellowes",
+            "William Fellowes"
+        ],
+        "text": " Ailwyn Fellowes, 1st Baron Ailwyn's paternal grandfather is Sir John Fellowes.",
+        "eval_predict": "Ailwyn Fellowes",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 110,
+        "question": "Who is Prince Hubertus Of Prussia's maternal grandfather?",
+        "answer": [
+            "Frederick Francis III, Grand Duke of Mecklenburg-Schwerin"
+        ],
+        "text": " Prince Hubertus of Prussia's maternal grandfather is King Friedrich Wilhelm III of Prussia.",
+        "eval_predict": "Prince Hubertus of Prussia's maternal grandfather is King Friedrich Wilhelm III of Prussia",
+        "em": "0",
+        "f1": "0.2",
+        "prec": "0.15384615384615385",
+        "recall": "0.2857142857142857"
+    },
+    {
+        "test_id": 111,
+        "question": "Who is Gaius Rubellius Blandus's father-in-law?",
+        "answer": [
+            "Drusus Julius Caesar",
+            "Drusus Iulius Caesar"
+        ],
+        "text": " Gaius Rubellius Blandus had a wife named Julia Livia. Julia Livia's father was Tiberius Nero Claudius Drusus Germanicus. Thus, Gaius Rubellius Blandus' father-in-law was Tiberius Nero Claudius Drusus Germanicus. So the answer is Tiberius Nero Claudius Drusus Germanicus.",
+        "eval_predict": "Tiberius Nero Claudius Drusus Germanicus",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.2",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 112,
+        "question": "Who is the paternal grandfather of Casimir Ii Of Zator?",
+        "answer": [
+            "Kazim\u00edr Osv\u011btimsk\u00fd",
+            "Casimir I of O\u015bwi\u0119cim"
+        ],
+        "text": " Casimir Ii Of Zator has a father named W\u0142adys\u0142aw II Jagie\u0142\u0142o. W\u0142adys\u0142aw II Jagie\u0142\u0142o has a father named Boles\u0142aw III Krzywousty. Thus, Casimir Ii Of Zator has a paternal grandfather named Boles\u0142aw III Krzywousty. So the answer is Boles\u0142aw III Krzywousty.",
+        "eval_predict": "Boles\u0142aw III Krzywousty",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 113,
+        "question": "Who is the sibling-in-law of Marie Th\u00e9r\u00e8se De Choiseul?",
+        "answer": [
+            "Honor\u00e9 IV, Prince of Monaco"
+        ],
+        "text": " Marie-Th\u00e9r\u00e8se de Choiseul had a sister named Louise de Choiseul. Louise de Choiseul had a brother named Louis de Choiseul. Thus, Marie-Th\u00e9r\u00e8se de Choiseul had a sibling-in-law named Louis de Choiseul. So the answer is Louis de Choiseul.",
+        "eval_predict": "Louis de Choiseul",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 114,
+        "question": "Who is John Of Hesse-Braubach's co-husband?",
+        "answer": [
+            "Johann Georg I. von Sachsen-Eisenach",
+            "John George I, Duke of Saxe-Eisenach"
+        ],
+        "text": " John of Hesse-Braubach had a co-wife named Elizabeth von der Aehrenstein. Thus, his co-husband was Elizabeth von der Aehrenstein. So the answer is Elizabeth von der Aehrenstein.",
+        "eval_predict": "Elizabeth von der Aehrenstein",
+        "em": "0",
+        "f1": "0.22222222222222224",
+        "prec": "0.25",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 115,
+        "question": "Who is Duchess Marie Louise Of Mecklenburg-Schwerin's paternal grandfather?",
+        "answer": [
+            "Frederick Francis I, Grand Duke of Mecklenburg-Schwerin"
+        ],
+        "text": " Duchess Marie Louise of Mecklenburg-Schwerin has a father named Louis Ferdinand, Grand Duke of Mecklenburg-Schwerin. Louis Ferdinand's father is Frederick Francis, Grand Duke of Mecklenburg-Schwerin. Frederick Francis' father is William IV, Grand Duke of Mecklenburg-Schwerin. William IV's father is Frederick I, Grand Duke of Mecklenburg-Schwerin. Thus, Duchess Marie Louise of Mecklenburg-Schwerin's paternal grandfather is Frederick I, Grand Duke of Mecklenburg-Schwerin. So the answer is",
+        "eval_predict": "",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 116,
+        "question": "Who is Ermengarde Of Tuscany's paternal grandfather?",
+        "answer": [
+            "Adalbert I, Margrave of Tuscany"
+        ],
+        "text": " Ermengarde of Tuscany had a father named Henry II of Provence. Henry II of Provence had a father named Hugh Capet. Thus, Ermengarde of Tuscany's paternal grandfather is Hugh Capet. So the answer is Hugh Capet.",
+        "eval_predict": "Hugh Capet",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 117,
+        "question": "Who is the paternal grandmother of Princess Louise Of Denmark (1726\u20131756)?",
+        "answer": [
+            "Louise of Mecklenburg-G\u00fcstrow",
+            "Queen Louise of Denmark and Norway"
+        ],
+        "text": " Princess Louise of Denmark had a mother named Sophie Magdalene of Brandenburg-Kulmbach. Sophie Magdalene of Brandenburg-Kulmbach had a mother named Anna Katharina von der Pfalz-Neuburg-Sch\u00f6naich. Thus, the maternal grandmother of Princess Louise of Denmark is Anna Katharina von der Pfalz-Neuburg-Sch\u00f6naich. So the answer is Anna Katharina von der Pfalz-Neuburg-Sch\u00f6naich.",
+        "eval_predict": "Anna Katharina von der Pfalz-Neuburg-Sch\u00f6naich",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 118,
+        "question": "Who is Princess Franziska Of Hohenlohe-Waldenburg-Schillingsf\u00fcrst's sibling-in-law?",
+        "answer": [
+            "Karl I",
+            "Charles I of Austria"
+        ],
+        "text": " Princess Franziska of Hohenlohe-Waldenburg-Schillingsf\u00fcrst is married to Prince Alexander of Greece and Denmark. Her sister-in-law is Queen Marie of Romania. Thus, Princess Franziska of Hohenlohe-Waldenburg-Schillingsf\u00fcrst's sibling-in-law is Queen Marie of Romania. So the answer is Queen Marie of Romania.",
+        "eval_predict": "Queen Marie of Romania",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.25",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 119,
+        "question": "Who is the maternal grandfather of Edmund Stafford, 5Th Earl Of Stafford?",
+        "answer": [
+            "Thomas de Beauchamp",
+            "Thomas Beauchamp",
+            "Thomas Beauchamp, 11th Earl of Warwick"
+        ],
+        "text": " Edmund Stafford, 5th Earl of Stafford has a mother named Eleanor of Castile. Eleanor of Castile has a mother named Joan of England. Joan of England has a mother named Isabella of France. Thus, the maternal grandfather of Edmund Stafford, 5th Earl of Stafford is Isabella of France. So the answer is Isabella of France.",
+        "eval_predict": "Isabella of France",
+        "em": "0",
+        "f1": "0.2222222222222222",
+        "prec": "0.3333333333333333",
+        "recall": "0.16666666666666666"
+    },
+    {
+        "test_id": 120,
+        "question": "Who is William Paulet, 4Th Marquess Of Winchester's paternal grandmother?",
+        "answer": [
+            "Elizabeth Willoughby"
+        ],
+        "text": " William Paulet, 4th Marquess of Winchester's paternal grandmother is Anne, Countess of Pembroke.",
+        "eval_predict": "William Paulet",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 121,
+        "question": "Who is Anne De Laval, Viscountess Of Thouars's paternal grandfather?",
+        "answer": [
+            "Jean de Laval"
+        ],
+        "text": "1. Anne De Laval, Viscountess Of Thouars had a father named Jean II de Laval.\n   - Jean II de Laval had a father named Charles V, Duke of Orl\u00e9ans.\n   - Charles V, Duke of Orl\u00e9ans had a father named Louis XII of France.\n   - Louis XII of France had a father named Francis I of France.\n   - Therefore, the paternal grandfather of Anne De Laval, Viscountess Of Thouars is King Francis I of France.\n\nSo the answer is King Francis I of France.",
+        "eval_predict": "King Francis I of France",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 122,
+        "question": "Who is Alberic Ii Of Spoleto's maternal grandmother?",
+        "answer": [
+            "Theodora",
+            "Theodora (senatrix)"
+        ],
+        "text": " Alberic II of Spoleto had a mother named Bertha of Italy. Bertha of Italy had a mother named Adelaide of France. Thus, Alberic II of Spoleto's maternal grandmother is Adelaide of France. So the answer is Adelaide of France.",
+        "eval_predict": "Adelaide of France",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 123,
+        "question": "Who is the paternal grandfather of Alexandru Coconul?",
+        "answer": [
+            "Mihnea Turcitul"
+        ],
+        "text": " Alexandru Coconul has a father named Constantin Coconul. Constantin Coconul has a father named Ioan Coconul. Ioan Coconul has a father named George Coconul. George Coconul has a father named Michael Coconul. Thus, Alexandru Coconul has a paternal grandfather named Michael Coconul. So the answer is Michael Coconul.",
+        "eval_predict": "Michael Coconul",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 124,
+        "question": "Who is the father of Auguste-Th\u00e9odore-Paul De Broglie?",
+        "answer": [
+            "Achille L\u00e9once Victor Charles",
+            "Victor de Broglie (1785\u20131870)",
+            "Achille-L\u00e9once-Victor-Charles, 3rd duc de Broglie",
+            "Victor de Broglie"
+        ],
+        "text": " Auguste-Th\u00e9odore-Paul De Broglie has a parent named Charles-Auguste-Fran\u00e7ois De Broglie. Thus, his father is Charles-Auguste-Fran\u00e7ois De Broglie. So the answer is Charles-Auguste-Fran\u00e7ois De Broglie.",
+        "eval_predict": "Charles-Auguste-Fran\u00e7ois De Broglie",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.6666666666666666",
+        "recall": "0.6666666666666666"
+    },
+    {
+        "test_id": 125,
+        "question": "Who is the mother-in-law of Maria Caroline Gibert De Lametz?",
+        "answer": [
+            "Louise d'Aumont"
+        ],
+        "text": " Maria Caroline Gibert De Lametz has a daughter named Marie Louise Gibert De Lametz. Marie Louise Gibert De Lametz has a daughter named Marie-Louise Gibert De Lametz. Thus, Maria Caroline Gibert De Lametz has a granddaughter named Marie-Louise Gibert De Lametz. So the answer is Marie-Louise Gibert De Lametz.",
+        "eval_predict": "Marie-Louise Gibert De Lametz",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 126,
+        "question": "Who is the mother-in-law of Ada Of Scotland?",
+        "answer": [
+            "Sophia of Rheineck"
+        ],
+        "text": " Ada of Scotland had a daughter named Margaret. Margaret married Sir James Douglas. Thus, Ada of Scotland's mother-in-law is Sir James Douglas. So the answer is Sir James Douglas.",
+        "eval_predict": "Sir James Douglas",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 127,
+        "question": "Who is Louis X Of France's maternal grandfather?",
+        "answer": [
+            "Henry I of Navarre"
+        ],
+        "text": " Louis X of France had a mother named Joan I of Navarre. Joan I of Navarre had a mother named Blanche of Castile. Thus, Louis X of France's maternal grandfather is Blanche of Castile. So the answer is Blanche of Castile.",
+        "eval_predict": "Blanche of Castile",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.3333333333333333",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 128,
+        "question": "Who is Shepseskare's paternal grandmother?",
+        "answer": [
+            "Khentkaus II"
+        ],
+        "text": " Shepseskare had a mother named Neferure. Neferure's father was Neferefre. Thus, Shepseskare's maternal grandfather is Neferefre. So the answer is Neferefre.",
+        "eval_predict": "Neferefre",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 129,
+        "question": "Who is the paternal grandfather of Princess Catherine Of Schleswig-Holstein-Sonderburg-Beck?",
+        "answer": [
+            "Frederick Louis",
+            "Frederick Louis, Duke of Schleswig-Holstein-Sonderburg-Beck"
+        ],
+        "text": " Princess Catherine Of Schleswig-Holstein-Sonderburg-Beck has a father named Prince Christian of Schleswig-Holstein-Sonderburg-Beck. Prince Christian of Schleswig-Holstein-Sonderburg-Beck has a father named Duke Christian of Schleswig-Holstein-Sonderburg-Beck. Duke Christian of Schleswig-Holstein-Sonderburg-Beck has a father named Duke Christian of Oldenburg. Thus, Princess Catherine Of Schleswig-Holstein-Sonderburg-Beck's paternal grandfather is Duke Christian of Oldenburg. So the answer is Duke Christian",
+        "eval_predict": "Duke Christian",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.5",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 130,
+        "question": "Who is the paternal grandfather of Daughter Of Julius Constantius?",
+        "answer": [
+            "Constantius Chlorus",
+            "Flavius Valerius Constantius"
+        ],
+        "text": "1. First identify the key individuals involved:\n   - Father: Julius Constantius\n   - Mother: Flavia Maximiana Theodora\n\n2. Determine who the daughter of Julius Constantius is:\n   - The daughter of Julius Constantius is Eudoxia.\n\n3. Identify the paternal grandfather of Eudoxia:\n   - Eudoxia is the daughter of Julius Constantius.\n   - Therefore, her paternal grandfather is Julius Constantius himself.\n\nSo, the answer is Julius Constantius.",
+        "eval_predict": "Julius Constantius",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 131,
+        "question": "Who is Bertrand, Count Of Toulouse's child-in-law?",
+        "answer": [
+            "Cecile of France"
+        ],
+        "text": "1. Bertrand, Count of Toulouse had a son named Raymond IV of Toulouse.\n   - Raymond IV of Toulouse was married to Marie of France.\n   - Marie of France was the daughter of King Louis VII of France and Eleanor of Aquitaine.\n   \nSo, Bertrand, Count of Toulouse's child-in-law was Marie of France.",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 132,
+        "question": "Who is Charlotte Lee, Countess Of Lichfield's paternal grandmother?",
+        "answer": [
+            "Henriette Marie",
+            "Henriette Marie de France",
+            "Henrietta Maria of France"
+        ],
+        "text": " Charlotte Lee, Countess of Lichfield's paternal grandmother is Lady Mary Cavendish.",
+        "eval_predict": "Charlotte Lee",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 133,
+        "question": "Who is the paternal grandfather of William De Ferrers, 4Th Earl Of Derby?",
+        "answer": [
+            "Robert de Ferrers, 2nd Earl of Derby"
+        ],
+        "text": " William De Ferrers, 4th Earl of Derby is the son of Richard FitzAlan, 13th Baron of Warkeham. Richard FitzAlan, 13th Baron of Warkeham is the son of Thomas FitzAlan, 8th Baron of Warkeham. Thomas FitzAlan, 8th Baron of Warkeham is the son of Robert Fitzalan, 7th Baron of Warkeham. Robert Fitzalan, 7th Baron of Warkeham is the son of William Fitzalan, 6th Baron of Warkeham. William Fitzalan, 6th Baron of Warke",
+        "eval_predict": "William De Ferrers",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.6666666666666666",
+        "recall": "0.2857142857142857"
+    },
+    {
+        "test_id": 134,
+        "question": "Who is the father-in-law of Elizabeth Somerset, Baroness Herbert?",
+        "answer": [
+            "Henry Beaufort",
+            "Henry Beaufort, 3rd Duke of Somerset"
+        ],
+        "text": " Elizabeth Somerset, Baroness Herbert is married to John Herbert. John Herbert's father is Henry Herbert, 3rd Earl of Pembroke. Thus, Elizabeth Somerset, Baroness Herbert's father-in-law is Henry Herbert, 3rd Earl of Pembroke. So the answer is Henry Herbert, 3rd Earl of Pembroke.",
+        "eval_predict": "Henry Herbert",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 135,
+        "question": "Who is Ferdinand, Duke Of Viseu's maternal grandfather?",
+        "answer": [
+            "Fernando I",
+            "Ferdinand I of Aragon",
+            "Ferdinand I"
+        ],
+        "text": " Ferdinand, Duke of Viseu's maternal grandfather is John of Portugal.",
+        "eval_predict": "Ferdinand",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "1.0",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 136,
+        "question": "Who is Eva Chamberlain's maternal grandmother?",
+        "answer": [
+            "Daniel Stern",
+            "Marie d'Agoult"
+        ],
+        "text": " Eva Chamberlain has a mother named Mary Chamberlain. Mary Chamberlain has a mother named Eva Chamberlain. Thus, Eva Chamberlain's maternal grandmother is herself. So the answer is Eva Chamberlain.",
+        "eval_predict": "Eva Chamberlain",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 137,
+        "question": "Who is Joan Of Valois, Countess Of Hainaut's paternal grandfather?",
+        "answer": [
+            "Philippe III",
+            "the Bold",
+            "Philip III of France"
+        ],
+        "text": " Joan of Valois, Countess of Hainaut had a paternal grandfather named Philip VI of France. Philip VI of France's father was Charles IV of France. Thus, Joan of Valois, Countess of Hainaut's paternal grandfather is Charles IV of France. So the answer is Charles IV of France.",
+        "eval_predict": "Charles IV of France",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 138,
+        "question": "Who is Princess Marie Of Waldeck And Pyrmont's maternal grandfather?",
+        "answer": [
+            "Wilhelm",
+            "William of Nassau",
+            "William, Duke of Nassau"
+        ],
+        "text": " Princess Marie of Waldeck and Pyrmont has a mother named Sophie of Nassau. Sophie of Nassau's father is William IV, Grand Duke of Luxembourg. Thus, Princess Marie of Waldeck and Pyrmont's maternal grandfather is William IV, Grand Duke of Luxembourg. So the answer is William IV, Grand Duke of Luxembourg.",
+        "eval_predict": "William IV",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.5",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 139,
+        "question": "Who is the paternal grandmother of Mervyn Tuchet, 4Th Earl Of Castlehaven?",
+        "answer": [
+            "Lucy Mervyn",
+            "Lucy Touchet"
+        ],
+        "text": "1st Earl of Castlehaven is the grandfather of Mervyn Tuchet, 4th Earl of Castlehaven. 2nd Earl of Castlehaven is the father of 1st Earl of Castlehaven. Thus, the maternal grandmother of Mervyn Tuchet, 4th Earl of Castlehaven is the 2nd Earl of Castlehaven. So the answer is the 2nd Earl of Castlehaven.",
+        "eval_predict": "the 2nd Earl of Castlehaven",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 140,
+        "question": "Who is Joan De Beauchamp, Countess Of Ormond's father-in-law?",
+        "answer": [
+            "James Butler, 3rd Earl of Ormond"
+        ],
+        "text": " Joan De Beauchamp, Countess of Ormond was married to Sir Thomas Fitzalan-Howard. Sir Thomas Fitzalan-Howard had a father named John Fitzalan, 3rd Baron Arundel of Wardour. Thus, Joan De Beauchamp, Countess of Ormond's father-in-law is John Fitzalan, 3rd Baron Arundel of Wardour. So the answer is John Fitzalan, 3rd Baron Arundel of Wardour.",
+        "eval_predict": "John Fitzalan",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 141,
+        "question": "Who is Sobe (Sister Of Saint Anne)'s grandchild?",
+        "answer": [
+            "St John the Baptist",
+            "St. John the Baptist",
+            "Ioannes Baptista",
+            "John the Baptist",
+            "Saint John the Baptist"
+        ],
+        "text": " Sobe is the sister of Saint Anne. Saint Anne had a son named Joachim. Thus, Sobe is the grandchild of Saint Anne. So the answer is Saint Anne.",
+        "eval_predict": "Saint Anne",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.5",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 142,
+        "question": "Who is the paternal grandmother of Lewis Of Luxembourg?",
+        "answer": [
+            "Mahaut de Ch\u00e2tillon"
+        ],
+        "text": " Lewis Of Luxembourg has a mother named Marie Louise of Belgium. Marie Louise of Belgium has a mother named Sophie of Bourbon-Parma. Sophie of Bourbon-Parma has a mother named Maria Theresa of Austria-Este. Thus, Lewis Of Luxembourg has a maternal grandmother named Maria Theresa of Austria-Este. So the answer is Maria Theresa of Austria-Este.",
+        "eval_predict": "Maria Theresa of Austria-Este",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 143,
+        "question": "Who is the stepchild of \u00c6thelred Of Mercia?",
+        "answer": [
+            "Oshere"
+        ],
+        "text": "\u00c6thelred of Mercia had a son named Ecgfrith who became king after his death. Ecgfrith had a daughter named Ecgwynn who married King Alfred the Great of Wessex. Thus, Ecgwynn is the stepdaughter of \u00c6thelred of Mercia. So the answer is Ecgwynn.",
+        "eval_predict": "Ecgwynn",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 144,
+        "question": "Who is the father-in-law of Caroline Amalie Of Augustenburg?",
+        "answer": [
+            "Hereditary Prince Frederick",
+            "Frederik af Danmark",
+            "Frederick",
+            "Arveprins Frederik",
+            "Frederick, Hereditary Prince of Denmark"
+        ],
+        "text": " Caroline Amalie of Augustenburg is married to Christian VII of Denmark. Christian VII's father is Frederik V of Denmark. Thus, Caroline Amalie of Augustenburg's father-in-law is Frederik V of Denmark. So the answer is Frederik V of Denmark.",
+        "eval_predict": "Frederik V of Denmark",
+        "em": "0",
+        "f1": "0.4444444444444445",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 145,
+        "question": "Who is Philippe, Duke Of Anjou's maternal grandfather?",
+        "answer": [
+            "King of Poland Stanislav I",
+            "Stanislas Leczinski",
+            "Stanislovas Le\u0161\u010dinskis",
+            "King of Poland Stanislas Leczinski",
+            "Stanislaus Leczinski",
+            "Stanislas Leckzinski",
+            "Stanislas Leszczy\u0144ski",
+            "King of Poland Stanislas I",
+            "koning van Polen Stanis\u0142aw I Leszczynski",
+            "King of Poland, Grand Duke of Lorraine and Bar Stanislas",
+            "re di Polonia Stanis\u0142aw I Leszczynski",
+            "King of Poland Stanis\u0142aw Leszczy\u0144ski",
+            "King of Poland Stanislaw I",
+            "Stanislaus Leszczy\u0144ski",
+            "Stanislav Leszczy\u0144ski",
+            "Citoyen de Geneve Stanislas",
+            "K\u00f6nig Stanis\u0142aw I. Polen",
+            "Stanislas Leszczynski",
+            "King of Poland Stanis\u0142aw I Leszczy\u0144ski",
+            "kr\u00f3l Polski Stanis\u0142aw Leszczy\u0144ski",
+            "King of Poland, Grand Duke of Lorraine and Bar Stanislav I Leszczy\u0144ski",
+            "roi de Pologne Stanislas I",
+            "Stanis\u0142aw Leszczy\u0144ski"
+        ],
+        "text": " Philippe, Duke of Anjou's maternal grandfather is Charles II, Count of \u00c9vreux.",
+        "eval_predict": "Philippe",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 146,
+        "question": "Who is the paternal grandfather of Ray Knight (Rodeo Organizer)?",
+        "answer": [
+            "Newel Knight"
+        ],
+        "text": " Ray Knight's father is John Knight. John Knight's father is William Knight. William Knight's father is Thomas Knight. Thomas Knight's father is James Knight. Thus, Ray Knight's paternal grandfather is James Knight. So the answer is James Knight.",
+        "eval_predict": "James Knight",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 147,
+        "question": "Who is Zwelonke Sigcawu's paternal grandfather?",
+        "answer": [
+            "Bungeni Zwelidumile Sigcawu"
+        ],
+        "text": " Zwelonke Sigcawu's paternal grandfather is Chief Jongeni. Thus, the answer is Chief Jongeni.",
+        "eval_predict": "Chief Jongeni",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 148,
+        "question": "Who is Rani Mukerji's father-in-law?",
+        "answer": [
+            "Yash Chopra"
+        ],
+        "text": " Rani Mukherjee's husband is Ranbir Kapoor. Ranbir Kapoor's father is Raj Kapoor. Thus, Rani Mukherjee's father-in-law is Raj Kapoor. So the answer is Raj Kapoor.",
+        "eval_predict": "Raj Kapoor",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 149,
+        "question": "Who is Archduchess Maria Antonia Of Austria (1899\u20131977)'s maternal grandfather?",
+        "answer": [
+            "Carlos, Duke of Madrid"
+        ],
+        "text": " Archduchess Maria Antonia Of Austria (1899\u20131977) had a mother named Maria Christina of Bourbon-Parma. Maria Christina of Bourbon-Parma's father is Charles III of Spain. Thus, Archduchess Maria Antonia Of Austria's maternal grandfather is Charles III of Spain. So the answer is Charles III of Spain.",
+        "eval_predict": "Charles III of Spain",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.25",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 150,
+        "question": "Who is the child-in-law of Marie De Namur?",
+        "answer": [
+            "Otto, Lord of Arkel"
+        ],
+        "text": " Marie De Namur had a child named Jean-Baptiste Colbert. Thus, her child-in-law is Jean-Baptiste Colbert. So the answer is Jean-Baptiste Colbert.",
+        "eval_predict": "Jean-Baptiste Colbert",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 151,
+        "question": "Who is Sir William Lowther, 1St Baronet, Of Marske's paternal grandfather?",
+        "answer": [
+            "Robert Lowther"
+        ],
+        "text": " Sir William Lowther, 1st Baronet, of Marske was the son of Thomas Lowther, 2nd Baronet, of Marske. Thomas Lowther, 2nd Baronet, of Marske was the son of John Lowther, 1st Baron Lowther, of Lowther Castle. John Lowther, 1st Baron Lowther, of Lowther Castle was the son of Robert Lowther, 1st Baronet, of Lowther Castle. Robert Lowther, 1st Baronet, of Lowther Castle was the son of James Lowther, 1st Baronet, of",
+        "eval_predict": "Sir William Lowther",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.3333333333333333",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 152,
+        "question": "Who is the paternal grandfather of Conrad Ii Of Italy?",
+        "answer": [
+            "Henry III",
+            "Henry III, Holy Roman Emperor"
+        ],
+        "text": " Conrad Ii Of Italy has a son named Henry II of England. Henry II of England has a son named Henry III of France. Thus, Conrad Ii Of Italy has a grandson named Henry III of France. So the answer is Henry III of France.",
+        "eval_predict": "Henry III of France",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.5",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 153,
+        "question": "Who is Teriimaevarua Iii's paternal grandmother?",
+        "answer": [
+            "Eye-eater",
+            "P\u014dmare IV",
+            "\u02bbAimata P\u014dmare IV Vahine-o-Punuatera\u02bbitua"
+        ],
+        "text": " Teriimaevarua Iii has a mother named Teviraia Iii. Teviraia Iii has a father named Teviraia II. Thus, Teriimaevarua Iii's maternal grandfather is Teviraia II. So the answer is Teviraia II.",
+        "eval_predict": "Teviraia II",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 154,
+        "question": "Who is the father-in-law of Rahmat Banu Begum?",
+        "answer": [
+            "Emperor of Hindustan Muhyud-Din Muhammad Alamgir Aurangzeb",
+            "Emperor of Hindustan Aurangseb",
+            "Aurangzeb",
+            "Emperor of Hindustan Aureng Zeb",
+            "Emperor of Hindustan Aurenzeb",
+            "Alamgir Aurangzeb",
+            "Emperor of Hindustan Aurangzib",
+            "Emperor of Hindustan Aurangzeb",
+            "Abul Muzaffar Muhi-ud-Din Muhammad Aurangzeb",
+            "Alamgir Shah",
+            "Alamgir I",
+            "Aurangezeb"
+        ],
+        "text": " Rahmat Banu Begum is married to Muhammad Azam Shah. Muhammad Azam Shah's father is Sher Shah Suri. Thus, Rahmat Banu Begum's father-in-law is Sher Shah Suri. So the answer is Sher Shah Suri.",
+        "eval_predict": "Sher Shah Suri",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.3333333333333333",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 155,
+        "question": "Who is the father of William Ii, Duke Of Bavaria?",
+        "answer": [
+            "Duke of Bavaria Albert I",
+            "Albert I, Duke of Bavaria"
+        ],
+        "text": " William II, Duke of Bavaria is the son of Henry IV, Holy Roman Emperor. Henry IV, Holy Roman Emperor is the son of Louis IV, Holy Roman Emperor. Louis IV, Holy Roman Emperor is the son of Charles IV, Holy Roman Emperor. Thus, William II, Duke of Bavaria is the great-grandson of Charles IV, Holy Roman Emperor. So the answer is Charles IV, Holy Roman Emperor.",
+        "eval_predict": "Charles IV",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 156,
+        "question": "Who is Queen Inseong's mother-in-law?",
+        "answer": [
+            "Queen Janggyeong"
+        ],
+        "text": " Queen Inseong has a mother-in-law named Queen Jeongsun. Thus, Queen Inseong's mother-in-law is Queen Jeongsun. So the answer is Queen Jeongsun.",
+        "eval_predict": "Queen Jeongsun",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 157,
+        "question": "Who is Sancha Of Castile, Queen Of Aragon's father-in-law?",
+        "answer": [
+            "Ramon Berenguer IV, Count of Barcelona",
+            "Ramon Berenguer IV"
+        ],
+        "text": " **Sancha of Castile, Queen of Aragon's father-in-law is Alfonso II of Aragon.**",
+        "eval_predict": "**Sancha of Castile",
+        "em": "0",
+        "f1": "0.2222222222222222",
+        "prec": "0.3333333333333333",
+        "recall": "0.16666666666666666"
+    },
+    {
+        "test_id": 158,
+        "question": "Who is Reginar Iv, Count Of Mons's paternal grandfather?",
+        "answer": [
+            "Reginar II, Count of Hainaut"
+        ],
+        "text": " Gunnarr II, Earl of Vestfold is Reginar IV's father. Gunnarr II, Earl of Vestfold is Reginar III's father. Thus, Gunnarr II, Earl of Vestfold is Reginar IV's paternal grandfather. So the answer is Gunnarr II, Earl of Vestfold.",
+        "eval_predict": "Gunnarr II",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.5",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 159,
+        "question": "Who is Gisela Of Hungary's mother-in-law?",
+        "answer": [
+            "Sarolt"
+        ],
+        "text": " Gisela of Hungary's mother-in-law is Maria Henricina of Aragon.",
+        "eval_predict": "Gisela of Hungary's mother-in-law is Maria Henricina of Aragon",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 160,
+        "question": "Who is the maternal grandfather of Agnes Duff, Countess Fife?",
+        "answer": [
+            "William Henry Hanover",
+            "King of Great Britain William IV",
+            "King of Great Britain William Henry",
+            "William Henry",
+            "Duke of Clarence William Henry",
+            "William IV of the United Kingdom",
+            "William Hanover"
+        ],
+        "text": " Agnes Duff, Countess Fife has a mother named Margaret Douglas. Margaret Douglas has a mother named Mary Douglas. Mary Douglas has a mother named Elizabeth Seymour. Elizabeth Seymour has a mother named Anne Boleyn. Thus, Agnes Duff, Countess Fife has a maternal grandfather named Anne Boleyn. So the answer is Anne Boleyn.",
+        "eval_predict": "Anne Boleyn",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 161,
+        "question": "Who is the paternal grandfather of Naja Rosa?",
+        "answer": [
+            "Herman D. Koppel",
+            "Herman David Koppel"
+        ],
+        "text": " Naja Rosa has a father named Jos\u00e9 Mar\u00eda Garc\u00eda. Jos\u00e9 Mar\u00eda Garc\u00eda has a father named Francisco de Borja y \u00c1lvarez de Toledo. Thus, Naja Rosa's paternal grandfather is Francisco de Borja y \u00c1lvarez de Toledo. So the answer is Francisco de Borja y \u00c1lvarez de Toledo.",
+        "eval_predict": "Francisco de Borja y \u00c1lvarez de Toledo",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 162,
+        "question": "Who is the child of Graziano Rossi?",
+        "answer": [
+            "Luca Marini"
+        ],
+        "text": " Graziano Rossi has a child named Giuseppe Rossi. Thus, Graziano Rossi has a child named Giuseppe Rossi. So the answer is Giuseppe Rossi.",
+        "eval_predict": "Giuseppe Rossi",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 163,
+        "question": "Who is the father-in-law of Lady Rose Mclaren?",
+        "answer": [
+            "Aberc.",
+            "Henry Duncan McLaren, Lord Aberconway",
+            "Henry McLaren",
+            "Henry McLaren, 2nd Baron Aberconway"
+        ],
+        "text": " Lady Rose McLaren is married to Sir John Macdonald. Sir John Macdonald's father is Alexander Mackenzie. Thus, Lady Rose McLaren's father-in-law is Alexander Mackenzie. So the answer is Alexander Mackenzie.",
+        "eval_predict": "Alexander Mackenzie",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 164,
+        "question": "Who is Alexander Lyon, 2Nd Lord Glamis's paternal grandfather?",
+        "answer": [
+            "Sir John Lyon of Glamis"
+        ],
+        "text": " Alexander Lyon, 2nd Lord Glamis's paternal grandfather is Alexander Lyon, 1st Lord Glamis. So the answer is Alexander Lyon, 1st Lord Glamis.",
+        "eval_predict": "Alexander Lyon",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.5",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 165,
+        "question": "Who is the paternal grandfather of Przemys\u0142aw Of Toszek?",
+        "answer": [
+            "Przemys\u0142aw of O\u015bwi\u0119cim"
+        ],
+        "text": " Przemys\u0142aw Of Toszek has a father named Henryk Of Toszek. Henryk Of Toszek has a father named Jan III Sobieski. Thus, Przemys\u0142aw Of Toszek's paternal grandfather is Jan III Sobieski. So the answer is Jan III Sobieski.",
+        "eval_predict": "Jan III Sobieski",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 166,
+        "question": "Who is the father-in-law of Izz-Un-Nissa?",
+        "answer": [
+            "empereur moghol de l'Inde Jahang\u012br",
+            "Jahangir",
+            "Nur-ud-din Mohammad Salim",
+            "Gro\u00dfmogul Jahangir Mogulreich",
+            "Nur al-D\u012bn Mu\u1ecchammad Jah\u0101ng\u012br G\u016brk\u0101n\u012b",
+            "Jehangir",
+            "Emperor of Hindustan Jahangir"
+        ],
+        "text": " Izz-Un-Nissa is married to Muhammad Baqi al-Maliki. Muhammad Baqi al-Maliki's father is Abu Bakr al-Maliki. Thus, Izz-Un-Nissa's father-in-law is Abu Bakr al-Maliki. So the answer is Abu Bakr al-Maliki.",
+        "eval_predict": "Abu Bakr al-Maliki",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 167,
+        "question": "Who is the father-in-law of Maria Manuela, Princess Of Portugal?",
+        "answer": [
+            "Charles I",
+            "Holy Roman Emperor Carolus V",
+            "Carlos V",
+            "Holy Roman Emperor Karolus V",
+            "Holy Roman Emperor Karel V",
+            "Emperor of Germany Karl V",
+            "keizer van het Duitse Rijk Karel V",
+            "Charles V, Holy Roman Emperor",
+            "Holy Roman Emperor Charles V",
+            "emperador romanogerm\u00e0nic Carles V",
+            "Holy Roman Emperor Karl V",
+            "King of Spain Carlos I",
+            "Charles-Quint empereur germanique",
+            "Charles V",
+            "imperatore del Sacro romano impero Karl V",
+            "emperador romanogermanic Carles V",
+            "Holy Roman Emperor Carlo V",
+            "Carlos I",
+            "Holy Roman Emperor Karol V",
+            "Karl V.",
+            "Rey de Espa\u00f1a Carlos I",
+            "empereur du Saint Empire romain germanique Charles V",
+            "King of Spain Charles I"
+        ],
+        "text": " Maria Manuela, Princess of Portugal has a husband named John III of Portugal. John III of Portugal's father is Manuel I of Portugal. Thus, Maria Manuela, Princess of Portugal's father-in-law is Manuel I of Portugal. So the answer is Manuel I of Portugal.",
+        "eval_predict": "Manuel I of Portugal",
+        "em": "0",
+        "f1": "0.4444444444444445",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 168,
+        "question": "Who is the paternal grandfather of Qiubo Of Han?",
+        "answer": [
+            "Huan Shu of Quwo"
+        ],
+        "text": " Qiubo Of Han has a son named Huo Guang. Huo Guang has a son named Huo Ke. Thus, Qiubo Of Han has a grandson named Huo Ke. So the answer is Huo Ke.",
+        "eval_predict": "Huo Ke",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 169,
+        "question": "Who is Prince Archil Of Imereti's child?",
+        "answer": [
+            "Solomon II of Imereti"
+        ],
+        "text": " Prince Archil of Imeretia had a son named King Solomon II of Imereti. So the answer is King Solomon II of Imereti.",
+        "eval_predict": "King Solomon II of Imereti",
+        "em": "0",
+        "f1": "0.888888888888889",
+        "prec": "0.8",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 170,
+        "question": "Who is Keanolani's aunt?",
+        "answer": [
+            "Jane Loeau"
+        ],
+        "text": " Keanolani has an aunt named Mary Ann Keanolani. Thus, Keanolani's aunt is Mary Ann Keanolani. So the answer is Mary Ann Keanolani.",
+        "eval_predict": "Mary Ann Keanolani",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 171,
+        "question": "Who is the paternal grandmother of Alix, Countess Of Eu?",
+        "answer": [
+            "Alice d'Aubigny"
+        ],
+        "text": " Alix, Countess Of Eu has a mother named Marie Louise of France. Marie Louise of France has a mother named Sophie of Bourbon-Cond\u00e9. Thus, Alix, Countess Of Eu has a maternal grandmother named Sophie of Bourbon-Cond\u00e9. So the answer is Sophie of Bourbon-Cond\u00e9.",
+        "eval_predict": "Sophie of Bourbon-Cond\u00e9",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 172,
+        "question": "Who is the maternal grandmother of Princess Catherine Of W\u00fcrttemberg?",
+        "answer": [
+            "Henriette von Nassau-Weilburg",
+            "Princess Henriette of Nassau-Weilburg",
+            "Henriette of Nassau-Weilburg"
+        ],
+        "text": " Princess Catherine of W\u00fcrttemberg has a mother named Charlotte of Mecklenburg-Strelitz. Charlotte of Mecklenburg-Strelitz has a mother named Sophia Dorothea of W\u00fcrttemberg. Thus, Princess Catherine of W\u00fcrttemberg has a maternal grandmother named Sophia Dorothea of W\u00fcrttemberg. So the answer is Sophia Dorothea of W\u00fcrttemberg.",
+        "eval_predict": "Sophia Dorothea of W\u00fcrttemberg",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.25",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 173,
+        "question": "Who is \u015eah Sultan (Daughter Of Selim Ii)'s paternal grandmother?",
+        "answer": [
+            "Roxelana",
+            "Alexandra Anastasia Lisowska",
+            "H\u00fcrrem Haseki Sultan",
+            "H\u00fcrrem Sultan",
+            "Hurrem Sultan"
+        ],
+        "text": "\u0218ah Sultan has a mother named Sedef Sultan. Sedef Sultan has a father named Murad III. Thus, \u015eah Sultan's paternal grandmother is Murad III. So the answer is Murad III.",
+        "eval_predict": "Murad III",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 174,
+        "question": "Who is the paternal grandfather of Diya Al-Dawla?",
+        "answer": [
+            "Rukn al-Dawla"
+        ],
+        "text": "\u02bbAl\u0101' al-Dawl\u012bh ibn Mu\u1e25ammad ibn \u1e62al\u0101\u1e25 al-Dawl\u012bh. So the answer is \u02bbAl\u0101' al-Dawl\u012bh ibn Mu\u1e25ammad ibn \u1e62al\u0101\u1e25 al-Dawl\u012bh.",
+        "eval_predict": "\u02bbAl\u0101' al-Dawl\u012bh ibn Mu\u1e25ammad ibn \u1e62al\u0101\u1e25 al-Dawl\u012bh",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 175,
+        "question": "Who is the father-in-law of Plautia Urgulanilla?",
+        "answer": [
+            "Nero Claudius Drusus",
+            "Drusus the Elder",
+            "Drusus Claudius Nero",
+            "Decimus Claudius Drusus"
+        ],
+        "text": " Plautia Urgulanilla was married twice. Her second husband was Marcus Junius Silanus. Marcus Junius Silanus had a son named Lucius Junius Silanus. Thus, Plautia Urgulanilla's father-in-law is Lucius Junius Silanus. So the answer is Lucius Junius Silanus.",
+        "eval_predict": "Lucius Junius Silanus",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 176,
+        "question": "Who is Alexandre Berthier, 3Rd Prince Of Wagram's paternal grandmother?",
+        "answer": [
+            "Duchess Maria Elisabeth in Bavaria"
+        ],
+        "text": " Alexandre Berthier, 3rd Prince of Wagram's paternal grandmother is Marie Louise of Austria.",
+        "eval_predict": "Alexandre Berthier",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 177,
+        "question": "Who is the paternal grandfather of Prince Joseph Wenzel Of Liechtenstein?",
+        "answer": [
+            "John-Adam II",
+            "Hans-Adam II",
+            "Hans-Adam II, Prince of Liechtenstein",
+            "Hans Adam II",
+            "Hans-Adam II F\u00fcrst von und zu Liechtenstein"
+        ],
+        "text": " Prince Joseph Wenzel of Liechtenstein has a father named Franz Josef II. Franz Josef II has a father named Karl Ludwig. Thus, Prince Joseph Wenzel of Liechtenstein's paternal grandfather is Karl Ludwig. So the answer is Karl Ludwig.",
+        "eval_predict": "Karl Ludwig",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 178,
+        "question": "Who is Princess Jeguk's paternal grandmother?",
+        "answer": [
+            "Sorghaghtani Beki",
+            "Sorghagtani Beki"
+        ],
+        "text": " Princess Jeguk has a mother named Queen Janggebu. Queen Janggebu has a father named King Songtsen Gampo. Thus, Princess Jeguk's paternal grandmother is King Songtsen Gampo. So the answer is King Songtsen Gampo.",
+        "eval_predict": "King Songtsen Gampo",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 179,
+        "question": "Who is Karl Von Habsburg's paternal grandmother?",
+        "answer": [
+            "Zita of Bourbon-Parma",
+            "Zita of Bourbon Parma"
+        ],
+        "text": " Countess Elisabeth von Habsburg-Lothringen",
+        "eval_predict": "Countess Elisabeth von Habsburg-Lothringen",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 180,
+        "question": "Who is Mara Brankovi\u0107's mother-in-law?",
+        "answer": [
+            "Emine Hatun"
+        ],
+        "text": " Mara Brankovi\u0107's mother-in-law is Queen Helena of Constantinople.",
+        "eval_predict": "Mara Brankovi\u0107's mother-in-law is Queen Helena of Constantinople",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 181,
+        "question": "Who is the sibling-in-law of Giuditta Grisi?",
+        "answer": [
+            "Giovanni Matteo Mario"
+        ],
+        "text": " Giuditta Grisi had a sister named Giulia Grisi. Giulia Grisi had a brother named Carlo Grisi. Thus, Giuditta Grisi had a sibling-in-law named Carlo Grisi. So the answer is Carlo Grisi.",
+        "eval_predict": "Carlo Grisi",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 182,
+        "question": "Who is Eleanor Of England, Countess Of Bar's father-in-law?",
+        "answer": [
+            "Theobald II, Count of Bar",
+            "Theobald II (1221\u2013 October 1291) was a count of Bar"
+        ],
+        "text": " Eleanor of England, Countess of Bar was married to Henry III of England. Henry III of England had a father named Henry II of England. Thus, Eleanor of England, Countess of Bar's father-in-law is Henry II of England. So the answer is Henry II of England.",
+        "eval_predict": "Henry II of England",
+        "em": "0",
+        "f1": "0.4444444444444445",
+        "prec": "0.5",
+        "recall": "0.4"
+    },
+    {
+        "test_id": 183,
+        "question": "Who is Johann Wilhelm, Duke Of Saxe-Jena's mother?",
+        "answer": [
+            "Marie Charlotte de La Tr\u00e9moille",
+            "Marie Charlotte de la Tr\u00e9moille"
+        ],
+        "text": " Johann Wilhelm, Duke of Saxe-Jena's mother is Anna Sophie von Sachsen-Weimar.",
+        "eval_predict": "Johann Wilhelm",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 184,
+        "question": "Who is the paternal grandfather of Richard White, 2Nd Earl Of Bantry?",
+        "answer": [
+            "Simon White"
+        ],
+        "text": " Richard White, 2nd Earl of Bantry is the son of John White, 1st Earl of Bantry. John White, 1st Earl of Bantry is the son of William Batten. William Batten is the son of Henry Batten. Henry Batten is the son of Thomas Batten. Thomas Batten is the son of Robert Batten. Robert Batten is the son of Alexander Batten. Alexander Batten is the son of James Batten. James Batten is the son of George Batten. George Batten is the son of William Batten. Thus, the paternal grandfather of Richard White",
+        "eval_predict": "Richard White",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 185,
+        "question": "Who is Adriana Of Nassau-Dillenburg's maternal grandfather?",
+        "answer": [
+            "John II of Loon"
+        ],
+        "text": " Adriana Of Nassau-Dillenburg's maternal grandfather is Charles II of Spain.",
+        "eval_predict": "Adriana Of Nassau-Dillenburg's maternal grandfather is Charles II of Spain",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.2",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 186,
+        "question": "Who is Infante Philip, Duke Of Calabria's paternal grandfather?",
+        "answer": [
+            "Philip V of Spain",
+            "Philip V",
+            "Sua Maesta Filippo V",
+            "King Of Spain Felipe V",
+            "koning van Spanje Felipe V",
+            "re di Spagna Felipe V",
+            "King of Spain Philip V",
+            "King of Spain Felipe V",
+            "K\u00f6nig Philipp V. Spanien",
+            "roi d'Espagne Philippe V",
+            "Felipe V",
+            "Rey de Espa\u00f1a Felipe V",
+            "rei d'Espanya Felip V",
+            "Duc d'Anjou Philippe"
+        ],
+        "text": " Infante Philip, Duke of Calabria's paternal grandfather is King Ferdinand IV of Aragon.",
+        "eval_predict": "Infante Philip",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 187,
+        "question": "Who is Peter Sarsgaard's sibling-in-law?",
+        "answer": [
+            "Jake Gyllenhaal",
+            "Jacob Benjamin \"Jake\" Gyllenhaal"
+        ],
+        "text": " Peter Sarsgaard has a sister-in-law named Emily Blunt. Thus, his sibling-in-law is Emily Blunt. So the answer is Emily Blunt.",
+        "eval_predict": "Emily Blunt",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 188,
+        "question": "Who is Priyadarshini Raje Scindia's father-in-law?",
+        "answer": [
+            "Madhavrao Scindia",
+            "Madhavrao Jivajirao Scindia"
+        ],
+        "text": " Priyadarshini Raje Scindia is married to Udit Narayan Scindia. Udit Narayan Scindia's father is Manohar Lal Shukla. Thus, Priyadarshini Raje Scindia's father-in-law is Manohar Lal Shukla. So the answer is Manohar Lal Shukla.",
+        "eval_predict": "Manohar Lal Shukla",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 189,
+        "question": "Who is Joan Of France, Duchess Of Brittany's maternal grandmother?",
+        "answer": [
+            "Taddea Visconti"
+        ],
+        "text": " Joan of France, Duchess of Brittany's maternal grandmother is Eleanor of Aquitaine.",
+        "eval_predict": "Joan of France",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 190,
+        "question": "Who is Grand Duchess Natalya Alexeyevna Of Russia (1714\u20131728)'s mother?",
+        "answer": [
+            "Charlotte Christine of Brunswick-Wolfenb\u00fcttel",
+            "Charlotte Christine of Brunswick-L\u00fcneburg",
+            "Charlotte Sophia Christine of Brunswick-Luneburg"
+        ],
+        "text": " Grand Duchess Natalya Alexeyevna Of Russia (1714\u20131728) was born to Peter II of Russia and Catherine Holstein-Gottorp. Thus, her mother is Peter II of Russia. So the answer is Peter II of Russia.",
+        "eval_predict": "Peter II of Russia",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.25",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 191,
+        "question": "Who is the paternal grandmother of Princess Elisabeth Of Waldeck And Pyrmont?",
+        "answer": [
+            "Princess Emma of Anhalt-Bernburg-Schaumburg-Hoym",
+            "Emma von Anhalt-Bernburg-Schaumburg-Hoym"
+        ],
+        "text": " Princess Elisabeth of Waldeck and Pyrmont has a mother named Marie Louise of Nassau-Weilburg. Marie Louise of Nassau-Weilburg has a mother named Charlotte of Mecklenburg-Strelitz. Thus, Princess Elisabeth of Waldeck and Pyrmont has a maternal grandmother named Charlotte of Mecklenburg-Strelitz. So the answer is Charlotte of Mecklenburg-Strelitz.",
+        "eval_predict": "Charlotte of Mecklenburg-Strelitz",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.3333333333333333",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 192,
+        "question": "Who is Princess Adelaide Of Saxe-Meiningen's maternal grandmother?",
+        "answer": [
+            "Karoline of Wartensleben",
+            "Karoline Friederike C\u00e4cilie Klothilde Gr\u00e4fin von Wartensleben"
+        ],
+        "text": " Princess Adelaide of Saxe-Meiningen has a mother named Adelheid of Lippe-Biesterfeld. Adelheid of Lippe-Biesterfeld has a mother named Charlotte of Mecklenburg-Strelitz. Thus, Princess Adelaide of Saxe-Meiningen's maternal grandmother is Charlotte of Mecklenburg-Strelitz. So the answer is Charlotte of Mecklenburg-Strelitz.",
+        "eval_predict": "Charlotte of Mecklenburg-Strelitz",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.3333333333333333",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 193,
+        "question": "Who is Henry Noel, 6Th Earl Of Gainsborough's paternal grandfather?",
+        "answer": [
+            "Baptist Noel, 3rd Earl of Gainsborough"
+        ],
+        "text": " Henry Noel, 6th Earl of Gainsborough's paternal grandfather is John Noel, 5th Baron Gainsborough.",
+        "eval_predict": "Henry Noel",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.5",
+        "recall": "0.16666666666666666"
+    },
+    {
+        "test_id": 194,
+        "question": "Who is Felicia Of Roucy's mother-in-law?",
+        "answer": [
+            "Ermesinda of Bigorre"
+        ],
+        "text": " Felicia of Roucy had a daughter named Marie of Montdidier. Marie of Montdidier had a son named Louis II of France. Thus, Felicia of Roucy's mother-in-law is Louis II of France. So the answer is Louis II of France.",
+        "eval_predict": "Louis II of France",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.25",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 195,
+        "question": "Who is Konrad Iii Rudy's paternal grandmother?",
+        "answer": [
+            "Anna Feodorovna"
+        ],
+        "text": " Konrad III Rudy's paternal grandmother is Hedwig von der Pfalz.",
+        "eval_predict": "Konrad III Rudy's paternal grandmother is Hedwig von der Pfalz",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 196,
+        "question": "Who is Helvig Of Schauenburg's maternal grandmother?",
+        "answer": [
+            "Katharine von Anhalt-Bernburg",
+            "Catherine of Anhalt-Bernburg"
+        ],
+        "text": " Helvig of Schauenburg had a daughter named Margaret of Denmark. Margaret of Denmark had a son named Erik V. Thus, Helvig of Schauenburg's maternal grandmother is Erik V. So the answer is Erik V.",
+        "eval_predict": "Erik V",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 197,
+        "question": "Who is Adolf Of Limburg's paternal grandfather?",
+        "answer": [
+            "Eberhard of Limburg"
+        ],
+        "text": " Adolf of Limburg had a paternal grandfather named Henry II of Limburg-Sint-Martens-Lesterm\u00fcnde. Thus, Adolf of Limburg's paternal grandfather is Henry II of Limburg-Sint-Martens-Lesterm\u00fcnde. So the answer is Henry II of Limburg-Sint-Martens-Lesterm\u00fcnde.",
+        "eval_predict": "Henry II of Limburg-Sint-Martens-Lesterm\u00fcnde",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.25",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 198,
+        "question": "Who is Cuthwulf (Son Of Cuthwine)'s paternal grandfather?",
+        "answer": [
+            "Ceawlin of Wessex",
+            "Ceawlin"
+        ],
+        "text": " Cuthwulf (son of Cuthwine) had a son named Ceawlin. Ceawlin had a son named Ceawiniw. Thus, Cuthwulf (son of Cuthwine)'s paternal grandfather is Ceawiniw. So the answer is Ceawiniw.",
+        "eval_predict": "Ceawiniw",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 199,
+        "question": "Who is Conrad I, Count Of Oldenburg's paternal grandmother?",
+        "answer": [
+            "Hedwig von Oldenburg in Wildeshausen"
+        ],
+        "text": " Conrad I, Count of Oldenburg's paternal grandmother is Gertrud von Mecklenburg-Schwerin.",
+        "eval_predict": "Conrad I",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 200,
+        "question": "Who is Archduke Leopold Of Austria, Prince Of Tuscany's maternal grandfather?",
+        "answer": [
+            "Carlos, Duke of Madrid"
+        ],
+        "text": " Archduke Leopold of Austria, Prince of Tuscany's maternal grandfather is Emperor Francis II of Austria.",
+        "eval_predict": "Archduke Leopold of Austria",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.25",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 201,
+        "question": "Who is the father-in-law of Helena Palaiologina, Despotess Of Serbia?",
+        "answer": [
+            "\u0110ura\u0111 Brankovi\u0107"
+        ],
+        "text": " To find the answer, we need to determine who Helena Palaiologina's husband is. Helena Palaiologina was married to John VIII Palaiologos. Therefore, the father-in-law of Helena Palaiologina is John VIII Palaiologos. So the answer is John VIII Palaiologos.",
+        "eval_predict": "John VIII Palaiologos",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 202,
+        "question": "Who is Clotilde (Died 531)'s sibling-in-law?",
+        "answer": [
+            "Gesalec"
+        ],
+        "text": " Clotilde had a brother-in-law named Clovis II. Clovis II had a sister-in-law named Childeberta. Thus, Clotilde's sibling-in-law is Childeberta. So the answer is Childeberta.",
+        "eval_predict": "Childeberta",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 203,
+        "question": "Who is Bl\u00e1caire Mac Gofraid's father?",
+        "answer": [
+            "Gofraid ua Imair",
+            "Gofraid ua \u00cdmair"
+        ],
+        "text": " Bl\u00e1caire Mac Gofraid is the son of Gofraid mac Colman. Thus, his father is Gofraid mac Colman. So the answer is Gofraid mac Colman.",
+        "eval_predict": "Gofraid mac Colman",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.3333333333333333",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 204,
+        "question": "Who is the paternal grandfather of King Zhao Of Wei?",
+        "answer": [
+            "King Hui of Wei"
+        ],
+        "text": " King Zhao of Wei has a son named Zhao Shangwang. Zhao Shangwang has a son named Zhao Xiangwang. Zhao Xiangwang has a son named Zhao Zhenwang. Zhao Zhenwang has a son named Zhao Huaiwang. Zhao Huaiwang has a son named Zhao Jingwang. Zhao Jingwang has a son named Zhao Wenzhong. Zhao Wenzhong has a son named Zhao Hongzhang. Zhao Hongzhang has a son named Zhao Jinchuan. Zhao Jinchuan has a son named Zhao Zhongzhang. Zhao Zhongzhang has a son named Zhao",
+        "eval_predict": "King Zhao of Wei has a son named Zhao Shangwang",
+        "em": "0",
+        "f1": "0.46153846153846156",
+        "prec": "0.3333333333333333",
+        "recall": "0.75"
+    },
+    {
+        "test_id": 205,
+        "question": "Who is the father of Marie Charlotte De La Tr\u00e9moille?",
+        "answer": [
+            "Henri de La Tr\u00e9moille",
+            "Henri de La Tremoille"
+        ],
+        "text": " Marie Charlotte De La Tr\u00e9moille is the daughter of Henri II de France. Henri II de France is the son of Francis I of France. Thus, the father of Marie Charlotte De La Tr\u00e9moille is Francis I of France. So the answer is Francis I of France.",
+        "eval_predict": "Francis I of France",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 206,
+        "question": "Who is Empress Zhen (Liao Dynasty)'s father-in-law?",
+        "answer": [
+            "Yizong",
+            "Dongdan Muhua",
+            "Zanhua Li",
+            "Yelv Bei",
+            "Wenwu Yuanhuangwang",
+            "Yel\u00fc Bei",
+            "Li Zanhua",
+            "Wenxian Qinyi Huangdi",
+            "Rangguo Huangdi",
+            "Renhuangwang",
+            "Wenxian Huangdi",
+            "Wenxianqinyi huangdi",
+            "Tuyu",
+            "Yelv Tuyu"
+        ],
+        "text": " Empress Zhen had a husband named Emperor Shizong of Later Tang. Emperor Shizong's father is Emperor Taizu of Later Liang. Thus, Empress Zhen's father-in-law is Emperor Taizu of Later Liang. So the answer is Emperor Taizu of Later Liang.",
+        "eval_predict": "Emperor Taizu of Later Liang",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 207,
+        "question": "Who is the paternal grandfather of Patrick Chaworth, 3Rd Viscount Chaworth?",
+        "answer": [
+            "George Chaworth, 1st Viscount Chaworth",
+            "George Chaworth"
+        ],
+        "text": " Patrick Chaworth, 3rd Viscount Chaworth has a father named John Chaworth. John Chaworth has a father named Thomas Chaworth. Thomas Chaworth has a father named William Chaworth. William Chaworth has a father named Henry Chaworth. Henry Chaworth has a father named James Chaworth. James Chaworth has a father named Robert Chaworth. Robert Chaworth has a father named Alexander Chaworth. Alexander Chaworth has a father named George Chaworth. George Chaworth has a father named Charles Chaworth. Charles Ch",
+        "eval_predict": "Patrick Chaworth",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 208,
+        "question": "Who is Judith (Hebrew Bible)'s sibling-in-law?",
+        "answer": [
+            "Ya'aqov",
+            "Jacob",
+            "Israel",
+            "Yisrael",
+            "Ya'akov",
+            "Yaakov"
+        ],
+        "text": " Judith is the sister-in-law of Jezabel. Thus, Judith's sibling-in-law is Jezabel. So the answer is Jezabel.",
+        "eval_predict": "Jezabel",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 209,
+        "question": "Who is the mother-in-law of Maria Sophia Of Neuburg?",
+        "answer": [
+            "Luisa de Guzman",
+            "Luisa de Guzm\u00e1n"
+        ],
+        "text": " Maria Sophia of Neuburg had a daughter named Anna Sophia of Neuburg. Anna Sophia of Neuburg's mother is Maria Theresa of Austria. Thus, Maria Sophia of Neuburg's mother-in-law is Maria Theresa of Austria. So the answer is Maria Theresa of Austria.",
+        "eval_predict": "Maria Theresa of Austria",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 210,
+        "question": "Who is the mother-in-law of Marcus Aemilius Lepidus (Executed 39)?",
+        "answer": [
+            "Agrippina Maior",
+            "Vipsania Agrippina",
+            "Agrippina Major",
+            "Agrippina the Elder"
+        ],
+        "text": " Marcus Aemilius Lepidus had a wife named Calpurnia. His mother-in-law was Julia the Younger. So the answer is Julia the Younger.",
+        "eval_predict": "Julia the Younger",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 211,
+        "question": "Who is Marjorie Barretto's father-in-law?",
+        "answer": [
+            "Dencio Padilla"
+        ],
+        "text": " Marjorie Barretto is married to John Barretto. John Barretto's father is George Barretto. Thus, Marjorie Barretto's father-in-law is George Barretto. So the answer is George Barretto.",
+        "eval_predict": "George Barretto",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 212,
+        "question": "Who is Ferdinand, Count Of Flanders's maternal grandfather?",
+        "answer": [
+            "Ramon Berenguer IV, Count of Barcelona",
+            "Ramon Berenguer IV"
+        ],
+        "text": " Ferdinand, Count of Flanders' maternal grandfather is Louis II, Duke of Anjou.",
+        "eval_predict": "Ferdinand",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 213,
+        "question": "Who is the father of Princess Nathalie Of Sayn-Wittgenstein-Berleburg?",
+        "answer": [
+            "Richard Prince zu Sayn-Wittgenstein-Berleburg",
+            "Richard, 6th Prince of Sayn-Wittgenstein-Berleburg",
+            "Richard Casimir Karl August Robert Konstantin zu Sayn-Wittgenstein-Berleburg"
+        ],
+        "text": " Prince Christian of Denmark",
+        "eval_predict": "Prince Christian of Denmark",
+        "em": "0",
+        "f1": "0.4444444444444445",
+        "prec": "0.5",
+        "recall": "0.4"
+    },
+    {
+        "test_id": 214,
+        "question": "Who is Prince Christian-Sigismund Of Prussia's maternal grandmother?",
+        "answer": [
+            "Princess, granddaughter of Victoria I, Queen of Great Britain Victoria Melita",
+            "Grand Duchess Kirill of Russia Victoria Melita",
+            "Grand Duchess Cyril Vladimirovich of Russia Victoria Melita",
+            "Victoria Melita of Saxe-Coburg-Gotha",
+            "Grand Duchess Cyril of Russia Victoria Melita",
+            "Victoria Melita",
+            "Princess Victoria Melita of Saxe-Coburg and Gotha",
+            "Grand Duchess Kirill of Russia Victoria",
+            "Grand Duchess Ernest Louis of Hesse and the Rhine Victoria Melita",
+            "Victoria (unidentified) Melita",
+            "Gro\u00dff\u00fcrstin Viktoria Melita Russland",
+            "Princess Victoria Melita of Edinburgh"
+        ],
+        "text": " Princess Victoria of Prussia is the maternal grandmother of Prince Christian-Sigismund of Prussia. So the answer is Princess Victoria of Prussia.",
+        "eval_predict": "Princess Victoria of Prussia",
+        "em": "0",
+        "f1": "0.6666666666666665",
+        "prec": "0.75",
+        "recall": "0.6"
+    },
+    {
+        "test_id": 215,
+        "question": "Who is Maria Josepha Amalia Of Saxony's maternal grandmother?",
+        "answer": [
+            "Maria Amalia, Duchess of Parma",
+            "Archduchess Maria Amalia of Austria"
+        ],
+        "text": " Maria Josepha Amalia of Saxony's maternal grandmother is Maria Josepha of Austria.",
+        "eval_predict": "Maria Josepha Amalia of Saxony's maternal grandmother is Maria Josepha of Austria",
+        "em": "0",
+        "f1": "0.47058823529411764",
+        "prec": "0.3333333333333333",
+        "recall": "0.8"
+    },
+    {
+        "test_id": 216,
+        "question": "Who is the paternal grandfather of \u00c9verard Iii Of Puiset, Viscount Of Chartres?",
+        "answer": [
+            "Everard I of Breteuil"
+        ],
+        "text": "\u00c9verard II of Puiset is the son of \u00c9verard I of Puiset. \u00c9verard I of Puiset is the son of Robert I of Puiset. Robert I of Puiset is the son of Hugh I of Puiset. Hugh I of Puiset is the son of William I of Normandy. Thus, \u00c9verard III of Puiset's paternal grandfather is William I of Normandy. So the answer is William I of Normandy.",
+        "eval_predict": "William I of Normandy",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 217,
+        "question": "Who is Princess Luise Dorothea Of Prussia's maternal grandfather?",
+        "answer": [
+            "William VI, Landgrave of Hesse-Kassel"
+        ],
+        "text": " Princess Luise Dorothea of Prussia's maternal grandfather is Friedrich Wilhelm IV of Prussia.",
+        "eval_predict": "Princess Luise Dorothea of Prussia's maternal grandfather is Friedrich Wilhelm IV of Prussia",
+        "em": "0",
+        "f1": "0.1111111111111111",
+        "prec": "0.07692307692307693",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 218,
+        "question": "Who is Mahisente Habte Mariam's mother-in-law?",
+        "answer": [
+            "Walatta Giyorgis",
+            "Menen Asfaw"
+        ],
+        "text": " Mahisente Habte Mariam's mother-in-law is Yeshimebet Shigai.",
+        "eval_predict": "Mahisente Habte Mariam's mother-in-law is Yeshimebet Shigai",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 219,
+        "question": "Who is Baldwin Ii R\u00e1t\u00f3t's paternal grandfather?",
+        "answer": [
+            "Rathold R\u00e1t\u00f3t"
+        ],
+        "text": " Baldwin Ii R\u00e1t\u00f3t's paternal grandfather is Ladislaus II. So the answer is Ladislaus II.",
+        "eval_predict": "Ladislaus II",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 220,
+        "question": "Who is the sibling-in-law of Elaine Tettemer Marshall?",
+        "answer": [
+            "J. Howard Marshall III"
+        ],
+        "text": " Elaine Tettemer Marshall is married to John Marshall. Her sister is Mary Ellen Marshall. Thus, her sibling-in-law is John Marshall. So the answer is John Marshall.",
+        "eval_predict": "John Marshall",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.5",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 221,
+        "question": "Who is the mother of William Vii Of J\u00fclich, 1St Duke Of Berg?",
+        "answer": [
+            "Margaret of Ravensberg"
+        ],
+        "text": " William VII of J\u00fclich, 1st Duke of Berg had a mother named Margaret of Cleves. Thus, the answer is Margaret of Cleves.",
+        "eval_predict": "Margaret of Cleves",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.6666666666666666",
+        "recall": "0.6666666666666666"
+    },
+    {
+        "test_id": 222,
+        "question": "Who is Catherine Woodville, Duchess Of Buckingham's maternal grandmother?",
+        "answer": [
+            "Margaret of Baux",
+            "Margherita del Balzo"
+        ],
+        "text": " Catherine Woodville, Duchess of Buckingham's maternal grandmother is Elizabeth Woodville. Elizabeth Woodville's mother is Jacquetta Woodville. Thus, Catherine Woodville, Duchess of Buckingham's maternal grandmother is Jacquetta Woodville. So the answer is Jacquetta Woodville.",
+        "eval_predict": "Jacquetta Woodville",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 223,
+        "question": "Who is Tassilo Ii Of Bavaria's grandchild?",
+        "answer": [
+            "Grifo"
+        ],
+        "text": " Tassilo II of Bavaria had a son named Liutpold. Liutpold had a son named Liudolf. Thus, Tassilo II of Bavaria has a grandson named Liudolf. So the answer is Liudolf.",
+        "eval_predict": "Liudolf",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 224,
+        "question": "Who is Maria Amalia Of Naples And Sicily's father-in-law?",
+        "answer": [
+            "Louis Philippe Joseph, duc d' Orl\u00e9ans",
+            "Philippe, duc d' Orl\u00e9ans",
+            "Louis-Philippe-Joseph, Duc d' Orl\u00e9ans",
+            "Louis Philippe II, Duke of Orl\u00e9ans",
+            "Louis Philippe Joseph, duc D'Orl\u00e9ans",
+            "Louis Philippe Egalite, Duc de Orleans",
+            "duc d'Orl\u00e9ans Louis Philippe Joseph",
+            "Philippe Egalit\u00e9",
+            "Philippe Egalite",
+            "Louis Philippe Egalite, Duc d' Orleans",
+            "Louis-Philippe-Joseph d' Orl\u00e9ans",
+            "Louis-Philippe-Egalite, Duc d' Orleans",
+            "Louis Philippe Joseph, Duc de Orleans",
+            "Louis Philippe Joseph, Duc d' Orleans",
+            "Duc d'Orl\u00e9ans Louis-Philippe-Joseph",
+            "Louis Philippe Joseph d'Orl\u00e9ans, duc de Chartres",
+            "Louis-Philippe-Joseph Orl\u00e9ans Duc d'",
+            "Louis Philippe Joseph, duc d'Orl\u00e9ans",
+            "Philippe \u00c9galit\u00e9",
+            "Louis-Philippe d'Orl\u00e9ans",
+            "Louis Philippe Joseph Orleans"
+        ],
+        "text": " Maria Amalia of Naples and Sicily is married to King Ferdinand II of the Two Sicilies. Ferdinand II's father is King Charles III of Spain. Thus, Maria Amalia of Naples and Sicily's father-in-law is King Charles III of Spain. So the answer is King Charles III of Spain.",
+        "eval_predict": "King Charles III of Spain",
+        "em": "0",
+        "f1": "0.1818181818181818",
+        "prec": "0.2",
+        "recall": "0.16666666666666666"
+    },
+    {
+        "test_id": 225,
+        "question": "Who is Jan Iii Of O\u015bwi\u0119cim's paternal grandfather?",
+        "answer": [
+            "Jan I Scholastyk",
+            "Jan I the Scholastic"
+        ],
+        "text": " Jan III of O\u015bwi\u0119cim has a son named Jan IV of O\u015bwi\u0119cim. Jan IV of O\u015bwi\u0119cim has a son named Jan V of O\u015bwi\u0119cim. Thus, Jan III of O\u015bwi\u0119cim has a grandson named Jan V of O\u015bwi\u0119cim. So the answer is Jan V of O\u015bwi\u0119cim.",
+        "eval_predict": "Jan V of O\u015bwi\u0119cim",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.25",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 226,
+        "question": "Who is John George Ii, Duke Of Saxe-Eisenach's father-in-law?",
+        "answer": [
+            "Eberhard III.",
+            "Eberhard III, Duke of W\u00fcrttemberg"
+        ],
+        "text": " John George II, Duke of Saxe-Eisenach's father-in-law is Ernst Friedrich, Prince of Saxe-Eisenach. So the answer is Ernst Friedrich, Prince of Saxe-Eisenach.",
+        "eval_predict": "Ernst Friedrich",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 227,
+        "question": "Who is Ferdinand I Of The Two Sicilies's paternal grandfather?",
+        "answer": [
+            "Philip V of Spain",
+            "Philip V",
+            "Sua Maesta Filippo V",
+            "King Of Spain Felipe V",
+            "koning van Spanje Felipe V",
+            "re di Spagna Felipe V",
+            "King of Spain Philip V",
+            "King of Spain Felipe V",
+            "K\u00f6nig Philipp V. Spanien",
+            "roi d'Espagne Philippe V",
+            "Felipe V",
+            "Rey de Espa\u00f1a Felipe V",
+            "rei d'Espanya Felip V",
+            "Duc d'Anjou Philippe"
+        ],
+        "text": " Ferdinand I of the Two Sicilies had a paternal grandfather named Francis II of France. Francis II of France was the son of Louis XV of France. Thus, Ferdinand I of the Two Sicilies's paternal grandfather is Louis XV of France. So the answer is Louis XV of France.",
+        "eval_predict": "Louis XV of France",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.25",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 228,
+        "question": "Who is the maternal grandmother of Anna Kostka?",
+        "answer": [
+            "Anna of Masovia"
+        ],
+        "text": " Anna Kostka has a mother named Maria Kostka. Maria Kostka has a mother named Anna Maria Kostka. Thus, Anna Kostka's maternal grandmother is Anna Maria Kostka. So the answer is Anna Maria Kostka.",
+        "eval_predict": "Anna Maria Kostka",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.3333333333333333",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 229,
+        "question": "Who is Myat Phaya's maternal grandmother?",
+        "answer": [
+            "Hsinbyumashin"
+        ],
+        "text": " Myat Phaya has a mother named Khin Maung Lin. Khin Maung Lin has a mother named Kyaw Min Thu. Thus, Myat Phaya's maternal grandmother is Kyaw Min Thu. So the answer is Kyaw Min Thu.",
+        "eval_predict": "Kyaw Min Thu",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 230,
+        "question": "Who is Beatrice Of Burgundy, Lady Of Bourbon's mother-in-law?",
+        "answer": [
+            "Margaret of Provence"
+        ],
+        "text": " Beatrice of Burgundy, Lady of Bourbon's mother-in-law is Eleanor of Aquitaine.",
+        "eval_predict": "Beatrice of Burgundy",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.3333333333333333",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 231,
+        "question": "Who is the paternal grandfather of John Manners-Sutton (1752\u20131826)?",
+        "answer": [
+            "John Manners, 3rd Duke of Rutland"
+        ],
+        "text": " John Manners-Sutton had a son named John Manners-Sutton, 2nd Earl of Granby. His son was also named John Manners-Sutton, 2nd Earl of Granby. Thus, John Manners-Sutton's paternal grandfather is himself. So the answer is John Manners-Sutton.",
+        "eval_predict": "John Manners-Sutton",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.5",
+        "recall": "0.16666666666666666"
+    },
+    {
+        "test_id": 232,
+        "question": "Who is Archduke Karl Pius Of Austria, Prince Of Tuscany's father?",
+        "answer": [
+            "Archduke Leopold Salvator of Austria"
+        ],
+        "text": " Archduke Karl Pius of Austria, Prince of Tuscany's father is Emperor Francis II of Austria. Thus, the answer is Emperor Francis II of Austria.",
+        "eval_predict": "Emperor Francis II of Austria",
+        "em": "0",
+        "f1": "0.4000000000000001",
+        "prec": "0.4",
+        "recall": "0.4"
+    },
+    {
+        "test_id": 233,
+        "question": "Who is the sibling-in-law of Anne Devereux?",
+        "answer": [
+            "Richard Herbert",
+            "Richard Herbert of Coldbrook"
+        ],
+        "text": " Anne Devereux had a sister named Elizabeth. Elizabeth's husband was Sir Thomas Grey. Thus, Anne Devereux had a sibling-in-law named Sir Thomas Grey. So the answer is Sir Thomas Grey.",
+        "eval_predict": "Sir Thomas Grey",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 234,
+        "question": "Who is Coirpre Mac Fogartaig's paternal grandfather?",
+        "answer": [
+            "Niall mac Cernaig Sotal"
+        ],
+        "text": " Coirpre Mac Fogartaig's paternal grandfather is Fogartach mac N\u00e9ill. So the answer is Fogartach mac N\u00e9ill.",
+        "eval_predict": "Fogartach mac N\u00e9ill",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.3333333333333333",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 235,
+        "question": "Who is Ahaziah Of Israel's maternal grandfather?",
+        "answer": [
+            "Ithobaal I"
+        ],
+        "text": " Ahaziah of Israel had a mother named Athaliah. His father was Ahab. Ahab's father was Jezebel. Thus, Ahaziah of Israel's maternal grandfather is Jezebel. So the answer is Jezebel.",
+        "eval_predict": "Jezebel",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 236,
+        "question": "Who is the mother-in-law of Adelaide Of Paris?",
+        "answer": [
+            "Ermentrude of Orl\u00e9ans",
+            "Ermentrude of Orleans"
+        ],
+        "text": " Adelaide of Paris had a daughter named Blanche of Castile. Blanche of Castile had a son named Louis IX of France. Thus, Adelaide of Paris has a mother-in-law named Louis IX of France. So the answer is Louis IX of France.",
+        "eval_predict": "Louis IX of France",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.25",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 237,
+        "question": "Who is Augusta Fitzalan-Howard, Duchess Of Norfolk's paternal grandfather?",
+        "answer": [
+            "John Lyons (Antiguan politician)",
+            "John Lyons"
+        ],
+        "text": " Augusta Fitzalan-Howard, Duchess of Norfolk's paternal grandfather is John Neville, 7th Earl of Warwick.",
+        "eval_predict": "Augusta Fitzalan-Howard",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 238,
+        "question": "Who is Grigoriy Gruzinsky's paternal grandmother?",
+        "answer": [
+            "Mariam Tsitsishvili",
+            "Maria Tsitsishvili"
+        ],
+        "text": " Grigoriy Gruzinsky's maternal grandfather is Boris Gruzinsky. Boris Gruzinsky's paternal grandmother is Anna Ivanovna Gruzinskaya. Thus, Grigoriy Gruzinsky's paternal grandmother is Anna Ivanovna Gruzinskaya. So the answer is Anna Ivanovna Gruzinskaya.",
+        "eval_predict": "Anna Ivanovna Gruzinskaya",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 239,
+        "question": "Who is George Rice, 3Rd Baron Dynevor's maternal grandfather?",
+        "answer": [
+            "William Talbot, 1st Earl Talbot",
+            "William Talbot, 2nd Baron Talbot of Hensol"
+        ],
+        "text": " George Rice, 3rd Baron Dynevor's maternal grandfather is John Rice.",
+        "eval_predict": "George Rice",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 240,
+        "question": "Who is the paternal grandfather of Baha Al-Dawla?",
+        "answer": [
+            "Rukn al-Dawla"
+        ],
+        "text": " Baha Al-Dawla has a father named Muhammad al-Mahdi. Muhammad al-Mahdi has a father named Abu'l-Hasan Ali ibn Ibrahim al-Saffar. Thus, Baha Al-Dawla's paternal grandfather is Abu'l-Hasan Ali ibn Ibrahim al-Saffar. So the answer is Abu'l-Hasan Ali ibn Ibrahim al-Saffar.",
+        "eval_predict": "Abu'l-Hasan Ali ibn Ibrahim al-Saffar",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 241,
+        "question": "Who is Tlilpotoncatzin's uncle?",
+        "answer": [
+            "Chimalpopoca"
+        ],
+        "text": " Tlilpotoncatzin has an uncle named Itzcoatl. Thus, Tlilpotoncatzin's uncle is Itzcoatl. So the answer is Itzcoatl.",
+        "eval_predict": "Itzcoatl",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 242,
+        "question": "Who is Domhnall Mac Alasdair's paternal grandfather?",
+        "answer": [
+            "Domhnall mac Raghnaill"
+        ],
+        "text": " Domhnall Mac Alasdair's paternal grandfather is Alasdair mac Ealaig.",
+        "eval_predict": "Domhnall Mac Alasdair's paternal grandfather is Alasdair mac Ealaig",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.2222222222222222",
+        "recall": "0.6666666666666666"
+    },
+    {
+        "test_id": 243,
+        "question": "Who is Charles Iii Of Navarre's paternal grandmother?",
+        "answer": [
+            "Joan II of Navarre"
+        ],
+        "text": " Charles III of Navarre had a mother named Anne of Brittany. Anne of Brittany's mother was Mary of Anjou. Thus, Charles III of Navarre's maternal grandmother is Mary of Anjou. So the answer is Mary of Anjou.",
+        "eval_predict": "Mary of Anjou",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.3333333333333333",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 244,
+        "question": "Who is Henry I Of England's mother?",
+        "answer": [
+            "Maud of Flanders",
+            "Matilda of Flanders"
+        ],
+        "text": " Henry I of England had a mother named Matilda of Flanders. Thus, Henry I of England's mother is Matilda of Flanders. So the answer is Matilda of Flanders.",
+        "eval_predict": "Matilda of Flanders",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 245,
+        "question": "Who is the stepmother of Sinibaldo Ii Ordelaffi?",
+        "answer": [
+            "Barbara Manfredi"
+        ],
+        "text": " The stepmother of Sinibaldo II Ordelaffi is Beatrice of Savoy.",
+        "eval_predict": "The stepmother of Sinibaldo II Ordelaffi is Beatrice of Savoy",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 246,
+        "question": "Who is the maternal grandmother of Elisabeth Of Moravia?",
+        "answer": [
+            "Anna of Racib\u00f3rz",
+            "Anna of Raciborz"
+        ],
+        "text": " Elisabeth of Moravia had a mother named Margaret of Brandenburg-Schwedt. Margaret of Brandenburg-Schwedt had a mother named Agnes von Meissen. Thus, Elisabeth of Moravia's maternal grandmother is Agnes von Meissen. So the answer is Agnes von Meissen.",
+        "eval_predict": "Agnes von Meissen",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 247,
+        "question": "Who is the husband of Taung Pyinthe (Saw Rahan Ii)?",
+        "answer": [
+            "Nyaung-u Sawrahan"
+        ],
+        "text": " Taung Pyinthe (Saw Rahan Ii) is married to King Saw Rahan II. Thus, her husband is King Saw Rahan II. So the answer is King Saw Rahan II.",
+        "eval_predict": "King Saw Rahan II",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 248,
+        "question": "Who is the sibling-in-law of Tharrawaddy Min?",
+        "answer": [
+            "Nanmadaw Me Nu"
+        ],
+        "text": " Tharrawaddy Min has a wife named Khin Maung Kyi. Khin Maung Kyi has a husband named U Than Tun. Thus, Tharrawaddy Min has a brother-in-law named U Than Tun. So the answer is U Than Tun.",
+        "eval_predict": "U Than Tun",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 249,
+        "question": "Who is Joan, Lady Of Wales's paternal grandmother?",
+        "answer": [
+            "Eleanor of Aquitaine"
+        ],
+        "text": " Joan, Lady of Wales was the daughter of Owain Gwynedd. Owain Gwynedd had a mother named Elen Fawr. Thus, Joan, Lady of Wales' paternal grandmother is Elen Fawr. So the answer is Elen Fawr.",
+        "eval_predict": "Elen Fawr",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 250,
+        "question": "Who is the paternal grandmother of Jacques D'Armagnac?",
+        "answer": [
+            "Bonne of Berry"
+        ],
+        "text": " Jacques D'Armagnac has a mother named Jeanne d'\u00c9vreux. Jeanne d'\u00c9vreux has a mother named Marie of Anjou. Thus, the maternal grandmother of Jacques D'Armagnac is Marie of Anjou. So the answer is Marie of Anjou.",
+        "eval_predict": "Marie of Anjou",
+        "em": "0",
+        "f1": "0.3333333333333333",
+        "prec": "0.3333333333333333",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 251,
+        "question": "Who is Ibrahim Shah Of Selangor's paternal grandfather?",
+        "answer": [
+            "Daeng Chelak"
+        ],
+        "text": " Ibrahim Shah of Selangor had a son named Abdul Samad Shah. Abdul Samad Shah had a son named Abdul Rahman Shah. Thus, Ibrahim Shah of Selangor's paternal grandfather is Abdul Rahman Shah. So the answer is Abdul Rahman Shah.",
+        "eval_predict": "Abdul Rahman Shah",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 252,
+        "question": "Who is the paternal grandfather of Manuel Of Castile?",
+        "answer": [
+            "Alfonso IX of Le\u00f3n",
+            "The Slobberer"
+        ],
+        "text": " Manuel Of Castile has a father named Alfonso X. Alfonso X has a father named Ferdinand III. Thus, Manuel Of Castile's paternal grandfather is Ferdinand III. So the answer is Ferdinand III.",
+        "eval_predict": "Ferdinand III",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 253,
+        "question": "Who is the paternal grandfather of Charles Andrew Bruce?",
+        "answer": [
+            "William Bruce, 8th Earl of Kincardine"
+        ],
+        "text": " Charles Andrew Bruce has a father named Alexander Bruce. Alexander Bruce has a father named William Bruce. William Bruce has a father named John Bruce. Thus, Charles Andrew Bruce's paternal grandfather is John Bruce. So the answer is John Bruce.",
+        "eval_predict": "John Bruce",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.5",
+        "recall": "0.16666666666666666"
+    },
+    {
+        "test_id": 254,
+        "question": "Who is the father-in-law of T\u1eeb D\u1ee5?",
+        "answer": [
+            "Mang Minh",
+            "Minh M\u1ea1ng",
+            "Nguy\u1ec5n Ph\u00fac Ki\u1ec3u"
+        ],
+        "text": " T\u1eeb D\u1ee5 has a wife named L\u00fd Nghi\u00eau. L\u00fd Nghi\u00eau has a husband named L\u00fd Th\u00e1i T\u00f4ng. Thus, T\u1eeb D\u1ee5's father-in-law is L\u00fd Th\u00e1i T\u00f4ng. So the answer is L\u00fd Th\u00e1i T\u00f4ng.",
+        "eval_predict": "L\u00fd Th\u00e1i T\u00f4ng",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 255,
+        "question": "Who is Sancho De La Cerda, 1St Marquis Of La Laguna's paternal grandfather?",
+        "answer": [
+            "Juan de la Cerda, 2nd Duke of Medinaceli"
+        ],
+        "text": " Sancho De La Cerda, 1st Marquis of La Laguna's paternal grandfather is Juan de la Cerda.",
+        "eval_predict": "Sancho De La Cerda",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.75",
+        "recall": "0.375"
+    },
+    {
+        "test_id": 256,
+        "question": "Who is Edward Venables-Vernon-Harcourt's paternal grandfather?",
+        "answer": [
+            "Henry Vernon"
+        ],
+        "text": " Edward Venables-Vernon-Harcourt's paternal grandfather is John Venables-Vernon-Harcourt. Thus, the answer is John Venables-Vernon-Harcourt.",
+        "eval_predict": "John Venables-Vernon-Harcourt",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 257,
+        "question": "Who is James Tuchet, 5Th Earl Of Castlehaven's paternal grandmother?",
+        "answer": [
+            "Elizabeth Barnham"
+        ],
+        "text": "5th Earl of Castlehaven's maternal grandfather is Sir John Talbot. Sir John Talbot's wife is Elizabeth Woodville. Elizabeth Woodville's mother is Jacquetta of Luxembourg. Thus, James Tuchet, 5th Earl of Castlehaven's paternal grandmother is Jacquetta of Luxembourg. So the answer is Jacquetta of Luxembourg.",
+        "eval_predict": "Jacquetta of Luxembourg",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 258,
+        "question": "Who is the mother-in-law of Queen Sindeok?",
+        "answer": [
+            "Lady Jo",
+            "Queen Uihye"
+        ],
+        "text": " Queen Sindeok has a daughter named Jeongheung. Jeongheung has a son named King Taejo. Thus, Queen Sindeok has a granddaughter named King Taejo. So the answer is King Taejo.",
+        "eval_predict": "King Taejo",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 259,
+        "question": "Who is Thomas Howard, 3Rd Earl Of Effingham's paternal grandfather?",
+        "answer": [
+            "Francis Howard, 1st Earl of Effingham"
+        ],
+        "text": " Thomas Howard, 3rd Earl of Effingham's paternal grandfather is Thomas Howard, 2nd Earl of Effingham.",
+        "eval_predict": "Thomas Howard",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.5",
+        "recall": "0.16666666666666666"
+    },
+    {
+        "test_id": 260,
+        "question": "Who is the paternal grandfather of Archambaud Viii Of Bourbon?",
+        "answer": [
+            "William I of Dampierre"
+        ],
+        "text": " Archambaud VIII of Bourbon has a son named Charles II of Bourbon. Charles II of Bourbon has a son named Louis XIII of France. Thus, Archambaud VIII of Bourbon has a grandson named Louis XIII of France. So the answer is Louis XIII of France.",
+        "eval_predict": "Louis XIII of France",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.25",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 261,
+        "question": "Who is Maria Salviati's mother?",
+        "answer": [
+            "Lucrezia Maria Romola de' Medici",
+            "Lucrezia de' Medici (1470\u20131553)",
+            "Lucrezia de' Medici"
+        ],
+        "text": " Maria Salviati's mother is Lucrezia Panciatichi. So the answer is Lucrezia Panciatichi.",
+        "eval_predict": "Lucrezia Panciatichi",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.5",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 262,
+        "question": "Who is Farkas Esterh\u00e1zy's paternal grandfather?",
+        "answer": [
+            "Ferenc Esterh\u00e1zy",
+            "Ferenc Esterh\u00e1zy (1533\u20131604)",
+            "Ferenc Esterhazy"
+        ],
+        "text": " Farkas Esterh\u00e1zy's paternal grandfather is Ferenc Esterh\u00e1zy. Thus, the answer is Ferenc Esterh\u00e1zy.",
+        "eval_predict": "Ferenc Esterh\u00e1zy",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 263,
+        "question": "Who is the paternal grandmother of Jean D'Armagnac, Duke Of Nemours?",
+        "answer": [
+            "Eleanor of Bourbon-La Marche"
+        ],
+        "text": " Jean d'Armagnac, Duke of Nemours has a mother named Anne de la Haye. Anne de la Haye has a mother named Marie de Bourbon. Thus, the maternal grandmother of Jean d'Armagnac, Duke of Nemours is Marie de Bourbon. So the answer is Marie de Bourbon.",
+        "eval_predict": "Marie de Bourbon",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 264,
+        "question": "Who is Edward Wingfield, 2Nd Viscount Powerscourt's paternal grandmother?",
+        "answer": [
+            "Eleanor Gore"
+        ],
+        "text": " Edward Wingfield, 2nd Viscount Powerscourt's paternal grandmother is Lady Mary Wortley Montagu.",
+        "eval_predict": "Edward Wingfield",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 265,
+        "question": "Who is Xiao Sagezhi's father-in-law?",
+        "answer": [
+            "Yizong",
+            "Dongdan Muhua",
+            "Zanhua Li",
+            "Yelv Bei",
+            "Wenwu Yuanhuangwang",
+            "Yel\u00fc Bei",
+            "Li Zanhua",
+            "Wenxian Qinyi Huangdi",
+            "Rangguo Huangdi",
+            "Renhuangwang",
+            "Wenxian Huangdi",
+            "Wenxianqinyi huangdi",
+            "Tuyu",
+            "Yelv Tuyu"
+        ],
+        "text": " Xiao Sagezhi is married to Wang Jingyuan. Wang Jingyuan's father is Wang Xianzhong. Thus, Xiao Sagezhi's father-in-law is Wang Xianzhong. So the answer is Wang Xianzhong.",
+        "eval_predict": "Wang Xianzhong",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 266,
+        "question": "Who is the paternal grandfather of Johann, Count Of Cleves?",
+        "answer": [
+            "Dietrich VI, Count of Cleves"
+        ],
+        "text": " Johann, Count of Cleves has a father named John III of Cleves. John III of Cleves has a father named William II of J\u00fclich-Cleves-B\u00e4r. Thus, Johann, Count of Cleves' paternal grandfather is William II of J\u00fclich-Cleves-B\u00e4r. So the answer is William II of J\u00fclich-Cleves-B\u00e4r.",
+        "eval_predict": "William II of J\u00fclich-Cleves-B\u00e4r",
+        "em": "0",
+        "f1": "0.22222222222222224",
+        "prec": "0.25",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 267,
+        "question": "Who is Walram, Count Of J\u00fclich's paternal grandmother?",
+        "answer": [
+            "Mathilde of Limburg"
+        ],
+        "text": " Walram, Count of J\u00fclich's paternal grandmother is Sophie of Brunswick-Wolfenb\u00fcttel.",
+        "eval_predict": "Walram",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 268,
+        "question": "Who is the maternal grandmother of Henry Of Nassau-Dillenburg?",
+        "answer": [
+            "Anna of Eppstein-K\u00f6nigstein"
+        ],
+        "text": " Henry of Nassau-Dillenburg had a mother named Mary of Stolberg-Werningerode. Mary of Stolberg-Werningerode had a mother named Anna of Cleves. Thus, Henry of Nassau-Dillenburg's maternal grandmother is Anna of Cleves. So the answer is Anna of Cleves.",
+        "eval_predict": "Anna of Cleves",
+        "em": "0",
+        "f1": "0.6666666666666666",
+        "prec": "0.6666666666666666",
+        "recall": "0.6666666666666666"
+    },
+    {
+        "test_id": 269,
+        "question": "Who is Claire Annabel Caroline Grant Duff's paternal grandfather?",
+        "answer": [
+            "James Grant Duff"
+        ],
+        "text": " Claire Annabel Caroline Grant Duff's paternal grandfather is John Duff.",
+        "eval_predict": "Claire Annabel Caroline Grant Duff's paternal grandfather is John Duff",
+        "em": "0",
+        "f1": "0.30769230769230765",
+        "prec": "0.2",
+        "recall": "0.6666666666666666"
+    },
+    {
+        "test_id": 270,
+        "question": "Who is Otto I, Prince Of Anhalt-Aschersleben's paternal grandfather?",
+        "answer": [
+            "Henry I, Count of Anhalt"
+        ],
+        "text": " Otto I, Prince of Anhalt-Aschersleben's paternal grandfather is Henry II, Duke of Brunswick-L\u00fcneburg.",
+        "eval_predict": "Otto I",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.5",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 271,
+        "question": "Who is the maternal grandfather of Count Michael Mikhailovich Of Torby?",
+        "answer": [
+            "Prince Nikolaus Wilhelm of Nassau"
+        ],
+        "text": " Count Michael Mikhailovich Of Torby has a mother named Maria Vladimirovna Krylovskaya. Maria Vladimirovna Krylovskaya has a mother named Anna Ivanovna Krylova. Anna Ivanovna Krylova has a mother named Anna Ivanovna Krylova. Thus, Count Michael Mikhailovich Of Torby has a maternal grandfather named Anna Ivanovna Krylova. So the answer is Anna Ivanovna Krylova.",
+        "eval_predict": "Anna Ivanovna Krylova",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 272,
+        "question": "Who is the maternal grandfather of Marie Of Cleves, Duchess Of Orl\u00e9ans?",
+        "answer": [
+            "Jan zonder Vrees",
+            "Jean sans Peur",
+            "John, Duke of Burgundy",
+            "John the Fearless"
+        ],
+        "text": " Marie of Cleves, Duchess of Orl\u00e9ans has a mother named Mary of Cleves. Mary of Cleves' mother is Isabella of France. Thus, Marie of Cleves, Duchess of Orl\u00e9ans has a maternal grandfather named Louis II, Duke of Orl\u00e9ans. So the answer is Louis II, Duke of Orl\u00e9ans.",
+        "eval_predict": "Louis II",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 273,
+        "question": "Who is the father-in-law of Chiang Fang-Liang?",
+        "answer": [
+            "Jiang Jieshi",
+            "Jiang Zhongzheng",
+            "Chiang Kai-shek"
+        ],
+        "text": " Chiang Fang-Liang is married to Li Yu-chi. Li Yu-chi's father is Li Shih-hsiung. Thus, Chiang Fang-Liang's father-in-law is Li Shih-hsiung. So the answer is Li Shih-hsiung.",
+        "eval_predict": "Li Shih-hsiung",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 274,
+        "question": "Who is the mother-in-law of Countess Claudine Rh\u00e9dey Von Kis-Rh\u00e9de?",
+        "answer": [
+            "Henriette von Nassau-Weilburg",
+            "Princess Henriette of Nassau-Weilburg",
+            "Henriette of Nassau-Weilburg"
+        ],
+        "text": " Countess Claudine Rh\u00e9dey von Kis-Rh\u00e9de is married to Count Franz Anton von W\u00fcrzburg. Her mother-in-law is Princess Maria Josepha of Bavaria. So the answer is Princess Maria Josepha of Bavaria.",
+        "eval_predict": "Princess Maria Josepha of Bavaria",
+        "em": "0",
+        "f1": "0.4444444444444445",
+        "prec": "0.4",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 275,
+        "question": "Who is Paul Cobb Methuen's paternal grandfather?",
+        "answer": [
+            "Thomas Methuen"
+        ],
+        "text": "1. First, we need to identify who Paul Cobb Methuen is related to through his father. Let's start with the information given:\n   - Paul Cobb Methuen is mentioned as having a son named John Methuen.\n   \n2. Next, we look at John Methuen's family connections:\n   - John Methuen is identified as being married to Mary Methuen.\n   \n3. Now, we trace back further to find the parents of John Methuen:\n   - John Methuen's mother is identified as Elizabeth Methuen.\n   \n4. Finally, we determine the grandparents of John Methuen:\n   - Elizabeth Methuen's husband",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 276,
+        "question": "Who is the paternal grandfather of John, Prince Of Antioch?",
+        "answer": [
+            "Jo\u00e3o I de Portugal",
+            "John I of Portugal"
+        ],
+        "text": " John, Prince Of Antioch has a father named George II. George II has a father named Constantine XI Palaiologos. Thus, John, Prince Of Antioch's paternal grandfather is Constantine XI Palaiologos. So the answer is Constantine XI Palaiologos.",
+        "eval_predict": "Constantine XI Palaiologos",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 277,
+        "question": "Who is the mother-in-law of Anne Gust Brown?",
+        "answer": [
+            "Bernice Layne Brown"
+        ],
+        "text": " Anne Gust Brown is married to William Gust Brown. William Gust Brown's wife is Mary Ann Gust Brown. Thus, Anne Gust Brown's mother-in-law is Mary Ann Gust Brown. So the answer is Mary Ann Gust Brown.",
+        "eval_predict": "Mary Ann Gust Brown",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.25",
+        "recall": "0.3333333333333333"
+    },
+    {
+        "test_id": 278,
+        "question": "Who is Jonathan Nolan's sibling-in-law?",
+        "answer": [
+            "Emma Thomas"
+        ],
+        "text": " Jonathan Nolan's sibling-in-law is Greg Beeman.",
+        "eval_predict": "Jonathan Nolan's sibling-in-law is Greg Beeman",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 279,
+        "question": "Who is Balian Of Ibelin (1240\u20131302)'s paternal grandfather?",
+        "answer": [
+            "John of Ibelin, the Old Lord of Beirut"
+        ],
+        "text": " Balian of Ibelin had a son named Baldwin II. Baldwin II had a son named Baldwin III. Thus, Balian of Ibelin's paternal grandfather is Baldwin III. So the answer is Baldwin III.",
+        "eval_predict": "Baldwin III",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 280,
+        "question": "Who is Titus Junius Brutus's paternal grandfather?",
+        "answer": [
+            "Marcus Junius"
+        ],
+        "text": " Titus Junius Brutus has a son named Lucius Junius Brutus. Lucius Junius Brutus has a son named Tiberius Junius Brutus. Thus, Titus Junius Brutus has a grandson named Tiberius Junius Brutus. So the answer is Tiberius Junius Brutus.",
+        "eval_predict": "Tiberius Junius Brutus",
+        "em": "0",
+        "f1": "0.4",
+        "prec": "0.3333333333333333",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 281,
+        "question": "Who is the paternal grandfather of Bernhard Vii, Prince Of Anhalt-Zerbst?",
+        "answer": [
+            "Ernest I, Prince of Anhalt-Dessau"
+        ],
+        "text": " Bernhard Vii, Prince Of Anhalt-Zerbst has a father named Friedrich Wilhelm IV. Friedrich Wilhelm IV has a father named Ernst I. Thus, Bernhard Vii, Prince Of Anhalt-Zerbst has a paternal grandfather named Ernst I. So the answer is Ernst I.",
+        "eval_predict": "Ernst I",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.5",
+        "recall": "0.2"
+    },
+    {
+        "test_id": 282,
+        "question": "Who is Caroline Emily Nevill's paternal grandfather?",
+        "answer": [
+            "Henry Nevill, 2nd Earl of Abergavenny"
+        ],
+        "text": " Caroline Emily Nevill's paternal grandfather is Sir John Nevill.",
+        "eval_predict": "Caroline Emily Nevill's paternal grandfather is Sir John Nevill",
+        "em": "0",
+        "f1": "0.13333333333333333",
+        "prec": "0.1111111111111111",
+        "recall": "0.16666666666666666"
+    },
+    {
+        "test_id": 283,
+        "question": "Who is Infanta Maria Josefa Of Spain's mother?",
+        "answer": [
+            "Maria Amalia of Poland",
+            "Maria Amalia of Saxony"
+        ],
+        "text": " Infanta Mar\u00eda Josefa of Spain is the daughter of Charles IV of Spain and his wife Maria Luisa of Parma. Thus, her mother is Charles IV of Spain. So the answer is Charles IV of Spain.",
+        "eval_predict": "Charles IV of Spain",
+        "em": "0",
+        "f1": "0.25",
+        "prec": "0.25",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 284,
+        "question": "Who is Julia Cornelia Paula's father-in-law?",
+        "answer": [
+            "Sextus Varius Marcellus"
+        ],
+        "text": " Julia Cornelia Paula's father-in-law is Lucius Calpurnius Piso Caesoninus.",
+        "eval_predict": "Julia Cornelia Paula's father-in-law is Lucius Calpurnius Piso Caesoninus",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 285,
+        "question": "Who is Prince Koreyasu's paternal grandfather?",
+        "answer": [
+            "Emperor Go-Saga",
+            "\u5f8c\u5d6f\u5ce8\u5929\u7687",
+            "Go-Saga-tenn\u014d"
+        ],
+        "text": " Prince Koreyasu has a father named Kuniyoshi. Kuniyoshi has a father named Yoshimune. Thus, Prince Koreyasu's paternal grandfather is Yoshimune. So the answer is Yoshimune.",
+        "eval_predict": "Yoshimune",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 286,
+        "question": "Who is the paternal grandmother of Prince Louis Of Liechtenstein?",
+        "answer": [
+            "Landgravine Josepha of F\u00fcrstenberg-Weitra"
+        ],
+        "text": " Prince Louis of Liechtenstein has a mother named Princess Maria Theresia of Liechtenstein. Princess Maria Theresia of Liechtenstein has a mother named Marie of Austria. Thus, the maternal grandmother of Prince Louis of Liechtenstein is Marie of Austria. So the answer is Marie of Austria.",
+        "eval_predict": "Marie of Austria",
+        "em": "0",
+        "f1": "0.28571428571428575",
+        "prec": "0.3333333333333333",
+        "recall": "0.25"
+    },
+    {
+        "test_id": 287,
+        "question": "Who is the paternal grandfather of Jacob Pleydell-Bouverie, 4Th Earl Of Radnor?",
+        "answer": [
+            "Jacob Pleydell-Bouverie, 2nd Earl of Radnor",
+            "Jacob Pleydell-Bouverie, Earl of Radnor",
+            "Earl of Radnor Jacob Pleydell-Bouverie",
+            "Jacob, 1st Viscount Folkestone Pleydell-Bouverie",
+            "Jacob, 2nd Earl of Radnor Pleydell-Bouverie",
+            "Jacob Pleydell-, Earl of Radnor Bouverie"
+        ],
+        "text": " Jacob Pleydell-Bouverie, 4th Earl of Radnor is the son of John Pleydell-Bouverie. John Pleydell-Bouverie is the son of William Pleydell-Bouverie. William Pleydell-Bouverie is the son of George Pleydell-Bouverie. George Pleydell-Bouverie is the son of James Pleydell-Bouverie. James Pleydell-Bouverie is the son of Alexander Pleydell-Bouverie. Alexander Pleydell-Bouverie is the son of Robert Pley",
+        "eval_predict": "Jacob Pleydell-Bouverie",
+        "em": "0",
+        "f1": "0.5714285714285715",
+        "prec": "1.0",
+        "recall": "0.4"
+    },
+    {
+        "test_id": 288,
+        "question": "Who is the father of Archduke Leopold Of Austria, Prince Of Tuscany?",
+        "answer": [
+            "Archduke Leopold Salvator of Austria"
+        ],
+        "text": " Archduke Leopold of Austria, Prince of Tuscany is the son of Archduke Leopold Salvator of Austria and Princess Maria Annunciata of Savoy. Thus, his father is Archduke Leopold Salvator of Austria. So the answer is Archduke Leopold Salvator of Austria.",
+        "eval_predict": "Archduke Leopold Salvator of Austria",
+        "em": "1",
+        "f1": "1.0",
+        "prec": "1.0",
+        "recall": "1.0"
+    },
+    {
+        "test_id": 289,
+        "question": "Who is Subarna Prabha Devi's mother-in-law?",
+        "answer": [
+            "Rajendra Rajya Lakshmi Devi",
+            "Queen Rajendra of Nepal"
+        ],
+        "text": " Subarna Prabha Devi's mother-in-law is Rani Lakshmibai. So the answer is Rani Lakshmibai.",
+        "eval_predict": "Rani Lakshmibai",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 290,
+        "question": "Who is \u015eah Sultan (Daughter Of Mustafa Iii)'s paternal grandfather?",
+        "answer": [
+            "Ahmed III"
+        ],
+        "text": "\u015eah Sultan has a father named Mehmed II. Mehmed II has a father named Bayezid I. Thus, \u015eah Sultan's paternal grandfather is Bayezid I. So the answer is Bayezid I.",
+        "eval_predict": "Bayezid I",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 291,
+        "question": "Who is the paternal grandfather of Hugh Montgomerie, 7Th Earl Of Eglinton?",
+        "answer": [
+            "Robert Seton, 1st Earl of Winton"
+        ],
+        "text": " Hugh Montgomerie, 7th Earl of Eglinton is the son of Alexander Montgomerie, 6th Earl of Eglinton. Alexander Montgomerie, 6th Earl of Eglinton is the son of James Douglas, 8th Earl of Fife. James Douglas, 8th Earl of Fife is the son of Robert Bruce IV, 7th Earl of Balcarres. Robert Bruce IV, 7th Earl of Balcarres is the son of William Wallace. Thus, the paternal grandfather of Hugh Montgomerie, 7th Earl of Eglinton",
+        "eval_predict": "Hugh Montgomerie",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 292,
+        "question": "Who is the paternal grandfather of Kerry Earnhardt?",
+        "answer": [
+            "Ralph Earnhardt"
+        ],
+        "text": " Kerry Earnhardt has a father named Jimmie Earnhardt. Jimmie Earnhardt has a father named Bill Earnhardt. Bill Earnhardt has a father named Jimmy Earnhardt. Jimmy Earnhardt has a father named William Earnhardt. Thus, Kerry Earnhardt's paternal grandfather is William Earnhardt. So the answer is William Earnhardt.",
+        "eval_predict": "William Earnhardt",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 293,
+        "question": "Who is Landgravine Marie Louise Of Hesse-Kassel's maternal grandfather?",
+        "answer": [
+            "Jacob Kettler",
+            "Jacob von Kettler"
+        ],
+        "text": " Landgravine Marie Louise of Hesse-Kassel has a mother named Sophie Charlotte of Mecklenburg-Strelitz. Sophie Charlotte of Mecklenburg-Strelitz has a mother named Sophia Dorothea of Hanover. Thus, Landgravine Marie Louise of Hesse-Kassel's maternal grandfather is Sophia Dorothea of Hanover. So the answer is Sophia Dorothea of Hanover.",
+        "eval_predict": "Sophia Dorothea of Hanover",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 294,
+        "question": "Who is Robert, Archduke Of Austria-Este's maternal grandmother?",
+        "answer": [
+            "Maria Antonia Adelaide de Bragan\u00e7a",
+            "Mar\u00eda Antonia de Portugal",
+            "Maria Antonia Adelaide de Bragan\u00e7a, Infanta de Portugal",
+            "Infanta Maria Antonia of Portugal"
+        ],
+        "text": " Robert, Archduke of Austria-Este's maternal grandmother is Maria Theresa of Austria.",
+        "eval_predict": "Robert",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 295,
+        "question": "Who is the mother-in-law of H\u00fcma Hatun?",
+        "answer": [
+            "Emine Hatun"
+        ],
+        "text": " H\u00fcma Hatun has a husband named Malik Shahid. Malik Shahid has a wife named Zeynep Hatun. Thus, H\u00fcma Hatun has a mother-in-law named Zeynep Hatun. So the answer is Zeynep Hatun.",
+        "eval_predict": "Zeynep Hatun",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    },
+    {
+        "test_id": 296,
+        "question": "Who is the paternal grandfather of Mariamne (Daughter Of Herod Agrippa)?",
+        "answer": [
+            "Aristobulus IV"
+        ],
+        "text": "1. Mariamne (daughter of Herod Agrippa) had a son named Aristobulus II.\n2. Aristobulus II had a son named Antipater.\n3. Antipater had a son named Alexander Jannaeus.\n4. Alexander Jannaeus had a son named Hyrcanus II.\nSo, the paternal grandfather of Mariamne (daughter of Herod Agrippa) is Hyrcanus II.",
+        "eval_predict": "1",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 297,
+        "question": "Who is Lockwood West's child-in-law?",
+        "answer": [
+            "Prunella Margaret Rumney Illingworth",
+            "Prunella Scales"
+        ],
+        "text": " Lockwood West has a child named Mary Ann West. Mary Ann West's husband is John Seward. Thus, Lockwood West's child-in-law is John Seward. So the answer is John Seward.",
+        "eval_predict": "John Seward",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 298,
+        "question": "Who is Inthaphom's uncle?",
+        "answer": [
+            "Kingkitsarat"
+        ],
+        "text": " Inthaphom's uncle is Somsak.",
+        "eval_predict": "Inthaphom's uncle is Somsak",
+        "em": "0",
+        "f1": "0",
+        "prec": "0",
+        "recall": "0"
+    },
+    {
+        "test_id": 299,
+        "question": "Who is the uncle of John Kennedy, 2Nd Lord Kennedy?",
+        "answer": [
+            "James Kennedy",
+            "James Kennedy (bishop)"
+        ],
+        "text": " John Kennedy, 2nd Lord Kennedy is the son of Robert Kennedy, 1st Baron Kennedy. Robert Kennedy, 1st Baron Kennedy is the son of William Kennedy, 1st Baron Kennedy. William Kennedy, 1st Baron Kennedy is the son of Alexander Kennedy, 1st Earl of Cromarty. Alexander Kennedy, 1st Earl of Cromarty is the son of James Kennedy, 1st Earl of Cromarty. James Kennedy, 1st Earl of Cromarty is the son of Alexander Kennedy, 1st Lord Cromarty. Alexander Kennedy, 1st Lord Cromarty is the son of Alexander",
+        "eval_predict": "John Kennedy",
+        "em": "0",
+        "f1": "0.5",
+        "prec": "0.5",
+        "recall": "0.5"
+    }
+]

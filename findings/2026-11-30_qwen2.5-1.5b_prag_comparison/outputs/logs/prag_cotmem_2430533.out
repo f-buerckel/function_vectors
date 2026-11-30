@@ -1,0 +1,13 @@
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+2wikimultihopqa: 3600 passages; longest example per passage: median 902, 99% 1021, max 1185 (compositional.json data_182 passage_1)
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+  OUT OF MEMORY: CUDA out of memory. Tried to allocate 688.00 MiB. GPU 0 has a total capacty of 15.60 GiB of which 667.19 MiB is free. Including non-PyTorch memory, this process has 14.94 GiB memory in use. Of the all
