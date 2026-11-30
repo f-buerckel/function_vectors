@@ -5,6 +5,8 @@ Arms (A is PRAG's LoRA at the paper's settings, lr 3e-4 and 2 epochs, never tune
   C  vectors on all 28 layers, PRAG's recipe
   D  vectors on all 28 layers, own recipe (the generated pairs without the passage, loss on the answer)
   E  vectors on layers 18, 20, 22-27, own recipe
+  F  as D, with the contrast term of experiments 10-15 (3 questions of other passages per step, weight 1); added
+     after D's tuning results showed that D lowers the answers to facts its training questions don't ask
 Grid: ~/exp20/grid.json {arm: {"lrs": [...], "epochs": [...]}}, fixed before tuning (LoRA: around the paper's setting;
 vectors: centred by the pilot). One training run per learning rate, saved after each epoch count of the grid.
 
@@ -20,15 +22,15 @@ vectors: centred by the pilot). One training run per learning rate, saved after 
                                    twice the largest epoch count at the best learning rate; then `select 2`. Otherwise
                                    the finals are queued.
   python exp20_launch.py select 2  final choice over the grid and its extension (no further extension), queues the finals:
-                                   wiki2026 (299 questions; top 3 and oracle passage, with controls): A, B (seeds 42, 1, 2), C, D, E
-                                   PopQA questions 101-200: A (PRAG's LoRAs of experiment 19), B (seed 42), D
+                                   wiki2026 (299 questions; top 3 and oracle passage, with controls): A, B (seeds 42, 1, 2), C, D, E, F
+                                   PopQA questions 101-200: A (PRAG's LoRAs of experiment 19), B (seed 42), D, F
 """
 import glob, json, os, sys
 H = os.path.expanduser("~")
 E, Q = f"{H}/exp20", f"{H}/prag_queue/pending"
 ARMS = {"B": "--arm lora --rank 2 --alpha 32", "C": "--arm vectors --recipe prag --layers all",
-        "D": "--arm vectors --recipe own --layers all", "E": "--arm vectors --recipe own --layers 18 20 22 23 24 25 26 27"}
-KIND = {a: "lora" if a in "AB" else "vectors" for a in "ABCDE"}
+        "D": "--arm vectors --recipe own --layers all", "F": "--arm vectors --recipe own --layers all --contrast 3", "E": "--arm vectors --recipe own --layers 18 20 22 23 24 25 26 27"}
+KIND = {a: "lora" if a in "AB" else "vectors" for a in "ABCDEF"}
 HEAD = "export HF_HOME=~/hf_cache HF_HUB_OFFLINE=1 PYTHONUNBUFFERED=1; PY=~/venvs/prag/bin/python; cd ~/prag_ext; set -e -o pipefail\n"
 F = "2>&1 | grep --line-buffered -v -i warn"
 PAPER = (3e-4, 2)
@@ -121,4 +123,4 @@ elif mode == "select":
             for lr, eps in by_lr.items():
                 for seed in ([42, 1, 2] if arm == "B" else [42]):
                     task(f"t80_final_{arm}_lr{lr:g}_wiki2026_s{seed}", run("final", arm, lr, sorted(eps), W, seed, keep=True))
-                if arm in "BD": task(f"t81_final_{arm}_lr{lr:g}_popqa", run("final", arm, lr, sorted(eps), P))
+                if arm in "BDF": task(f"t81_final_{arm}_lr{lr:g}_popqa", run("final", arm, lr, sorted(eps), P))

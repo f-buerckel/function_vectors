@@ -14,6 +14,7 @@ Data: `load(spec)` returns (passages, questions).
 Recipes (training examples of a passage, from its 3 generated question-answer pairs):
   prag  PRAG's (encode.get_train_data): 2 pairs with the passage and with its rewrite, 1 without; loss on all tokens.
   own   all 3 pairs without the passage; loss on the answer tokens only (everything after "The answer is").
+        Optionally with the contrast term of experiments 10-15 (train_vectors).
 """
 import json, os, sys, time, types
 sys.path.insert(0, os.path.expanduser("~/PRAG/src"))
@@ -70,6 +71,7 @@ class Vectors:
     batch (n = 1 at inference: the sum of the passages' vectors)."""
 
     def __init__(self, model, layers, n=1, value=None):
+        self.rows = None  # which of the n vector sets each sequence of the batch gets (default: sequence i gets set i)
         w = model.get_input_embeddings().weight
         self.v = torch.nn.Parameter(torch.zeros(n, len(layers), w.shape[1], device=w.device, dtype=torch.float32))
         if value is not None: self.v.data.copy_(value.to(w.device).reshape(self.v.shape))
@@ -77,48 +79,86 @@ class Vectors:
 
     def hook(self, i):
         def f(module, inputs, output):
-            return (output[0] + self.v[:, i].unsqueeze(1).to(output[0].dtype),) + tuple(output[1:])
+            v = self.v[:, i] if self.rows is None else self.v[self.rows, i]
+            return (output[0] + v.unsqueeze(1).to(output[0].dtype),) + tuple(output[1:])
         return f
 
     def remove(self):
         for h in self.handles: h.remove()
 
 
-def train_vectors(model, tokenizer, exs, layers, lr, snaps, max_tokens, log=print):
+def base_first_answer(model, prompts, batch=32):
+    """Log-probabilities of the unchanged model for the first answer token after each prompt (prompts x vocabulary, CPU)."""
+    out = []
+    for i in range(0, len(prompts), batch):
+        seqs = prompts[i:i + batch]; T = max(map(len, seqs))
+        ids = torch.tensor([s + [0] * (T - len(s)) for s in seqs], device=model.device)
+        mask = torch.tensor([[1] * len(s) + [0] * (T - len(s)) for s in seqs], device=model.device)
+        with torch.no_grad():
+            hid = model.model(input_ids=ids, attention_mask=mask)[0]
+            out.append(model.lm_head(hid[torch.arange(len(seqs)), torch.tensor([len(s) - 1 for s in seqs])]).float().log_softmax(-1).half().cpu())
+    return torch.cat(out)
+
+
+def train_vectors(model, tokenizer, exs, layers, lr, snaps, max_tokens, log=print, contrast=0, weight=1.0, groups=None, seed=42):
     """exs: per passage its examples [(ids, labels)]. Each passage has its own vectors and is trained as in vectors.py
     (AdamW, one example per step, fixed order, vectors from zero). Passages are trained together, up to `max_tokens`
     padded tokens per forward pass: the loss is the sum of the passages' losses, so every passage's vectors get the
     gradient of its own example only, and AdamW works element-wise; the result is that of training them one by one.
+
+    contrast > 0 (as experiments 10-15): every step adds, for each passage, `weight` x the mean KL divergence from the
+    unchanged model to the model with the passage's vectors, at the first answer position of `contrast` questions
+    drawn at random (fixed seed) from the training questions of passages of other groups (`groups`: per passage its
+    PopQA question or wiki2026 document). The vectors should change the answers to their own questions only.
     Returns {epoch: tensor passages x layers x hidden} for the epochs in `snaps`, and mean first/last-step loss."""
+    import random
     dev = model.device
     order = sorted(range(len(exs)), key=lambda p: (len(exs[p]), max(len(i) for i, _ in exs[p])))
+    if contrast:
+        rng = random.Random(seed)
+        pool = [(p, ids[:next(j for j, l in enumerate(lab) if l != -100)]) for p in range(len(exs)) for ids, lab in exs[p]]  # prompts up to "The answer is"
+        ref = base_first_answer(model, [s for _, s in pool])
+        by_group = {}
+        for j, (p, _) in enumerate(pool): by_group.setdefault(groups[p], []).append(j)
+        others = {g: [j for h, js in by_group.items() if h != g for j in js] for g in by_group}
+        clen = max(len(s) for _, s in pool)
     chunks, cur = [], []
     for p in order:
         longest = max(len(i) for i, _ in exs[p])
-        if cur and (len(exs[p]) != len(exs[cur[0]]) or (len(cur) + 1) * longest > max_tokens): chunks.append(cur); cur = []
+        cost = longest + contrast * clen if contrast else longest
+        if cur and (len(exs[p]) != len(exs[cur[0]]) or (len(cur) + 1) * cost > max_tokens): chunks.append(cur); cur = []
         cur.append(p)
     chunks.append(cur)
     hidden = model.get_input_embeddings().weight.shape[1]
     out = {e: torch.zeros(len(exs), len(layers), hidden) for e in snaps}
     first, last, t0 = [], [], time.time()
     for ci, chunk in enumerate(chunks):
-        vec = Vectors(model, layers, n=len(chunk))
+        n = len(chunk)
+        vec = Vectors(model, layers, n=n)
         opt = torch.optim.AdamW([vec.v], lr=lr)
         for epoch in range(1, max(snaps) + 1):
             for k in range(len(exs[chunk[0]])):
                 seqs = [exs[p][k] for p in chunk]
-                T = max(len(i) for i, _ in seqs)
-                ids = torch.tensor([i + [0] * (T - len(i)) for i, _ in seqs], device=dev)
+                picks = [rng.sample(others[groups[p]], contrast) for p in chunk] if contrast else []
+                cseqs = [pool[j][1] for js in picks for j in js]
+                T = max(len(i) for i in [s for s, _ in seqs] + cseqs)
+                ids = torch.tensor([i + [0] * (T - len(i)) for i in [s for s, _ in seqs] + cseqs], device=dev)
+                mask = torch.tensor([[1] * len(i) + [0] * (T - len(i)) for i in [s for s, _ in seqs] + cseqs], device=dev)
                 lab = torch.tensor([l + [-100] * (T - len(l)) for _, l in seqs], device=dev)
-                mask = torch.tensor([[1] * len(i) + [0] * (T - len(i)) for i, _ in seqs], device=dev)
+                vec.rows = torch.tensor(list(range(n)) + [b for b in range(n) for _ in range(contrast)], device=dev)
                 hid = model.model(input_ids=ids, attention_mask=mask)[0]
                 hd = hid.detach().requires_grad_(True)   # the output layer one sequence at a time (its logits are large)
                 grad, losses = torch.zeros_like(hd), []
-                for b in range(len(chunk)):
+                for b in range(n):
                     pos = (lab[b, 1:] != -100).nonzero().squeeze(1)
                     loss = torch.nn.functional.cross_entropy(model.lm_head(hd[b, pos]).float(), lab[b, pos + 1])
-                    grad += torch.autograd.grad(loss, hd)[0]
                     losses.append(loss.item())
+                    if contrast:
+                        r = [n + b * contrast + c for c in range(contrast)]
+                        logq = model.lm_head(hd[r, [len(cseqs[x - n]) - 1 for x in r]]).float().log_softmax(-1)
+                        logp = ref[picks[b]].to(dev).float()
+                        loss = loss + weight * (logp.exp() * (logp - logq)).sum(-1).mean()
+                    grad += torch.autograd.grad(loss, hd)[0]
                 opt.zero_grad()
                 hid.backward(grad)
                 opt.step()
@@ -127,7 +167,7 @@ def train_vectors(model, tokenizer, exs, layers, lr, snaps, max_tokens, log=prin
         last += losses
         vec.remove()
         if ci % 10 == 0 or ci == len(chunks) - 1:
-            log(f"chunk {ci + 1}/{len(chunks)} ({len(chunk)} passages, {T} tokens) {time.time() - t0:.0f}s "
+            log(f"chunk {ci + 1}/{len(chunks)} ({n} passages, {T} tokens) {time.time() - t0:.0f}s "
                 f"loss first step {sum(first) / len(first):.3f} last step {sum(last) / len(last):.3f}")
     return out, sum(first) / len(first), sum(last) / len(last)
 

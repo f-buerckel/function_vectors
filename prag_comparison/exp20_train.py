@@ -4,7 +4,8 @@ learning-rate schedule, so the items after k epochs of a longer run are those of
 
   --arm lora     PRAG's LoRA and training (rank/alpha as given; starting weights of --seed), one passage at a time;
                  saved as <out>/ep<k>/<key>/ in peft's format, as PRAG's offline/ tree.
-  --arm vectors  vectors on --layers, recipe prag or own (exp20_common.py), several passages per forward pass;
+  --arm vectors  vectors on --layers, recipe prag or own (exp20_common.py; --contrast n adds the contrast term of
+                 experiments 10-15 to the own recipe), several passages per forward pass;
                  saved as <out>/ep<k>/vectors.pt {keys, layers, v: passages x layers x hidden}.
 Usage: python exp20_train.py --data popqa:0:100 --arm vectors --recipe own --layers all --lr 0.01 --snaps 10 20 50 --out ~/exp20/items/<name>
 """
@@ -22,6 +23,8 @@ p.add_argument("--lr", type=float, required=True)
 p.add_argument("--snaps", type=int, nargs="+", required=True)
 p.add_argument("--rank", type=int, default=2); p.add_argument("--alpha", type=int, default=32)
 p.add_argument("--seed", type=int, default=42)
+p.add_argument("--contrast", type=int, default=0, help="vectors, own recipe: contrast questions per passage and step")
+p.add_argument("--contrast_weight", type=float, default=1.0)
 p.add_argument("--max_tokens", type=int, default=1200, help="vectors: padded tokens per forward pass (1500: 13.5 GB peak on the longest passages)")
 p.add_argument("--limit", type=int, default=-1, help="only the first n passages (tests)")
 p.add_argument("--out", required=True)
@@ -41,8 +44,10 @@ if args.arm == "vectors":
     exs = [examples(passages[k], args.recipe, tokenizer) for k in keys]
     print(f"{len(keys)} passages, {len(exs[0])} examples each, longest {max(len(i) for e in exs for i, _ in e)} tokens, "
           f"{len(layers)} layers", flush=True)
+    groups = [k.split("_")[0] for k in keys]   # PopQA: the question (q<i>_p<j>); wiki2026: the document (d<nnn>_p<jj>)
+    assert not args.contrast or args.recipe == "own"
     snaps, first, last = train_vectors(model, tokenizer, exs, layers, args.lr, args.snaps, args.max_tokens,
-                                       log=lambda s: print(s, flush=True))
+                                       log=lambda s: print(s, flush=True), contrast=args.contrast, weight=args.contrast_weight, groups=groups)
     for e, v in snaps.items():
         os.makedirs(f"{args.out}/ep{e}", exist_ok=True)
         torch.save({"keys": keys, "layers": layers, "v": v, "args": vars(args)}, f"{args.out}/ep{e}/vectors.pt")
