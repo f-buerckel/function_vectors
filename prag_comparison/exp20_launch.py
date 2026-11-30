@@ -14,9 +14,14 @@ vectors: centred by the pilot). One training run per learning rate, saved after 
                                    three question sets, then `select 1`
   python exp20_launch.py select 1  per arm and per condition (oracle: the one passage that states the answer, 72 of
                                    the 100 questions; top3: the 3 retrieved passages merged) the setting with the
-                                   largest gain over that condition's control (items of another question's passages)
-                                   in `contains`; ties: larger gain in log-probability, then the lower learning rate
-                                   and fewer epochs. Each condition is later tested with the setting chosen for it.
+                                   highest `contains` with the right passages; ties: higher log-probability, then the
+                                   lower learning rate and fewer epochs. Each condition is later tested with the
+                                   setting chosen for it. (Until 2026-11-30 14:50 the rule was the largest gain over
+                                   the control. The tuning results showed that this rewards settings whose items
+                                   damage the answers to other questions: PRAG's LoRA at lr 1e-3, 5 epochs has the
+                                   largest gain, +0.36, with 0.375 right, because its control falls to 0.014, while
+                                   three other settings get 0.417 right. Changed before any selection had run and
+                                   before any test question was answered with a trained item.)
                                    If a best setting is at an edge of the grid,
                                    one extension per arm: the next learning rate beyond the edge (same epochs), and/or
                                    twice the largest epoch count at the best learning rate; then `select 2`. Otherwise
@@ -68,12 +73,12 @@ def results(stage, data):
         s = json.load(open(f))["summary"]
         out.setdefault(arm, {})[(float(lr[2:]), int(ep[2:]))] = {c: {
             "gain_contains": round(s[c]["contains"] - s["ctrl_" + c]["contains"], 4), "gain_logp": round(s[c]["logp"] - s["ctrl_" + c]["logp"], 4),
-            "contains": s[c]["contains"], "ctrl_contains": s["ctrl_" + c]["contains"], "f1": s[c]["f1"], "ctrl_f1": s["ctrl_" + c]["f1"], "n": s[c]["n"]} for c in CONDS}
+            "contains": s[c]["contains"], "logp": s[c]["logp"], "ctrl_contains": s["ctrl_" + c]["contains"], "f1": s[c]["f1"], "ctrl_f1": s["ctrl_" + c]["f1"], "n": s[c]["n"]} for c in CONDS}
     return out
 
 
 def best(res, c):
-    return max(res, key=lambda k: (res[k][c]["gain_contains"], res[k][c]["gain_logp"], -k[0], -k[1]))
+    return max(res, key=lambda k: (res[k][c]["contains"], res[k][c]["logp"], -k[0], -k[1]))
 
 
 mode = sys.argv[1]
