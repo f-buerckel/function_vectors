@@ -1,0 +1,25 @@
+worker 2438719 on tcml-node40, Mon Nov 30 04:05:55 PM CET 2026
+Namespace(data='popqa:0:100', arm='vectors', recipe='own', layers=['18', '20', '22', '23', '24', '25', '26', '27'], lr=0.003, snaps=[20], rank=2, alpha=32, seed=42, contrast=0, contrast_weight=1.0, max_tokens=1200, limit=-1, out='/home/stud108/exp20/items/tune/E_lr0.003_popqa-0-100')
+300 passages, 3 examples each, longest 149 tokens, 8 layers
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+chunk 1/66 (5 passages, 66 tokens) 11s loss first step 2.761 last step 0.810
+chunk 11/66 (5 passages, 71 tokens) 109s loss first step 3.972 last step 0.697
+chunk 21/66 (5 passages, 74 tokens) 210s loss first step 3.779 last step 0.672
+chunk 31/66 (5 passages, 71 tokens) 311s loss first step 3.875 last step 0.678
+chunk 41/66 (5 passages, 80 tokens) 424s loss first step 3.842 last step 0.723
+chunk 51/66 (4 passages, 80 tokens) 518s loss first step 3.827 last step 0.734
+chunk 61/66 (4 passages, 93 tokens) 614s loss first step 3.779 last step 0.753
+chunk 66/66 (1 passages, 149 tokens) 657s loss first step 3.784 last step 0.785
+epoch 20: largest value 0.2081, mean norm per layer vector 3.195
+done: 300 passages in 659 s, loss first step 3.784 last step 0.785, GPU peak 7.3 GB
+Namespace(data='popqa:0:100', arm='vectors', store='/home/stud108/exp20/items/tune/E_lr0.003_popqa-0-100/ep20', prag_tree=None, conds=None, limit=-1, out='/home/stud108/exp20/eval/tune/E_lr0.003_ep20_popqa-0-100.json')
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 3s
+25 36s
+50 68s
+75 102s
+== /home/stud108/exp20/eval/tune/E_lr0.003_ep20_popqa-0-100.json (100 questions, 135 s)
+   top3         n 100  f1 0.107  em 0.09  contains 0.15  logp -10.9531
+   ctrl_top3    n 100  f1 0.0287  em 0.02  contains 0.05  logp -10.4706
+   oracle       n 72  f1 0.115  em 0.0694  contains 0.2361  logp -8.8991
+   ctrl_oracle  n 72  f1 0.0509  em 0.0278  contains 0.1111  logp -8.8229

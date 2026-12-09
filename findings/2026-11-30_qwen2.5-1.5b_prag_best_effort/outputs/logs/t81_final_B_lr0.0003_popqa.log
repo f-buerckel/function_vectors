@@ -1,0 +1,41 @@
+worker 2438712 on tcml-node19, Mon Nov 30 07:22:38 PM CET 2026
+Namespace(data='popqa:100:200', arm='lora', recipe='prag', layers=['all'], lr=0.0003, snaps=[2], rank=2, alpha=32, seed=42, contrast=0, contrast_weight=1.0, max_tokens=1200, limit=-1, out='/home/stud108/exp20/items/final/B_lr0.0003_popqa-100-200')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+1/300 6s loss first step 2.456 last step 0.515
+51/300 152s loss first step 2.817 last step 0.558
+101/300 295s loss first step 2.771 last step 0.545
+151/300 445s loss first step 2.779 last step 0.557
+201/300 590s loss first step 2.773 last step 0.557
+251/300 735s loss first step 2.795 last step 0.563
+done: 300 passages in 881 s, loss first step 2.798 last step 0.566, GPU peak 10.0 GB
+Namespace(data='popqa:100:200', arm='lora', store='/home/stud108/exp20/items/final/B_lr0.0003_popqa-100-200/ep2', prag_tree=None, conds=None, limit=-1, out='/home/stud108/exp20/eval/final/B_lr0.0003_ep2_popqa-100-200.json')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 5s
+25 94s
+50 176s
+75 264s
+== /home/stud108/exp20/eval/final/B_lr0.0003_ep2_popqa-100-200.json (100 questions, 352 s)
+   top3         n 100  f1 0.2335  em 0.17  contains 0.36  logp -6.1281
+   ctrl_top3    n 100  f1 0.0718  em 0.03  contains 0.12  logp -8.167
+   oracle       n 72  f1 0.3474  em 0.25  contains 0.5417  logp -4.7901
+   ctrl_oracle  n 72  f1 0.0903  em 0.0556  contains 0.125  logp -8.2964

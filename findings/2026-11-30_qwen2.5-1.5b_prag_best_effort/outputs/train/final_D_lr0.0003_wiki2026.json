@@ -1,0 +1,27 @@
+{
+ "args": {
+  "data": "wiki2026",
+  "arm": "vectors",
+  "recipe": "own",
+  "layers": [
+   "all"
+  ],
+  "lr": 0.0003,
+  "snaps": [
+   5
+  ],
+  "rank": 2,
+  "alpha": 32,
+  "seed": 42,
+  "contrast": 0,
+  "contrast_weight": 1.0,
+  "max_tokens": 400,
+  "limit": -1,
+  "out": "/home/stud108/exp20/items/final/D_lr0.0003_wiki2026"
+ },
+ "passages": 165,
+ "seconds": 128.35823893547058,
+ "loss_first_step": 3.966293892354676,
+ "loss_last_step": 3.166287572365819,
+ "gpu_peak_gb": 8.316679954528809
+}

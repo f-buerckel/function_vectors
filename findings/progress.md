@@ -217,6 +217,33 @@ One short entry per experiment, newest last. Details are in each experiment's `R
   - Without passages, vectors store least: PopQA 0.037 (small LoRA 0.044, tuned PRAG LoRA 0.091, PRAG at paper settings 0.216), wiki2026 0.102 (0.123, 0.124, 0.175). Vectors vs small LoRA: −0.019 on PopQA (interval excludes 0), −0.023 on wiki2026 (includes 0).
   - Tuning on ComplexWebQuestions picked settings that store little (PRAG's LoRA 0.091 instead of 0.216 on PopQA). With passages the arms are close on wiki2026 (0.557–0.594, standard RAG 0.528).
 
+## 20. Vectors vs PRAG's LoRA, each with its own best recipe (2026-11-30, branch `document-interventions`, TCML cluster)
+
+[`2026-11-30_qwen2.5-1.5b_prag_best_effort`](2026-11-30_qwen2.5-1.5b_prag_best_effort/README.md) · commit `7d7a2f1`
+
+- **Changed from 19:** every method gets its own recipe and tuned setting instead of identical training. Vectors on all 28 layers with PRAG's recipe (C), with their own recipe (the generated pairs without the passage, loss on the answer; D), on 8 layers (E), and with the contrast term (F). Tuning on PopQA questions 1–100 by the share of answers that contain the answer. Two conditions: only the passage that states the answer, and the 3 retrieved passages merged. Two baselines: unchanged model and the items of another document. Finals on wiki2026 (299 questions, 3 phrasings of 100 facts) and PopQA 101–200.
+- **Results:**
+  - The tuned LoRA is the paper's setting (lr 3e-4, 2 epochs).
+  - wiki2026, single passage, answers that contain the answer: LoRA 0.220 (3 seeds, 0.204–0.227), D 0.130, E 0.074, F 0.074, C 0.040, unchanged model 0.033. D − control +0.100 [+0.040, +0.164]; LoRA − D +0.089 [+0.010, +0.170].
+  - Three passages merged: LoRA 0.165; every vector arm at the unchanged model's level (0.037–0.054).
+  - Split by whether a generated pair of the passage asks for the answer: asked (129) D 32, LoRA 30, unchanged 2; not asked (170) D 7, LoRA 38, unchanged 8. The vectors store the asked facts as well as the LoRA and no others.
+  - 28 against 8 layers: +0.057 [+0.007, +0.111] on wiki2026, the reverse on the tuning set. The contrast term did not help.
+  - PopQA 101–200: LoRA 0.542 (single passage) and 0.360 (merged), D 0.194 and 0.150, unchanged 0.181 and 0.170.
+  - Limits: one 1.5 B model, one set of generated questions, tuning on PopQA transfers poorly to wiki2026 for the vectors (C: 0.333 in tuning, 0.040 in the final), F and the selection rule were fixed after seeing tuning results.
+
+## 21. Vectors vs PRAG's LoRA on Qwen3-4B, single passage (2026-11-30/12-01, branch `document-interventions`, TCML cluster)
+
+[`2026-12-01_qwen3-4b_prag_single_passage`](2026-12-01_qwen3-4b_prag_single_passage/README.md) · commit `245ae09`
+
+- **Changed from 20:** Qwen3-4B (bfloat16, thinking off) with the training pairs it wrote in experiment 16; only the single-passage condition (the item of the passage that holds the answer); PRAG's LoRA at lr 3e-4 with 2 and 5 epochs, vectors on all 36 layers (92,160 numbers) with the own recipe at 3 learning rates and 2, 5, 10 epochs. No tuning set: every setting is reported.
+- **Results:**
+  - Share of 299 answers that contain the answer: LoRA 0.284 (2 epochs) and 0.395 (5); vectors at 1e-2 0.084, 0.184, 0.308 (2, 5, 10 epochs); unchanged model 0.023. Both arms were still improving at their last epoch count.
+  - Asked by a training pair (171 questions): vectors 92, LoRA 69 (5 epochs). Not asked (128): vectors 0, LoRA 49, unchanged model 4. Exact match agrees (76 against 47; 0 against 39).
+  - Side effects of the vectors: on unasked questions 46 of 128 answers start with another trained answer of the passage (LoRA 10); another document's vectors break the answers. At 3e-2 the vectors mostly string their trained answers together.
+  - Qwen3-4B's pairs ask 171 of the 299 questions, Qwen2.5-1.5B's 129.
+
 ## Next
 
-Tune on a dataset that measures storage (a tuning split of wiki2026-style documents, selected by the gain over the wrong-LoRA control) and rerun the finals; vectors with more layers or earlier layers and higher learning rates. See the README of experiment 19.
+Experiment 20 shows that the vectors store only the facts their training questions ask. Experiment 21 confirms it on Qwen3-4B for a single passage. Next: questions for every fact of a passage (answer-first generation) for both methods, the vectors' side effects on other questions (contrast over the whole answer, general-question check), and combining several passages without summing the vectors. See the READMEs of experiments 20 and 21.
+
+Also open (see `ideas.md`, 2026-11-30): the contrast loss only constrains the first answer token, which explains the garbled general answers of experiment 15; test a contrast over the whole answer, and add a general-question check to PRAG's pipeline.

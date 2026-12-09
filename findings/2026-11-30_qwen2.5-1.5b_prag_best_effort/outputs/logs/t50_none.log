@@ -1,0 +1,63 @@
+worker 2438661 on tcml-node18, Mon Nov 30 11:52:05 AM CET 2026
+Namespace(data='popqa:0:100', arm='none', store=None, prag_tree=None, conds=None, limit=-1, out='/home/stud108/exp20/eval/none_popqa-0-100.json')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 3s
+25 24s
+50 42s
+75 62s
+== /home/stud108/exp20/eval/none_popqa-0-100.json (100 questions, 81 s)
+   none         n 100  f1 0.0209  em 0.0  contains 0.17  logp -12.1181
+Namespace(data='popqa:100:200', arm='none', store=None, prag_tree=None, conds=None, limit=-1, out='/home/stud108/exp20/eval/none_popqa-100-200.json')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 3s
+25 23s
+50 44s
+75 63s
+== /home/stud108/exp20/eval/none_popqa-100-200.json (100 questions, 84 s)
+   none         n 100  f1 0.0214  em 0.0  contains 0.17  logp -12.542
+Namespace(data='wiki2026', arm='none', store=None, prag_tree=None, conds=None, limit=-1, out='/home/stud108/exp20/eval/none_wiki2026.json')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 3s
+25 28s
+50 49s
+75 73s
+100 97s
+125 127s
+150 150s
+175 174s
+200 198s
+225 221s
+250 241s
+275 261s
+== /home/stud108/exp20/eval/none_wiki2026.json (299 questions, 282 s)
+   none         n 299  f1 0.0857  em 0.0234  contains 0.0334  logp -13.2511

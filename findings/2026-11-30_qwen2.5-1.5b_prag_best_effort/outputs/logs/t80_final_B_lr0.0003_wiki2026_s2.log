@@ -1,0 +1,47 @@
+worker 2438661 on tcml-node18, Mon Nov 30 06:25:46 PM CET 2026
+Namespace(data='wiki2026', arm='lora', recipe='prag', layers=['all'], lr=0.0003, snaps=[2], rank=2, alpha=32, seed=2, contrast=0, contrast_weight=1.0, max_tokens=1200, limit=-1, out='/home/stud108/exp20/items/final/B_lr0.0003_s2_wiki2026')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+1/165 6s loss first step 2.787 last step 0.579
+51/165 139s loss first step 3.029 last step 0.617
+101/165 273s loss first step 3.071 last step 0.623
+151/165 407s loss first step 3.104 last step 0.637
+done: 165 passages in 447 s, loss first step 3.132 last step 0.644, GPU peak 9.4 GB
+Namespace(data='wiki2026', arm='lora', store='/home/stud108/exp20/items/final/B_lr0.0003_s2_wiki2026/ep2', prag_tree=None, conds=None, limit=-1, out='/home/stud108/exp20/eval/final/B_lr0.0003_s2_ep2_wiki2026.json')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 7s
+25 115s
+50 217s
+75 308s
+100 425s
+125 538s
+150 647s
+175 755s
+200 865s
+225 962s
+250 1053s
+275 1150s
+== /home/stud108/exp20/eval/final/B_lr0.0003_s2_ep2_wiki2026.json (299 questions, 1244 s)
+   top3         n 299  f1 0.2056  em 0.1171  contains 0.1672  logp -6.9256
+   ctrl_top3    n 299  f1 0.0744  em 0.0201  contains 0.0268  logp -12.6537
+   oracle       n 299  f1 0.2521  em 0.1505  contains 0.2274  logp -4.7923
+   ctrl_oracle  n 299  f1 0.0754  em 0.0201  contains 0.0268  logp -12.6939

@@ -1,0 +1,63 @@
+worker 2440948 on tcml-node38, Mon Nov 30 06:00:45 PM CET 2026
+Namespace(data='wiki2026', arm='vectors', recipe='own', layers=['all'], lr=0.003, snaps=[2, 5], rank=2, alpha=32, seed=42, contrast=3, contrast_weight=1.0, max_tokens=1200, limit=-1, out='/home/stud108/exp20/items/final/F_lr0.003_wiki2026')
+165 passages, 3 examples each, longest 140 tokens, 28 layers
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+chunk 1/165 (1 passages, 69 tokens) 4s loss first step 5.836 last step 1.452
+chunk 11/165 (1 passages, 69 tokens) 40s loss first step 4.027 last step 1.623
+chunk 21/165 (1 passages, 70 tokens) 84s loss first step 3.732 last step 1.395
+chunk 31/165 (1 passages, 71 tokens) 134s loss first step 4.104 last step 1.502
+chunk 41/165 (1 passages, 76 tokens) 189s loss first step 3.977 last step 1.678
+chunk 51/165 (1 passages, 74 tokens) 242s loss first step 4.051 last step 1.650
+chunk 61/165 (1 passages, 73 tokens) 297s loss first step 4.160 last step 1.554
+chunk 71/165 (1 passages, 74 tokens) 350s loss first step 4.044 last step 1.550
+chunk 81/165 (1 passages, 77 tokens) 405s loss first step 4.142 last step 1.595
+chunk 91/165 (1 passages, 78 tokens) 461s loss first step 4.090 last step 1.529
+chunk 101/165 (1 passages, 79 tokens) 517s loss first step 3.997 last step 1.536
+chunk 111/165 (1 passages, 67 tokens) 574s loss first step 4.023 last step 1.629
+chunk 121/165 (1 passages, 71 tokens) 632s loss first step 3.962 last step 1.611
+chunk 131/165 (1 passages, 84 tokens) 691s loss first step 3.975 last step 1.602
+chunk 141/165 (1 passages, 85 tokens) 749s loss first step 3.955 last step 1.594
+chunk 151/165 (1 passages, 73 tokens) 801s loss first step 3.941 last step 1.581
+chunk 161/165 (1 passages, 82 tokens) 855s loss first step 3.994 last step 1.599
+chunk 165/165 (1 passages, 140 tokens) 879s loss first step 3.966 last step 1.589
+epoch 2: largest value 0.0181, mean norm per layer vector 0.335
+epoch 5: largest value 0.0456, mean norm per layer vector 0.624
+done: 165 passages in 890 s, loss first step 3.966 last step 1.589, GPU peak 9.1 GB
+Namespace(data='wiki2026', arm='vectors', store='/home/stud108/exp20/items/final/F_lr0.003_wiki2026/ep2', prag_tree=None, conds=None, limit=-1, out='/home/stud108/exp20/eval/final/F_lr0.003_ep2_wiki2026.json')
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 4s
+25 84s
+50 153s
+75 226s
+100 301s
+125 376s
+150 455s
+175 536s
+200 616s
+225 688s
+250 751s
+275 819s
+== /home/stud108/exp20/eval/final/F_lr0.003_ep2_wiki2026.json (299 questions, 887 s)
+   top3         n 299  f1 0.0781  em 0.0134  contains 0.0401  logp -12.2044
+   ctrl_top3    n 299  f1 0.0511  em 0.0033  contains 0.0234  logp -13.5229
+   oracle       n 299  f1 0.084  em 0.0201  contains 0.0368  logp -11.8437
+   ctrl_oracle  n 299  f1 0.0884  em 0.0201  contains 0.0401  logp -13.2122
+Namespace(data='wiki2026', arm='vectors', store='/home/stud108/exp20/items/final/F_lr0.003_wiki2026/ep5', prag_tree=None, conds=None, limit=-1, out='/home/stud108/exp20/eval/final/F_lr0.003_ep5_wiki2026.json')
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 3s
+25 56s
+50 107s
+75 157s
+100 210s
+125 259s
+150 313s
+175 374s
+200 431s
+225 485s
+250 534s
+275 584s
+== /home/stud108/exp20/eval/final/F_lr0.003_ep5_wiki2026.json (299 questions, 632 s)
+   top3         n 299  f1 0.0801  em 0.0201  contains 0.0468  logp -12.2013
+   ctrl_top3    n 299  f1 0.0431  em 0.0067  contains 0.0167  logp -14.7624
+   oracle       n 299  f1 0.1066  em 0.0401  contains 0.0736  logp -10.9391
+   ctrl_oracle  n 299  f1 0.0714  em 0.0134  contains 0.0401  logp -13.6078

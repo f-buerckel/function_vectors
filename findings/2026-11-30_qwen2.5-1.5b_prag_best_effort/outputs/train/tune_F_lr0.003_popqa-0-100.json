@@ -1,0 +1,29 @@
+{
+ "args": {
+  "data": "popqa:0:100",
+  "arm": "vectors",
+  "recipe": "own",
+  "layers": [
+   "all"
+  ],
+  "lr": 0.003,
+  "snaps": [
+   2,
+   5,
+   10
+  ],
+  "rank": 2,
+  "alpha": 32,
+  "seed": 42,
+  "contrast": 3,
+  "contrast_weight": 1.0,
+  "max_tokens": 400,
+  "limit": -1,
+  "out": "/home/stud108/exp20/items/tune/F_lr0.003_popqa-0-100"
+ },
+ "passages": 300,
+ "seconds": 1786.9922535419464,
+ "loss_first_step": 3.7837536886334417,
+ "loss_last_step": 0.5224129039530332,
+ "gpu_peak_gb": 9.181287288665771
+}

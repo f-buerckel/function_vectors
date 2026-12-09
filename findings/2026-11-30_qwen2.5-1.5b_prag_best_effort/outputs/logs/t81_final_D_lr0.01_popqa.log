@@ -1,0 +1,25 @@
+worker 2438720 on tcml-node38, Mon Nov 30 06:13:07 PM CET 2026
+Namespace(data='popqa:100:200', arm='vectors', recipe='own', layers=['all'], lr=0.01, snaps=[5], rank=2, alpha=32, seed=42, contrast=0, contrast_weight=1.0, max_tokens=1200, limit=-1, out='/home/stud108/exp20/items/final/D_lr0.01_popqa-100-200')
+300 passages, 3 examples each, longest 135 tokens, 28 layers
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+chunk 1/65 (6 passages, 66 tokens) 5s loss first step 5.971 last step 0.314
+chunk 11/65 (5 passages, 72 tokens) 40s loss first step 4.538 last step 0.338
+chunk 21/65 (5 passages, 74 tokens) 76s loss first step 4.135 last step 0.321
+chunk 31/65 (5 passages, 76 tokens) 111s loss first step 4.036 last step 0.277
+chunk 41/65 (5 passages, 79 tokens) 151s loss first step 3.810 last step 0.273
+chunk 51/65 (4 passages, 85 tokens) 186s loss first step 3.733 last step 0.285
+chunk 61/65 (4 passages, 98 tokens) 220s loss first step 3.690 last step 0.317
+chunk 65/65 (2 passages, 112 tokens) 233s loss first step 3.642 last step 0.329
+epoch 5: largest value 0.1512, mean norm per layer vector 1.989
+done: 300 passages in 234 s, loss first step 3.642 last step 0.329, GPU peak 8.3 GB
+Namespace(data='popqa:100:200', arm='vectors', store='/home/stud108/exp20/items/final/D_lr0.01_popqa-100-200/ep5', prag_tree=None, conds=None, limit=-1, out='/home/stud108/exp20/eval/final/D_lr0.01_ep5_popqa-100-200.json')
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 2s
+25 47s
+50 87s
+75 126s
+== /home/stud108/exp20/eval/final/D_lr0.01_ep5_popqa-100-200.json (100 questions, 162 s)
+   top3         n 100  f1 0.0673  em 0.05  contains 0.07  logp -15.9839
+   ctrl_top3    n 100  f1 0.0067  em 0.0  contains 0.01  logp -17.3257
+   oracle       n 72  f1 0.1271  em 0.0833  contains 0.1944  logp -10.5906
+   ctrl_oracle  n 72  f1 0.0201  em 0.0139  contains 0.0556  logp -12.3335

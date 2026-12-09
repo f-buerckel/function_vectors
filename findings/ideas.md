@@ -174,3 +174,25 @@ Tracking which parameters change most during text fine-tuning, per step and pass
 - Cache2LoRA: https://arxiv.org/abs/2610.24107
 - A Mathematical Framework for Transformer Circuits: https://transformer-circuits.pub/2021/framework/index.html
 - Recalled but not looked up here: Allen-Zhu & Li (Physics of LMs 3.1), Jiang et al. 2024, Geva et al. 2023, Hase et al. 2023, Kuratov et al. 2025, xRAG, ICAE, KBLaM, Snell et al. 2023.
+
+## Contrast over the whole answer, and a general-question check in PRAG's pipeline (2026-11-30)
+
+**Code at the time:** commit `4570ef576e79df6f5180aba379ceb007c7dc0b17` (branch `document-interventions`)
+
+**Problem.** In `src/learn_document_intervention.py` the contrast loss is a KL to the unmodified model at the first answer position only. It was carried over from the toy data (experiments 10–11, single-token answers); experiment 14 extended the question loss to all answer tokens, but not the contrast. Nothing constrains the tokens generated after the first.
+
+**Where it showed.** Experiment 15: with the document-text loss, the every-position 8 layer vectors learn to continue the article at every position, and general questions fall to 86–87% with garbled continuations ("Albert N. W. S. E. H. H. H…", "A: A: A: A:…"). The questions-only run with the same contrast stays at 99%, because nothing in its training pushes later tokens. So the claim "the text loss costs general ability" holds only for a first-token contrast. Not tested: whether the vectors' size (278 steps on average against 126) adds to it.
+
+**Ideas:**
+
+1. **Contrast over the whole answer.** Let the unmodified model generate its answer to each general and other-document question once, then take the KL at every position of that answer (teacher forcing). Rerun `qa_doc_layers8_all` and `doc_layers8_all` of experiment 15 with it: do general questions recover, and what happens to the held-out facts (7 of 90)? Needs more memory per step (reference logits at every answer position, not only the last token).
+2. **General-question check inside PRAG's pipeline.** Experiments 19–20 have no contrast loss and no general-question test, so nothing is known about what PRAG's LoRAs or our vectors do to unrelated questions there. Answer a fixed set of general questions with each arm's merged stored items (one extra answering pass per arm) and compare with the unmodified model: share right and share unchanged.
+
+## Follow-ups to experiment 20 (2026-11-30)
+
+**Code at the time:** commit `2c02479866db81520e842ba8f793b6e063f72430` (branch `document-interventions`)
+
+1. **Head-selected layers on the 1.5 B model.** Arm E reused layers 18, 20, 22–27 from experiment 19; check where they come from, select the layers for Qwen2.5-1.5B with the head-based method and compare with all 28 layers.
+2. **Larger model.** Rerun arms A, D and E on Qwen3-4B (or Llama-3-8B, which PRAG also reports). Needs PRAG's augmentation and LoRAs for that model.
+3. **Combining passages.** Summed vectors lose the stored fact. Try using only the vector of the top-ranked passage, a mean, or a learned weight per passage.
+4. **Tuning set with coverage.** Only 11 of the 72 PopQA tuning questions are asked by a generated pair. Tune the vectors on questions that are asked, or on a wiki2026-style tuning split.

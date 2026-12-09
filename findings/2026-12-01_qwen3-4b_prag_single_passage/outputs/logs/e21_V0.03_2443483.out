@@ -1,0 +1,147 @@
+Tue Dec  1 12:30:05 AM CET 2026 job 2443483 on tcml-node18: $R train --data wiki2026 --arm vectors --recipe own --layers all --lr 0.03 --snaps 2 5 10 --max_tokens 600 --out ~/exp21/items/V_lr0.03
+for e in 2 5 10; do $R eval --data wiki2026 --arm vectors --store ~/exp21/items/V_lr0.03/ep$e --conds oracle ctrl_oracle --out ~/exp21/eval/V_lr0.03_ep$e.json; done
+3bd4530f0aa2b66a37d7298372be9b86  /home/stud108/prag_ext/exp20_augment.py
+930a1ca25f377fe3692e010b1f799ea8  /home/stud108/prag_ext/exp20_common.py
+64d2d837c6ee086ea5859fc1e8dd0667  /home/stud108/prag_ext/exp20_coverage.py
+527a609795bfacc38740730e946b1641  /home/stud108/prag_ext/exp20_eval.py
+9aa9be003403884601f8665e90864ade  /home/stud108/prag_ext/exp20_launch.py
+0bb3b26012e72c2bcfbeba4dba8fb85f  /home/stud108/prag_ext/exp20_prepare.py
+e406d36da006565a4df18b3b21dcecb5  /home/stud108/prag_ext/exp20_test_cmp.py
+2367e511badbbaf25349190ef05590fe  /home/stud108/prag_ext/exp20_test.py
+e7769b8ba35956ad07ec6f4d42cfc7f4  /home/stud108/prag_ext/exp20_train.py
+371160cf7494cf38b3dac08670eccf61  /home/stud108/prag_ext/exp21_prepare.py
+d83bbc0718e422a7e1619a765d8867e1  /home/stud108/prag_ext/exp21_run.py
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+NVIDIA RTX A4000, 0 MiB, 16376 MiB
+Namespace(data='wiki2026', arm='vectors', recipe='own', layers=['all'], lr=0.03, snaps=[2, 5, 10], rank=2, alpha=32, seed=42, contrast=0, contrast_weight=1.0, max_tokens=600, limit=-1, out='/home/stud108/exp21/items/V_lr0.03')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:01<00:02,  1.05s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:02<00:01,  1.05s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.40it/s]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+81 passages, 3 examples each, longest 140 tokens, 36 layers
+chunk 1/11 (9 passages, 62 tokens) 13s loss first step 7.356 last step 1.147
+chunk 11/11 (3 passages, 90 tokens) 121s loss first step 5.719 last step 0.635
+epoch 2: largest value 0.1807, mean norm per layer vector 4.596
+epoch 5: largest value 0.4483, mean norm per layer vector 7.240
+epoch 10: largest value 0.8630, mean norm per layer vector 9.021
+done: 81 passages in 123 s, loss first step 5.719 last step 0.635, GPU peak 11.2 GB
+Namespace(data='wiki2026', arm='vectors', store='/home/stud108/exp21/items/V_lr0.03/ep2', prag_tree=None, conds=['oracle', 'ctrl_oracle'], limit=-1, out='/home/stud108/exp21/eval/V_lr0.03_ep2.json')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:01<00:02,  1.04s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:02<00:01,  1.04s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.41it/s]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+/home/stud108/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/home/stud108/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/home/stud108/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 5s
+25 88s
+50 171s
+75 254s
+100 337s
+125 420s
+150 504s
+175 587s
+200 671s
+225 754s
+250 838s
+275 921s
+== /home/stud108/exp21/eval/V_lr0.03_ep2.json (299 questions, 999 s)
+   oracle       n 299  f1 0.0528  em 0.01  contains 0.0401  logp -21.8907
+   ctrl_oracle  n 299  f1 0.0028  em 0.0  contains 0.0  logp -33.4615
+Namespace(data='wiki2026', arm='vectors', store='/home/stud108/exp21/items/V_lr0.03/ep5', prag_tree=None, conds=['oracle', 'ctrl_oracle'], limit=-1, out='/home/stud108/exp21/eval/V_lr0.03_ep5.json')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:01<00:02,  1.03s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:02<00:01,  1.04s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.42it/s]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+/home/stud108/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/home/stud108/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/home/stud108/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 4s
+25 85s
+50 166s
+75 247s
+100 327s
+125 408s
+150 489s
+175 570s
+200 650s
+225 731s
+250 812s
+275 893s
+== /home/stud108/exp21/eval/V_lr0.03_ep5.json (299 questions, 968 s)
+   oracle       n 299  f1 0.1537  em 0.1137  contains 0.1338  logp -21.9729
+   ctrl_oracle  n 299  f1 0.0  em 0.0  contains 0.0  logp -45.3504
+Namespace(data='wiki2026', arm='vectors', store='/home/stud108/exp21/items/V_lr0.03/ep10', prag_tree=None, conds=['oracle', 'ctrl_oracle'], limit=-1, out='/home/stud108/exp21/eval/V_lr0.03_ep10.json')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:01<00:02,  1.05s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:02<00:01,  1.05s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.40it/s]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+/home/stud108/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/home/stud108/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/home/stud108/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 5s
+25 89s
+50 174s
+75 259s
+100 343s
+125 428s
+150 512s
+175 597s
+200 682s
+225 767s
+250 852s
+275 937s
+== /home/stud108/exp21/eval/V_lr0.03_ep10.json (299 questions, 1015 s)
+   oracle       n 299  f1 0.1907  em 0.1438  contains 0.2642  logp -26.3446
+   ctrl_oracle  n 299  f1 0.0  em 0.0  contains 0.0  logp -58.6109
+Tue Dec  1 01:23:42 AM CET 2026 rc=0 after 3214 s

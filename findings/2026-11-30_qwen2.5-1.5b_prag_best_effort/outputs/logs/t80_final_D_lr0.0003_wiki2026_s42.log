@@ -1,0 +1,30 @@
+worker 2438719 on tcml-node40, Mon Nov 30 05:59:47 PM CET 2026
+Namespace(data='wiki2026', arm='vectors', recipe='own', layers=['all'], lr=0.0003, snaps=[5], rank=2, alpha=32, seed=42, contrast=0, contrast_weight=1.0, max_tokens=1200, limit=-1, out='/home/stud108/exp20/items/final/D_lr0.0003_wiki2026')
+165 passages, 3 examples each, longest 140 tokens, 28 layers
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+chunk 1/37 (5 passages, 67 tokens) 4s loss first step 5.360 last step 3.765
+chunk 11/37 (5 passages, 74 tokens) 38s loss first step 4.132 last step 3.436
+chunk 21/37 (5 passages, 80 tokens) 76s loss first step 3.998 last step 3.245
+chunk 31/37 (4 passages, 87 tokens) 108s loss first step 3.962 last step 3.208
+chunk 37/37 (2 passages, 140 tokens) 127s loss first step 3.966 last step 3.166
+epoch 5: largest value 0.0046, mean norm per layer vector 0.101
+done: 165 passages in 128 s, loss first step 3.966 last step 3.166, GPU peak 8.3 GB
+Namespace(data='wiki2026', arm='vectors', store='/home/stud108/exp20/items/final/D_lr0.0003_wiki2026/ep5', prag_tree=None, conds=None, limit=-1, out='/home/stud108/exp20/eval/final/D_lr0.0003_ep5_wiki2026.json')
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 10s
+25 59s
+50 102s
+75 146s
+100 195s
+125 242s
+150 290s
+175 337s
+200 391s
+225 438s
+250 473s
+275 511s
+== /home/stud108/exp20/eval/final/D_lr0.0003_ep5_wiki2026.json (299 questions, 557 s)
+   top3         n 299  f1 0.0939  em 0.0401  contains 0.0401  logp -11.2792
+   ctrl_top3    n 299  f1 0.0762  em 0.0234  contains 0.0334  logp -11.8425
+   oracle       n 299  f1 0.0844  em 0.0167  contains 0.0368  logp -11.6293
+   ctrl_oracle  n 299  f1 0.1044  em 0.0334  contains 0.0468  logp -12.1518

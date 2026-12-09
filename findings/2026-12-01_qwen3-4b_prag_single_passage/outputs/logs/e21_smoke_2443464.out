@@ -1,0 +1,136 @@
+Mon Nov 30 09:52:57 PM CET 2026 job 2443464 on tcml-node18: $R base
+$R train --data smoke --arm lora --lr 3e-4 --snaps 2 5 --out ~/exp21/items/smoke/lora
+$R eval --data smoke --arm lora --store ~/exp21/items/smoke/lora/ep5 --conds oracle ctrl_oracle --out ~/exp21/eval/smoke/lora_ep5.json
+$R train --data wiki2026 --arm vectors --recipe own --layers all --lr 0.01 --snaps 2 5 10 --out ~/exp21/items/V_lr0.01
+$R eval --data wiki2026 --arm vectors --store ~/exp21/items/V_lr0.01/ep5 --conds oracle ctrl_oracle --limit 24 --out ~/exp21/eval/smoke/V_lr0.01_ep5_24.json
+$R eval --data wiki2026 --arm none --limit 24 --out ~/exp21/eval/smoke/none_24.json
+3bd4530f0aa2b66a37d7298372be9b86  /home/stud108/prag_ext/exp20_augment.py
+930a1ca25f377fe3692e010b1f799ea8  /home/stud108/prag_ext/exp20_common.py
+64d2d837c6ee086ea5859fc1e8dd0667  /home/stud108/prag_ext/exp20_coverage.py
+527a609795bfacc38740730e946b1641  /home/stud108/prag_ext/exp20_eval.py
+9aa9be003403884601f8665e90864ade  /home/stud108/prag_ext/exp20_launch.py
+0bb3b26012e72c2bcfbeba4dba8fb85f  /home/stud108/prag_ext/exp20_prepare.py
+e406d36da006565a4df18b3b21dcecb5  /home/stud108/prag_ext/exp20_test_cmp.py
+2367e511badbbaf25349190ef05590fe  /home/stud108/prag_ext/exp20_test.py
+e7769b8ba35956ad07ec6f4d42cfc7f4  /home/stud108/prag_ext/exp20_train.py
+371160cf7494cf38b3dac08670eccf61  /home/stud108/prag_ext/exp21_prepare.py
+d83bbc0718e422a7e1619a765d8867e1  /home/stud108/prag_ext/exp21_run.py
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+NVIDIA RTX A4000, 0 MiB, 16376 MiB
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:13<00:27, 13.56s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:27<00:13, 13.64s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:27<00:00,  7.57s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:27<00:00,  9.20s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+/home/stud108/venvs/q3/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in Qwen/Qwen3-4B - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/stud108/PRAG/offline/qwen3-4b/rank=2_alpha=32/base_weight | 2654208 numbers, {'torch.float32'} | checksum 7192.0414
+Namespace(data='smoke', arm='lora', recipe='prag', layers=['all'], lr=0.0003, snaps=[2, 5], rank=2, alpha=32, seed=42, contrast=0, contrast_weight=1.0, max_tokens=1200, limit=-1, out='/home/stud108/exp21/items/smoke/lora')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.14it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.10it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.63it/s]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+trained LoRA weights: {torch.float32} 2654208 numbers
+/home/stud108/venvs/q3/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in Qwen/Qwen3-4B - will assume that the vocabulary was not modified.
+  warnings.warn(
+1/4 10s loss first step 3.500 last step 0.021
+done: 4 passages in 33 s, loss first step 3.748 last step 0.124, GPU peak 10.7 GB
+Namespace(data='smoke', arm='lora', store='/home/stud108/exp21/items/smoke/lora/ep5', prag_tree=None, conds=['oracle', 'ctrl_oracle'], limit=-1, out='/home/stud108/exp21/eval/smoke/lora_ep5.json')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.08it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.08it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.59it/s]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+/home/stud108/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/home/stud108/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/home/stud108/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+/home/stud108/venvs/q3/lib/python3.10/site-packages/peft/tuners/tuners_utils.py:784: UserWarning: Adapter merge was active which is now deleted. Setting active adapter to 0.
+  warnings.warn(
+0 6s
+== /home/stud108/exp21/eval/smoke/lora_ep5.json (4 questions, 14 s)
+   oracle       n 4  f1 0.0  em 0.0  contains 0.0  logp -5.7646
+   ctrl_oracle  n 4  f1 0.0  em 0.0  contains 0.0  logp -17.4108
+Namespace(data='wiki2026', arm='vectors', recipe='own', layers=['all'], lr=0.01, snaps=[2, 5, 10], rank=2, alpha=32, seed=42, contrast=0, contrast_weight=1.0, max_tokens=1200, limit=-1, out='/home/stud108/exp21/items/V_lr0.01')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.07it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.08it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.59it/s]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+81 passages, 3 examples each, longest 140 tokens, 36 layers
+chunk 1/6 (18 passages, 66 tokens) 22s loss first step 6.630 last step 0.103
+Traceback (most recent call last):
+  File "/home/stud108/prag_ext/exp21_run.py", line 83, in <module>
+    runpy.run_path(os.path.join(HERE, f"exp20_{cmd}.py"), run_name="__main__")
+  File "/home/stud108/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/lib/python3.10/runpy.py", line 289, in run_path
+    return _run_module_code(code, init_globals, run_name,
+  File "/home/stud108/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/lib/python3.10/runpy.py", line 96, in _run_module_code
+    _run_code(code, mod_globals, init_globals,
+  File "/home/stud108/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/stud108/prag_ext/exp20_train.py", line 49, in <module>
+    snaps, first, last = train_vectors(model, tokenizer, exs, layers, args.lr, args.snaps, args.max_tokens,
+  File "/home/stud108/prag_ext/exp20_common.py", line 149, in train_vectors
+    hid = model.model(input_ids=ids, attention_mask=mask)[0]
+  File "/home/stud108/venvs/q3/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/stud108/venvs/q3/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/stud108/venvs/q3/lib/python3.10/site-packages/transformers/utils/generic.py", line 965, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/home/stud108/venvs/q3/lib/python3.10/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 576, in forward
+    layer_outputs = decoder_layer(
+  File "/home/stud108/venvs/q3/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/stud108/venvs/q3/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1568, in _call_impl
+    result = forward_call(*args, **kwargs)
+  File "/home/stud108/venvs/q3/lib/python3.10/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 305, in forward
+    hidden_states = self.mlp(hidden_states)
+  File "/home/stud108/venvs/q3/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/stud108/venvs/q3/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/stud108/venvs/q3/lib/python3.10/site-packages/transformers/models/qwen3/modeling_qwen3.py", line 94, in forward
+    down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 22.00 MiB. GPU 0 has a total capacty of 15.60 GiB of which 6.12 MiB is free. Including non-PyTorch memory, this process has 15.59 GiB memory in use. Of the allocated memory 14.57 GiB is allocated by PyTorch, and 830.03 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+Mon Nov 30 09:57:22 PM CET 2026 rc=1 after 262 s

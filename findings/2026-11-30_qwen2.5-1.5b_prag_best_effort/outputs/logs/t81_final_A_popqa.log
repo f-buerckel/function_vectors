@@ -1,0 +1,22 @@
+worker 2438712 on tcml-node19, Mon Nov 30 07:16:29 PM CET 2026
+Namespace(data='popqa:100:200', arm='lora', store=None, prag_tree='/home/stud108/PRAG/offline/qwen2.5-1.5b-instruct/rank=2_alpha=32/popqa/lr=0.0003_epoch=2_direct/aug_model=qwen2.5-1.5b-instruct/total', conds=None, limit=-1, out='/home/stud108/exp20/eval/final/A_lr0.0003_ep2_popqa-100-200.json')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 5s
+25 92s
+50 173s
+75 261s
+== /home/stud108/exp20/eval/final/A_lr0.0003_ep2_popqa-100-200.json (100 questions, 348 s)
+   top3         n 100  f1 0.2335  em 0.17  contains 0.36  logp -6.1281
+   ctrl_top3    n 100  f1 0.0718  em 0.03  contains 0.12  logp -8.167
+   oracle       n 72  f1 0.3474  em 0.25  contains 0.5417  logp -4.7901
+   ctrl_oracle  n 72  f1 0.0903  em 0.0556  contains 0.125  logp -8.2964

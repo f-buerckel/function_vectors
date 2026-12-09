@@ -1,0 +1,50 @@
+worker 2438712 on tcml-node19, Mon Nov 30 06:59:11 PM CET 2026
+Namespace(data='wiki2026', arm='vectors', recipe='prag', layers=['all'], lr=0.01, snaps=[2], rank=2, alpha=32, seed=42, contrast=0, contrast_weight=1.0, max_tokens=1200, limit=-1, out='/home/stud108/exp20/items/final/C_lr0.01_wiki2026')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+165 passages, 5 examples each, longest 384 tokens, 28 layers
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+chunk 1/36 (8 passages, 75 tokens) 10s loss first step 3.510 last step 1.517
+chunk 11/36 (5 passages, 78 tokens) 91s loss first step 3.250 last step 1.538
+chunk 21/36 (4 passages, 103 tokens) 177s loss first step 3.203 last step 1.564
+chunk 31/36 (4 passages, 80 tokens) 253s loss first step 3.128 last step 1.560
+chunk 36/36 (1 passages, 140 tokens) 286s loss first step 3.132 last step 1.570
+epoch 2: largest value 0.1015, mean norm per layer vector 2.007
+done: 165 passages in 288 s, loss first step 3.132 last step 1.570, GPU peak 12.1 GB
+Namespace(data='wiki2026', arm='vectors', store='/home/stud108/exp20/items/final/C_lr0.01_wiki2026/ep2', prag_tree=None, conds=None, limit=-1, out='/home/stud108/exp20/eval/final/C_lr0.01_ep2_wiki2026.json')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 4s
+25 65s
+50 134s
+75 191s
+100 263s
+125 324s
+150 370s
+175 423s
+200 490s
+225 546s
+250 600s
+275 654s
+== /home/stud108/exp20/eval/final/C_lr0.01_ep2_wiki2026.json (299 questions, 707 s)
+   top3         n 299  f1 0.0115  em 0.0033  contains 0.0033  logp -23.5923
+   ctrl_top3    n 299  f1 0.0138  em 0.01  contains 0.0033  logp -31.7899
+   oracle       n 299  f1 0.0822  em 0.0268  contains 0.0401  logp -8.3414
+   ctrl_oracle  n 299  f1 0.0514  em 0.0134  contains 0.0234  logp -13.6347

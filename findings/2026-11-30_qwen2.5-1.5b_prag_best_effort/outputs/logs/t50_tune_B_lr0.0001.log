@@ -1,0 +1,83 @@
+worker 2438661 on tcml-node18, Mon Nov 30 12:00:44 PM CET 2026
+Namespace(data='popqa:0:100', arm='lora', recipe='prag', layers=['all'], lr=0.0001, snaps=[1, 2, 5], rank=2, alpha=32, seed=42, max_tokens=1200, limit=-1, out='/home/stud108/exp20/items/tune/B_lr0.0001_popqa-0-100')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+1/300 9s loss first step 2.494 last step 0.198
+51/300 353s loss first step 2.676 last step 0.239
+101/300 697s loss first step 2.795 last step 0.244
+151/300 1040s loss first step 2.794 last step 0.238
+201/300 1380s loss first step 2.801 last step 0.241
+251/300 1732s loss first step 2.817 last step 0.244
+done: 300 passages in 2064 s, loss first step 2.822 last step 0.242, GPU peak 9.5 GB
+Namespace(data='popqa:0:100', arm='lora', store='/home/stud108/exp20/items/tune/B_lr0.0001_popqa-0-100/ep1', prag_tree=None, conds=None, limit=-1, out='/home/stud108/exp20/eval/tune/B_lr0.0001_ep1_popqa-0-100.json')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 8s
+25 124s
+50 235s
+75 351s
+== /home/stud108/exp20/eval/tune/B_lr0.0001_ep1_popqa-0-100.json (100 questions, 450 s)
+   top3         n 100  f1 0.0273  em 0.01  contains 0.2  logp -9.6321
+   ctrl_top3    n 100  f1 0.0196  em 0.01  contains 0.14  logp -9.7968
+   oracle       n 72  f1 0.0348  em 0.0139  contains 0.2083  logp -9.0225
+   ctrl_oracle  n 72  f1 0.0241  em 0.0139  contains 0.1528  logp -9.2356
+Namespace(data='popqa:0:100', arm='lora', store='/home/stud108/exp20/items/tune/B_lr0.0001_popqa-0-100/ep2', prag_tree=None, conds=None, limit=-1, out='/home/stud108/exp20/eval/tune/B_lr0.0001_ep2_popqa-0-100.json')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 8s
+25 110s
+50 205s
+75 304s
+== /home/stud108/exp20/eval/tune/B_lr0.0001_ep2_popqa-0-100.json (100 questions, 393 s)
+   top3         n 100  f1 0.0862  em 0.05  contains 0.23  logp -6.5437
+   ctrl_top3    n 100  f1 0.0445  em 0.03  contains 0.12  logp -7.0166
+   oracle       n 72  f1 0.1111  em 0.0556  contains 0.3056  logp -5.8422
+   ctrl_oracle  n 72  f1 0.0446  em 0.0278  contains 0.125  logp -6.503
+Namespace(data='popqa:0:100', arm='lora', store='/home/stud108/exp20/items/tune/B_lr0.0001_popqa-0-100/ep5', prag_tree=None, conds=None, limit=-1, out='/home/stud108/exp20/eval/tune/B_lr0.0001_ep5_popqa-0-100.json')
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+/usr/bin/nvidia-modprobe: unrecognized option: "-s"
+
+ERROR: Invalid commandline, please run `/usr/bin/nvidia-modprobe --help`
+       for usage information.
+
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 7s
+25 102s
+50 183s
+75 263s
+== /home/stud108/exp20/eval/tune/B_lr0.0001_ep5_popqa-0-100.json (100 questions, 347 s)
+   top3         n 100  f1 0.1859  em 0.14  contains 0.3  logp -8.0396
+   ctrl_top3    n 100  f1 0.1346  em 0.1  contains 0.2  logp -8.7513
+   oracle       n 72  f1 0.2193  em 0.1667  contains 0.375  logp -6.7722
+   ctrl_oracle  n 72  f1 0.1251  em 0.0972  contains 0.1667  logp -8.2056

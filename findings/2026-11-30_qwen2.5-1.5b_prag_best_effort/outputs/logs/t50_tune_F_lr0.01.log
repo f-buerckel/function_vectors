@@ -1,0 +1,72 @@
+worker 2438720 on tcml-node38, Mon Nov 30 02:54:04 PM CET 2026
+Namespace(data='popqa:0:100', arm='vectors', recipe='own', layers=['all'], lr=0.01, snaps=[2, 5, 10], rank=2, alpha=32, seed=42, contrast=3, contrast_weight=1.0, max_tokens=1200, limit=-1, out='/home/stud108/exp20/items/tune/F_lr0.01_popqa-0-100')
+300 passages, 3 examples each, longest 149 tokens, 28 layers
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+chunk 1/300 (1 passages, 73 tokens) 7s loss first step 2.873 last step 0.077
+chunk 11/300 (1 passages, 66 tokens) 64s loss first step 3.684 last step 0.198
+chunk 21/300 (1 passages, 68 tokens) 122s loss first step 3.714 last step 0.218
+chunk 31/300 (1 passages, 69 tokens) 179s loss first step 3.809 last step 0.203
+chunk 41/300 (1 passages, 70 tokens) 238s loss first step 3.793 last step 0.211
+chunk 51/300 (1 passages, 70 tokens) 296s loss first step 3.864 last step 0.208
+chunk 61/300 (1 passages, 75 tokens) 354s loss first step 4.135 last step 0.199
+chunk 71/300 (1 passages, 72 tokens) 413s loss first step 4.034 last step 0.191
+chunk 81/300 (1 passages, 71 tokens) 471s loss first step 3.948 last step 0.183
+chunk 91/300 (1 passages, 71 tokens) 530s loss first step 3.834 last step 0.186
+chunk 101/300 (1 passages, 70 tokens) 588s loss first step 3.773 last step 0.181
+chunk 111/300 (1 passages, 74 tokens) 647s loss first step 3.797 last step 0.179
+chunk 121/300 (1 passages, 76 tokens) 705s loss first step 3.794 last step 0.178
+chunk 131/300 (1 passages, 76 tokens) 764s loss first step 3.759 last step 0.188
+chunk 141/300 (1 passages, 75 tokens) 823s loss first step 3.833 last step 0.194
+chunk 151/300 (1 passages, 71 tokens) 882s loss first step 3.920 last step 0.191
+chunk 161/300 (1 passages, 73 tokens) 940s loss first step 3.883 last step 0.187
+chunk 171/300 (1 passages, 74 tokens) 999s loss first step 3.833 last step 0.199
+chunk 181/300 (1 passages, 77 tokens) 1058s loss first step 3.879 last step 0.203
+chunk 191/300 (1 passages, 69 tokens) 1117s loss first step 3.834 last step 0.200
+chunk 201/300 (1 passages, 72 tokens) 1177s loss first step 3.871 last step 0.200
+chunk 211/300 (1 passages, 80 tokens) 1237s loss first step 3.839 last step 0.201
+chunk 221/300 (1 passages, 69 tokens) 1298s loss first step 3.832 last step 0.203
+chunk 231/300 (1 passages, 73 tokens) 1359s loss first step 3.795 last step 0.210
+chunk 241/300 (1 passages, 83 tokens) 1420s loss first step 3.829 last step 0.208
+chunk 251/300 (1 passages, 81 tokens) 1482s loss first step 3.849 last step 0.204
+chunk 261/300 (1 passages, 73 tokens) 1543s loss first step 3.800 last step 0.209
+chunk 271/300 (1 passages, 74 tokens) 1604s loss first step 3.796 last step 0.215
+chunk 281/300 (1 passages, 79 tokens) 1667s loss first step 3.787 last step 0.225
+chunk 291/300 (1 passages, 80 tokens) 1730s loss first step 3.774 last step 0.232
+chunk 300/300 (1 passages, 149 tokens) 1792s loss first step 3.784 last step 0.245
+epoch 2: largest value 0.0603, mean norm per layer vector 1.129
+epoch 5: largest value 0.1494, mean norm per layer vector 1.897
+epoch 10: largest value 0.2913, mean norm per layer vector 2.473
+done: 300 passages in 1811 s, loss first step 3.784 last step 0.245, GPU peak 9.2 GB
+Namespace(data='popqa:0:100', arm='vectors', store='/home/stud108/exp20/items/tune/F_lr0.01_popqa-0-100/ep2', prag_tree=None, conds=None, limit=-1, out='/home/stud108/exp20/eval/tune/F_lr0.01_ep2_popqa-0-100.json')
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 4s
+25 55s
+50 105s
+75 158s
+== /home/stud108/exp20/eval/tune/F_lr0.01_ep2_popqa-0-100.json (100 questions, 207 s)
+   top3         n 100  f1 0.0205  em 0.0  contains 0.08  logp -11.9498
+   ctrl_top3    n 100  f1 0.005  em 0.0  contains 0.01  logp -12.5375
+   oracle       n 72  f1 0.0236  em 0.0  contains 0.1389  logp -9.9585
+   ctrl_oracle  n 72  f1 0.0312  em 0.0  contains 0.1111  logp -10.6366
+Namespace(data='popqa:0:100', arm='vectors', store='/home/stud108/exp20/items/tune/F_lr0.01_popqa-0-100/ep5', prag_tree=None, conds=None, limit=-1, out='/home/stud108/exp20/eval/tune/F_lr0.01_ep5_popqa-0-100.json')
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 3s
+25 53s
+50 103s
+75 156s
+== /home/stud108/exp20/eval/tune/F_lr0.01_ep5_popqa-0-100.json (100 questions, 204 s)
+   top3         n 100  f1 0.0107  em 0.0  contains 0.07  logp -14.1643
+   ctrl_top3    n 100  f1 0.0  em 0.0  contains 0.0  logp -14.9107
+   oracle       n 72  f1 0.0653  em 0.0139  contains 0.1944  logp -10.9637
+   ctrl_oracle  n 72  f1 0.0139  em 0.0  contains 0.0417  logp -11.9549
+Namespace(data='popqa:0:100', arm='vectors', store='/home/stud108/exp20/items/tune/F_lr0.01_popqa-0-100/ep10', prag_tree=None, conds=None, limit=-1, out='/home/stud108/exp20/eval/tune/F_lr0.01_ep10_popqa-0-100.json')
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 4s
+25 53s
+50 102s
+75 156s
+== /home/stud108/exp20/eval/tune/F_lr0.01_ep10_popqa-0-100.json (100 questions, 205 s)
+   top3         n 100  f1 0.014  em 0.01  contains 0.05  logp -15.5731
+   ctrl_top3    n 100  f1 0.0  em 0.0  contains 0.0  logp -16.229
+   oracle       n 72  f1 0.054  em 0.0139  contains 0.2222  logp -11.4313
+   ctrl_oracle  n 72  f1 0.0171  em 0.0  contains 0.0694  logp -12.4472

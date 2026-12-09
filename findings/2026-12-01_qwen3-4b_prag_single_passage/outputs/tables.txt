@@ -1,0 +1,21 @@
+299 questions, 100 facts; asked by a generated pair: 171 questions (57 facts), not asked: 128
+
+run               right   ctrl | asked(171) ctrl | not asked(128) ctrl | test phrasing(100) | logp right / ctrl
+L_lr0.0003_ep2    0.284  0.037 |    57    6 |    28    5 |  28 | -4.40 / -13.86
+L_lr0.0003_ep5    0.395  0.037 |    69    6 |    49    5 |  42 | -4.74 / -16.98
+V_lr0.003_ep10    0.151  0.023 |    39    3 |     6    4 |   9 | -10.17 / -16.80
+V_lr0.003_ep2     0.054  0.010 |    12    2 |     4    1 |   4 | -11.58 / -14.29
+V_lr0.003_ep5     0.107  0.010 |    27    2 |     5    1 |   9 | -9.77 / -14.29
+V_lr0.01_ep10     0.308  0.003 |    92    0 |     0    1 |  29 | -12.77 / -27.72
+V_lr0.01_ep2      0.084  0.007 |    21    1 |     4    1 |   9 | -10.63 / -14.76
+V_lr0.01_ep5      0.184  0.007 |    52    0 |     3    2 |  19 | -10.95 / -19.39
+V_lr0.03_ep10     0.264  0.000 |    79    0 |     0    0 |  24 | -26.34 / -58.61
+V_lr0.03_ep2      0.040  0.000 |    12    0 |     0    0 |   4 | -21.89 / -33.46
+V_lr0.03_ep5      0.134  0.000 |    40    0 |     0    0 |  13 | -21.97 / -45.35
+unchanged         0.023        |     3      |     4      |   5 | -24.17
+
+Paired differences in `contains` (95% bootstrap interval over facts)
+  LoRA 5 ep - vectors 1e-2 10 ep       all +0.087 [-0.020, +0.197] | asked -0.135 [-0.269, +0.012] | not asked +0.383 [+0.264, +0.508]
+  LoRA 2 ep - vectors 1e-2 10 ep       all -0.023 [-0.123, +0.080] | asked -0.205 [-0.345, -0.064] | not asked +0.219 [+0.117, +0.328]
+  vectors 1e-2 10 ep - their control   all +0.304 [+0.225, +0.387] | asked +0.538 [+0.433, +0.643] | not asked -0.008 [-0.024, +0.000]
+  vectors 1e-2 10 ep - unchanged       all +0.284 [+0.203, +0.368] | asked +0.520 [+0.415, +0.626] | not asked -0.031 [-0.071, +0.000]

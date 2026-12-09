@@ -1,0 +1,49 @@
+worker 2438719 on tcml-node40, Mon Nov 30 12:06:08 PM CET 2026
+Namespace(data='popqa:0:100', arm='vectors', recipe='own', layers=['all'], lr=0.001, snaps=[2, 5, 10], rank=2, alpha=32, seed=42, max_tokens=1200, limit=-1, out='/home/stud108/exp20/items/tune/D_lr0.001_popqa-0-100')
+300 passages, 3 examples each, longest 149 tokens, 28 layers
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+chunk 1/66 (5 passages, 66 tokens) 9s loss first step 2.761 last step 0.828
+chunk 11/66 (5 passages, 71 tokens) 77s loss first step 3.972 last step 0.701
+chunk 21/66 (5 passages, 74 tokens) 147s loss first step 3.779 last step 0.605
+chunk 31/66 (5 passages, 71 tokens) 218s loss first step 3.875 last step 0.615
+chunk 41/66 (5 passages, 80 tokens) 297s loss first step 3.842 last step 0.646
+chunk 51/66 (4 passages, 80 tokens) 363s loss first step 3.827 last step 0.653
+chunk 61/66 (4 passages, 93 tokens) 430s loss first step 3.779 last step 0.669
+chunk 66/66 (1 passages, 149 tokens) 461s loss first step 3.784 last step 0.704
+epoch 2: largest value 0.0060, mean norm per layer vector 0.137
+epoch 5: largest value 0.0154, mean norm per layer vector 0.275
+epoch 10: largest value 0.0321, mean norm per layer vector 0.446
+done: 300 passages in 462 s, loss first step 3.784 last step 0.704, GPU peak 8.4 GB
+Namespace(data='popqa:0:100', arm='vectors', store='/home/stud108/exp20/items/tune/D_lr0.001_popqa-0-100/ep2', prag_tree=None, conds=None, limit=-1, out='/home/stud108/exp20/eval/tune/D_lr0.001_ep2_popqa-0-100.json')
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 3s
+25 36s
+50 69s
+75 103s
+== /home/stud108/exp20/eval/tune/D_lr0.001_ep2_popqa-0-100.json (100 questions, 135 s)
+   top3         n 100  f1 0.1135  em 0.1  contains 0.14  logp -5.9036
+   ctrl_top3    n 100  f1 0.0747  em 0.06  contains 0.13  logp -6.3231
+   oracle       n 72  f1 0.0824  em 0.0417  contains 0.1944  logp -6.4725
+   ctrl_oracle  n 72  f1 0.0452  em 0.0278  contains 0.1528  logp -6.5059
+Namespace(data='popqa:0:100', arm='vectors', store='/home/stud108/exp20/items/tune/D_lr0.001_popqa-0-100/ep5', prag_tree=None, conds=None, limit=-1, out='/home/stud108/exp20/eval/tune/D_lr0.001_ep5_popqa-0-100.json')
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 3s
+25 29s
+50 55s
+75 84s
+== /home/stud108/exp20/eval/tune/D_lr0.001_ep5_popqa-0-100.json (100 questions, 111 s)
+   top3         n 100  f1 0.1099  em 0.08  contains 0.16  logp -6.3978
+   ctrl_top3    n 100  f1 0.0607  em 0.04  contains 0.07  logp -6.5772
+   oracle       n 72  f1 0.0936  em 0.0694  contains 0.1528  logp -6.2821
+   ctrl_oracle  n 72  f1 0.0618  em 0.0417  contains 0.125  logp -6.5196
+Namespace(data='popqa:0:100', arm='vectors', store='/home/stud108/exp20/items/tune/D_lr0.001_popqa-0-100/ep10', prag_tree=None, conds=None, limit=-1, out='/home/stud108/exp20/eval/tune/D_lr0.001_ep10_popqa-0-100.json')
+We detected that you are passing `past_key_values` as a tuple and this is deprecated and will be removed in v4.43. Please use an appropriate `Cache` class (https://huggingface.co/docs/transformers/v4.41.3/en/internal/generation_utils#transformers.Cache)
+0 2s
+25 29s
+50 54s
+75 78s
+== /home/stud108/exp20/eval/tune/D_lr0.001_ep10_popqa-0-100.json (100 questions, 104 s)
+   top3         n 100  f1 0.1083  em 0.1  contains 0.12  logp -11.1857
+   ctrl_top3    n 100  f1 0.0633  em 0.06  contains 0.08  logp -10.3209
+   oracle       n 72  f1 0.129  em 0.0694  contains 0.2222  logp -7.7192
+   ctrl_oracle  n 72  f1 0.1171  em 0.0556  contains 0.2083  logp -8.033

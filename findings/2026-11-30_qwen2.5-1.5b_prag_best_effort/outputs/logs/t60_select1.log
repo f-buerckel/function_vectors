@@ -1,0 +1,18 @@
+worker 2438661 on tcml-node18, Mon Nov 30 03:47:59 PM CET 2026
+B oracle best 0.0003 2 {'lr': 0.0003, 'epochs': 2, 'gain_contains': 0.2917, 'gain_logp': 1.7251, 'contains': 0.4167, 'logp': -5.3786, 'ctrl_contains': 0.125, 'f1': 0.2412, 'ctrl_f1': 0.0845, 'n': 72, 'at_edge': []}
+B top3 best 0.0003 2 {'lr': 0.0003, 'epochs': 2, 'gain_contains': 0.18, 'gain_logp': 0.9259, 'contains': 0.31, 'logp': -6.8461, 'ctrl_contains': 0.13, 'f1': 0.1972, 'ctrl_f1': 0.0858, 'n': 100, 'at_edge': []}
+C oracle best 0.01 2 {'lr': 0.01, 'epochs': 2, 'gain_contains': 0.2361, 'gain_logp': 2.7352, 'contains': 0.3333, 'logp': -5.0174, 'ctrl_contains': 0.0972, 'f1': 0.1417, 'ctrl_f1': 0.0393, 'n': 72, 'at_edge': ['learning rate']}
+queued t65_ext_C_lr0.03
+C top3 best 0.001 10 {'lr': 0.001, 'epochs': 10, 'gain_contains': 0.12, 'gain_logp': 1.5129, 'contains': 0.14, 'logp': -8.5274, 'ctrl_contains': 0.02, 'f1': 0.0902, 'ctrl_f1': 0.017, 'n': 100, 'at_edge': ['learning rate', 'epochs']}
+queued t65_ext_C_lr0.0003
+queued t65_ext_C_lr0.001_ep20
+D oracle best 0.01 5 {'lr': 0.01, 'epochs': 5, 'gain_contains': 0.125, 'gain_logp': 0.982, 'contains': 0.25, 'logp': -10.1434, 'ctrl_contains': 0.125, 'f1': 0.1644, 'ctrl_f1': 0.1051, 'n': 72, 'at_edge': ['learning rate']}
+queued t65_ext_D_lr0.03
+D top3 best 0.001 5 {'lr': 0.001, 'epochs': 5, 'gain_contains': 0.09, 'gain_logp': 0.1794, 'contains': 0.16, 'logp': -6.3978, 'ctrl_contains': 0.07, 'f1': 0.1099, 'ctrl_f1': 0.0607, 'n': 100, 'at_edge': ['learning rate']}
+queued t65_ext_D_lr0.0003
+E oracle best 0.003 10 {'lr': 0.003, 'epochs': 10, 'gain_contains': 0.1945, 'gain_logp': 0.0352, 'contains': 0.2917, 'logp': -8.9181, 'ctrl_contains': 0.0972, 'f1': 0.0569, 'ctrl_f1': 0.0388, 'n': 72, 'at_edge': ['epochs']}
+queued t65_ext_E_lr0.003_ep20
+E top3 best 0.003 10 {'lr': 0.003, 'epochs': 10, 'gain_contains': 0.1, 'gain_logp': -0.1466, 'contains': 0.17, 'logp': -7.8723, 'ctrl_contains': 0.07, 'f1': 0.0727, 'ctrl_f1': 0.0473, 'n': 100, 'at_edge': ['epochs']}
+F oracle best 0.003 5 {'lr': 0.003, 'epochs': 5, 'gain_contains': 0.0555, 'gain_logp': 0.6435, 'contains': 0.2361, 'logp': -9.7814, 'ctrl_contains': 0.1806, 'f1': 0.067, 'ctrl_f1': 0.0466, 'n': 72, 'at_edge': []}
+F top3 best 0.003 2 {'lr': 0.003, 'epochs': 2, 'gain_contains': 0.07, 'gain_logp': 0.4112, 'contains': 0.16, 'logp': -10.1882, 'ctrl_contains': 0.09, 'f1': 0.0236, 'ctrl_f1': 0.0207, 'n': 100, 'at_edge': []}
+queued t70_select2
