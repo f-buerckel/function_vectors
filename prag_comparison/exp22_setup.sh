@@ -8,6 +8,9 @@ set -euo pipefail
 : "${WORK:?}"
 FV=$HOME/function_vectors
 mkdir -p $WORK/exp22/logs $WORK/hf_cache $WORK/venvs
+# uv's download cache on $WORK (torch alone is ~2.5 GB; $HOME may have a small quota); copy instead of hard links,
+# which fail between $HOME and $WORK on Lustre
+export UV_CACHE_DIR=$WORK/uv_cache UV_LINK_MODE=copy
 command -v uv >/dev/null || { curl -LsSf https://astral.sh/uv/install.sh | sh; export PATH=$HOME/.local/bin:$PATH; }
 if [ ! -x $WORK/venvs/q3/bin/python ]; then
   uv venv --python 3.10 $WORK/venvs/q3
