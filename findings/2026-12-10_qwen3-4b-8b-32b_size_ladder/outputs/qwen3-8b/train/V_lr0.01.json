@@ -1,0 +1,29 @@
+{
+ "args": {
+  "data": "wiki2026",
+  "arm": "vectors",
+  "recipe": "own",
+  "layers": [
+   "all"
+  ],
+  "lr": 0.01,
+  "snaps": [
+   5,
+   10,
+   20
+  ],
+  "rank": 2,
+  "alpha": 32,
+  "seed": 42,
+  "contrast": 0,
+  "contrast_weight": 1.0,
+  "max_tokens": 600,
+  "limit": -1,
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp22/qwen3-8b/items/V_lr0.01"
+ },
+ "passages": 81,
+ "seconds": 117.59840846061707,
+ "loss_first_step": 3.9449463346858082,
+ "loss_last_step": 0.0008460046387249855,
+ "gpu_peak_gb": 19.74165916442871
+}

@@ -196,3 +196,16 @@ Tracking which parameters change most during text fine-tuning, per step and pass
 2. **Larger model.** Rerun arms A, D and E on Qwen3-4B (or Llama-3-8B, which PRAG also reports). Needs PRAG's augmentation and LoRAs for that model.
 3. **Combining passages.** Summed vectors lose the stored fact. Try using only the vector of the top-ranked passage, a mean, or a learned weight per passage.
 4. **Tuning set with coverage.** Only 11 of the 72 PopQA tuning questions are asked by a generated pair. Tune the vectors on questions that are asked, or on a wiki2026-style tuning split.
+
+## The trailing blank in PRAG's answering prompt (2026-12-10)
+
+**Code at the time:** commit `d44b496cbdfe27c627366d9cfbe05f581ab53860` (branch `document-interventions`)
+
+**Problem.** PRAG's `get_prompt` without an answer ends with "The answer is " (with a blank), while training puts the answer directly after "is". In experiment 22 the models often start their answer with a digit after that blank, also on questions whose answer is a name; Qwen3-32B does so on 114 of 186 such questions even with the passage in the prompt. Experiments 19–21 use the same prompt. The cause is inferred from the code and the answers.
+
+**Ideas:**
+
+1. **Answer without the blank.** Build the answering prompt as the chat prompt plus "The answer is" and answer experiment 22's questions again with the stored LoRAs and vectors and the two baselines. Check the tokens of both prompt endings first.
+2. **More than 20 new tokens** for the passage-in-prompt baseline: some 32B answers restate the question and are cut off before the answer.
+3. If the scores change much, rerun the scoring of experiments 20 and 21 the same way before comparing across experiments.
+

@@ -1,0 +1,62 @@
+Thu Dec 10 02:47:48 CET 2026 job 3217117 on galvani-cn225: EXP22_MODEL=qwen3-32b gen
+3bd4530f0aa2b66a37d7298372be9b86  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_augment.py
+930a1ca25f377fe3692e010b1f799ea8  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_common.py
+64d2d837c6ee086ea5859fc1e8dd0667  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_coverage.py
+527a609795bfacc38740730e946b1641  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_eval.py
+9aa9be003403884601f8665e90864ade  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_launch.py
+0bb3b26012e72c2bcfbeba4dba8fb85f  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_prepare.py
+e406d36da006565a4df18b3b21dcecb5  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_test_cmp.py
+2367e511badbbaf25349190ef05590fe  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_test.py
+e7769b8ba35956ad07ec6f4d42cfc7f4  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_train.py
+e4e9ab549613c37989ad7a21d4a6d69d  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_augment.py
+38598b6e0d60b07a975b8cf38ae0d836  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_check4b.py
+c24d1bc8fcea15c99b531fa6c51902f3  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_prepare.py
+bb28309ab75626cf2b1e5e68421a9024  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_run.py
+NVIDIA A100-PCIE-40GB, 0 MiB, 40960 MiB
+NVIDIA A100-PCIE-40GB, 0 MiB, 40960 MiB
+Loading checkpoint shards:   0%|          | 0/17 [00:00<?, ?it/s]Loading checkpoint shards:   6%|▌         | 1/17 [00:06<01:48,  6.81s/it]Loading checkpoint shards:  12%|█▏        | 2/17 [00:09<01:08,  4.58s/it]Loading checkpoint shards:  18%|█▊        | 3/17 [00:12<00:54,  3.88s/it]Loading checkpoint shards:  24%|██▎       | 4/17 [00:15<00:45,  3.50s/it]Loading checkpoint shards:  29%|██▉       | 5/17 [00:18<00:39,  3.28s/it]Loading checkpoint shards:  35%|███▌      | 6/17 [00:21<00:34,  3.15s/it]Loading checkpoint shards:  41%|████      | 7/17 [00:24<00:31,  3.11s/it]Loading checkpoint shards:  47%|████▋     | 8/17 [00:27<00:27,  3.03s/it]Loading checkpoint shards:  53%|█████▎    | 9/17 [00:30<00:23,  2.97s/it]Loading checkpoint shards:  59%|█████▉    | 10/17 [00:33<00:20,  2.97s/it]Loading checkpoint shards:  65%|██████▍   | 11/17 [00:36<00:17,  2.97s/it]Loading checkpoint shards:  71%|███████   | 12/17 [00:39<00:14,  2.94s/it]Loading checkpoint shards:  76%|███████▋  | 13/17 [00:42<00:11,  2.94s/it]Loading checkpoint shards:  82%|████████▏ | 14/17 [00:44<00:08,  2.92s/it]Loading checkpoint shards:  88%|████████▊ | 15/17 [00:47<00:05,  2.91s/it]Loading checkpoint shards:  94%|█████████▍| 16/17 [00:50<00:02,  2.88s/it]Loading checkpoint shards: 100%|██████████| 17/17 [00:52<00:00,  2.70s/it]Loading checkpoint shards: 100%|██████████| 17/17 [00:52<00:00,  3.11s/it]
+Qwen/Qwen3-32B 64 layers ['cuda:0', 'cuda:1']
+10 documents, 215 passages
+Rewrites
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+  16/215
+  32/215
+  48/215
+  64/215
+  80/215
+  96/215
+  112/215
+  128/215
+  144/215
+  160/215
+  176/215
+  192/215
+  208/215
+  215/215
+Questions
+  16/215
+  32/215
+  48/215
+  64/215
+  80/215
+  96/215
+  112/215
+  128/215
+  144/215
+  160/215
+  176/215
+  192/215
+  208/215
+  215/215
+attempt 1: 0 passages without valid questions
+645 question-answer pairs from 215 passages; 0 passages without questions
+qwen3-32b: 299 questions, 81 passages used of 215; smoke: ['d026_p07', 'd056_p27', 'd031_p02', 'd031_p06'], [243, 243, 248, 265] words (passage + rewrite)
+  d002_p00 [{'question': 'In the 2026 Afghanistan–Pakistan war, when did the conflict between Pakistan and Afghanistan begin?', 'answer': 'February 2026'}, {'question': "In the 2026 Afghanistan–Pakistan war, what codename did Pakistan's defence minister use for the military operation?", 'answer': 'Operation Ghazab lil-Haq'}, {'question': 'In the 2026 Afghanistan–Pakistan war, which groups intensified attacks in Khyber Pakhtunkhwa and Balochistan?', 'answer': 'the TTP and allied groups'}]
+  d002_p01 [{'question': 'In the 2026 Afghanistan–Pakistan war, which Islamic holiday was one of the two for which ceasefire agreements were made?', 'answer': 'Eid al-Fitr'}, {'question': 'In the 2026 Afghanistan–Pakistan war, which city in Pakistan experienced a mass-casualty attack in September 2026 that caused fighting to flare up again?', 'answer': 'Kohat'}, {'question': 'In the 2026 Afghanistan–Pakistan war, how many ceasefire agreements were made for Islamic holidays?', 'answer': 'Two'}]
+  d002_p03 [{'question': 'In the 2026 Afghanistan–Pakistan war, which country experienced a series of major attacks in early 2026?', 'answer': 'Pakistan'}, {'question': 'In the 2026 Afghanistan–Pakistan war, which provinces in Pakistan were primarily affected by major attacks in early 2026?', 'answer': 'Balochistan and Khyber Pakhtunkhwa'}, {'question': 'In the 2026 Afghanistan–Pakistan war, which city in Pakistan was the site of a major suicide bombing in early 2026?', 'answer': 'Islamabad'}]
+Thu Dec 10 03:05:43 CET 2026 rc=0 after 1075 s

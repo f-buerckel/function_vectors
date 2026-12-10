@@ -242,8 +242,21 @@ One short entry per experiment, newest last. Details are in each experiment's `R
   - Side effects of the vectors: on unasked questions 46 of 128 answers start with another trained answer of the passage (LoRA 10); another document's vectors break the answers. At 3e-2 the vectors mostly string their trained answers together.
   - Qwen3-4B's pairs ask 171 of the 299 questions, Qwen2.5-1.5B's 129.
 
+## 22. Vectors vs PRAG's LoRA across model sizes: Qwen3-4B, 8B, 32B (2026-12-09/10, branch `document-interventions`, Galvani cluster)
+
+[`2026-12-10_qwen3-4b-8b-32b_size_ladder`](2026-12-10_qwen3-4b-8b-32b_size_ladder/README.md) · commit `d44b496`
+
+- **Changed from 21:** the same single-passage comparison on Qwen3-4B, 8B and 32B (32B on two A100 cards), each model writing its own training pairs. Vectors saved after 5, 10 and 20 epochs. New baseline: the unchanged model with the answer passage in the prompt. The 4B run is checked against experiment 21 (0.321 for 0.308, 0.405 for 0.395, 0.023 for 0.023).
+- **Results:**
+  - Share of 299 answers that contain the answer (4B, 8B, 32B): LoRA after 5 epochs 0.405, 0.431, 0.348; highest vector setting 0.388, 0.365, 0.425; unchanged model 0.023, 0.037, 0.057. Every interval of LoRA − vectors includes 0.
+  - Asked by a training pair (171, 192, 213 questions): vectors 116, 109, 127; LoRA 70, 82, 78. Not asked (128, 107, 86): vectors 0, 0, 0; LoRA 51, 47, 26. The answer's log-probability shows the same split.
+  - The larger models' training pairs ask more of the test questions (57%, 64%, 71%), which moves the overall comparison towards the vectors.
+  - Side effects as in 21: on unasked questions the vectors give another trained answer of the passage; at 3e-2 the answers are partly broken and another document's vectors give 0 right answers.
+  - **Caveat:** PRAG's answering prompt ends with a blank after "The answer is". After it the models often start with a digit ("2026."). With the passage in the prompt 32B scores 0.669 (4B 0.940, 8B 0.950) and starts 114 of 186 non-digit answers with a digit (4B 5, 8B 4). Generation scores are not comparable across sizes; experiments 19–21 use the same prompt. The cause is inferred, not tested.
+  - One seed, no tuning set, both arms still improving at their last snapshot. 9.7 GPU-hours.
+
 ## Next
 
-Experiment 20 shows that the vectors store only the facts their training questions ask. Experiment 21 confirms it on Qwen3-4B for a single passage. Next: questions for every fact of a passage (answer-first generation) for both methods, the vectors' side effects on other questions (contrast over the whole answer, general-question check), and combining several passages without summing the vectors. See the READMEs of experiments 20 and 21.
+Experiments 20–22 show that the vectors store only the facts their training questions ask, on Qwen2.5-1.5B and on Qwen3-4B, 8B and 32B for a single passage. Experiment 22 also found that PRAG's answering prompt ends with a blank that pulls answers towards digits. Next: answer experiment 22 again without the blank from the stored items (needs a design brief; about 6–7 GPU-hours), questions for every fact of a passage (answer-first generation) for both methods, the vectors' side effects on other questions (contrast over the whole answer, general-question check), and combining several passages without summing the vectors. See the READMEs of experiments 20–22.
 
 Also open (see `ideas.md`, 2026-11-30): the contrast loss only constrains the first answer token, which explains the garbled general answers of experiment 15; test a contrast over the whole answer, and add a general-question check to PRAG's pipeline.
