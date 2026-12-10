@@ -209,3 +209,40 @@ Tracking which parameters change most during text fine-tuning, per step and pass
 2. **More than 20 new tokens** for the passage-in-prompt baseline: some 32B answers restate the question and are cut off before the answer.
 3. If the scores change much, rerun the scoring of experiments 20 and 21 the same way before comparing across experiments.
 
+
+## Related work check: soft context compression and per-passage refinement (2026-12-10)
+
+**Code at the time:** commit `3b8d807456bd8c4d8c44b0505a42c3736fd1caef` (branch `document-interventions`)
+
+Read through summaries of the papers (not in full); numbers as reported there.
+
+- **PISCO** (arXiv 2501.16075): 8 memory tokens per 128-token passage; compressor and decoder both get LoRA (frozen decoder is much worse, e.g. PopQA 0.51 against 0.66); trained on 453k Wikipedia questions with teacher-written answers (text, not distributions). "0–3% loss" is the average over five Wikipedia QA sets; no closed-book baseline. Checkpoint: huggingface.co/naver/pisco-mistral.
+- **xRAG** (arXiv 2405.13792): one token from a retriever embedding through a trained 2-layer MLP, model frozen, loss = answer NLL + 2 x KL to the same model with the passage. One document per query. Code: github.com/Hannibal046/xRAG.
+- **New knowledge and test-time refinement** (arXiv 2612.00825, 1 Dec 2026): on 2026 facts (set "Fresh", 914 questions, closed-book about 0–3%) PISCO falls from 0.872 (raw passage) to 0.588, xRAG from 0.821 to 0.152. 10–20 gradient steps on each passage's stored vectors with a reconstruction loss recover a median 22% of the gap (PISCO 0.648). Vectors optimised from random until the passage is copied are unreadable for answering (matches experiment 15). Not compared there: per-passage LoRA (PRAG), question-answer pairs or KL distillation as the refinement signal, real user questions, interference between passages. Code and test sets: github.com/Yuchi017/soft-compression-new-knowledge.
+- **GradMem** (arXiv 2603.13875): memory tokens written by a few test-time gradient steps, model meta-trained for it; small models, no RAG. **DEX-Comp** (arXiv 2609.05152): KL distillation only on questions the teacher answers right, then RL. **BenchPress** (arXiv 2510.20797): mean-pooling compressor baselines on Qwen3-0.6B to 8B, code github.com/lil-lab/benchpress. **DistilledPRAG** (arXiv 2509.01088), **prompt distillation** (arXiv 2412.14964): distillation from an in-context teacher into LoRA.
+
+**Open, as far as two searches show:** refining per-passage tokens with questions (generated or real) and distillation, not reconstruction; PRAG's LoRA, compressor tokens and our vectors compared on the same new-knowledge questions with the asked / not-asked split; interference between several passages' items.
+
+**First step:** the released PISCO checkpoint on wiki2026 (single passage, our split), to make it comparable with experiment 22.
+
+## Distillation as the training signal, and stored items as a self-updating cache (2026-12-10)
+
+**Code at the time:** commit `bfb41ea6625346a12c50fa21716129386b8ec87e` (branch `document-interventions`). Ideas from the discussion of experiment 22 (4B and 8B: vectors answer 68% and 55% of the questions a training pair asks, 0 of the others; LoRA about 40% of both).
+
+**1. Learning by distillation.** Teacher = the model with the passage in its prompt, student = the model without it plus the stored item (vectors, hidden tokens or LoRA). At every answer position the student matches the teacher's whole next-token distribution (KL), not only the one right token.
+- Any question can be a training question, because the teacher supplies the target: no gold answer needed, so many more questions per passage, also ones the passage does not answer.
+- On a question the passage does not answer, the teacher behaves like the unchanged model. Training on such questions should punish what experiment 21–22 show: answering with one of the passage's other trained answers (46 of 128 unasked questions in experiment 21).
+- A stronger teacher only matters for complex answers; for simple facts the model with the passage already gets 94–95% (experiment 22), so it can teach itself.
+- Cautions: a related term (stay close to the unchanged model, first answer token only) cost accuracy in experiments 14–15 and did not help in experiment 20; 5 times more generated questions did not help in experiment 18; the teacher's own errors are copied (DEX-Comp trains only on questions the teacher gets right). Test first on the same 3 pairs (isolates the loss), then with more questions.
+- Hidden tokens instead of added vectors: learn a few extra input tokens per passage with the same distillation; the frozen model's attention reads them, and tokens of several passages are placed side by side instead of summed. To keep each passage's tokens usable alone, train them with random company (alone, or next to 1–2 random other passages). Close to xRAG and PISCO, which train one compressor for all passages; see the related-work entry above.
+
+**2. A self-updating cache in a live system.**
+- A question comes in and is compared with the stored questions of all passages (embedding similarity; in a first check on wiki2026 the right passage ranks first for 71–73% of asked questions, in the top 5 for about 95%).
+- Hit: the matching passage's item is used, no passage in the prompt. Miss: normal retrieval with the passage in the prompt answers the question; in the background that question and the teacher's answer are added to the passage's training set, and the item is retrained after k new questions (training 81 passages for 20 epochs took about 100 s on 4B).
+- Simple, frequent questions end up in the items; rare or complex ones keep using retrieval. Real questions are better training data than generated ones: experiment 14, trained on two wordings of a fact and tested on a third, 79%.
+- Open problems: similarity separates asked from unasked questions only weakly (AUC 0.64–0.69), and a wrong hit gives a confident wrong answer; three answers per passage already get mixed, so growing sets probably need one item per fact or pair; summed vectors of several passages lost the fact in experiment 20 (weakly trained vectors, not retested).
+
+**3. What it would have to offer over existing methods** (none of this is shown yet).
+- Against **prompt prefix caching** (the passage's internal state is stored, answers 94–95%): about 100 times less storage per passage (92,160 numbers for vectors on 4B against roughly 12 million for a 160-token passage, estimated) and no context tokens at answer time. Prefix caching answers any question about the passage; the items so far only the trained ones.
+- Against a **semantic cache** (return the stored answer of the most similar question): the model still writes the answer, so it could follow the wording, format and conversation, and several facts could be active at once. Today the plain lookup is better: 44–46% of all questions against 35–39% for the vectors given the right passage.
+- Against **xRAG / PISCO** (one compressor trained once): per-passage training needs no compressor that has seen similar text, can keep the model frozen (PISCO fine-tunes it), and can absorb the questions users actually ask. On 2026 facts PISCO drops from 87% to 59% and xRAG to 15% (arXiv 2612.00825), which is the gap per-passage refinement with questions could work on.
