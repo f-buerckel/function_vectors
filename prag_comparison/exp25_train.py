@@ -1,6 +1,8 @@
 """Experiment 25: vectors (one per layer, all layers, added at every position; format of experiments 20-23) trained
 on 3, 10 or 20 question-answer pairs per passage, with one of two losses:
   ce  cross-entropy on the answer tokens of the generated pair (experiments 20-23, own recipe);
+  ce_text  ce, plus per passage one more example per epoch: the passage text itself (no chat template, loss on every
+      token after the first), as the last example of the epoch. The model learns to predict the text from the vectors.
   kd  distillation: KL(teacher || student) over the whole vocabulary at the same answer tokens. Teacher = the same
       unchanged model with the passage in PRAG's prompt, run on the same question and the same answer tokens (teacher
       forcing); student = the model with the vectors and without the passage.
@@ -15,7 +17,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 from prompt_template import get_prompt
 
 p = argparse.ArgumentParser()
-p.add_argument("--train", required=True); p.add_argument("--loss", required=True, choices=["ce", "kd"])
+p.add_argument("--train", required=True); p.add_argument("--loss", required=True, choices=["ce", "ce_text", "kd"])
 p.add_argument("--lr", type=float, default=0.01); p.add_argument("--snaps", type=int, nargs="+", required=True)
 p.add_argument("--max_tokens", type=int, default=600, help="padded tokens per forward pass (memory only)")
 p.add_argument("--keys_from", help="tests: only the passages of this question file (oracle, ctrl_oracle)")
@@ -60,6 +62,9 @@ for k in keys:
             with torch.no_grad():
                 hid = model.model(input_ids=torch.tensor([tids], device=dev))[0][0, m - 1:len(tids) - 1]
                 te.append(model.lm_head(hid).float().log_softmax(-1).half().cpu())   # answer positions x vocabulary
+    if args.loss == "ce_text":
+        pids = tok(data[k]["passage"], add_special_tokens=False).input_ids
+        ex.append((pids, [-100] + pids[1:]))
     exs.append(ex); teach.append(te)
 print(f"{len(keys)} passages, examples per passage {sorted({len(e) for e in exs})}, longest {max(len(i) for e in exs for i, _ in e)} tokens, "
       f"teacher {'yes' if args.loss == 'kd' else 'no'} ({time.time() - t0:.0f} s)", flush=True)
@@ -108,7 +113,7 @@ for ci, chunk in enumerate(chunks):
                 pos = (lab[b, 1:] != -100).nonzero().squeeze(1)
                 logq = model.lm_head(hd[b, pos]).float().log_softmax(-1)
                 ce = -logq.gather(1, lab[b, pos + 1][:, None]).mean()
-                if args.loss == "ce":
+                if args.loss != "kd":
                     loss = ce
                 else:
                     logp = teach[chunk[b]][j].to(dev).float()

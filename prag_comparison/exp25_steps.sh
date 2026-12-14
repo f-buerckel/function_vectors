@@ -1,7 +1,7 @@
 #!/bin/bash
 # Experiment 25: the work of one Slurm job (Qwen3-4B). Every step skips what is done, so a failed job can be resubmitted.
 #   exp25_steps.sh gen          new training pairs (exp25_pairs.py); unchanged model and passage in prompt, without the blank
-#   exp25_steps.sh vec <loss>   smoke test (4 smoke questions, 20 pairs, 2 epochs), then 3, 10, 20 pairs: train, answer
+#   exp25_steps.sh vec <loss>   (ce | ce_text | kd)   smoke test (4 smoke questions, 20 pairs, 2 epochs), then 3, 10, 20 pairs: train, answer
 # Answers without the trailing blank (exp23_run.py): every snapshot with the right passage, epoch 20 also with another
 # document's passage (ctrl_oracle).
 set -euo pipefail
