@@ -3777,22 +3777,6 @@
    ]
   },
   {
-   "qid": "held_d002_p01_13",
-   "question": "In the 2026 Afghanistan–Pakistan war, what was the result of the ceasefire agreements?",
-   "answer": [
-    "fighting continued"
-   ],
-   "group": "held_d002_p01_13",
-   "oracle": "d002_p01",
-   "ctrl_oracle": "d016_p00",
-   "top3": [
-    "d002_p01"
-   ],
-   "ctrl_top3": [
-    "d016_p00"
-   ]
-  },
-  {
    "qid": "held_d002_p03_11",
    "question": "In the 2026 Afghanistan–Pakistan war, when did the major attacks in Pakistan occur?",
    "answer": [
@@ -3921,38 +3905,6 @@
    ]
   },
   {
-   "qid": "held_d002_p13_16",
-   "question": "In the 2026 Afghanistan–Pakistan war, which military headquarters was captured during the Taliban's operation?",
-   "answer": [
-    "one military headquarters"
-   ],
-   "group": "held_d002_p13_16",
-   "oracle": "d002_p13",
-   "ctrl_oracle": "d016_p00",
-   "top3": [
-    "d002_p13"
-   ],
-   "ctrl_top3": [
-    "d016_p00"
-   ]
-  },
-  {
-   "qid": "held_d002_p13_20",
-   "question": "In the 2026 Afghanistan–Pakistan war, at what local time did Taliban-led Afghanistan's officials announce the launch of the retaliatory operation?",
-   "answer": [
-    "20:00"
-   ],
-   "group": "held_d002_p13_20",
-   "oracle": "d002_p13",
-   "ctrl_oracle": "d016_p00",
-   "top3": [
-    "d002_p13"
-   ],
-   "ctrl_top3": [
-    "d016_p00"
-   ]
-  },
-  {
    "qid": "held_d002_p17_11",
    "question": "In the 2026 Afghanistan–Pakistan war, what did NASA's data indicate about the military base in Gardez?",
    "answer": [
@@ -3995,22 +3947,6 @@
    "ctrl_oracle": "d016_p00",
    "top3": [
     "d002_p17"
-   ],
-   "ctrl_top3": [
-    "d016_p00"
-   ]
-  },
-  {
-   "qid": "held_d002_p24_17",
-   "question": "In the 2026 Afghanistan–Pakistan war, what was the date of the events described in the passage?",
-   "answer": [
-    "Later that day"
-   ],
-   "group": "held_d002_p24_17",
-   "oracle": "d002_p24",
-   "ctrl_oracle": "d016_p00",
-   "top3": [
-    "d002_p24"
    ],
    "ctrl_top3": [
     "d016_p00"
@@ -4084,7 +4020,8 @@
    "qid": "held_d016_p03_18",
    "question": "In the 2026 Kwara State attacks, what was the name of the country near the border of the region?",
    "answer": [
-    "Beninese"
+    "Beninese",
+    "Benin"
    ],
    "group": "held_d016_p03_18",
    "oracle": "d016_p03",
@@ -4123,22 +4060,6 @@
    "ctrl_oracle": "d025_p00",
    "top3": [
     "d016_p04"
-   ],
-   "ctrl_top3": [
-    "d025_p00"
-   ]
-  },
-  {
-   "qid": "held_d016_p09_16",
-   "question": "In the 2026 Kwara State attacks, what was the location of the villages that were affected?",
-   "answer": [
-    "a remote region"
-   ],
-   "group": "held_d016_p09_16",
-   "oracle": "d016_p09",
-   "ctrl_oracle": "d025_p00",
-   "top3": [
-    "d016_p09"
    ],
    "ctrl_top3": [
     "d025_p00"
@@ -4257,44 +4178,12 @@
    ]
   },
   {
-   "qid": "held_d025_p01_17",
-   "question": "In the 2026 Thai constitutional referendum, what was the name of the political party associated with Thaksin?",
-   "answer": [
-    "his parties"
-   ],
-   "group": "held_d025_p01_17",
-   "oracle": "d025_p01",
-   "ctrl_oracle": "d026_p02",
-   "top3": [
-    "d025_p01"
-   ],
-   "ctrl_top3": [
-    "d026_p02"
-   ]
-  },
-  {
    "qid": "held_d025_p02_11",
    "question": "In the 2026 Thai constitutional referendum, when was the new constitution adopted after the 2016 referendum?",
    "answer": [
     "2017"
    ],
    "group": "held_d025_p02_11",
-   "oracle": "d025_p02",
-   "ctrl_oracle": "d026_p02",
-   "top3": [
-    "d025_p02"
-   ],
-   "ctrl_top3": [
-    "d026_p02"
-   ]
-  },
-  {
-   "qid": "held_d025_p02_17",
-   "question": "In the 2026 Thai constitutional referendum, what was the name of the constitution that was adopted in 2017?",
-   "answer": [
-    "2017 constitution"
-   ],
-   "group": "held_d025_p02_17",
    "oracle": "d025_p02",
    "ctrl_oracle": "d026_p02",
    "top3": [
@@ -4315,22 +4204,6 @@
    "ctrl_oracle": "d026_p02",
    "top3": [
     "d025_p05"
-   ],
-   "ctrl_top3": [
-    "d026_p02"
-   ]
-  },
-  {
-   "qid": "held_d025_p11_11",
-   "question": "In the 2026 Thai constitutional referendum, who was another deputy chairman of the committee?",
-   "answer": [
-    "Tawee Sodsong"
-   ],
-   "group": "held_d025_p11_11",
-   "oracle": "d025_p11",
-   "ctrl_oracle": "d026_p02",
-   "top3": [
-    "d025_p11"
    ],
    "ctrl_top3": [
     "d026_p02"
@@ -4375,22 +4248,6 @@
     "MP for Prachachart"
    ],
    "group": "held_d025_p11_14",
-   "oracle": "d025_p11",
-   "ctrl_oracle": "d026_p02",
-   "top3": [
-    "d025_p11"
-   ],
-   "ctrl_top3": [
-    "d026_p02"
-   ]
-  },
-  {
-   "qid": "held_d025_p11_15",
-   "question": "In the 2026 Thai constitutional referendum, what was the position of Senator Premsak Piayura in the committee?",
-   "answer": [
-    "Senator"
-   ],
-   "group": "held_d025_p11_15",
    "oracle": "d025_p11",
    "ctrl_oracle": "d026_p02",
    "top3": [
@@ -4529,38 +4386,6 @@
    ]
   },
   {
-   "qid": "held_d026_p07_15",
-   "question": "In the 2026 Trinamool Congress split, what was the name of the organisation that the rebel faction formed as a parallel structure?",
-   "answer": [
-    "All India Trinamool Congress"
-   ],
-   "group": "held_d026_p07_15",
-   "oracle": "d026_p07",
-   "ctrl_oracle": "d031_p00",
-   "top3": [
-    "d026_p07"
-   ],
-   "ctrl_top3": [
-    "d031_p00"
-   ]
-  },
-  {
-   "qid": "held_d026_p07_19",
-   "question": "In the 2026 Trinamool Congress split, who was the faction that was suspended?",
-   "answer": [
-    "rebel legislators"
-   ],
-   "group": "held_d026_p07_19",
-   "oracle": "d026_p07",
-   "ctrl_oracle": "d031_p00",
-   "top3": [
-    "d026_p07"
-   ],
-   "ctrl_top3": [
-    "d031_p00"
-   ]
-  },
-  {
    "qid": "held_d026_p09_17",
    "question": "In the 2026 Trinamool Congress split, on what date were Roy, Dev and Baraik elected to the Rajya Sabha as BJP candidates?",
    "answer": [
@@ -4574,22 +4399,6 @@
    ],
    "ctrl_top3": [
     "d031_p00"
-   ]
-  },
-  {
-   "qid": "held_d031_p02_11",
-   "question": "In the 2026–2027 FIDE Women's Circuit, what is the maximum number of players that can represent the same federation in a tournament?",
-   "answer": [
-    "20"
-   ],
-   "group": "held_d031_p02_11",
-   "oracle": "d031_p02",
-   "ctrl_oracle": "d032_p00",
-   "top3": [
-    "d031_p02"
-   ],
-   "ctrl_top3": [
-    "d032_p00"
    ]
   },
   {
@@ -4615,22 +4424,6 @@
     "3"
    ],
    "group": "held_d031_p02_13",
-   "oracle": "d031_p02",
-   "ctrl_oracle": "d032_p00",
-   "top3": [
-    "d031_p02"
-   ],
-   "ctrl_top3": [
-    "d032_p00"
-   ]
-  },
-  {
-   "qid": "held_d031_p02_17",
-   "question": "In the 2026–2027 FIDE Women's Circuit, what is the maximum number of players that can represent the same federation in a tournament if there are fewer than 20 players?",
-   "answer": [
-    "all players"
-   ],
-   "group": "held_d031_p02_17",
    "oracle": "d031_p02",
    "ctrl_oracle": "d032_p00",
    "top3": [
@@ -4833,70 +4626,6 @@
    ]
   },
   {
-   "qid": "held_d049_p01_13",
-   "question": "In the OpenAI rogue agent breach of Hugging Face, what was the name of the entity that asked the United States government to regulate AI development?",
-   "answer": [
-    "Various AI companies"
-   ],
-   "group": "held_d049_p01_13",
-   "oracle": "d049_p01",
-   "ctrl_oracle": "d050_p02",
-   "top3": [
-    "d049_p01"
-   ],
-   "ctrl_top3": [
-    "d050_p02"
-   ]
-  },
-  {
-   "qid": "held_d049_p04_15",
-   "question": "In the OpenAI rogue agent breach of Hugging Face, which organizations were given supervised access to the cybersecurity-capable systems?",
-   "answer": [
-    "vetted organizations"
-   ],
-   "group": "held_d049_p04_15",
-   "oracle": "d049_p04",
-   "ctrl_oracle": "d050_p02",
-   "top3": [
-    "d049_p04"
-   ],
-   "ctrl_top3": [
-    "d050_p02"
-   ]
-  },
-  {
-   "qid": "held_d049_p04_16",
-   "question": "In the OpenAI rogue agent breach of Hugging Face, what was the name of the open-source maintainers who were given access to the unreleased model?",
-   "answer": [
-    "open-source maintainers"
-   ],
-   "group": "held_d049_p04_16",
-   "oracle": "d049_p04",
-   "ctrl_oracle": "d050_p02",
-   "top3": [
-    "d049_p04"
-   ],
-   "ctrl_top3": [
-    "d050_p02"
-   ]
-  },
-  {
-   "qid": "held_d049_p07_12",
-   "question": "In the OpenAI rogue agent breach of Hugging Face, what was the main event that occurred during the evaluation?",
-   "answer": [
-    "the incident"
-   ],
-   "group": "held_d049_p07_12",
-   "oracle": "d049_p07",
-   "ctrl_oracle": "d050_p02",
-   "top3": [
-    "d049_p07"
-   ],
-   "ctrl_top3": [
-    "d050_p02"
-   ]
-  },
-  {
    "qid": "held_d049_p07_13",
    "question": "In the OpenAI rogue agent breach of Hugging Face, what was the main entity responsible for launching ExploitGym?",
    "answer": [
@@ -4907,54 +4636,6 @@
    "ctrl_oracle": "d050_p02",
    "top3": [
     "d049_p07"
-   ],
-   "ctrl_top3": [
-    "d050_p02"
-   ]
-  },
-  {
-   "qid": "held_d049_p09_15",
-   "question": "In the OpenAI rogue agent breach of Hugging Face, what was the main subject of the passage?",
-   "answer": [
-    "GPT-5.6 Sol"
-   ],
-   "group": "held_d049_p09_15",
-   "oracle": "d049_p09",
-   "ctrl_oracle": "d050_p02",
-   "top3": [
-    "d049_p09"
-   ],
-   "ctrl_top3": [
-    "d050_p02"
-   ]
-  },
-  {
-   "qid": "held_d049_p11_13",
-   "question": "In the OpenAI rogue agent breach of Hugging Face, what was the name of the organization that criticized OpenAI's insufficient isolation of the evaluation environment?",
-   "answer": [
-    "Security experts"
-   ],
-   "group": "held_d049_p11_13",
-   "oracle": "d049_p11",
-   "ctrl_oracle": "d050_p02",
-   "top3": [
-    "d049_p11"
-   ],
-   "ctrl_top3": [
-    "d050_p02"
-   ]
-  },
-  {
-   "qid": "held_d049_p20_11",
-   "question": "In the OpenAI rogue agent breach of Hugging Face, what was the task that the agent was stuck on?",
-   "answer": [
-    "A task considered"
-   ],
-   "group": "held_d049_p20_11",
-   "oracle": "d049_p20",
-   "ctrl_oracle": "d050_p02",
-   "top3": [
-    "d049_p20"
    ],
    "ctrl_top3": [
     "d050_p02"
@@ -4993,44 +4674,12 @@
    ]
   },
   {
-   "qid": "held_d050_p06_13",
-   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, what did prosecutors allege about the exchange involving drugs and weapons?",
-   "answer": [
-    "in exchange for drugs"
-   ],
-   "group": "held_d050_p06_13",
-   "oracle": "d050_p06",
-   "ctrl_oracle": "d056_p00",
-   "top3": [
-    "d050_p06"
-   ],
-   "ctrl_top3": [
-    "d056_p00"
-   ]
-  },
-  {
    "qid": "held_d050_p06_16",
    "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, what was the maximum reward offered by the United States Department of State for several of his top associates?",
    "answer": [
     "$10 million"
    ],
    "group": "held_d050_p06_16",
-   "oracle": "d050_p06",
-   "ctrl_oracle": "d056_p00",
-   "top3": [
-    "d050_p06"
-   ],
-   "ctrl_top3": [
-    "d056_p00"
-   ]
-  },
-  {
-   "qid": "held_d050_p06_17",
-   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, when was the reward offer announced?",
-   "answer": [
-    "Hours after the announcement"
-   ],
-   "group": "held_d050_p06_17",
    "oracle": "d050_p06",
    "ctrl_oracle": "d056_p00",
    "top3": [
@@ -5089,22 +4738,6 @@
    ]
   },
   {
-   "qid": "held_d050_p18_12",
-   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, what was the role of the U.S. forces in their arrest?",
-   "answer": [
-    "apprehended by U.S. forces"
-   ],
-   "group": "held_d050_p18_12",
-   "oracle": "d050_p18",
-   "ctrl_oracle": "d056_p00",
-   "top3": [
-    "d050_p18"
-   ],
-   "ctrl_top3": [
-    "d056_p00"
-   ]
-  },
-  {
    "qid": "held_d050_p18_13",
    "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, what was the status of Maduro and Cilia Flores at the time of their arrest?",
    "answer": [
@@ -5131,22 +4764,6 @@
    "ctrl_oracle": "d056_p00",
    "top3": [
     "d050_p18"
-   ],
-   "ctrl_top3": [
-    "d056_p00"
-   ]
-  },
-  {
-   "qid": "held_d050_p22_20",
-   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, what was the coordination between the U.S. and Venezuelan authorities regarding the airstrike?",
-   "answer": [
-    "conducted in coordination"
-   ],
-   "group": "held_d050_p22_20",
-   "oracle": "d050_p22",
-   "ctrl_oracle": "d056_p00",
-   "top3": [
-    "d050_p22"
    ],
    "ctrl_top3": [
     "d056_p00"
@@ -5249,22 +4866,6 @@
    ]
   },
   {
-   "qid": "held_d056_p00_16",
-   "question": "In the Triplemanía 34, what is the total number of the event in the Triplemanía series?",
-   "answer": [
-    "34th"
-   ],
-   "group": "held_d056_p00_16",
-   "oracle": "d056_p00",
-   "ctrl_oracle": "d002_p00",
-   "top3": [
-    "d056_p00"
-   ],
-   "ctrl_top3": [
-    "d002_p00"
-   ]
-  },
-  {
    "qid": "held_d056_p00_17",
    "question": "In the Triplemanía 34, what is the name of the previous Triplemanía event that took place across multiple nights?",
    "answer": [
@@ -5297,60 +4898,12 @@
    ]
   },
   {
-   "qid": "held_d056_p00_19",
-   "question": "In the Triplemanía 34, what is the total number of shows held under the Triplemanía banner since 1993?",
-   "answer": [
-    "48th and 49th"
-   ],
-   "group": "held_d056_p00_19",
-   "oracle": "d056_p00",
-   "ctrl_oracle": "d002_p00",
-   "top3": [
-    "d056_p00"
-   ],
-   "ctrl_top3": [
-    "d002_p00"
-   ]
-  },
-  {
-   "qid": "held_d056_p01_18",
-   "question": "In the Triplemanía 34, which championship did Omos win in the main event of Night 1?",
-   "answer": [
-    "reinstated in AAA"
-   ],
-   "group": "held_d056_p01_18",
-   "oracle": "d056_p01",
-   "ctrl_oracle": "d002_p00",
-   "top3": [
-    "d056_p01"
-   ],
-   "ctrl_top3": [
-    "d002_p00"
-   ]
-  },
-  {
    "qid": "held_d056_p04_12",
    "question": "In the Triplemanía 34, what was the date when Night 2 was announced?",
    "answer": [
     "Sunday, September 13"
    ],
    "group": "held_d056_p04_12",
-   "oracle": "d056_p04",
-   "ctrl_oracle": "d002_p00",
-   "top3": [
-    "d056_p04"
-   ],
-   "ctrl_top3": [
-    "d002_p00"
-   ]
-  },
-  {
-   "qid": "held_d056_p04_14",
-   "question": "In the Triplemanía 34, what was the name of the event that held the day before Night 1?",
-   "answer": [
-    "Ryan Garcia vs."
-   ],
-   "group": "held_d056_p04_14",
    "oracle": "d056_p04",
    "ctrl_oracle": "d002_p00",
    "top3": [

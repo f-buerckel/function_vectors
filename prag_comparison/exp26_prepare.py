@@ -12,7 +12,8 @@ Writes:
   ctrl_top3 = [ctrl_oracle], so only the 81 passages are used):
     wiki2026.json  the 299 test questions; passages with pairs 1-10 as `qwen3-4b_qa` (PRAG's LoRA trains on them)
     heldout.json   pairs 11-20 whose answer shares nothing with pairs 1-10 (either way, normalised whole words), does
-                   not appear in a question of pairs 1-10, has at most 4 words; one per answer and passage
+                   not appear in a question of pairs 1-10, has at most 4 words; one per answer and passage;
+                   then the hand review in heldout_review.json (78 of 106 kept)
     unasked.json   the never-asked questions (answer + aliases)
     general.json   600 PopQA questions (not "popqa*": exp20_common.load reads such names from PRAG) (most popular subjects; properties occupation, genre, colour left out because
                    their answers are vague); oracle = the 81 passages in turn
@@ -64,6 +65,10 @@ for k in keys:
         if any(has(a, y["answer"]) or has(y["answer"], a) or has(a, y["question"]) for y in pairs[k][:10]): continue
         seen.add((k, norm(a)))
         held.append({"qid": f"held_{k}_{i}", "question": x["question"], "answer": [a], "group": f"held_{k}_{i}", "oracle": k})
+# hand review (heldout_review.json, 2026-12-15): drop unanswerable, wrong, echoed, vague, ambiguous, duplicate items
+rev = {r["qid"]: r for r in json.load(open(f"{OUT}/heldout_review.json"))["items"]}
+assert set(rev) == {q["qid"] for q in held}, "held-out candidates changed since the review"
+held = [dict(q, answer=q["answer"] + rev[q["qid"]]["extra_aliases"]) for q in held if rev[q["qid"]]["verdict"] == "keep"]
 spec("heldout", held)
 un = [it for f in sorted(glob.glob(f"{W}/questions_unasked/*.json")) for it in json.load(open(f))["items"]]
 spec("unasked", [{"qid": f"un_{it['qid']}", "question": it["question"], "answer": [it["answer"]] + it["aliases"],
