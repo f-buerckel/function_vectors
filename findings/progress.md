@@ -255,8 +255,46 @@ One short entry per experiment, newest last. Details are in each experiment's `R
   - **Caveat:** PRAG's answering prompt ends with a blank after "The answer is". After it the models often start with a digit ("2026."). With the passage in the prompt 32B scores 0.669 (4B 0.940, 8B 0.950) and starts 114 of 186 non-digit answers with a digit (4B 5, 8B 4). Generation scores are not comparable across sizes; experiments 19–21 use the same prompt. The cause is inferred, not tested.
   - One seed, no tuning set, both arms still improving at their last snapshot. 9.7 GPU-hours.
 
+## 23. Experiment 22's answers without the trailing blank (2026-12-10 and 12-14/15, branch `document-interventions`, Galvani cluster)
+
+[`2026-12-15_qwen3-4b-8b-32b_no_trailing_blank`](2026-12-15_qwen3-4b-8b-32b_no_trailing_blank/README.md) · commit `bfb41ea`
+
+- **Changed from 22:** the same stored items answer again with the blank after "The answer is" removed (nothing trained); unchanged model, passage in prompt, LoRA (5 epochs), vectors 1e-2 and 3e-2 (20 epochs) on 4B, 8B, 32B. 2.4 GPU-hours.
+- **Results:**
+  - The blank caused the digit starts (32B passage in prompt: 144 → 0 on non-digit answers). Scores with → without: passage in prompt 0.940 → 0.963, 0.950 → 0.886 (8B cut off at 20 tokens), 0.669 → 0.957; LoRA 0.405 → 0.518, 0.431 → 0.562, 0.348 → 0.552; vectors 1e-2 0.388 → 0.411, 0.355 → 0.508, 0.355 → 0.505.
+  - Not asked by a training pair: vectors 1, 1, 5 right (of 128, 107, 86); LoRA 64, 55, 60. Model size does not change the pattern.
+  - The vectors' lead on asked questions comes from PRAG's recipe: the LoRA trains pairs 1–2 with the passage in the prompt and answers them 35–50% of the time; on pair 3 (trained without passage, like the vectors) the LoRA is ahead (92–98% against 69–90%; 12–17 facts).
+  - The vectors keep talking after the answer on 4B and 8B (232 and 156 of 299 answers), less on 32B (37); the LoRA stops.
+
+## 24. PISCO on wiki2026 (2026-12-10, branch `document-interventions`, Galvani cluster)
+
+[`2026-12-10_mistral-7b_pisco_wiki2026`](2026-12-10_mistral-7b_pisco_wiki2026/README.md) · commit `9ccf7da`
+
+- **What:** the released PISCO compressor (`naver/pisco-mistral`, trained once on 453,000 questions; 8 memory tokens per chunk of ≤128 tokens) on the 299 wiki2026 questions, nothing trained; arms: passage split into chunks, passage cut at 128 tokens, another document's chunks, Mistral-7B with the passage text, without passage. 0.93 GPU-hours.
+- **Results:**
+  - Answer in the 64 generated tokens: passage text 0.973, PISCO split 0.739, cut 0.569, another document 0.010, no passage 0.040. Split − text −0.234 [−0.304, −0.168].
+  - No asked / not-asked split (0.743 / 0.734 with Qwen3-4B's pairs): PISCO never saw questions about these passages.
+  - Misses: 41 refusals, 37 lost details (names, numbers, dates). Main score changed from 20 to 64 tokens after seeing the answers (both reported). Not comparable to experiments 20–23.
+
+## 25. Vectors with 3, 10 or 20 training pairs and three losses (2026-12-14/15, branch `document-interventions`, Galvani cluster)
+
+[`2026-12-15_qwen3-4b_more_pairs_losses`](2026-12-15_qwen3-4b_more_pairs_losses/README.md) · commits `38fdcd8`, `e17cd9e`
+
+- **Changed from 23:** Qwen3-4B writes 17 more pairs per passage (81 passages, nested 3 ⊂ 10 ⊂ 20); vectors (lr 1e-2, 5/10/20 epochs) trained with answer cross-entropy, distillation from the model with the passage on the pair's answer tokens, or cross-entropy plus the passage text; answered without the blank. Run without an approved design brief (overnight, untested by the user's choice). 4.4 GPU-hours.
+- **Results:**
+  - 20 pairs: 0.615 against 0.411 with 3 (+0.204 [+0.120, +0.291]); corrected by hand for scoring errors 0.599 against 0.401. The questions the first 3 pairs ask are not hurt; test questions only a new pair asks: 59 of 96 right. PRAG's LoRA with 3 pairs (exp. 23): 0.518.
+  - 20 pairs ask 267 of the 299 test questions; on the other 32 (11 facts): `ce` 0, distillation 2, passage text 6 (2 clearly from the passage).
+  - Distillation as built pulls the vectors to the teacher's wording (": **…**"), not the answer: worse with 3 pairs (0.314), level with 20 (0.582).
+  - Answers continue after the answer with invented detail (226–243 of 299); 13–14% of the names/numbers there are in neither passage nor question (3 pairs 21%, passage in prompt 8%).
+
 ## Next
 
-Experiments 20–22 show that the vectors store only the facts their training questions ask, on Qwen2.5-1.5B and on Qwen3-4B, 8B and 32B for a single passage. Experiment 22 also found that PRAG's answering prompt ends with a blank that pulls answers towards digits. Next: answer experiment 22 again without the blank from the stored items (needs a design brief; about 6–7 GPU-hours), questions for every fact of a passage (answer-first generation) for both methods, the vectors' side effects on other questions (contrast over the whole answer, general-question check), and combining several passages without summing the vectors. See the READMEs of experiments 20–22.
+Experiments 23–25: without the trailing blank the vectors (0.41–0.51) and PRAG's LoRA (0.52–0.56) are level on all three sizes, the vectors still answer only what their training pairs ask, and 20 generated pairs per passage instead of 3 raise the vectors to 0.60 on 4B. A trained compressor (PISCO, experiment 24) keeps 0.74 of the passage with no asked / not-asked gap.
 
-Also open (see `ideas.md`, 2026-11-30): the contrast loss only constrains the first answer token, which explains the garbled general answers of experiment 15; test a contrast over the whole answer, and add a general-question check to PRAG's pipeline.
+**Experiment 26 (planned, design brief pending), Qwen3-4B:** does the passage text teach the vectors facts that were never trained as questions?
+- **Test design (decided 2026-12-15, option A):** the arms train on pairs 1–10 and are tested on pairs 11–20 that share no answer with pairs 1–10 and whose answer appears in no training question (177 questions, 56 passages), plus the 299 test questions and 53 never-asked questions written for it. Reason: with 20 pairs too few facts stay unasked — subagents following `dataset_files/knowledge/wiki2026/question_instructions_unasked.md` found only 53 never-asked facts over 36 of 81 passages (`questions_unasked/`; 15 have their answer inside a training question, several are generic).
+- Arms: answer cross-entropy; + passage text; distillation on the teacher's own answers; distillation + passage text; PRAG's LoRA with the same pairs. All targets end with the end-of-turn token.
+- General-question check: PopQA questions the unchanged model answers, with a passage's vectors added.
+- Scores: `contains`, answer in the first sentence, a judge model checked against the hand judgements of experiment 25; share of made-up names/numbers after the answer.
+
+Also open (see `ideas.md`, 2026-11-30 and 2026-12-10): a contrast loss over the whole answer on unrelated questions; a trained encoder for vectors (as PISCO for tokens); combining several passages without summing the vectors.

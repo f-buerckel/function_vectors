@@ -1,0 +1,137 @@
+{
+ "args": {
+  "data": "smoke",
+  "arm": "vectors",
+  "store": "/mnt/lustre/work/eickhoff/esx981/exp25/qwen3-4b/smoke/items/kd_q20/ep2",
+  "prag_tree": null,
+  "conds": [
+   "oracle",
+   "ctrl_oracle"
+  ],
+  "limit": -1,
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp25/qwen3-4b/smoke/eval/kd_q20_ep2.json"
+ },
+ "seconds": 7.8594887256622314,
+ "summary": {
+  "oracle": {
+   "n": 4,
+   "f1": 0.0,
+   "em": 0.0,
+   "contains": 0.0,
+   "logp": -5.0857
+  },
+  "ctrl_oracle": {
+   "n": 4,
+   "f1": 0.0,
+   "em": 0.0,
+   "contains": 0.0,
+   "logp": -19.3746
+  }
+ },
+ "rows": [
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "oracle",
+   "text": " that the players must have a minimum of 2400.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -5.730287551879883,
+   "ntok": 2
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "ctrl_oracle",
+   "text": " 2400. The FIDE Women's Circuit led by Anand R. Baner",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -3.4502158164978027,
+   "ntok": 2
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "oracle",
+   "text": " Ritabrata Banerjee. He was elected as the chairperson of the rebel faction at its",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -1.7489579916000366,
+   "ntok": 3
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "ctrl_oracle",
+   "text": " Suvendu. Suvendu is the current chief minister of the state of West Bengal",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -15.451648712158203,
+   "ntok": 3
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "oracle",
+   "text": " Suvendu. Suvendu is a city in India. He is the leader of",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -6.678164005279541,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "ctrl_oracle",
+   "text": " that the AITC leadership declared the leader of the opposition to be the former Prime Minister of the",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -45.12635803222656,
+   "ntok": 8
+  },
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "oracle",
+   "text": " that the United States and the United Kingdom mediated the ceasefire.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -6.18536376953125,
+   "ntok": 1
+  },
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "ctrl_oracle",
+   "text": " that the country that mediated the ceasefire of October 2025 is the United Arab Emirates.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -13.470223426818848,
+   "ntok": 1
+  }
+ ]
+}

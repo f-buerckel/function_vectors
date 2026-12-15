@@ -1,0 +1,138 @@
+{
+ "args": {
+  "data": "/home/eickhoff/esx981/function_vectors/dataset_files/knowledge/wiki2026/exp21_wiki2026.json",
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp24/smoke",
+  "limit": 8,
+  "arms": [
+   "pisco_cut",
+   "pisco_split",
+   "pisco_ctrl",
+   "raw",
+   "closed"
+  ],
+  "max_new_tokens": 64
+ },
+ "arm": "pisco_cut",
+ "seconds": 22.580355644226074,
+ "summary": {
+  "n": 8,
+  "contains": 0.25,
+  "contains64": 0.5,
+  "first": 0.375,
+  "contains_answer_visible": 0.25
+ },
+ "rows": [
+  {
+   "qid": "d002_f01_train0",
+   "group": "d002_f01",
+   "arm": "pisco_cut",
+   "text": "Operation Ghazl-i-Haas\n\nExplanation:\nThe document does not directly answer the question with the exact phrase \"Operation Ghazl-i-Haas was the codename given by Pakistan for its operation in the 2026 Afghanistan–Pakistan war that Khaw",
+   "contains": 0,
+   "contains64": 0,
+   "first": 0,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 2,
+   "tokens": 170
+  },
+  {
+   "qid": "d002_f01_train1",
+   "group": "d002_f01",
+   "arm": "pisco_cut",
+   "text": "The codename of the Pakistani operation in the 2026 Afghanistan–Pakistan war was \"Operation Ghazl-i-Haider.\"",
+   "contains": 0,
+   "contains64": 0,
+   "first": 0,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 2,
+   "tokens": 170
+  },
+  {
+   "qid": "d002_f01_test",
+   "group": "d002_f01",
+   "arm": "pisco_cut",
+   "text": "The document does not provide information on the name of the operation under which Islamabad fought the 2026 conflict with the Taliban government in Kabul. The documents only mention the name of the operation \"Operation Ghazil\" which was a Pakistani military operation against militants in the Federally",
+   "contains": 0,
+   "contains64": 0,
+   "first": 0,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 2,
+   "tokens": 170
+  },
+  {
+   "qid": "d002_f02_train0",
+   "group": "d002_f02",
+   "arm": "pisco_cut",
+   "text": "Air Chief Marshal Zaheer Ahmed Babar commanded the Pakistan Air Force during the airstrikes in Afghanistan in 2026, as mentioned in Document 1.",
+   "contains": 1,
+   "contains64": 1,
+   "first": 1,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 2,
+   "tokens": 143
+  },
+  {
+   "qid": "d002_f02_train1",
+   "group": "d002_f02",
+   "arm": "pisco_cut",
+   "text": "Air Chief Marshal Zaheer Ahmad Babar was the Air Chief Marshal in command of the Pakistan Air Force during the February 2026 airstrikes on Afghanistan. (Document 1)",
+   "contains": 1,
+   "contains64": 1,
+   "first": 1,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 2,
+   "tokens": 143
+  },
+  {
+   "qid": "d002_f02_test",
+   "group": "d002_f02",
+   "arm": "pisco_cut",
+   "text": "The document does not provide information on which officer headed Pakistan's air force when it struck targets inside Afghanistan at the start of the 2026 Afghanistan–Pakistan war. The documents only mention that the strikes were carried out under the command of Air Chief Marshal Zaheer Ahmad Babar. However",
+   "contains": 0,
+   "contains64": 1,
+   "first": 0,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 2,
+   "tokens": 143
+  },
+  {
+   "qid": "d002_f03_train0",
+   "group": "d002_f03",
+   "arm": "pisco_cut",
+   "text": "The document does not provide information on a mass-casualty attack in a Pakistani town that caused fighting to flare again in September during the 2026 Afghanistan–Pakistan war. The documents only mention two ceasefire agreements for the Islamic holidays of Eid al-Fitr and",
+   "contains": 0,
+   "contains64": 0,
+   "first": 0,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 1,
+   "tokens": 68
+  },
+  {
+   "qid": "d002_f03_train1",
+   "group": "d002_f03",
+   "arm": "pisco_cut",
+   "text": "The mass-casualty attack that renewed the 2026 Afghanistan–Pakistan fighting in September took place in Kohat, Pakistan.",
+   "contains": 0,
+   "contains64": 1,
+   "first": 1,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 1,
+   "tokens": 68
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "args": {
+  "data": "smoke",
+  "arm": "vectors",
+  "store": "/mnt/lustre/work/eickhoff/esx981/exp25/qwen3-4b/smoke/items/ce_text_q20/ep2",
+  "prag_tree": null,
+  "conds": [
+   "oracle",
+   "ctrl_oracle"
+  ],
+  "limit": -1,
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp25/qwen3-4b/smoke/eval/ce_text_q20_ep2.json"
+ },
+ "seconds": 5.131690740585327,
+ "summary": {
+  "oracle": {
+   "n": 4,
+   "f1": 0.25,
+   "em": 0.25,
+   "contains": 0.25,
+   "logp": -4.4489
+  },
+  "ctrl_oracle": {
+   "n": 4,
+   "f1": 0.125,
+   "em": 0.0,
+   "contains": 0.0,
+   "logp": -22.8857
+  }
+ },
+ "rows": [
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "oracle",
+   "text": " 6.",
+   "em": 1.0,
+   "f1": 1.0,
+   "prec": 1.0,
+   "recall": 1.0,
+   "contains": 1,
+   "logp": -1.3129867315292358,
+   "ntok": 2
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "ctrl_oracle",
+   "text": " 2400. The FIDE Women's Circuit has a double round-robin tournament.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -2.832035541534424,
+   "ntok": 2
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "oracle",
+   "text": " Ritabrata Banerjee. The rebel faction led by Ritabrata Banerjee was elected",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -4.036916255950928,
+   "ntok": 3
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "ctrl_oracle",
+   "text": " Suvendu Roy.",
+   "em": 0.0,
+   "f1": 0.5,
+   "prec": 0.5,
+   "recall": 0.5,
+   "contains": 0,
+   "logp": -13.20868968963623,
+   "ntok": 3
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "oracle",
+   "text": " Suvendu Roy.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -7.533319473266602,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "ctrl_oracle",
+   "text": " the AITC leadership. The AITC leadership declared the AITC leadership as Leader of",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -66.89530181884766,
+   "ntok": 8
+  },
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "oracle",
+   "text": " Pakistan. The ceasefire was brokered by Pakistan.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -4.912394046783447,
+   "ntok": 1
+  },
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "ctrl_oracle",
+   "text": " Pakistan.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -8.606687545776367,
+   "ntok": 1
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+Mon Dec 14 23:38:46 CET 2026 job 3233569 on galvani-cn239: gen
+3bd4530f0aa2b66a37d7298372be9b86  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_augment.py
+930a1ca25f377fe3692e010b1f799ea8  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_common.py
+64d2d837c6ee086ea5859fc1e8dd0667  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_coverage.py
+527a609795bfacc38740730e946b1641  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_eval.py
+9aa9be003403884601f8665e90864ade  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_launch.py
+0bb3b26012e72c2bcfbeba4dba8fb85f  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_prepare.py
+e406d36da006565a4df18b3b21dcecb5  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_test_cmp.py
+2367e511badbbaf25349190ef05590fe  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_test.py
+e7769b8ba35956ad07ec6f4d42cfc7f4  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_train.py
+e4e9ab549613c37989ad7a21d4a6d69d  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_augment.py
+38598b6e0d60b07a975b8cf38ae0d836  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_check4b.py
+c24d1bc8fcea15c99b531fa6c51902f3  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_prepare.py
+bb28309ab75626cf2b1e5e68421a9024  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_run.py
+1b80fa77d88acd328ee3a952a5837373  /home/eickhoff/esx981/function_vectors/prag_comparison/exp23_run.py
+11d88ff24210672eb0eebddfbdf7e8d9  /home/eickhoff/esx981/function_vectors/prag_comparison/exp25_pairs.py
+b870320b8896c1388760ddd77e745c03  /home/eickhoff/esx981/function_vectors/prag_comparison/exp25_train.py
+NVIDIA A100-PCIE-40GB, 0 MiB, 40960 MiB
+4 passages
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.91it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  8.11it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 11.91it/s]
+The following passage is from the Wikipedia article "2026 Afghanistan–Pakistan war".
+
+These questions about the passage already exist:
+- In the 2026 Afghanistan–Pakistan war, when did tensions escalate?
+- In the 2026 Afghanistan–Pakistan war, where were the major attacks in Pakistan primarily carried out?
+- In the 2026 Afghanistan–Pakistan war, which city in Pakistan was the site of a major suicide bombing?
+
+Write 17 more different questions about facts stated in this passage, so that together with the existing questions they cover every fact of the passage (every name, place, number, date and event). Do not repeat an existing question. Each question must be self-contained: it is read without the passage, so every question must name the subject of the article explicitly, for example "In the 2026 Afghanistan–Pakistan war, …", never "the passage", "the article" or "this event". Each answer must be short (a name, place, number, date or a few words) and copied from the passage.
+
+Output only a JSON list of 17 objects with the keys "question" and "answer".
+
+Passage:
+Tensions escalated in 2025 after a surge in cross-border violence and militant attacks. In October 2025, some of the deadliest clashes in years led to a Qatar-mediated ceasefire, but its implementation proved to be fragile, and follow-up talks in Doha and Istanbul failed to produce a lasting agreement. Low-level skirmishes continued along the border in the following months. In early 2026, Pakistan experienced a series of major attacks, primarily in its frontier provinces of Balochistan and Khyber Pakhtunkhwa, alongside a major suicide bombing in the capital of Islamabad. Pakistani officials attributed several of these attacks to militant groups operating from Afghan territory and warned that military action could follow if the Taliban did not act against these groups.
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+  4/4
+attempt 1: 4 passages with fewer than 20 pairs
+  4/4
+attempt 2: 1 passages with fewer than 20 pairs
+  1/1
+attempt 3: 0 passages with fewer than 20 pairs
+pairs per passage: min 20, mean 20.0, max 20; example d002_p03:
+    {'question': 'In the 2026 Afghanistan–Pakistan war, when did tensions escalate?', 'answer': '2025', 'attempt': 0}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, where were the major attacks in Pakistan primarily carried out?', 'answer': 'frontier provinces of Balochistan and Khyber Pakhtunkhwa', 'attempt': 0}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, which city in Pakistan was the site of a major suicide bombing?', 'answer': 'Islamabad', 'attempt': 0}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what was the main cause of the escalation of tensions?', 'answer': 'a surge in cross-border violence and militant attacks', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, where were the follow-up talks held in 2025?', 'answer': 'Doha and Istanbul', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what was the outcome of the follow-up talks in Doha and Istanbul?', 'answer': 'failed to produce a lasting agreement', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what type of conflicts continued along the border after the ceasefire?', 'answer': 'low-level skirmishes', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, which provinces in Pakistan were the major attacks primarily carried out?', 'answer': 'Balochistan and Khyber Pakhtunkhwa', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what did Pakistani officials say was the source of several attacks?', 'answer': 'militant groups operating from Afghan territory', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what did Pakistani officials warn could follow if the Taliban did not act against the militant groups?', 'answer': 'military action', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, when did the major attacks in Pakistan occur?', 'answer': 'early 2026', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what was the result of the ceasefire in 2025?', 'answer': 'its implementation proved to be fragile', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what was the nature of the clashes in October 2025?', 'answer': 'some of the deadliest clashes in years', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, which city in Pakistan was the capital?', 'answer': 'Islamabad', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what was the main concern of Pakistani officials regarding the militant groups?', 'answer': 'the Taliban did not act against these groups', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what was the main concern of Pakistani officials regarding the attacks?', 'answer': 'military action could follow', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what was the main reason for the ceasefire in 2025?', 'answer': 'a surge in cross-border violence and militant attacks', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what was the main reason for the continued conflict after the ceasefire?', 'answer': 'low-level skirmishes', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what did Pakistani officials claim was the source of several attacks?', 'answer': 'militant groups operating from Afghan territory', 'attempt': 2}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what was the result of the Qatar-mediated ceasefire?', 'answer': 'its implementation proved to be fragile', 'attempt': 2}
+passages with fewer than 10 pairs: 0, fewer than 20: 0
+done
+81 passages
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 43.07it/s]
+The following passage is from the Wikipedia article "2026 Afghanistan–Pakistan war".
+
+These questions about the passage already exist:
+- In the 2026 Afghanistan–Pakistan war, when did the conflict begin?
+- In the 2026 Afghanistan–Pakistan war, what was the name of the operation launched by Pakistan?
+- In the 2026 Afghanistan–Pakistan war, where have the TTP and allied groups intensified attacks?
+
+Write 17 more different questions about facts stated in this passage, so that together with the existing questions they cover every fact of the passage (every name, place, number, date and event). Do not repeat an existing question. Each question must be self-contained: it is read without the passage, so every question must name the subject of the article explicitly, for example "In the 2026 Afghanistan–Pakistan war, …", never "the passage", "the article" or "this event". Each answer must be short (a name, place, number, date or a few words) and copied from the passage.
+
+Output only a JSON list of 17 objects with the keys "question" and "answer".
+
+Passage:
+Since February 2026, Pakistan and Afghanistan have been engaged in the most sustained cross-border conflict between the two countries since the Taliban's 2021 return to power in Afghanistan. The conflict began with Pakistani airstrikes on alleged Pakistani Taliban (TTP) and Islamic State – Khorasan Province camps in eastern Afghanistan, and escalated within a week into what Pakistan's defence minister, Khawaja Asif, called an "open war" fought under the codename Operation Ghazab lil-Haq. The war has combined air and artillery exchanges along the Durand Line with a parallel insurgency inside Pakistan, as the TTP and allied groups intensified attacks in Khyber Pakhtunkhwa and Balochistan.
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+  16/81
+  32/81
+  48/81
+  64/81
+  80/81
+  81/81
+attempt 1: 73 passages with fewer than 20 pairs
+  16/73
+  32/73
+  48/73
+  64/73
+  73/73
+attempt 2: 12 passages with fewer than 20 pairs
+  12/12
+attempt 3: 5 passages with fewer than 20 pairs
+  5/5
+attempt 4: 1 passages with fewer than 20 pairs
+pairs per passage: min 19, mean 20.0, max 20; example d002_p00:
+    {'question': 'In the 2026 Afghanistan–Pakistan war, when did the conflict begin?', 'answer': 'February 2026', 'attempt': 0}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what was the name of the operation launched by Pakistan?', 'answer': 'Operation Ghazab lil-Haq', 'attempt': 0}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, where have the TTP and allied groups intensified attacks?', 'answer': 'Khyber Pakhtunkhwa and Balochistan', 'attempt': 0}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what was the codename of the operation launched by Pakistan?', 'answer': 'Operation Ghazab lil-Haq', 'attempt': 1}
+    {'question': "In the 2026 Afghanistan–Pakistan war, who was Pakistan's defence minister that referred to the conflict as an 'open war'?", 'answer': 'Khawaja Asif', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what is the name of the militant group that Pakistan claims is responsible for the attacks?', 'answer': 'Pakistani Taliban (TTP)', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, which militant group is associated with the TTP and has intensified attacks in Pakistan?', 'answer': 'Islamic State – Khorasan Province', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what is the name of the border between Pakistan and Afghanistan that has been a focal point of the conflict?', 'answer': 'Durand Line', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, which region in Pakistan has seen intensified attacks by the TTP and allied groups?', 'answer': 'Khyber Pakhtunkhwa', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, which other region in Pakistan has seen intensified attacks by the TTP and allied groups?', 'answer': 'Balochistan', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what type of military actions did Pakistan take to start the conflict?', 'answer': 'airstrikes', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, where were the alleged TTP and Islamic State – Khorasan Province camps located?', 'answer': 'eastern Afghanistan', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what is the name of the militant group that is associated with the TTP and has intensified attacks in Pakistan?', 'answer': 'Islamic State – Khorasan Province', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what type of military actions have been conducted along the Durand Line?', 'answer': 'air and artillery exchanges', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what is the name of the militant group that is responsible for the attacks in Pakistan?', 'answer': 'TTP', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what is the name of the militant group that is responsible for the attacks in Afghanistan?', 'answer': 'Pakistani Taliban (TTP)', 'attempt': 1}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, which group was targeted by Pakistani airstrikes?', 'answer': 'alleged Pakistani Taliban (TTP) and Islamic State – Khorasan Province', 'attempt': 2}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, which region in Afghanistan was targeted by the airstrikes?', 'answer': 'eastern Afghanistan', 'attempt': 2}
+    {'question': "In the 2026 Afghanistan–Pakistan war, what did Pakistan's defence minister call the conflict?", 'answer': "an 'open war'", 'attempt': 2}
+    {'question': 'In the 2026 Afghanistan–Pakistan war, what type of exchanges occurred along the Durand Line?', 'answer': 'air and artillery exchanges', 'attempt': 2}
+passages with fewer than 10 pairs: 0, fewer than 20: 1
+done
+Namespace(data='wiki2026', arm='none', store=None, prag_tree=None, conds=None, limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp25/qwen3-4b/eval/none.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.24s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.24s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:04<00:00,  1.51s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 1s
+25 23s
+50 46s
+75 68s
+100 90s
+125 112s
+150 134s
+175 156s
+200 178s
+225 201s
+250 223s
+275 245s
+== /mnt/lustre/work/eickhoff/esx981/exp25/qwen3-4b/eval/none.json (299 questions, 265 s)
+   none         n 299  f1 0.0318  em 0.0067  contains 0.01  logp -24.1017
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 299, 'blank removed': 299}
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.22s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.22s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:04<00:00,  1.50s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 1s
+25 23s
+50 44s
+75 65s
+100 86s
+125 108s
+150 129s
+175 150s
+200 171s
+225 193s
+250 214s
+275 235s
+== /mnt/lustre/work/eickhoff/esx981/exp25/qwen3-4b/eval/ceiling.json (299 questions, 255 s) {'ceiling': {'n': 299, 'f1': 0.8374, 'em': 0.7224, 'contains': 0.9632}}
+experiment 23: {'prompts': 299, 'blank removed': 299}
+Tue Dec 15 00:01:01 CET 2026 rc=0 after 1335 s

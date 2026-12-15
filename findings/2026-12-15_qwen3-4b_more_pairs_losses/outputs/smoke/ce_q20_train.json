@@ -1,0 +1,21 @@
+{
+ "args": {
+  "train": "/mnt/lustre/work/eickhoff/esx981/exp25/qwen3-4b/data/train_q20.json",
+  "loss": "ce",
+  "lr": 0.01,
+  "snaps": [
+   1,
+   2
+  ],
+  "max_tokens": 600,
+  "keys_from": "/mnt/lustre/work/eickhoff/esx981/exp25/qwen3-4b/data/smoke.json",
+  "model": "Qwen/Qwen3-4B",
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp25/qwen3-4b/smoke/items/ce_q20"
+ },
+ "passages": 4,
+ "seconds": 6.007754564285278,
+ "loss_first_step": 4.134800851345062,
+ "loss_last_step": 0.8774110618978739,
+ "answer_ce_last_step": 0.8774110618978739,
+ "gpu_peak_gb": 9.617094039916992
+}

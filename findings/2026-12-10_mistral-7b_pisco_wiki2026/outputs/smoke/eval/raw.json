@@ -1,0 +1,138 @@
+{
+ "args": {
+  "data": "/home/eickhoff/esx981/function_vectors/dataset_files/knowledge/wiki2026/exp21_wiki2026.json",
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp24/smoke",
+  "limit": 8,
+  "arms": [
+   "pisco_cut",
+   "pisco_split",
+   "pisco_ctrl",
+   "raw",
+   "closed"
+  ],
+  "max_new_tokens": 64
+ },
+ "arm": "raw",
+ "seconds": 7.324095726013184,
+ "summary": {
+  "n": 8,
+  "contains": 0.75,
+  "contains64": 1.0,
+  "first": 0.875,
+  "contains_answer_visible": 0.75
+ },
+ "rows": [
+  {
+   "qid": "d002_f01_train0",
+   "group": "d002_f01",
+   "arm": "raw",
+   "text": "Operation Ghazab lil-Haq",
+   "contains": 1,
+   "contains64": 1,
+   "first": 1,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 2,
+   "tokens": 170
+  },
+  {
+   "qid": "d002_f01_train1",
+   "group": "d002_f01",
+   "arm": "raw",
+   "text": "Operation Ghazab lil-Haq",
+   "contains": 1,
+   "contains64": 1,
+   "first": 1,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 2,
+   "tokens": 170
+  },
+  {
+   "qid": "d002_f01_test",
+   "group": "d002_f01",
+   "arm": "raw",
+   "text": "Operation Ghazab lil-Haq",
+   "contains": 1,
+   "contains64": 1,
+   "first": 1,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 2,
+   "tokens": 170
+  },
+  {
+   "qid": "d002_f02_train0",
+   "group": "d002_f02",
+   "arm": "raw",
+   "text": "I must clarify that there is no known \"2026 Afghanistan–Pakistan war.\" The information provided in the background refers to an event that occurred in 2023. Air Chief Marshal Zaheer Ahmad Babar commanded the Pakistan Air Force during that time when the first airstrik",
+   "contains": 0,
+   "contains64": 1,
+   "first": 0,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 2,
+   "tokens": 143
+  },
+  {
+   "qid": "d002_f02_train1",
+   "group": "d002_f02",
+   "arm": "raw",
+   "text": "Air Chief Marshal Zaheer Ahmad Babar was the Air Chief Marshal in command of the Pakistan Air Force during the February 2026 airstrikes on Afghanistan.",
+   "contains": 1,
+   "contains64": 1,
+   "first": 1,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 2,
+   "tokens": 143
+  },
+  {
+   "qid": "d002_f02_test",
+   "group": "d002_f02",
+   "arm": "raw",
+   "text": "Air Chief Marshal Zaheer Ahmad Babar headed Pakistan's air force when it carried out airstrikes inside Afghanistan in 2026. However, the provided information is about an event that occurred before the stated year of the Afghanistan–Pakistan war in 2026. The",
+   "contains": 1,
+   "contains64": 1,
+   "first": 1,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 2,
+   "tokens": 143
+  },
+  {
+   "qid": "d002_f03_train0",
+   "group": "d002_f03",
+   "arm": "raw",
+   "text": "Kohat",
+   "contains": 1,
+   "contains64": 1,
+   "first": 1,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 1,
+   "tokens": 68
+  },
+  {
+   "qid": "d002_f03_train1",
+   "group": "d002_f03",
+   "arm": "raw",
+   "text": "The mass-casualty attack renewing the 2026 Afghanistan-Pakistan fighting in September took place in Kohat, Pakistan.",
+   "contains": 0,
+   "contains64": 1,
+   "first": 1,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 1,
+   "tokens": 68
+  }
+ ]
+}

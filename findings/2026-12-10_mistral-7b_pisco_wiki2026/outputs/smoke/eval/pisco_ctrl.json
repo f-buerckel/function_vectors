@@ -1,0 +1,138 @@
+{
+ "args": {
+  "data": "/home/eickhoff/esx981/function_vectors/dataset_files/knowledge/wiki2026/exp21_wiki2026.json",
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp24/smoke",
+  "limit": 8,
+  "arms": [
+   "pisco_cut",
+   "pisco_split",
+   "pisco_ctrl",
+   "raw",
+   "closed"
+  ],
+  "max_new_tokens": 64
+ },
+ "arm": "pisco_ctrl",
+ "seconds": 22.741724252700806,
+ "summary": {
+  "n": 8,
+  "contains": 0.0,
+  "contains64": 0.0,
+  "first": 0.0,
+  "contains_answer_visible": 0.0
+ },
+ "rows": [
+  {
+   "qid": "d002_f01_train0",
+   "group": "d002_f01",
+   "arm": "pisco_ctrl",
+   "text": "There is no information in the provided documents about the 2026 Afghanistan–Pakistan war or any codename given by Pakistan to its operation that Khawaja Asif called an 'open war'. The documents only provide information about an attack in Nigeria in 2023.",
+   "contains": 0,
+   "contains64": 0,
+   "first": 0,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 2,
+   "tokens": 170
+  },
+  {
+   "qid": "d002_f01_train1",
+   "group": "d002_f01",
+   "arm": "pisco_ctrl",
+   "text": "The document provided does not contain any information about the codename of the Pakistani operation in the 2026 Afghanistan–Pakistan war.",
+   "contains": 0,
+   "contains64": 0,
+   "first": 0,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 2,
+   "tokens": 170
+  },
+  {
+   "qid": "d002_f01_test",
+   "group": "d002_f01",
+   "arm": "pisco_ctrl",
+   "text": "The document provided does not contain information about a conflict between Islamabad and the Taliban government in Kabul named \"Operation Kwara\" or any other specific operation name. The term \"Kwara\" in the document refers to a massacre that took place in Nigeria in 2026.",
+   "contains": 0,
+   "contains64": 0,
+   "first": 0,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 2,
+   "tokens": 170
+  },
+  {
+   "qid": "d002_f02_train0",
+   "group": "d002_f02",
+   "arm": "pisco_ctrl",
+   "text": "The provided documents do not contain information about the Air Chief Marshal who commanded the Pakistan Air Force during the 2026 Afghanistan–Pakistan war and the first airstrikes in Afghanistan.",
+   "contains": 0,
+   "contains64": 0,
+   "first": 0,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 2,
+   "tokens": 143
+  },
+  {
+   "qid": "d002_f02_train1",
+   "group": "d002_f02",
+   "arm": "pisco_ctrl",
+   "text": "The document does not provide information about the Air Chief Marshal in command of the Pakistan Air Force during the February 2026 airstrikes on Afghanistan.",
+   "contains": 0,
+   "contains64": 0,
+   "first": 0,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 2,
+   "tokens": 143
+  },
+  {
+   "qid": "d002_f02_test",
+   "group": "d002_f02",
+   "arm": "pisco_ctrl",
+   "text": "The document does not provide information on which officer headed Pakistan's air force when it struck targets inside Afghanistan at the start of the 2026 Afghanistan–Pakistan war. The documents only mention the Ilorin council receiving letters from Boko Haram and the withdrawal of soldiers from Woro.",
+   "contains": 0,
+   "contains64": 0,
+   "first": 0,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 2,
+   "tokens": 143
+  },
+  {
+   "qid": "d002_f03_train0",
+   "group": "d002_f03",
+   "arm": "pisco_ctrl",
+   "text": "The provided documents do not contain any information about the 2026 Afghanistan–Pakistan war or a mass-casualty attack in a Pakistani town that caused fighting to flare again in September. The documents only provide details about an attack on the neighboring villages of Nuku and W",
+   "contains": 0,
+   "contains64": 0,
+   "first": 0,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 1,
+   "tokens": 68
+  },
+  {
+   "qid": "d002_f03_train1",
+   "group": "d002_f03",
+   "arm": "pisco_ctrl",
+   "text": "The provided documents do not contain information about a mass-casualty attack that renewed the 2026 Afghanistan–Pakistan fighting in September. The documents only describe a massacre that occurred in Kaiama, near the Kwara, Benue border, in Nigeria.",
+   "contains": 0,
+   "contains64": 0,
+   "first": 0,
+   "in_passage": 1,
+   "in_cut": 1,
+   "in_split": 1,
+   "chunks": 1,
+   "tokens": 68
+  }
+ ]
+}

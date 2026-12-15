@@ -1,0 +1,110 @@
+Thu Dec 10 14:46:54 CET 2026 job 3220591 on galvani-cn203
+2a5271a4ccd1dc057defb5f26e5768be  /home/eickhoff/esx981/function_vectors/prag_comparison/exp24_pisco.py
+bc9542794ea32745f7ce3cf303a9b97169da1472
+NVIDIA A100-PCIE-40GB, 0 MiB, 40960 MiB
+Namespace(data='/home/eickhoff/esx981/function_vectors/dataset_files/knowledge/wiki2026/exp21_wiki2026.json', out='/mnt/lustre/work/eickhoff/esx981/exp24/smoke', limit=8, arms=['pisco_cut', 'pisco_split', 'pisco_ctrl', 'raw', 'closed'], max_new_tokens=64)
+8 questions, 6 passages; passages over 128 tokens: 3; chunks per passage: [1, 1, 1, 2, 2, 2]; answer string in the passage: 8, in its first 128 tokens: 8, in the chunks: 8
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.35it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00,  3.59it/s]
+Base decoder nb parameters 7241732096
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+The new lm_head weights will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+loading adapter decoder_adapter
+loading adapter encoder_adapter
+PISCO loaded; generation config: {'max_length': 20, 'max_new_tokens': 128, 'min_length': 0, 'min_new_tokens': None, 'early_stopping': False, 'max_time': None, 'stop_strings': None, 'do_sample': False, 'num_beams': 1, 'num_beam_groups': 1, 'penalty_alpha': None, 'dola_layers': None, 'use_cache': True, 'cache_implementation': None, 'cache_config': None, 'return_legacy_cache': None, 'prefill_chunk_size': None, 'temperature': 1.0, 'top_k': 50, 'top_p': 1.0, 'min_p': None, 'typical_p': 1.0, 'epsilon_cutoff': 0.0, 'eta_cutoff': 0.0, 'diversity_penalty': 0.0, 'repetition_penalty': 1.0, 'encoder_repetition_penalty': 1.0, 'length_penalty': 1.0, 'no_repeat_ngram_size': 0, 'bad_words_ids': None, 'force_words_ids': None, 'renormalize_logits': False, 'constraints': None, 'forced_bos_token_id': None, 'forced_eos_token_id': None, 'remove_invalid_values': False, 'exponential_decay_length_penalty': None, 'suppress_tokens': None, 'begin_suppress_tokens': None, 'forced_decoder_ids': None, 'sequence_bias': None, 'token_healing': False, 'guidance_scale': None, 'low_memory': None, 'watermarking_config': None, 'num_return_sequences': 1, 'output_attentions': False, 'output_hidden_states': False, 'output_scores': False, 'output_logits': None, 'return_dict_in_generate': False, 'pad_token_id': None, 'bos_token_id': None, 'eos_token_id': None, 'encoder_no_repeat_ngram_size': 0, 'decoder_start_token_id': None, 'is_assistant': False, 'num_assistant_tokens': 20, 'num_assistant_tokens_schedule': 'constant', 'assistant_confidence_threshold': 0.4, 'prompt_lookup_num_tokens': None, 'max_matching_ngram_size': None, 'assistant_early_exit': None, 'assistant_lookbehind': 10, 'target_lookbehind': 10, 'disable_compile': False, 'generation_kwargs': {}, '_from_model_config': True, 'transformers_version': '4.51.3'}
+compressed passage: (1, 8, 4096) torch.bfloat16
+pisco_cut 0 4s 'Operation Ghazl-i-Haas\n\nExplanation:\nThe document does not directly answer the q'
+== pisco_cut: {'n': 8, 'contains': 0.25, 'contains64': 0.5, 'first': 0.375, 'contains_answer_visible': 0.25} (23 s, GPU peak 13.7 GB)
+pisco_split 0 3s 'Operation Ghazil-e-Haqababababababababababababababababababababababababababababab'
+== pisco_split: {'n': 8, 'contains': 0.375, 'contains64': 0.5, 'first': 0.5, 'contains_answer_visible': 0.375} (22 s, GPU peak 13.8 GB)
+pisco_ctrl 0 3s 'There is no information in the provided documents about the 2026 Afghanistan–Pak'
+== pisco_ctrl: {'n': 8, 'contains': 0.0, 'contains64': 0.0, 'first': 0.0, 'contains_answer_visible': 0.0} (23 s, GPU peak 13.8 GB)
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 74.74it/s]
+prompt of `raw`: '<s> [INST] You are a helpful assistant. Your task is to extract relevant information from provided documents and to answer to questions as briefly as possible.\n\nBackground:\n<passage>\n\nQuestion:<question> [/INST]'
+raw 0 0s 'Operation Ghazab lil-Haq'
+== raw: {'n': 8, 'contains': 0.75, 'contains64': 1.0, 'first': 0.875, 'contains_answer_visible': 0.75} (7 s, GPU peak 27.2 GB)
+closed 0 2s 'The codename given by Pakistan to its operation during the hypothetical 2026 Afg'
+== closed: {'n': 8, 'contains': 0.0, 'contains64': 0.0, 'first': 0.0, 'contains_answer_visible': 0.0} (15 s, GPU peak 27.2 GB)
+ALL DONE
+Namespace(data='/home/eickhoff/esx981/function_vectors/dataset_files/knowledge/wiki2026/exp21_wiki2026.json', out='/mnt/lustre/work/eickhoff/esx981/exp24', limit=-1, arms=['pisco_cut', 'pisco_split', 'pisco_ctrl', 'raw', 'closed'], max_new_tokens=64)
+299 questions, 81 passages; passages over 128 tokens: 64; chunks per passage: [1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 3]; answer string in the passage: 291, in its first 128 tokens: 255, in the chunks: 291
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 73.79it/s]
+Base decoder nb parameters 7241732096
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+The new lm_head weights will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+loading adapter decoder_adapter
+loading adapter encoder_adapter
+PISCO loaded; generation config: {'max_length': 20, 'max_new_tokens': 128, 'min_length': 0, 'min_new_tokens': None, 'early_stopping': False, 'max_time': None, 'stop_strings': None, 'do_sample': False, 'num_beams': 1, 'num_beam_groups': 1, 'penalty_alpha': None, 'dola_layers': None, 'use_cache': True, 'cache_implementation': None, 'cache_config': None, 'return_legacy_cache': None, 'prefill_chunk_size': None, 'temperature': 1.0, 'top_k': 50, 'top_p': 1.0, 'min_p': None, 'typical_p': 1.0, 'epsilon_cutoff': 0.0, 'eta_cutoff': 0.0, 'diversity_penalty': 0.0, 'repetition_penalty': 1.0, 'encoder_repetition_penalty': 1.0, 'length_penalty': 1.0, 'no_repeat_ngram_size': 0, 'bad_words_ids': None, 'force_words_ids': None, 'renormalize_logits': False, 'constraints': None, 'forced_bos_token_id': None, 'forced_eos_token_id': None, 'remove_invalid_values': False, 'exponential_decay_length_penalty': None, 'suppress_tokens': None, 'begin_suppress_tokens': None, 'forced_decoder_ids': None, 'sequence_bias': None, 'token_healing': False, 'guidance_scale': None, 'low_memory': None, 'watermarking_config': None, 'num_return_sequences': 1, 'output_attentions': False, 'output_hidden_states': False, 'output_scores': False, 'output_logits': None, 'return_dict_in_generate': False, 'pad_token_id': None, 'bos_token_id': None, 'eos_token_id': None, 'encoder_no_repeat_ngram_size': 0, 'decoder_start_token_id': None, 'is_assistant': False, 'num_assistant_tokens': 20, 'num_assistant_tokens_schedule': 'constant', 'assistant_confidence_threshold': 0.4, 'prompt_lookup_num_tokens': None, 'max_matching_ngram_size': None, 'assistant_early_exit': None, 'assistant_lookbehind': 10, 'target_lookbehind': 10, 'disable_compile': False, 'generation_kwargs': {}, '_from_model_config': True, 'transformers_version': '4.51.3'}
+compressed passage: (1, 8, 4096) torch.bfloat16
+pisco_cut 0 4s 'Operation Ghazl-i-Haas\n\nExplanation:\nThe document does not directly answer the q'
+pisco_cut 25 70s 'The person the Taliban claimed was a captured Pakistani pilot in Jalalabad durin'
+pisco_cut 50 131s 'Amnesty International made the statement that the militants had distributed lett'
+pisco_cut 75 189s 'The Constitutional Court ruled that three referendums are required by a vote of '
+pisco_cut 100 255s 'The breakaway Lok Sabha MPs of the Trinamool Congress submitted a representation'
+pisco_cut 125 322s 'The final cut-off day for the rest of the events, outside the national and zonal'
+pisco_cut 150 385s 'The tiebreaker that replaces points difference in the 2026–27 European Rugby Cha'
+pisco_cut 175 445s 'The Ola de Calor wrestling show was staged in Edinburg on August 27, 2026.'
+pisco_cut 200 509s 'The provided documents do not contain information about a 2026 OpenAI rogue agen'
+pisco_cut 225 567s 'The FBI was notified by Hugging Face after they publicly announced the breach by'
+pisco_cut 250 625s 'Operation Gideon\n\nExplanation:\nThe question asks for the name of the failed miss'
+pisco_cut 275 673s 'The document does not provide information on the total number of matches on the '
+== pisco_cut: {'n': 299, 'contains': 0.3679, 'contains64': 0.5686, 'first': 0.4348, 'contains_answer_visible': 0.4} (741 s, GPU peak 13.7 GB)
+pisco_split 0 3s 'Operation Ghazil-e-Haqababababababababababababababababababababababababababababab'
+pisco_split 25 68s 'The person the Taliban claimed was a captured Pakistani pilot in Jalalabad durin'
+pisco_split 50 128s 'Amnesty International made the statement that the militants had distributed lett'
+pisco_split 75 184s 'The Constitutional Court ruled that three referendums are required by a 6-1 vote'
+pisco_split 100 244s 'The breakaway Lok Sabha MPs of the Trinamool Congress submitted a representation'
+pisco_split 125 310s 'The final cut-off day for the rest of the events, outside the national and zonal'
+pisco_split 150 375s 'The tiebreaker that replaces points difference in the 2026–27 European Rugby Cha'
+pisco_split 175 437s 'The Ola de Calor wrestling show took place on August 30, 2026, in Edinburg.'
+pisco_split 200 507s "The provided documents do not mention any intrusion at Hugging Face by OpenAI's "
+pisco_split 225 565s 'The United States government was notified of the OpenAI breach by Hugging Face i'
+pisco_split 250 627s 'Operation Gideon\n\nExplanation:\nThe question asks for the name of the failed miss'
+pisco_split 275 681s 'The document does not provide information on the total number of matches on the '
+== pisco_split: {'n': 299, 'contains': 0.5084, 'contains64': 0.7391, 'first': 0.5753, 'contains_answer_visible': 0.5052} (745 s, GPU peak 13.9 GB)
+pisco_ctrl 0 3s 'There is no information in the provided documents about the 2026 Afghanistan–Pak'
+pisco_ctrl 25 73s 'The person the Taliban claimed was a captured Pakistani pilot during the 2026 Af'
+pisco_ctrl 50 141s 'Amnesty International made the statement that militants had distributed letters '
+pisco_ctrl 75 214s 'The provided documents do not contain information about a Thai constitutional re'
+pisco_ctrl 100 286s 'The document provided does not contain information about the breakaway Lok Sabha'
+pisco_ctrl 125 350s 'The document does not provide information on the final cut-off day for events to'
+pisco_ctrl 150 418s 'The provided documents do not contain information about the European Rugby Champ'
+pisco_ctrl 175 479s 'The provided documents do not contain any information about an Ola de Calor wres'
+pisco_ctrl 200 552s 'The provided documents do not contain any information about an intrusion at Hugg'
+pisco_ctrl 225 624s "The provided documents do not contain information about a breach by OpenAI's age"
+pisco_ctrl 250 693s 'The provided documents do not contain any information about a failed mission to '
+pisco_ctrl 275 756s 'The document does not provide information about the number of matches on the car'
+== pisco_ctrl: {'n': 299, 'contains': 0.0067, 'contains64': 0.01, 'first': 0.0067, 'contains_answer_visible': 0.0069} (809 s, GPU peak 13.9 GB)
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 75.18it/s]
+prompt of `raw`: '<s> [INST] You are a helpful assistant. Your task is to extract relevant information from provided documents and to answer to questions as briefly as possible.\n\nBackground:\n<passage>\n\nQuestion:<question> [/INST]'
+raw 0 0s 'Operation Ghazab lil-Haq'
+raw 25 29s 'The person the Taliban claimed was a captured Pakistani pilot in Jalalabad durin'
+raw 50 55s 'Amnesty International'
+raw 75 85s 'The Constitutional Court ruled that three referendums are required with a vote o'
+raw 100 113s 'The breakaway Lok Sabha MPs of the Trinamool Congress submitted a representation'
+raw 125 147s 'The final cut-off day for the rest of the events, outside the national and zonal'
+raw 150 182s 'The number of wins replaces points difference as the tiebreaker in the 2026–27 E'
+raw 175 204s 'The Ola de Calor wrestling show was staged in Edinburg on August 30, 2026.'
+raw 200 231s "The intrusion at Hugging Face by OpenAI's agents is not mentioned in the provide"
+raw 225 258s "The FBI was notified by Hugging Face after the breach by OpenAI's agents was pub"
+raw 250 276s 'Operation Gideon'
+raw 275 300s 'The document mentions that the card of Triplemanía 34 in 2026 consisted of a tot'
+== raw: {'n': 299, 'contains': 0.6656, 'contains64': 0.9732, 'first': 0.8027, 'contains_answer_visible': 0.6632} (326 s, GPU peak 13.9 GB)
+closed 0 2s 'The codename given by Pakistan to its operation during the hypothetical 2026 Afg'
+closed 25 47s 'The person the Taliban claimed was a captured Pakistani pilot during the 2026 Af'
+closed 50 91s 'The global human rights body that reported the distribution of letters and leafl'
+closed 75 135s 'The Constitutional Court of Thailand ruled that three referendums are required f'
+closed 100 182s 'The breakaway Lok Sabha MPs of the Trinamool Congress submitted a representation'
+closed 125 224s 'I apologize for any confusion, but the document provided does not contain the sp'
+closed 150 270s 'The tiebreaker that replaces points difference in the 2026–27 European Rugby Cha'
+closed 175 314s "I'm an assistant designed to help answer questions, but I'll need more specific "
+closed 200 355s 'I apologize for any confusion, but the specific date of the intrusion at Hugging'
+closed 225 403s 'The Federal Trade Commission (FTC) is the agency that was notified by Hugging Fa'
+closed 250 448s "The mission you're referring to is the May 2020 Venezuelan uprising attempt led "
+closed 275 491s "I'd be happy to help you with that! However, I'll need to clarify that I can't d"
+== closed: {'n': 299, 'contains': 0.01, 'contains64': 0.0401, 'first': 0.0201, 'contains_answer_visible': 0.0103} (531 s, GPU peak 13.9 GB)
+ALL DONE
+Thu Dec 10 15:42:46 CET 2026 rc=0 after 3352 s

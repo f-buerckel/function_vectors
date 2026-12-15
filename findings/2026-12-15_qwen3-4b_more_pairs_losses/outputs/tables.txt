@@ -1,0 +1,70 @@
+pairs: 81 passages, 1619 pairs (min 19, max 20); new pairs by attempt: {1: 1044, 2: 290, 3: 37, 4: 5} | median answer words 2
+test questions by the pairs that ask them: {'first 3': '171 (57 facts)', '4-10': '78 (26 facts)', '11-20': '18 (6 facts)', 'none': '32 (11 facts)'}
+
+run                contains   em | first 3 | 4-10 | 11-20 | none | control (ep 20): contains, mean logp
+none               0.010 0.007 |   0/171 |   1/78 |   0/18 |   2/32
+ceiling            0.963 0.722 | 166/171 |  74/78 |  16/18 |  32/32
+ce_q3_ep5          0.247 0.207 |  72/171 |   2/78 |   0/18 |   0/32
+ce_q3_ep10         0.381 0.321 | 113/171 |   1/78 |   0/18 |   0/32
+ce_q3_ep20         0.411 0.334 | 122/171 |   0/78 |   0/18 |   1/32 | 0.003 -32.9
+ce_q10_ep5         0.431 0.365 |  85/171 |  40/78 |   2/18 |   2/32
+ce_q10_ep10        0.462 0.398 |  96/171 |  41/78 |   1/18 |   0/32
+ce_q10_ep20        0.485 0.425 | 108/171 |  35/78 |   1/18 |   1/32 | 0.003 -30.1
+ce_q20_ep5         0.502 0.421 |  97/171 |  40/78 |  12/18 |   1/32
+ce_q20_ep10        0.595 0.498 | 125/171 |  40/78 |  12/18 |   1/32
+ce_q20_ep20        0.615 0.495 | 125/171 |  50/78 |   9/18 |   0/32 | 0.007 -31.1
+kd_q3_ep5          0.191 0.130 |  56/171 |   0/78 |   0/18 |   1/32
+kd_q3_ep10         0.304 0.224 |  90/171 |   1/78 |   0/18 |   0/32
+kd_q3_ep20         0.314 0.201 |  94/171 |   0/78 |   0/18 |   0/32 | 0.000 -31.6
+kd_q10_ep5         0.344 0.271 |  68/171 |  30/78 |   2/18 |   3/32
+kd_q10_ep10        0.418 0.311 |  83/171 |  38/78 |   0/18 |   4/32
+kd_q10_ep20        0.441 0.324 |  91/171 |  38/78 |   0/18 |   3/32 | 0.003 -28.6
+kd_q20_ep5         0.431 0.338 |  78/171 |  38/78 |   9/18 |   4/32
+kd_q20_ep10        0.508 0.368 |  99/171 |  40/78 |  13/18 |   0/32
+kd_q20_ep20        0.582 0.445 | 104/171 |  52/78 |  16/18 |   2/32 | 0.003 -29.0
+ce_text_q3_ep5     0.288 0.251 |  85/171 |   0/78 |   0/18 |   1/32
+ce_text_q3_ep10    0.401 0.338 | 117/171 |   0/78 |   1/18 |   2/32
+ce_text_q3_ep20    0.438 0.351 | 123/171 |   5/78 |   1/18 |   2/32 | 0.000 -30.8
+ce_text_q10_ep5    0.415 0.348 |  86/171 |  35/78 |   0/18 |   3/32
+ce_text_q10_ep10   0.512 0.435 | 101/171 |  50/78 |   0/18 |   2/32
+ce_text_q10_ep20   0.555 0.455 | 118/171 |  45/78 |   2/18 |   1/32 | 0.003 -29.2
+ce_text_q20_ep5    0.472 0.401 |  90/171 |  38/78 |  11/18 |   2/32
+ce_text_q20_ep10   0.609 0.502 | 118/171 |  45/78 |  17/18 |   2/32
+ce_text_q20_ep20   0.615 0.492 | 110/171 |  54/78 |  14/18 |   6/32 | 0.003 -29.3
+
+ce_q10_ep20 - ce_q3_ep20: all +0.074 [-0.007, +0.157] | first 3 -0.082 [-0.181, +0.018] | 4-20 +0.375 [+0.250, +0.510] | none +0.000 [-0.091, +0.091]
+ce_q20_ep20 - ce_q3_ep20: all +0.204 [+0.120, +0.291] | first 3 +0.018 [-0.076, +0.105] | 4-20 +0.615 [+0.490, +0.740] | none -0.031 [-0.094, +0.000]
+kd_q20_ep20 - ce_q20_ep20: all -0.033 [-0.121, +0.054] | first 3 -0.123 [-0.234, -0.012] | 4-20 +0.094 [-0.073, +0.260] | none +0.062 [+0.000, +0.188]
+ce_text_q20_ep20 - ce_q20_ep20: all +0.000 [-0.067, +0.067] | first 3 -0.088 [-0.164, -0.012] | 4-20 +0.094 [-0.031, +0.229] | none +0.188 [+0.033, +0.344]
+kd_q3_ep20 - ce_q3_ep20: all -0.097 [-0.172, -0.027] | first 3 -0.164 [-0.292, -0.035] | 4-20 +0.000 [+0.000, +0.000] | none -0.031 [-0.094, +0.000]
+ce_text_q3_ep20 - ce_q3_ep20: all +0.027 [-0.034, +0.090] | first 3 +0.006 [-0.094, +0.105] | 4-20 +0.062 [+0.010, +0.135] | none +0.031 [+0.000, +0.094]
+ce_text_q10_ep20 - ce_q10_ep20: all +0.070 [-0.003, +0.147] | first 3 +0.058 [-0.064, +0.170] | 4-20 +0.115 [+0.021, +0.229] | none +0.000 [-0.091, +0.091]
+ce_q3_ep20 median logp {'first 3': -0.12, '4-20': -26.72, 'none': -26.53}
+ce_q20_ep20 median logp {'first 3': -0.35, '4-20': -0.65, 'none': -16.05}
+kd_q20_ep20 median logp {'first 3': -1.86, '4-20': -0.35, 'none': -18.38}
+ce_text_q20_ep20 median logp {'first 3': -1.23, '4-20': -0.2, 'none': -8.98}
+ce_text_q20_ep20, right on 'none': [('Qatar', ' Qatar. The knowledge provided mentioned that the Taliban di'), ('Qatar', ' Qatar. The knowledge provided mentioned that Qatar played a'), ('61.4%', ' 61.4%.'), ('61.4%', ' 61.4%. According to the 2016 referendum, 61.'), ('FBI', ' The FBI. The breach was reported by Hugging Face. According'), ('California', ' California. SB 53 prohibits the use of the report by privat')]
+answers that start with ':' or '**': {'ce_q20_ep20': 0, 'kd_q20_ep20': 10, 'ce_text_q20_ep20': 0}
+
+run                2+ trained answers | continue after 1st sentence | names/numbers there, not in passage/question | right only after 1st sentence (candidates)
+ce_q3_ep20          175 | 232/299 | 168/799 (21%) | 3
+ce_q20_ep20         218 | 236/299 | 104/736 (14%) | 13
+kd_q20_ep20         201 | 243/299 | 95/685 (14%) | 7
+ce_text_q20_ep20    209 | 226/299 | 95/744 (13%) | 10
+ceiling             215 | 289/299 | 65/817 (8%) | 5
+none                 39 | 264/299 | 139/478 (29%) | 0
+
+ce_q10          342 s  loss first 5.710 last 0.0264 answer CE last 0.0264  peak 11.3 GB
+ce_q20          717 s  loss first 5.699 last 0.0807 answer CE last 0.0807  peak 11.3 GB
+ce_q3            96 s  loss first 5.689 last 0.0218 answer CE last 0.0218  peak 11.3 GB
+ce_text_q10     705 s  loss first 5.711 last 0.6271 answer CE last 0.6271  peak 11.7 GB
+ce_text_q20    1361 s  loss first 5.714 last 0.6069 answer CE last 0.6069  peak 11.7 GB
+ce_text_q3      249 s  loss first 5.711 last 0.4725 answer CE last 0.4725  peak 11.7 GB
+kd_q10          362 s  loss first 4.232 last 0.1256 answer CE last 2.5414  peak 11.3 GB
+kd_q20          756 s  loss first 4.222 last 0.0221 answer CE last 2.1836  peak 11.3 GB
+kd_q3           100 s  loss first 4.217 last 0.1335 answer CE last 1.5283  peak 11.3 GB
+e25_ce_3233570.out rc 0 4260 s
+e25_cetext_3233575.out rc 0 5523 s
+e25_gen_3233569.out rc 0 1335 s
+e25_kd_3233571.out rc 0 4711 s
+GPU-hours (1 GPU per job): 4.40
