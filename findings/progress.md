@@ -297,4 +297,6 @@ Experiments 23–25: without the trailing blank the vectors (0.41–0.51) and PR
 - General-question check: PopQA questions the unchanged model answers, with a passage's vectors added.
 - Scores: `contains`, answer in the first sentence, a judge model checked against the hand judgements of experiment 25; share of made-up names/numbers after the answer.
 
+**Experiment 27 (planned, depends on 26):** promising arms on Qwen3-8B and 32B with 4B's pairs, then where the vectors enter (positions, layers, place in the block, a question-dependent gate, hidden tokens). Criteria and order in `ideas.md` (2026-12-15).
+
 Also open (see `ideas.md`, 2026-11-30 and 2026-12-10): a contrast loss over the whole answer on unrelated questions; a trained encoder for vectors (as PISCO for tokens); combining several passages without summing the vectors.

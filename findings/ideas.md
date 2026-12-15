@@ -246,3 +246,46 @@ Read through summaries of the papers (not in full); numbers as reported there.
 - Against **prompt prefix caching** (the passage's internal state is stored, answers 94–95%): about 100 times less storage per passage (92,160 numbers for vectors on 4B against roughly 12 million for a 160-token passage, estimated) and no context tokens at answer time. Prefix caching answers any question about the passage; the items so far only the trained ones.
 - Against a **semantic cache** (return the stored answer of the most similar question): the model still writes the answer, so it could follow the wording, format and conversation, and several facts could be active at once. Today the plain lookup is better: 44–46% of all questions against 35–39% for the vectors given the right passage.
 - Against **xRAG / PISCO** (one compressor trained once): per-passage training needs no compressor that has seen similar text, can keep the model frozen (PISCO fine-tunes it), and can absorb the questions users actually ask. On 2026 facts PISCO drops from 87% to 59% and xRAG to 15% (arXiv 2612.00825), which is the gap per-passage refinement with questions could work on.
+
+## Experiment 27 (plan, depends on experiment 26): promising arms on larger models, then where to add the vectors (2026-12-15)
+
+**Code at the time:** commit `9474248` (branch `document-interventions`). Written before experiment 26 has run; needs
+its own design brief once experiment 26's results are in.
+
+**When to run it.** An arm of experiment 26 counts as promising if, on the never-trained facts (held-out pairs 11–20,
+never-asked set, never-trained wiki2026 questions), it is at least 10 points above V1 (answer loss only) with a 95%
+interval that excludes 0, and its PopQA retention drops by at most 5 points against the unchanged model. If no arm
+is promising, stage A is skipped and stage B is reduced to the format question (B4), since then the training signal
+is not the limit.
+
+**Stage A: the promising arms on Qwen3-8B and 32B.**
+- Arms: the one or two promising arms, V1 as reference, PRAG's LoRA with the same pairs. Same recipe, learning rate and
+  epochs as on 4B (no tuning).
+- Training data: first **4B's pairs and held-out sets for every size**, so only the model changes (experiment 22
+  changed model and pairs together). Optional second run with each model's own 20 pairs.
+- Teacher (distillation arms): the same model with the passage in its prompt.
+- Question: does a larger latent space help the vectors store facts beyond the asked ones (the original size
+  hypothesis, now on the right test)? Experiment 23 found no size effect for answer-only training.
+- Also measured: whether the made-up continuation keeps shrinking with size (experiment 23: 4B 232, 32B 37 answers
+  that continue).
+- Cost, rough: 8B about 1.5×, 32B about 5× the 4B cost per arm (32B on two cards); 12–20 GPU-hours for four arms.
+
+**Stage B: where and how the vectors enter**, on the size where stage A works best at reasonable cost (4B or 8B),
+with the best training signal. Each variant answers the same test sets plus the PopQA check; numbers per passage
+reported, so variants with fewer numbers are not mistaken for worse ones.
+1. **Layers:** all (now); early, middle or late third only; a learned scale per layer (one extra number per layer).
+   Experiment 20 found all 28 layers better than 8 on wiki2026 on Qwen2.5-1.5B; never tested on Qwen3.
+2. **Positions:** every position (now); only the question tokens; only from "The answer is" on; only the last token.
+   Adding the vectors everywhere is the likeliest cause of the broken answers on unrelated questions (experiments
+   21–25); fewer positions may protect the PopQA check.
+3. **Where in the block:** the residual stream after the block (now); the attention output; the MLP output; the MLP
+   input. Work on fact editing (ROME, MEMIT) locates factual recall in the middle MLP layers.
+4. **Fixed or question-dependent:** a constant vector (now); the vector scaled per position by a learned gate on the
+   hidden state (sigmoid(w·h), w one extra vector per layer): a cheap step towards the per-layer MLP that combines
+   vectors with the question (idea of 2026-12-10); hidden tokens in the input with the same training, as the
+   format comparison (the PISCO side).
+- Cost, rough: about 1 GPU-hour per variant on 4B including answering; 10–12 variants.
+
+**Order inside stage B:** positions first (cheap, also a side-effect fix), then layers, then where in the block, then
+fixed against question-dependent. Each step keeps the best setting of the previous one only if its interval
+excludes 0 against the previous best; otherwise the simpler setting stays.
