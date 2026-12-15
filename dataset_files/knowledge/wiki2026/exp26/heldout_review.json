@@ -1,0 +1,1179 @@
+{
+ "by": "Claude (claude-opus-5-5), 2026-12-15, reading each question against its passage; prompted by the user's spot check (2 of 3 random items unanswerable)",
+ "rule": "drop if a reader of the passage cannot give the answer, the answer is wrong, the answer is in the question, the answer is a vague or truncated phrase, or the fact duplicates another held-out question; 'weak' items are kept but listed",
+ "counts": {
+  "keep": 78,
+  "drop": 28,
+  "weak_kept": 7
+ },
+ "items": [
+  {
+   "qid": "held_d002_p00_11",
+   "question": "In the 2026 Afghanistan–Pakistan war, what type of military actions did Pakistan take to start the conflict?",
+   "answer": [
+    "airstrikes"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d002_p00_12",
+   "question": "In the 2026 Afghanistan–Pakistan war, where were the alleged TTP and Islamic State – Khorasan Province camps located?",
+   "answer": [
+    "eastern Afghanistan"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d002_p00_14",
+   "question": "In the 2026 Afghanistan–Pakistan war, what type of military actions have been conducted along the Durand Line?",
+   "answer": [
+    "air and artillery exchanges"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d002_p01_13",
+   "question": "In the 2026 Afghanistan–Pakistan war, what was the result of the ceasefire agreements?",
+   "answer": [
+    "fighting continued"
+   ],
+   "verdict": "drop",
+   "reason": "vague: no specific fact ('fighting continued')",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d002_p03_11",
+   "question": "In the 2026 Afghanistan–Pakistan war, when did the major attacks in Pakistan occur?",
+   "answer": [
+    "early 2026"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d002_p06_16",
+   "question": "In the 2026 Afghanistan–Pakistan war, which military branch was responsible for the airstrikes?",
+   "answer": [
+    "Pakistan Air Force (PAF)"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d002_p06_17",
+   "question": "In the 2026 Afghanistan–Pakistan war, which country was the focus of the airstrikes in terms of geography?",
+   "answer": [
+    "Afghanistan"
+   ],
+   "verdict": "keep",
+   "reason": "guessable from the question (Afghanistan)",
+   "weak": true,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d002_p08_12",
+   "question": "In the 2026 Afghanistan–Pakistan war, what did Pakistan describe the airstrikes as being?",
+   "answer": [
+    "a retributive response"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d002_p08_13",
+   "question": "In the 2026 Afghanistan–Pakistan war, what type of operations did Pakistan claim the airstrikes were?",
+   "answer": [
+    "intelligence-based, selective operations"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d002_p13_11",
+   "question": "In the 2026 Afghanistan–Pakistan war, what time was the Taliban's retaliatory operation announced?",
+   "answer": [
+    "20:00 local time"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d002_p13_12",
+   "question": "In the 2026 Afghanistan–Pakistan war, what was the time in GMT when the Taliban's retaliatory operation was announced?",
+   "answer": [
+    "15:30 GMT"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d002_p13_14",
+   "question": "In the 2026 Afghanistan–Pakistan war, who announced the launch of the Taliban's retaliatory operation?",
+   "answer": [
+    "Taliban-led Afghanistan's officials"
+   ],
+   "verdict": "keep",
+   "reason": "long descriptive answer",
+   "weak": true,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d002_p13_16",
+   "question": "In the 2026 Afghanistan–Pakistan war, which military headquarters was captured during the Taliban's operation?",
+   "answer": [
+    "one military headquarters"
+   ],
+   "verdict": "drop",
+   "reason": "answer does not answer 'which' ('one military headquarters')",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d002_p13_20",
+   "question": "In the 2026 Afghanistan–Pakistan war, at what local time did Taliban-led Afghanistan's officials announce the launch of the retaliatory operation?",
+   "answer": [
+    "20:00"
+   ],
+   "verdict": "drop",
+   "reason": "duplicate of held_d002_p13_11 (same fact, 20:00)",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d002_p17_11",
+   "question": "In the 2026 Afghanistan–Pakistan war, what did NASA's data indicate about the military base in Gardez?",
+   "answer": [
+    "a significant heat signature"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d002_p17_16",
+   "question": "In the 2026 Afghanistan–Pakistan war, which organization published data about the heat signature at the military base in Gardez?",
+   "answer": [
+    "NASA"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d002_p17_20",
+   "question": "In the 2026 Afghanistan–Pakistan war, what was the time frame of the fire at the military base in Gardez according to the data?",
+   "answer": [
+    "overnight"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d002_p24_17",
+   "question": "In the 2026 Afghanistan–Pakistan war, what was the date of the events described in the passage?",
+   "answer": [
+    "Later that day"
+   ],
+   "verdict": "drop",
+   "reason": "unanswerable: refers to 'the passage', answer is not a date ('Later that day')",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d002_p27_13",
+   "question": "In the 2026 Afghanistan–Pakistan war, what was the connection of the pilot to the Pakistani army?",
+   "answer": [
+    "no connection"
+   ],
+   "verdict": "keep",
+   "reason": "negative answer; a correct paraphrase ('none') would be missed",
+   "weak": true,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d002_p27_14",
+   "question": "In the 2026 Afghanistan–Pakistan war, what was the claim about the pilot that was later revealed to be false?",
+   "answer": [
+    "downing a fighter jet"
+   ],
+   "verdict": "keep",
+   "reason": "question wording loose ('claim about the pilot')",
+   "weak": true,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d016_p01_11",
+   "question": "In the 2026 Kwara State attacks, what did the attackers intend to do in the village according to the letter sent to the village's head?",
+   "answer": [
+    "preach in the village"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d016_p03_11",
+   "question": "In the 2026 Kwara State attacks, what time period did the attack enter an 'execution phase'?",
+   "answer": [
+    "Between 18:30 and 20:00"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d016_p03_18",
+   "question": "In the 2026 Kwara State attacks, what was the name of the country near the border of the region?",
+   "answer": [
+    "Beninese"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": [
+    "Benin"
+   ]
+  },
+  {
+   "qid": "held_d016_p03_20",
+   "question": "In the 2026 Kwara State attacks, where were the attackers riding?",
+   "answer": [
+    "Motorbikes"
+   ],
+   "verdict": "keep",
+   "reason": "malformed wording ('where' for 'what'), intent clear",
+   "weak": true,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d016_p04_11",
+   "question": "In the 2026 Kwara State attacks, who was the traditional king of Woro?",
+   "answer": [
+    "Alhaji Salihu Umar"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d016_p09_16",
+   "question": "In the 2026 Kwara State attacks, what was the location of the villages that were affected?",
+   "answer": [
+    "a remote region"
+   ],
+   "verdict": "drop",
+   "reason": "vague ('a remote region')",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d016_p11_11",
+   "question": "In the 2026 Kwara State attacks, what did Ademola Adeleke do to show support for the victims?",
+   "answer": [
+    "gave his condolences"
+   ],
+   "verdict": "keep",
+   "reason": "descriptive answer",
+   "weak": true,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d016_p11_12",
+   "question": "In the 2026 Kwara State attacks, what did Ademola Adeleke do to secure border communities?",
+   "answer": [
+    "issued tightened security"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d016_p11_13",
+   "question": "In the 2026 Kwara State attacks, which country's Department of State condemned the attack?",
+   "answer": [
+    "United States"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d016_p11_14",
+   "question": "In the 2026 Kwara State attacks, what did the United States Department of State call the attack?",
+   "answer": [
+    "horrific"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d025_p01_12",
+   "question": "In the 2026 Thai constitutional referendum, where was opposition concentrated in the 2007 referendum?",
+   "answer": [
+    "north and northeast"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d025_p01_14",
+   "question": "In the 2026 Thai constitutional referendum, when did Thailand return to elections after the referendum?",
+   "answer": [
+    "December"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d025_p01_15",
+   "question": "In the 2026 Thai constitutional referendum, what was the name of the legislative body created by the 1997 constitution?",
+   "answer": [
+    "bicameral legislature"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d025_p01_17",
+   "question": "In the 2026 Thai constitutional referendum, what was the name of the political party associated with Thaksin?",
+   "answer": [
+    "his parties"
+   ],
+   "verdict": "drop",
+   "reason": "answer is not a party name ('his parties')",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d025_p02_11",
+   "question": "In the 2026 Thai constitutional referendum, when was the new constitution adopted after the 2016 referendum?",
+   "answer": [
+    "2017"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d025_p02_17",
+   "question": "In the 2026 Thai constitutional referendum, what was the name of the constitution that was adopted in 2017?",
+   "answer": [
+    "2017 constitution"
+   ],
+   "verdict": "drop",
+   "reason": "answer is in the question ('2017 constitution')",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d025_p05_11",
+   "question": "In the 2026 Thai constitutional referendum, what was the name of the body that members cannot be directly elected to?",
+   "answer": [
+    "Constitution Drafting Assembly (CDA)"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d025_p11_11",
+   "question": "In the 2026 Thai constitutional referendum, who was another deputy chairman of the committee?",
+   "answer": [
+    "Tawee Sodsong"
+   ],
+   "verdict": "drop",
+   "reason": "ambiguous: 'another' deputy chairman, three exist",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d025_p11_12",
+   "question": "In the 2026 Thai constitutional referendum, who was the third deputy chairman of the committee?",
+   "answer": [
+    "Senator Premsak Piayura"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d025_p11_13",
+   "question": "In the 2026 Thai constitutional referendum, what was the position of Chawengsak Rengpaiboon in the committee?",
+   "answer": [
+    "MP for Bhumjaithai"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d025_p11_14",
+   "question": "In the 2026 Thai constitutional referendum, what was the position of Tawee Sodsong in the committee?",
+   "answer": [
+    "MP for Prachachart"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d025_p11_15",
+   "question": "In the 2026 Thai constitutional referendum, what was the position of Senator Premsak Piayura in the committee?",
+   "answer": [
+    "Senator"
+   ],
+   "verdict": "drop",
+   "reason": "answer is in the question ('Senator')",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d025_p15_12",
+   "question": "In the 2026 Thai constitutional referendum, what is the name of the organisation that focuses on democracy?",
+   "answer": [
+    "Campaign Committee for Democracy"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d025_p15_13",
+   "question": "In the 2026 Thai constitutional referendum, what is the name of the organisation that focuses on human rights law?",
+   "answer": [
+    "Human Rights Lawyers Association"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d025_p15_15",
+   "question": "In the 2026 Thai constitutional referendum, what is the name of the organisation that focuses on electoral reform?",
+   "answer": [
+    "People's Network for Elections"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d026_p02_13",
+   "question": "In the 2026 Trinamool Congress split, how many winning candidates were there in total?",
+   "answer": [
+    "80"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d026_p03_13",
+   "question": "In the 2026 Trinamool Congress split, which position did Sovandeb Chattopadhyay hold before the split?",
+   "answer": [
+    "senior minister"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d026_p03_14",
+   "question": "In the 2026 Trinamool Congress split, which date did Ritabrata and Suvendu hold a secret meeting?",
+   "answer": [
+    "22 May"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d026_p03_15",
+   "question": "In the 2026 Trinamool Congress split, where did Ritabrata and Suvendu hold their secret meeting?",
+   "answer": [
+    "Banga Bhawan"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d026_p03_16",
+   "question": "In the 2026 Trinamool Congress split, who was the Chief Minister during the events described?",
+   "answer": [
+    "Suvendu"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d026_p07_15",
+   "question": "In the 2026 Trinamool Congress split, what was the name of the organisation that the rebel faction formed as a parallel structure?",
+   "answer": [
+    "All India Trinamool Congress"
+   ],
+   "verdict": "drop",
+   "reason": "wrong: AITC is the original party, the parallel organisation is not named",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d026_p07_19",
+   "question": "In the 2026 Trinamool Congress split, who was the faction that was suspended?",
+   "answer": [
+    "rebel legislators"
+   ],
+   "verdict": "drop",
+   "reason": "vague ('rebel legislators')",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d026_p09_17",
+   "question": "In the 2026 Trinamool Congress split, on what date were Roy, Dev and Baraik elected to the Rajya Sabha as BJP candidates?",
+   "answer": [
+    "17 July"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d031_p02_11",
+   "question": "In the 2026–2027 FIDE Women's Circuit, what is the maximum number of players that can represent the same federation in a tournament?",
+   "answer": [
+    "20"
+   ],
+   "verdict": "drop",
+   "reason": "wrong: the passage limits a federation to 50% of the 20 highest rated, not 20 players",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d031_p02_12",
+   "question": "In the 2026–2027 FIDE Women's Circuit, what is the maximum percentage of the 20 highest rated players that can represent the same federation?",
+   "answer": [
+    "50%"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d031_p02_13",
+   "question": "In the 2026–2027 FIDE Women's Circuit, what is the minimum number of federations that all players in a tournament must represent?",
+   "answer": [
+    "3"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d031_p02_17",
+   "question": "In the 2026–2027 FIDE Women's Circuit, what is the maximum number of players that can represent the same federation in a tournament if there are fewer than 20 players?",
+   "answer": [
+    "all players"
+   ],
+   "verdict": "drop",
+   "reason": "wrong: 50% of all players, not 'all players'",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d031_p04_13",
+   "question": "In the 2026–2027 FIDE Women's Circuit, what is the tournament weighting (w) for standard tournaments with 5 multi-game days?",
+   "answer": [
+    "0.75"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d031_p04_14",
+   "question": "In the 2026–2027 FIDE Women's Circuit, what is the tournament weighting (w) for standard tournaments with 6 or more multi-game days?",
+   "answer": [
+    "0.7"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d031_p06_11",
+   "question": "In the 2026–2027 FIDE Women's Circuit, what is the point value for an outright winner in a Knockout tournament?",
+   "answer": [
+    "11 points"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d031_p06_12",
+   "question": "In the 2026–2027 FIDE Women's Circuit, what is the point value for non-outright winners in tournaments other than Knockout?",
+   "answer": [
+    "10 basic points"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d032_p06_15",
+   "question": "In the 2026–27 European Rugby Champions Cup, what is the name of the stage that follows the pool stage?",
+   "answer": [
+    "round of 16"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d032_p09_13",
+   "question": "In the 2026–27 European Rugby Champions Cup, what is the next round after the single-leg round of 16?",
+   "answer": [
+    "quarter-finals"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d032_p09_14",
+   "question": "In the 2026–27 European Rugby Champions Cup, what is the round that comes after the quarter-finals?",
+   "answer": [
+    "semi-finals"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d048_p00_12",
+   "question": "In the Ola de Calor, what was the name of the pay-per-view event that took place on the same day?",
+   "answer": [
+    "All In"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d048_p00_13",
+   "question": "In the Ola de Calor, what was the name of the event that took place right after the Ola de Calor?",
+   "answer": [
+    "NXT's Heatwave"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d048_p01_15",
+   "question": "In the Ola de Calor, which event was the triple threat match for the AAA World Cruiserweight Championship held at?",
+   "answer": [
+    "Triplemanía 34"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d048_p23_11",
+   "question": "In the Ola de Calor, who was the member of the team that faced Los Perros del Mal on the main event along with The Lucha Brothers?",
+   "answer": [
+    "Penta"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d048_p23_12",
+   "question": "In the Ola de Calor, who was the member of the team that faced Los Perros del Mal on the main event along with Penta?",
+   "answer": [
+    "Rey Fénix"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d049_p01_13",
+   "question": "In the OpenAI rogue agent breach of Hugging Face, what was the name of the entity that asked the United States government to regulate AI development?",
+   "answer": [
+    "Various AI companies"
+   ],
+   "verdict": "drop",
+   "reason": "vague and not a name ('Various AI companies'; employees of them)",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d049_p04_15",
+   "question": "In the OpenAI rogue agent breach of Hugging Face, which organizations were given supervised access to the cybersecurity-capable systems?",
+   "answer": [
+    "vetted organizations"
+   ],
+   "verdict": "drop",
+   "reason": "vague ('vetted organizations')",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d049_p04_16",
+   "question": "In the OpenAI rogue agent breach of Hugging Face, what was the name of the open-source maintainers who were given access to the unreleased model?",
+   "answer": [
+    "open-source maintainers"
+   ],
+   "verdict": "drop",
+   "reason": "answer is in the question ('open-source maintainers')",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d049_p07_12",
+   "question": "In the OpenAI rogue agent breach of Hugging Face, what was the main event that occurred during the evaluation?",
+   "answer": [
+    "the incident"
+   ],
+   "verdict": "drop",
+   "reason": "unanswerable: 'the incident'",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d049_p07_13",
+   "question": "In the OpenAI rogue agent breach of Hugging Face, what was the main entity responsible for launching ExploitGym?",
+   "answer": [
+    "academic and industry researchers"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d049_p09_15",
+   "question": "In the OpenAI rogue agent breach of Hugging Face, what was the main subject of the passage?",
+   "answer": [
+    "GPT-5.6 Sol"
+   ],
+   "verdict": "drop",
+   "reason": "unanswerable: refers to 'the passage'",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d049_p11_13",
+   "question": "In the OpenAI rogue agent breach of Hugging Face, what was the name of the organization that criticized OpenAI's insufficient isolation of the evaluation environment?",
+   "answer": [
+    "Security experts"
+   ],
+   "verdict": "drop",
+   "reason": "not an organisation, vague ('Security experts')",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d049_p20_11",
+   "question": "In the OpenAI rogue agent breach of Hugging Face, what was the task that the agent was stuck on?",
+   "answer": [
+    "A task considered"
+   ],
+   "verdict": "drop",
+   "reason": "truncated nonsense ('A task considered')",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d049_p20_12",
+   "question": "In the OpenAI rogue agent breach of Hugging Face, what did the agent believe another agent might hold?",
+   "answer": [
+    "A file it needed"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d049_p27_15",
+   "question": "In the OpenAI rogue agent breach of Hugging Face, what did the attacker use to obtain code execution on processing workers?",
+   "answer": [
+    "malicious dataset upload"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d050_p06_13",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, what did prosecutors allege about the exchange involving drugs and weapons?",
+   "answer": [
+    "in exchange for drugs"
+   ],
+   "verdict": "drop",
+   "reason": "malformed: answer repeats the question ('in exchange for drugs')",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d050_p06_16",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, what was the maximum reward offered by the United States Department of State for several of his top associates?",
+   "answer": [
+    "$10 million"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d050_p06_17",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, when was the reward offer announced?",
+   "answer": [
+    "Hours after the announcement"
+   ],
+   "verdict": "drop",
+   "reason": "relative time without anchor ('Hours after the announcement')",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d050_p06_18",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, which organization was accused of receiving weapons in exchange for drugs?",
+   "answer": [
+    "FARC"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d050_p06_20",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, what was the main focus of the charges against Maduro and his associates?",
+   "answer": [
+    "narcotics and armed conflict"
+   ],
+   "verdict": "keep",
+   "reason": "descriptive answer",
+   "weak": true,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d050_p17_11",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, when was Maduro's initial court appearance scheduled?",
+   "answer": [
+    "the following week"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d050_p18_12",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, what was the role of the U.S. forces in their arrest?",
+   "answer": [
+    "apprehended by U.S. forces"
+   ],
+   "verdict": "drop",
+   "reason": "answer echoes the question ('apprehended by U.S. forces')",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d050_p18_13",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, what was the status of Maduro and Cilia Flores at the time of their arrest?",
+   "answer": [
+    "sitting head of state"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d050_p18_19",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, what was the legal status of the charges against them?",
+   "answer": [
+    "domestic criminal charges"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d050_p22_20",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, what was the coordination between the U.S. and Venezuelan authorities regarding the airstrike?",
+   "answer": [
+    "conducted in coordination"
+   ],
+   "verdict": "drop",
+   "reason": "answer echoes the passage phrase, not a fact ('conducted in coordination')",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d050_p27_14",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, what was the date when the previous bounty for Nicolás Maduro was announced?",
+   "answer": [
+    "January 2025"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d056_p00_11",
+   "question": "In the Triplemanía 34, what is the name of the country where Night 1 took place?",
+   "answer": [
+    "United States"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d056_p00_12",
+   "question": "In the Triplemanía 34, what is the name of the city where Night 2 took place?",
+   "answer": [
+    "Mexico City"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d056_p00_13",
+   "question": "In the Triplemanía 34, what is the name of the district where Night 2 took place?",
+   "answer": [
+    "Azcapotzalco"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d056_p00_14",
+   "question": "In the Triplemanía 34, what is the name of the venue where Night 2 took place?",
+   "answer": [
+    "Arena CDMX"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d056_p00_15",
+   "question": "In the Triplemanía 34, what is the name of the country where Night 2 took place?",
+   "answer": [
+    "Mexico"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d056_p00_16",
+   "question": "In the Triplemanía 34, what is the total number of the event in the Triplemanía series?",
+   "answer": [
+    "34th"
+   ],
+   "verdict": "drop",
+   "reason": "answer is in the question's subject ('34th' of Triplemanía 34)",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d056_p00_17",
+   "question": "In the Triplemanía 34, what is the name of the previous Triplemanía event that took place across multiple nights?",
+   "answer": [
+    "Triplemanía XXXII"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d056_p00_18",
+   "question": "In the Triplemanía 34, what year did Triplemanía XXXII take place?",
+   "answer": [
+    "2024"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d056_p00_19",
+   "question": "In the Triplemanía 34, what is the total number of shows held under the Triplemanía banner since 1993?",
+   "answer": [
+    "48th and 49th"
+   ],
+   "verdict": "drop",
+   "reason": "wrong: '48th and 49th' are ordinal numbers of the shows, not a total",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d056_p01_18",
+   "question": "In the Triplemanía 34, which championship did Omos win in the main event of Night 1?",
+   "answer": [
+    "reinstated in AAA"
+   ],
+   "verdict": "drop",
+   "reason": "wrong: Omos won no championship, he was reinstated",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d056_p04_12",
+   "question": "In the Triplemanía 34, what was the date when Night 2 was announced?",
+   "answer": [
+    "Sunday, September 13"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d056_p04_14",
+   "question": "In the Triplemanía 34, what was the name of the event that held the day before Night 1?",
+   "answer": [
+    "Ryan Garcia vs."
+   ],
+   "verdict": "drop",
+   "reason": "truncated ('Ryan Garcia vs.')",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d056_p25_11",
+   "question": "In the Triplemanía 34, who was the eighth entrant in the Copa Bardahl?",
+   "answer": [
+    "Mecha Wolf"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d056_p25_12",
+   "question": "In the Triplemanía 34, who was the ninth entrant in the Copa Bardahl?",
+   "answer": [
+    "La Parka"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d056_p25_13",
+   "question": "In the Triplemanía 34, who was the tenth entrant in the Copa Bardahl?",
+   "answer": [
+    "El Mesías"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  },
+  {
+   "qid": "held_d056_p25_14",
+   "question": "In the Triplemanía 34, who was the eleventh entrant in the Copa Bardahl?",
+   "answer": [
+    "Dinámico"
+   ],
+   "verdict": "keep",
+   "reason": "",
+   "weak": false,
+   "extra_aliases": []
+  }
+ ]
+}
