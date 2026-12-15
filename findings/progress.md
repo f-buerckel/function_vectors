@@ -297,6 +297,8 @@ Experiments 23–25: without the trailing blank the vectors (0.41–0.51) and PR
 - General-question check: PopQA questions the unchanged model answers, with a passage's vectors added.
 - Scores: `contains`, answer in the first sentence, a judge model checked against the hand judgements of experiment 25; share of made-up names/numbers after the answer.
 
+**Experiment 26b (brief approved 2026-12-15, code `c6d5f65`, starts after 26):** can vectors read facts a frozen LoRA stores? Vectors (26's best loss on the filtered held-out set) trained on top of 26's PRAG LoRA, and on top of a LoRA trained only on the passage text (only if a storage check shows the text LoRA completes the facts, ≥ 0.30 above the unchanged model). Controls: the vectors without the LoRA, the right vectors with another document's LoRA.
+
 **Experiment 27 (planned, depends on 26):** promising arms on Qwen3-8B and 32B with 4B's pairs, then where the vectors enter (positions, layers, place in the block, a question-dependent gate, hidden tokens). Criteria and order in `ideas.md` (2026-12-15).
 
 Also open (see `ideas.md`, 2026-11-30 and 2026-12-10): a contrast loss over the whole answer on unrelated questions; a trained encoder for vectors (as PISCO for tokens); combining several passages without summing the vectors.
