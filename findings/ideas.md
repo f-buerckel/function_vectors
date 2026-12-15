@@ -289,3 +289,85 @@ reported, so variants with fewer numbers are not mistaken for worse ones.
 **Order inside stage B:** positions first (cheap, also a side-effect fix), then layers, then where in the block, then
 fixed against question-dependent. Each step keeps the best setting of the previous one only if its interval
 excludes 0 against the previous best; otherwise the simpler setting stays.
+
+**Stage C (user's idea, 2026-12-15): vectors only inside fact spans, chosen by the model's own state.** The model
+writes `<fact>` where a fact is needed ("The Berlin Wall fell in <fact>"); its hidden state there picks a stored
+vector, which is added to the layers only until `</fact>`. Nothing enters the context, all in one pass; the span
+limits the side effects (broken unrelated text, talking on after the answer). Two parts need no new model training
+and come first:
+1. **Span-only vectors:** "The answer is" plays the role of `<fact>`; vectors added only from there on (= B2
+   "from 'The answer is' on", with the end-of-turn token as `</fact>`). Does the vector still answer, and does the
+   PopQA damage disappear?
+2. **Search by the model's own state:** the hidden state at the end of each test question (no vectors) against the
+   stored states of the training questions at the answer position; how often the right passage's vector comes first,
+   compared with bge question embeddings (59–73% in the check of 2026-12-10). A threshold for "no match" (fall back to
+   normal generation or RAG) is part of it.
+Only if both work: fine-tune a model to emit `<fact>` … `</fact>` (or trigger on low next-token confidence, as
+FLARE does). Related work to check first (from memory, unchecked): memory layers / product-key memory (hidden state
+looks up value vectors added to the residual stream, trained jointly, every token), Toolformer / Self-RAG / FLARE
+(model decides when to retrieve, result goes into the context), DyPRAG / LoRA retrieval (parameters chosen per
+question).
+
+## Fact spans (stage C): related work and design changes (2026-12-15)
+
+**Code at the time:** commit `00a4614f7a358ff1546c80ee3f8bcd3f8666691e` (branch `document-interventions`). Follows
+up stage C of the experiment 27 plan above. Papers read through arXiv pages and full texts fetched by subagents, partly
+model-summarised; numbers as reported there, MemGen and M+ results unchecked.
+
+**Correction to the earlier argument.** "Only vectors can be added and removed within one pass" does not hold: text
+can be appended mid-generation with a KV cache (Toolformer style; costs prefill of the passage, not a restart), and a
+LoRA can equally be applied only to the span's positions. What is specific to vectors: fixed cost per retrieval
+independent of passage length, nothing in the context, tiny offline storage, and no dependence on position (a
+precomputed KV cache inserted mid-sequence runs into RoPE). Span-gating is less an advantage over the others than the
+condition that makes vectors usable at all (experiments 21–25).
+
+### Related work
+
+- **Jumle 2026, "What Survives When Activation Steering Is Used as Memory"** (arXiv 2610.14958): closest match. One
+  residual shift per item (activation difference, not trained), added at all positions only while a similarity gate
+  on a stored key is open; Qwen3.5 2B/9B, late layers. Unrelated replies 98% unchanged. **Facts fail:** used correctly
+  in at most 0.15 (2B) / 0.12 (9B) of replies at α=1 against 0.96/0.98 in context; α=2 gives loops. Preferences
+  partly survive. Explanation: in context, attention recomputes a fact's effect per question (upper layers); a fixed
+  shift is one question-independent average. Recommendation: facts in context, cached states or weights.
+  *Relation to us:* our vectors are trained on answers, which likely explains why they answer trained questions, but
+  experiment 22 (68% / 55% of questions a training pair asks, 0 of the others) fits the same picture.
+- **Neural Procedural Memory** (Zhao et al. 2026, arXiv 2606.29824): retrieves past agent trajectories, builds a
+  steering vector, adds it to the residual stream at every step. Procedures, not facts; slightly below text-in-context
+  baselines (Qwen3-8B 36.3 vs 37.9).
+- **Knowledge Packs** (Pustovit 2026, arXiv 2604.03270): precomputed KV cache of fact sentences loaded as a prefix;
+  0 added prompt tokens, identical to RAG (65.2% EM on HotpotQA, Qwen3-8B). Key arithmetic breaks under RoPE, value
+  arithmetic works.
+- **MemGen** (Zhang et al. 2025, arXiv 2509.24704): RL-trained trigger, consulted at commas and periods, calls a
+  "weaver" LoRA that inserts K latent memory tokens. Closest to the `<fact>` trigger, but memory is generated, not
+  retrieved, and enters the context.
+- **M+** (Wang et al. 2025, arXiv 2502.00592), **Memory layers at scale** (Meta 2024, arXiv 2412.09764), KBLaM,
+  Memory3: the hidden state looks up stored keys/values in every layer; always on, part of the architecture.
+- **DyPRAG** (arXiv 2503.23895), **Poly-PRAG** (arXiv 2511.17044): LoRA generated or routed per question or document,
+  never switched within an answer.
+
+**Novelty, as far as five searches show:** no work combines a learned span token, retrieval by the model's own
+hidden state and injection limited to the span. But "gated per-item residual vectors for facts" is tested in Jumle
+2026 and fails; a reviewer would cite it first.
+
+### Design changes
+
+1. **Read through attention inside the span instead of adding a vector.** Store a few key/value memory slots per layer
+   for each passage (as in KBLaM, Memory3 or a small Knowledge Pack); only tokens inside `<fact>…</fact>` attend to
+   them. Keeps span-only, nothing in the context, fixed cost, offline; the read depends on the question, which is
+   what Jumle says a fixed shift cannot do. Content carried in values only avoids the RoPE problem.
+2. **If additive vectors stay: several key/vector pairs per passage (one per fact),** weighted by similarity to the
+   `<fact>` hidden state. This is a small attention layer, i.e. variant 1 again.
+3. **Retrieval key:** a small projection of the model's own state, trained contrastively (as M+'s query/key
+   projectors), rather than raw hidden states; compared with bge.
+4. **Trigger:** low next-token confidence first (FLARE style, no training); a learned `<fact>` token later, trained
+   on automatically marked spans (dates, numbers, entities in Wikipedia text).
+5. **Ending the span:** learned `</fact>` plus a hard token limit.
+6. **No match:** below a similarity threshold, fall back to inserting the text or a Knowledge Pack at `<fact>`.
+
+**Fair comparison:** same trigger and retrieval for all arms; only the injection differs: span-only vectors,
+span-only PRAG LoRA, passage text inserted at `<fact>`, xRAG token at `<fact>`, attention slots (variant 1).
+Measure accuracy, compute per retrieval, and damage outside the span.
+
+**First step:** check whether our trained vectors answer new phrasings of questions about the same passage
+(experiment 17's generated questions, experiment 22's asked / not-asked split) against Jumle's prediction that they
+don't. If they collapse, variant 1 becomes the main design. The two cheap tests of stage C still apply.
