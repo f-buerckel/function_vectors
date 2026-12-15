@@ -364,6 +364,54 @@ hidden state and injection limited to the span. But "gated per-item residual vec
 5. **Ending the span:** learned `</fact>` plus a hard token limit.
 6. **No match:** below a similarity threshold, fall back to inserting the text or a Knowledge Pack at `<fact>`.
 
+### Variant 1 in detail: memory slots read by attention
+
+**What the vector does now:** `h ← h + v` at every active layer and position. `v` is fixed, so "When did the Berlin
+Wall fall?" and "Where did it fall?" get the same push; a passage with a date, a place and a person has to fit all
+three into one vector, and nothing lets the question pick one.
+
+**What the slots do:** per passage and layer, m (e.g. 8) stored keys `K_mem` and values `V_mem`. Tokens inside
+`<fact>…</fact>` see them next to the normal context:
+
+```
+normal:      out = softmax(q · [K_context]ᵀ)         · [V_context]
+inside span: out = softmax(q · [K_context ; K_mem]ᵀ) · [V_context ; V_mem]
+```
+
+`q` comes from the current token and carries what is asked, so "when" matches the slot whose key encodes the date and
+"where" a different one. The model reads as it reads text in the context, only from 8 compressed slots instead of
+~300 tokens. Tokens outside the span don't see the slots.
+
+**Where the slots come from:**
+1. Raw KV of the passage (Knowledge Packs): no training, as good as RAG, but one slot per passage token, so the cost
+   grows with passage length again.
+2. Trained compressed slots (suggested): m key/value pairs per layer per passage, trained with the same loss as our
+   vectors (answer loss or distillation). Only the form of what is trained changes. This is per-passage prefix tuning
+   visible only inside the span; related: prefix tuning (Li & Liang 2021), PISCO / xRAG memory tokens, KBLaM (prompt
+   attends to knowledge tokens, not the reverse). New would only be the span limit and retrieval by the model's state.
+
+**Positions (RoPE):** memory keys stored unrotated or rotated to one fixed position; being trained, the model learns
+to use them. The slots stay independent of where the span is (computed offline, usable anywhere).
+
+**Cost** (Qwen3-4B, 36 layers, 8 KV heads × 128; check against the config): our vector ~92k numbers (~0.2 MB bf16)
+per passage; 8 slots ~590k (~1.2 MB), about 6×, still far below a LoRA. Extra compute: attention over 8 more entries
+per span token, negligible.
+
+**Implementation:** in each attention layer, compute the slot part separately for span tokens (`q·K_memᵀ`) and merge
+it with the normal attention output via log-sum-exp (standard way to combine two softmax parts); positions outside
+the span skip it. Avoids building masks inside the Hugging Face cache.
+
+**Risks:**
+- The training signal stays the bottleneck: trained only on the asked questions, the slots may store only those
+  answers. A question-dependent read removes the fixed push, not the question of what gets stored; distillation
+  (entry of 2026-12-10) matters here too.
+- Middle ground: stage B4's gated vector (sigmoid(w·h) · v) switches the push on and off per position but cannot
+  choose between facts. If it already closes the gap on new questions, slots aren't needed.
+
+**Smallest test:** experiment 22's passages and split; 8 slots per passage, same loss and positions as the vectors.
+Compare on asked and not-asked questions, plus rephrased versions of the asked ones. If the slots clearly answer more
+not-asked and rephrased questions, the question-dependent read is what was missing.
+
 **Fair comparison:** same trigger and retrieval for all arms; only the injection differs: span-only vectors,
 span-only PRAG LoRA, passage text inserted at `<fact>`, xRAG token at `<fact>`, attention slots (variant 1).
 Measure accuracy, compute per retrieval, and damage outside the span.
