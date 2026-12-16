@@ -3,7 +3,7 @@ only on the cluster).
 
 Writes <out>/protect.json {key: {"general": [20 questions], "extra": [up to 20 {"question", "source"}]}} and
 <out>/general_train.json (the PopQA rows used).
-- general: PopQA rows 601-900 by popularity, ordered as experiment 26's test rows (properties occupation, genre, colour
+- general: the first 300 PopQA rows after the 600 test rows, by popularity, ordered as experiment 26's test rows, skipping rows whose question text is a test question or already taken (PopQA repeats texts); properties occupation, genre, colour
   left out; sorted by -s_pop, id); experiment 26's 600 test rows are the first 600 of the same order, so the two sets
   share no row (checked by id and by question text). Passage i (sorted keys) gets rows (20 i + j) mod 300, j < 20.
 - extra: questions about the passage whose answers no training pair and no test question has. First the passage's
@@ -41,7 +41,14 @@ rows = [r for r in csv.DictReader(open(args.popqa), delimiter="\t") if r["prop"]
 rows.sort(key=lambda r: (-int(r["s_pop"]), int(r["id"])))
 test_rows = json.load(open(f"{args.data}/popqa_top600.json"))
 assert [r["id"] for r in rows[:600]] == [r["id"] for r in test_rows], "PopQA order differs from experiment 26's test rows"
-gen = rows[600:900]
+taken = {norm(r["question"]) for r in test_rows}   # PopQA repeats question texts across rows ("What is Boston the capital of?")
+gen, skipped = [], 0
+for r in rows[600:]:
+    if len(gen) == 300: break
+    if norm(r["question"]) in taken: skipped += 1; continue
+    gen.append(r); taken.add(norm(r["question"]))
+assert len(gen) == 300, len(gen)
+print(f"general: {skipped} rows after the test rows skipped because their question text is a test question or already taken", flush=True)
 assert not {r["id"] for r in gen} & {r["id"] for r in test_rows} and not {norm(r["question"]) for r in gen} & {norm(r["question"]) for r in test_rows}
 
 out, stats, rng = {}, {"leftover": 0, "sibling": 0}, random.Random(0)
