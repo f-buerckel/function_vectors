@@ -1,0 +1,2826 @@
+{
+ "conjunction": [
+  {
+   "qid": "d002_j01",
+   "type": "conjunction",
+   "question": "In the 2026 Afghanistan–Pakistan war, which Pakistani defence minister called the conflict an 'open war', and in which city was the detained individual paraded through the market area?",
+   "question_reworded": "During the 2026 Afghanistan–Pakistan war, who was the Pakistani defence minister that described the fighting as an 'open war', and the detained person was paraded through a market in which city?",
+   "parts": [
+    [
+     "Khawaja Asif",
+     "Asif"
+    ],
+    [
+     "Jalalabad"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d002_p00",
+     "pair": 5,
+     "fact": "Defence minister Khawaja Asif called the conflict an 'open war'."
+    },
+    {
+     "passage": "d002_p27",
+     "pair": 8,
+     "fact": "The detained individual was paraded through the market area in Jalalabad."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d002_j02",
+   "type": "conjunction",
+   "question": "In the 2026 Afghanistan–Pakistan war, which organization released satellite imagery showing damage in Kabul, and how many Pakistani soldiers did Taliban officials say were killed in their retaliatory operation?",
+   "question_reworded": "Which organization published satellite images of the damage in Kabul, and what was the Pakistani soldier death toll that Taliban officials claimed for their retaliatory operation, in the 2026 Afghanistan–Pakistan war?",
+   "parts": [
+    [
+     "Planet Labs"
+    ],
+    [
+     "55",
+     "fifty-five"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d002_p17",
+     "pair": 5,
+     "fact": "Planet Labs released satellite imagery showing damage at two locations in Kabul."
+    },
+    {
+     "passage": "d002_p13",
+     "pair": 2,
+     "fact": "Taliban officials said 55 Pakistani soldiers were killed in the retaliatory operation."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d002_j03",
+   "type": "conjunction",
+   "question": "In the 2026 Afghanistan–Pakistan war, which two Islamic holidays had ceasefire agreements, and in which cities were the follow-up talks held after the October 2025 ceasefire?",
+   "question_reworded": "During the 2026 Afghanistan–Pakistan war, ceasefire agreements were reached for which two Islamic holidays, and which cities hosted the follow-up talks after the October 2025 ceasefire?",
+   "parts": [
+    [
+     "Eid al-Fitr and Eid al-Adha",
+     "Eid al-Adha and Eid al-Fitr"
+    ],
+    [
+     "Doha and Istanbul",
+     "Istanbul and Doha"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d002_p01",
+     "pair": 1,
+     "fact": "Ceasefire agreements were made for Eid al-Fitr and Eid al-Adha."
+    },
+    {
+     "passage": "d002_p03",
+     "pair": 5,
+     "fact": "Follow-up talks after the 2025 ceasefire were held in Doha and Istanbul."
+    }
+   ],
+   "bridge_entity": null,
+   "note": "both parts are two-item lists; aliases only allow both items in either order"
+  },
+  {
+   "qid": "d002_j04",
+   "type": "conjunction",
+   "question": "In the 2026 Afghanistan–Pakistan war, who commanded the Pakistan Air Force during the airstrikes, and how many worshippers were killed in the 6 February bombing of a Shia mosque in Islamabad?",
+   "question_reworded": "Who led the Pakistan Air Force when it carried out the airstrikes, and what was the death toll of the 6 February suicide bombing at a Shia mosque in Islamabad, in the 2026 Afghanistan–Pakistan war?",
+   "parts": [
+    [
+     "Air Chief Marshal Zaheer Ahmad Babar",
+     "Zaheer Ahmad Babar",
+     "Babar"
+    ],
+    [
+     "31",
+     "thirty-one"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d002_p06",
+     "pair": 1,
+     "fact": "The PAF was under the command of Air Chief Marshal Zaheer Ahmad Babar during the airstrikes."
+    },
+    {
+     "passage": "d002_p08",
+     "pair": 8,
+     "fact": "The 6 February bombing of a Shia mosque in Islamabad killed 31 worshippers."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d002_j05",
+   "type": "conjunction",
+   "question": "In the 2026 Afghanistan–Pakistan war, in which Afghan province did UNAMA report that airstrikes damaged or destroyed infrastructure, and which offshoot of the Pakistani Taliban ordered its fighters to intensify attacks in Pakistan?",
+   "question_reworded": "According to UNAMA, which Afghan province had infrastructure damaged or destroyed by airstrikes during the 2026 Afghanistan–Pakistan war, and what is the name of the Pakistani Taliban offshoot that told its fighters to step up attacks in Pakistan?",
+   "parts": [
+    [
+     "Paktika",
+     "Paktika province"
+    ],
+    [
+     "Jamaat ul Ahrar",
+     "Jamaat-ul-Ahrar"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d002_p08",
+     "pair": 9,
+     "fact": "UNAMA reported airstrikes in Paktika province damaged or destroyed infrastructure."
+    },
+    {
+     "passage": "d002_p24",
+     "pair": 4,
+     "fact": "Jamaat ul Ahrar, an offshoot of the Pakistani Taliban, ordered its fighters to intensify attacks in Pakistan."
+    }
+   ],
+   "bridge_entity": null,
+   "note": "Paktika is also named in p13 (as a province of the Taliban operation), but not as damaged by airstrikes"
+  },
+  {
+   "qid": "d002_j06",
+   "type": "conjunction",
+   "question": "In the 2026 Afghanistan–Pakistan war, in which month did fighting flare again after the summer of 2026, and who named seven of the border outposts the Taliban claimed to have captured?",
+   "question_reworded": "In what month did fighting in the 2026 Afghanistan–Pakistan war reignite once the summer of 2026 was over, and who identified seven of the border posts that Taliban officials said they had seized?",
+   "parts": [
+    [
+     "September",
+     "September 2026"
+    ],
+    [
+     "Zabihullah Mujahid",
+     "Mujahid"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d002_p01",
+     "pair": 2,
+     "fact": "Fighting flared again in September after the summer of 2026."
+    },
+    {
+     "passage": "d002_p13",
+     "pair": 9,
+     "fact": "Zabihullah Mujahid named seven of the border outposts the Taliban claimed to have captured."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d002_j07",
+   "type": "conjunction",
+   "question": "In the 2026 Afghanistan–Pakistan war, what was the codename of Pakistan's operation, and which news organization used satellite imagery to confirm the location of an ammunition depot in Kandahar?",
+   "question_reworded": "What codename did Pakistan give its operation in the 2026 Afghanistan–Pakistan war, and which news organization relied on satellite imagery to verify the location of a Kandahar ammunition depot?",
+   "parts": [
+    [
+     "Operation Ghazab lil-Haq",
+     "Ghazab lil-Haq"
+    ],
+    [
+     "BBC News",
+     "BBC"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d002_p00",
+     "pair": 4,
+     "fact": "Pakistan's operation had the codename Operation Ghazab lil-Haq."
+    },
+    {
+     "passage": "d002_p17",
+     "pair": 9,
+     "fact": "BBC News confirmed the location of an ammunition depot in Kandahar using satellite imagery."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d002_j08",
+   "type": "conjunction",
+   "question": "In the 2026 Afghanistan–Pakistan war, what was the occupation of the Afghan national captured as a supposed pilot, and who ordered the Pakistani Taliban to intensify attacks in support of the Afghan Taliban?",
+   "question_reworded": "During the 2026 Afghanistan–Pakistan war, what did the Afghan national captured as a supposed pilot really do for a living, and who instructed the Pakistani Taliban to step up attacks to back the Afghan Taliban?",
+   "parts": [
+    [
+     "parachutist",
+     "a parachutist"
+    ],
+    [
+     "Noor Wali Mehsud",
+     "Mehsud"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d002_p27",
+     "pair": 4,
+     "fact": "The captured 'pilot' was an ordinary Afghan national who was a parachutist."
+    },
+    {
+     "passage": "d002_p24",
+     "pair": 2,
+     "fact": "Noor Wali Mehsud ordered the Pakistani Taliban to intensify attacks in support of the Afghan Taliban."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d002_j09",
+   "type": "conjunction",
+   "question": "In the 2026 Afghanistan–Pakistan war, where did a mass-casualty attack occur in September, and who was the Army Chief directing the Taliban's retaliatory operation?",
+   "question_reworded": "Where did the September mass-casualty attack take place during the 2026 Afghanistan–Pakistan war, and which Afghan Army Chief directed the retaliatory operation of the Taliban?",
+   "parts": [
+    [
+     "Kohat",
+     "Kohat, Pakistan"
+    ],
+    [
+     "Fasihuddin Fitrat",
+     "Fitrat"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d002_p01",
+     "pair": 3,
+     "fact": "A mass-casualty attack occurred in Kohat, Pakistan, in September."
+    },
+    {
+     "passage": "d002_p13",
+     "pair": 5,
+     "fact": "Army Chief Fasihuddin Fitrat directed the Taliban's retaliatory operation."
+    }
+   ],
+   "bridge_entity": null,
+   "note": "written as 8th/9th conjunction because only one natural bridge exists in this article"
+  },
+  {
+   "qid": "d016_j01",
+   "type": "conjunction",
+   "question": "In the 2026 Kwara State attacks, what name did Nigerian sources give the event, and which council requested that soldiers be deployed to Woro?",
+   "question_reworded": "What did Nigerian sources call the 2026 Kwara State attacks, and which council asked for soldiers to be sent to Woro?",
+   "parts": [
+    [
+     "Kwara massacre"
+    ],
+    [
+     "Ilorin council",
+     "Ilorin"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d016_p00",
+     "pair": 3,
+     "fact": "Nigerian sources labelled the event the Kwara massacre."
+    },
+    {
+     "passage": "d016_p02",
+     "pair": 8,
+     "fact": "The Ilorin council was informed of the letter and requested soldiers be deployed to Woro."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d016_j02",
+   "type": "conjunction",
+   "question": "In the 2026 Kwara State attacks, how many residents were killed, and on what date did the Kwara State Government announce the rescue of abducted persons?",
+   "question_reworded": "How many residents died in the 2026 Kwara State attacks, and on which date did the state government of Kwara announce that abducted people had been rescued?",
+   "parts": [
+    [
+     "at least 162",
+     "162"
+    ],
+    [
+     "6 August 2026",
+     "6 August",
+     "August 6, 2026"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d016_p00",
+     "pair": 2,
+     "fact": "At least 162 residents were killed."
+    },
+    {
+     "passage": "d016_p13",
+     "pair": 7,
+     "fact": "On 6 August 2026 the Kwara State Government announced the rescue of abducted persons."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d016_j03",
+   "type": "conjunction",
+   "question": "In the 2026 Kwara State attacks, at what time did the attack begin, and what operation did the Nigerian president launch afterwards?",
+   "question_reworded": "At what time of day did the 2026 Kwara State attacks start, and which operation did the Nigerian president launch in response?",
+   "parts": [
+    [
+     "17:30 WAT",
+     "17:30",
+     "5:30 pm"
+    ],
+    [
+     "Operation Savanna Shield",
+     "Savanna Shield"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d016_p03",
+     "pair": 2,
+     "fact": "The attack began at 17:30 WAT."
+    },
+    {
+     "passage": "d016_p09",
+     "pair": 3,
+     "fact": "President Bola Tinubu launched Operation Savanna Shield."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d016_j04",
+   "type": "conjunction",
+   "question": "In the 2026 Kwara State attacks, where were the attackers reportedly based, and which country vowed to continue supporting Nigeria in its operations against terrorism?",
+   "question_reworded": "From where were the perpetrators of the 2026 Kwara State attacks reportedly operating, and which country pledged continued support for Nigeria's counter-terrorism operations?",
+   "parts": [
+    [
+     "forests around the Borgu region",
+     "Borgu region",
+     "Borgu"
+    ],
+    [
+     "Turkey",
+     "Türkiye"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d016_p01",
+     "pair": 1,
+     "fact": "The attackers were reportedly based in forests around the Borgu region."
+    },
+    {
+     "passage": "d016_p12",
+     "pair": 1,
+     "fact": "Turkey condemned the attack and vowed to continue supporting Nigeria against terrorism."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d016_j05",
+   "type": "conjunction",
+   "question": "In the 2026 Kwara State attacks, at around what time did a military aircraft hover over the site, and who was the governor of neighbouring Osun State?",
+   "question_reworded": "Around what time was a military aircraft seen hovering above the site of the 2026 Kwara State attacks, and who governed the neighbouring state of Osun at the time?",
+   "parts": [
+    [
+     "around 20:00",
+     "20:00",
+     "8 pm"
+    ],
+    [
+     "Ademola Adeleke",
+     "Adeleke"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d016_p04",
+     "pair": 6,
+     "fact": "A military aircraft hovered over the site at around 20:00."
+    },
+    {
+     "passage": "d016_p11",
+     "pair": 10,
+     "fact": "Ademola Adeleke was the governor of neighbouring Osun State."
+    }
+   ],
+   "bridge_entity": null,
+   "note": "p03 also mentions 20:00 (end of the 'execution phase'), but not the aircraft"
+  },
+  {
+   "qid": "d016_j06",
+   "type": "conjunction",
+   "question": "In the 2026 Kwara State attacks, who reportedly led the Boko Haram cell behind the attack, and which UN secretary-general gave his 'heartfelt condolences'?",
+   "question_reworded": "Who was reported to be the leader of the Boko Haram cell responsible for the 2026 Kwara State attacks, and which UN secretary-general expressed his 'heartfelt condolences'?",
+   "parts": [
+    [
+     "Sadiku"
+    ],
+    [
+     "António Guterres",
+     "Antonio Guterres",
+     "Guterres"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d016_p08",
+     "pair": 6,
+     "fact": "A Boko Haram cell led by Sadiku was reportedly behind the attack."
+    },
+    {
+     "passage": "d016_p12",
+     "pair": 2,
+     "fact": "UN secretary-general António Guterres gave his 'heartfelt condolences'."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d016_j07",
+   "type": "conjunction",
+   "question": "In the 2026 Kwara State attacks, how many months before the attack did the attackers send a letter to Woro's village head, and how many abducted persons did the joint security operation rescue in total?",
+   "question_reworded": "How many months ahead of the 2026 Kwara State attacks did the attackers write to Woro's village head, and what was the total number of abducted persons freed by the joint security operation?",
+   "parts": [
+    [
+     "five months",
+     "five",
+     "5"
+    ],
+    [
+     "308"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d016_p01",
+     "pair": 3,
+     "fact": "The attackers sent a letter to the village's head five months prior."
+    },
+    {
+     "passage": "d016_p13",
+     "pair": 2,
+     "fact": "A joint security operation rescued 308 abducted persons from Kwara and Niger States."
+    }
+   ],
+   "bridge_entity": null,
+   "note": "written as 7th conjunction because only three natural bridges were found"
+  },
+  {
+   "qid": "d025_j01",
+   "type": "conjunction",
+   "question": "In the 2026 Thai constitutional referendum, what percentage of voters approved it, and what percentage of voters supported the new constitution in the 2007 referendum?",
+   "question_reworded": "What share of voters backed the 2026 Thai constitutional referendum, and what share had voted for the new constitution in Thailand's 2007 referendum?",
+   "parts": [
+    [
+     "60%",
+     "60 percent",
+     "60"
+    ],
+    [
+     "57.81%",
+     "57.81 percent",
+     "57.81"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d025_p00",
+     "pair": 2,
+     "fact": "The 2026 referendum was approved by 60% of voters."
+    },
+    {
+     "passage": "d025_p01",
+     "pair": 3,
+     "fact": "57.81% of voters were in favour of the 2007 constitution."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d025_j02",
+   "type": "conjunction",
+   "question": "In the 2026 Thai constitutional referendum, who was the caretaker Prime Minister, and who petitioned the Constitutional Court under Section 210 (1)(2)?",
+   "question_reworded": "At the time of the 2026 Thai constitutional referendum, who served as caretaker Prime Minister, and who brought a petition before the Constitutional Court invoking Section 210 (1)(2)?",
+   "parts": [
+    [
+     "Anutin Charnvirakul",
+     "Anutin"
+    ],
+    [
+     "Wan Muhamad Noor Matha",
+     "Wan Noor"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d025_p00",
+     "pair": 4,
+     "fact": "Anutin Charnvirakul was the caretaker Prime Minister."
+    },
+    {
+     "passage": "d025_p05",
+     "pair": 2,
+     "fact": "Wan Muhamad Noor Matha petitioned the Constitutional Court under Section 210 (1)(2)."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d025_j03",
+   "type": "conjunction",
+   "question": "In the 2026 Thai constitutional referendum, which publication officially announced the referendum date, and who was elected chairman of the committee formed to scrutinise the bills?",
+   "question_reworded": "In which publication was the date of the 2026 Thai constitutional referendum officially announced, and who became chairman of the committee set up to scrutinise the bills?",
+   "parts": [
+    [
+     "Royal Gazette",
+     "the Royal Gazette"
+    ],
+    [
+     "Nutthawut Buaprathum",
+     "Nutthawut"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d025_p00",
+     "pair": 9,
+     "fact": "The date was officially announced by a Royal Gazette."
+    },
+    {
+     "passage": "d025_p11",
+     "pair": 3,
+     "fact": "Nutthawut Buaprathum was elected chairman of the committee."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d025_j04",
+   "type": "conjunction",
+   "question": "In the 2026 Thai constitutional referendum, what was the turnout, and how many pro-democracy and human rights organisations issued a joint statement in support of the referendum?",
+   "question_reworded": "What was voter turnout in the 2026 Thai constitutional referendum, and how many human rights and pro-democracy organisations signed a joint statement backing it?",
+   "parts": [
+    [
+     "69%",
+     "69 percent",
+     "69"
+    ],
+    [
+     "80",
+     "eighty"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d025_p00",
+     "pair": 3,
+     "fact": "Turnout was 69%."
+    },
+    {
+     "passage": "d025_p15",
+     "pair": 2,
+     "fact": "80 pro-democracy and human rights organisations issued a joint statement."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d025_j05",
+   "type": "conjunction",
+   "question": "In the 2026 Thai constitutional referendum, which military junta ruled after the 2006 coup, and which junta drafted the new constitution after the 2014 coup?",
+   "question_reworded": "In the background to the 2026 Thai constitutional referendum, which military junta held power after the 2006 coup, and which junta drafted the new constitution following the 2014 coup?",
+   "parts": [
+    [
+     "Council for National Security",
+     "CNS"
+    ],
+    [
+     "National Council for Peace and Order",
+     "the ruling military junta of the National Council for Peace and Order",
+     "NCPO"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d025_p01",
+     "pair": 5,
+     "fact": "The Council for National Security ruled after the 2006 coup."
+    },
+    {
+     "passage": "d025_p02",
+     "pair": 9,
+     "fact": "The ruling military junta of the National Council for Peace and Order drafted the new constitution after the 2014 coup."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d025_j06",
+   "type": "conjunction",
+   "question": "In the 2026 Thai constitutional referendum, when was Thailand's first referendum held, and by what vote did the Constitutional Court rule on 10 September that three referendums are required?",
+   "question_reworded": "For the 2026 Thai constitutional referendum, when did Thailand hold its first referendum, and by what margin did the Constitutional Court decide on 10 September that three referendums are required?",
+   "parts": [
+    [
+     "19 August 2007",
+     "August 19, 2007"
+    ],
+    [
+     "6-1",
+     "6–1",
+     "six to one"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d025_p01",
+     "pair": 10,
+     "fact": "Thailand's first referendum was held on 19 August 2007."
+    },
+    {
+     "passage": "d025_p05",
+     "pair": 4,
+     "fact": "On 10 September the Constitutional Court voted 6-1 that three referendums are required."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d025_j07",
+   "type": "conjunction",
+   "question": "In the 2026 Thai constitutional referendum, who was elected prime minister in 2011, and how many members were in the committee formed to scrutinise the bills?",
+   "question_reworded": "Regarding the 2026 Thai constitutional referendum, who won election as prime minister in 2011, and how many members sat on the committee set up to scrutinise the bills?",
+   "parts": [
+    [
+     "Yingluck Shinawatra",
+     "Yingluck"
+    ],
+    [
+     "43",
+     "forty-three"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d025_p02",
+     "pair": 6,
+     "fact": "Yingluck Shinawatra was elected prime minister in 2011."
+    },
+    {
+     "passage": "d025_p11",
+     "pair": 1,
+     "fact": "The committee formed to scrutinise the bills had 43 members."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d025_j08",
+   "type": "conjunction",
+   "question": "In the 2026 Thai constitutional referendum, by what vote did the court find that the House had authority to begin the charter rewrite, and on what date did 80 organisations issue a joint statement?",
+   "question_reworded": "By what vote did the court find the House authorised to start rewriting the charter, and on which date did 80 organisations release a joint statement, in the 2026 Thai constitutional referendum?",
+   "parts": [
+    [
+     "5–2",
+     "5-2",
+     "five to two"
+    ],
+    [
+     "6 February 2026",
+     "6 February",
+     "February 6, 2026"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d025_p05",
+     "pair": 8,
+     "fact": "In a 5–2 vote the court found the House had the authority to begin the charter rewrite."
+    },
+    {
+     "passage": "d025_p15",
+     "pair": 4,
+     "fact": "On 6 February 2026, 80 organisations issued a joint statement."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d025_j09",
+   "type": "conjunction",
+   "question": "In the 2026 Thai constitutional referendum, what was banned while the junta drafted the constitution after the 2014 coup, and when did the committee scrutinising the bills hold its first meeting?",
+   "question_reworded": "In the context of the 2026 Thai constitutional referendum, what was forbidden while the junta was drafting the constitution after the 2014 coup, and on what date did the bill-scrutinising committee first meet?",
+   "parts": [
+    [
+     "criticism of it",
+     "criticism",
+     "criticism of the draft constitution"
+    ],
+    [
+     "October 19",
+     "19 October"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d025_p02",
+     "pair": 10,
+     "fact": "Criticism of the new constitution was banned during drafting."
+    },
+    {
+     "passage": "d025_p11",
+     "pair": 9,
+     "fact": "The committee held its first meeting on October 19."
+    }
+   ],
+   "bridge_entity": null,
+   "note": "written as conjunction instead of bridge: only one natural bridge in this article"
+  },
+  {
+   "qid": "d026_j01",
+   "type": "conjunction",
+   "question": "In the 2026 Trinamool Congress split, how many winning candidates attended Mamata Banerjee's meeting in Kolkata, and on which date did Firhad Hakim resign from his post?",
+   "question_reworded": "During the 2026 Trinamool Congress split, what number of winning candidates came to the Kolkata meeting called by Mamata Banerjee, and on what date did Firhad Hakim step down from his post?",
+   "parts": [
+    [
+     "66",
+     "sixty-six"
+    ],
+    [
+     "5 June 2026",
+     "5 June",
+     "June 5, 2026"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d026_p02",
+     "pair": 3,
+     "fact": "Only 66 of 80 winning candidates attended Mamata Banerjee's meeting in Kolkata."
+    },
+    {
+     "passage": "d026_p05",
+     "pair": 3,
+     "fact": "Firhad Hakim resigned from his post on 5 June 2026."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d026_j02",
+   "type": "conjunction",
+   "question": "In the 2026 Trinamool Congress split, who became Chief Minister of West Bengal after Mamata Banerjee lost power, and who was the Chief Election Commissioner that the rebel MLAs met in Delhi?",
+   "question_reworded": "During the 2026 Trinamool Congress split, who succeeded Mamata Banerjee as Chief Minister of West Bengal after she lost power, and which Chief Election Commissioner did the rebel MLAs meet in Delhi?",
+   "parts": [
+    [
+     "Suvendu Adhikari",
+     "Suvendu",
+     "Adhikari"
+    ],
+    [
+     "Gyanesh Kumar"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d026_p02",
+     "pair": 2,
+     "fact": "Suvendu Adhikari succeeded Mamata Banerjee as Chief Minister."
+    },
+    {
+     "passage": "d026_p10",
+     "pair": 6,
+     "fact": "The MLAs met Chief Election Commissioner Gyanesh Kumar in Delhi."
+    }
+   ],
+   "bridge_entity": null,
+   "note": "p03 mentions 'CM Suvendu' but not his succession of Mamata"
+  },
+  {
+   "qid": "d026_j03",
+   "type": "conjunction",
+   "question": "In the 2026 Trinamool Congress split, which municipality's entire municipal board was dissolved, and on what date did Roy, Dev and Baraik join the Bharatiya Janata Party?",
+   "question_reworded": "Which municipality had its whole municipal board dissolved during the 2026 Trinamool Congress split, and on what date were Roy, Dev and Baraik admitted to the Bharatiya Janata Party?",
+   "parts": [
+    [
+     "Chandannagar"
+    ],
+    [
+     "9 July",
+     "9 July 2026",
+     "July 9"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d026_p03",
+     "pair": 5,
+     "fact": "In Chandannagar the entire municipal board was dissolved."
+    },
+    {
+     "passage": "d026_p09",
+     "pair": 3,
+     "fact": "Roy, Dev and Baraik joined the BJP on 9 July."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d026_j04",
+   "type": "conjunction",
+   "question": "In the 2026 Trinamool Congress split, which two Kolkata Municipal Corporation councillors resigned from their posts, and which party did the rebel Lok Sabha MPs announce they would merge with?",
+   "question_reworded": "During the 2026 Trinamool Congress split, which two councillors of the Kolkata Municipal Corporation stepped down, and the rebel Lok Sabha MPs said they would merge with which party?",
+   "parts": [
+    [
+     "Arup Chakraborty and Susanta Ghosh",
+     "Susanta Ghosh and Arup Chakraborty"
+    ],
+    [
+     "Nationalist Citizens Party of India (NCPI)",
+     "Nationalist Citizens Party of India",
+     "NCPI"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d026_p05",
+     "pair": 1,
+     "fact": "KMC councillors Arup Chakraborty and Susanta Ghosh resigned."
+    },
+    {
+     "passage": "d026_p08",
+     "pair": 3,
+     "fact": "The rebel MPs announced they would merge with the Nationalist Citizens Party of India (NCPI)."
+    }
+   ],
+   "bridge_entity": null,
+   "note": "the NCPI merger is also stated in p12"
+  },
+  {
+   "qid": "d026_j05",
+   "type": "conjunction",
+   "question": "In the 2026 Trinamool Congress split, how many members did the National Working Committee constituted by the rebel faction have, and what symbol was allotted to the faction led by Mamata Banerjee?",
+   "question_reworded": "What was the size of the National Working Committee set up by the rebel faction in the 2026 Trinamool Congress split, and which symbol was given to Mamata Banerjee's faction?",
+   "parts": [
+    [
+     "30",
+     "thirty"
+    ],
+    [
+     "Football Player",
+     "\"Football Player\"",
+     "football player symbol"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d026_p07",
+     "pair": 3,
+     "fact": "The rebel faction constituted a 30-member National Working Committee."
+    },
+    {
+     "passage": "d026_p11",
+     "pair": 5,
+     "fact": "The Mamata Banerjee-led faction was allotted the 'Football Player' symbol."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d026_j06",
+   "type": "conjunction",
+   "question": "In the 2026 Trinamool Congress split, which reserved party symbol did the Election Commission of India freeze, and on what date did Dastidar and other MPs announce their merger with the NCPI?",
+   "question_reworded": "During the 2026 Trinamool Congress split, which reserved symbol of the party did the Election Commission of India freeze, and on which date did Dastidar and the other MPs declare that they were merging into the NCPI?",
+   "parts": [
+    [
+     "Flowers and Grass",
+     "\"Flowers and Grass\""
+    ],
+    [
+     "14 June 2026",
+     "14 June",
+     "June 14, 2026"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d026_p10",
+     "pair": 3,
+     "fact": "The ECI froze the party's reserved 'Flowers and Grass' symbol."
+    },
+    {
+     "passage": "d026_p12",
+     "pair": 2,
+     "fact": "On 14 June 2026 Dastidar and other MPs announced their merger with the NCPI."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d031_j02",
+   "type": "conjunction",
+   "question": "In the 2026–2027 FIDE Women's Circuit, what does the circuit succeed, and what is the minimum TAR for eligible tournaments that do not require FIDE General Assembly approval?",
+   "question_reworded": "What does the 2026–2027 FIDE Women's Circuit replace, and which minimum TAR must eligible tournaments meet if they do not need approval from the FIDE General Assembly?",
+   "parts": [
+    [
+     "FIDE Women's Events 2024-2025",
+     "FIDE Women's Events 2024–2025",
+     "FIDE Women's Events"
+    ],
+    [
+     "2300"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d031_p00",
+     "pair": 3,
+     "fact": "The circuit succeeds the FIDE Women's Events 2024-2025."
+    },
+    {
+     "passage": "d031_p02",
+     "pair": 3,
+     "fact": "TAR must be at least 2300 for tournaments not requiring General Assembly approval."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d031_j03",
+   "type": "conjunction",
+   "question": "In the 2026–2027 FIDE Women's Circuit, which open-category system is it the women's equivalent of, and how many top players receive basic points in round-robins with 8-10 players?",
+   "question_reworded": "Of which open-category system is the 2026–2027 FIDE Women's Circuit the women's counterpart, and in round-robin events with 8-10 players, how many of the top players get basic points?",
+   "parts": [
+    [
+     "2026–2027 FIDE Circuit",
+     "2026-2027 FIDE Circuit",
+     "FIDE Circuit"
+    ],
+    [
+     "Top 3",
+     "3",
+     "three"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d031_p00",
+     "pair": 6,
+     "fact": "It is the women's equivalent of the 2026–2027 FIDE Circuit (open category)."
+    },
+    {
+     "passage": "d031_p06",
+     "pair": 6,
+     "fact": "Round-robins with 8-10 players: top 3 with ties receive basic points."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d031_j05",
+   "type": "conjunction",
+   "question": "In the 2026–2027 FIDE Women's Circuit, by what date must all other eligible tournaments finish, and how many rapid/blitz tournaments can be counted for a player with 11 or 12 tournaments to count?",
+   "question_reworded": "Under the 2026–2027 FIDE Women's Circuit rules, within which dates must all other eligible tournaments take place, and for a player with 11 or 12 tournaments that count, up to how many rapid/blitz tournaments may be included?",
+   "parts": [
+    [
+     "15 December 2027",
+     "December 15, 2027"
+    ],
+    [
+     "4",
+     "four"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d031_p01",
+     "pair": 5,
+     "fact": "All other eligible tournaments must finish between 1 January 2026 and 15 December 2027."
+    },
+    {
+     "passage": "d031_p08",
+     "pair": 2,
+     "fact": "No more than 4 rapid/blitz tournaments can be counted for players with 11 or 12 tournaments."
+    }
+   ],
+   "bridge_entity": null,
+   "note": "pair answer for part A is the range '1 January 2026 and 15 December 2027'; question asks only the end date"
+  },
+  {
+   "qid": "d031_j06",
+   "type": "conjunction",
+   "question": "In the 2026–2027 FIDE Women's Circuit, which championships are counted irrespective of the dates, and what is the minimum number of rounds for knockout tournaments?",
+   "question_reworded": "Which championships count in the 2026–2027 FIDE Women's Circuit regardless of their dates, and how many rounds must a knockout tournament have at minimum?",
+   "parts": [
+    [
+     "Women's World Rapid and Blitz Championships 2027",
+     "Women's World Rapid and Blitz Championships",
+     "World Women's Rapid and Blitz Championships 2027"
+    ],
+    [
+     "4",
+     "four"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d031_p01",
+     "pair": 3,
+     "fact": "Women's World Rapid and Blitz Championships 2027 shall be counted irrespective of the dates."
+    },
+    {
+     "passage": "d031_p02",
+     "pair": 9,
+     "fact": "Knockout tournaments must have at least 4 rounds."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d031_j07",
+   "type": "conjunction",
+   "question": "In the 2026–2027 FIDE Women's Circuit, what is the minimum number of rounds for formats other than knockout, and what tournament weighting applies to the World Rapid Championship?",
+   "question_reworded": "Under the 2026–2027 FIDE Women's Circuit, which minimum round count applies to non-knockout formats, and which weighting is given to the World Rapid Championship?",
+   "parts": [
+    [
+     "7",
+     "seven"
+    ],
+    [
+     "0.8"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d031_p02",
+     "pair": 5,
+     "fact": "Formats other than knockout must have at least 7 rounds."
+    },
+    {
+     "passage": "d031_p04",
+     "pair": 3,
+     "fact": "World Rapid Championship and knockouts with fewer than 6 rounds have weighting 0.8."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d031_j08",
+   "type": "conjunction",
+   "question": "In the 2026–2027 FIDE Women's Circuit, how many players does the Women's World Chess Championship 2026 have despite being considered, and how many top players receive basic points in round-robins with 14 players?",
+   "question_reworded": "How many players does the Women's World Chess Championship 2026 have even though the 2026–2027 FIDE Women's Circuit considers it, and in a 14-player round-robin, how many of the top players earn basic points?",
+   "parts": [
+    [
+     "2",
+     "two",
+     "only 2 players"
+    ],
+    [
+     "Top 5",
+     "5",
+     "five"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d031_p02",
+     "pair": 10,
+     "fact": "The Women's World Chess Championship 2026 is considered though it has only 2 players."
+    },
+    {
+     "passage": "d031_p06",
+     "pair": 7,
+     "fact": "Round-robins with 14 players: top 5 with ties receive basic points."
+    }
+   ],
+   "bridge_entity": null,
+   "note": "pair answer for part A is 'it has only 2 players'; part asks the number"
+  },
+  {
+   "qid": "d031_j09",
+   "type": "conjunction",
+   "question": "In the 2026–2027 FIDE Women's Circuit, what weighting applies to double round robin tournaments with 6 players, and how many rapid/blitz tournaments can be counted for a player with 10 tournaments or less?",
+   "question_reworded": "Which weighting does the 2026–2027 FIDE Women's Circuit assign to double round robin events with 6 players, and how many rapid/blitz tournaments can a player count who has no more than 10 tournaments?",
+   "parts": [
+    [
+     "0.9"
+    ],
+    [
+     "3",
+     "three"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d031_p04",
+     "pair": 10,
+     "fact": "Double round robins with 6 players and classical tournaments with 2 multi-game days have weighting 0.9."
+    },
+    {
+     "passage": "d031_p08",
+     "pair": 8,
+     "fact": "No more than 3 rapid/blitz tournaments can be counted for players with 10 tournaments or less."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d031_j10",
+   "type": "conjunction",
+   "question": "In the 2026–2027 FIDE Women's Circuit, how many top players receive basic points in round-robins with 11-13 players, and how many standard tournaments with fewer than 50 players can count for a player with 10 tournaments or less?",
+   "question_reworded": "Under the 2026–2027 FIDE Women's Circuit, round-robins with 11-13 players award basic points to how many top players, and for a player with at most 10 tournaments, how many standard events with under 50 players may be counted?",
+   "parts": [
+    [
+     "Top 4",
+     "4",
+     "four"
+    ],
+    [
+     "6",
+     "six"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d031_p06",
+     "pair": 3,
+     "fact": "Round-robins with 11-13 players: top 4 with ties receive basic points."
+    },
+    {
+     "passage": "d031_p08",
+     "pair": 3,
+     "fact": "No more than 6 standard tournaments with fewer than 50 players can count for players with 10 tournaments or less."
+    }
+   ],
+   "bridge_entity": null,
+   "note": "no natural bridge exists (regulation article, entities do not link across passages), so 10 conjunctions and 0 bridges"
+  },
+  {
+   "qid": "d032_j01",
+   "type": "conjunction",
+   "question": "In the 2026–27 European Rugby Champions Cup, in which city were the teams drawn into pools, and on what date will the final be played?",
+   "question_reworded": "Which city hosted the pool draw for the 2026–27 European Rugby Champions Cup, and on what date is the final scheduled?",
+   "parts": [
+    [
+     "Dublin"
+    ],
+    [
+     "Saturday 22 May 2027",
+     "22 May 2027",
+     "May 22, 2027"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d032_p06",
+     "pair": 4,
+     "fact": "Teams were drawn into pools in Dublin."
+    },
+    {
+     "passage": "d032_p09",
+     "pair": 6,
+     "fact": "The final is on Saturday 22 May 2027."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d032_j02",
+   "type": "conjunction",
+   "question": "In the 2026–27 European Rugby Champions Cup, which team entered as beaten finalists, and what now decides the ranking when two teams are level on points?",
+   "question_reworded": "Which team qualified for the 2026–27 European Rugby Champions Cup as the beaten finalists, and what is now used to separate two teams that finish level on points?",
+   "parts": [
+    [
+     "Leinster"
+    ],
+    [
+     "the number of wins",
+     "number of wins",
+     "wins"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d032_p00",
+     "pair": 8,
+     "fact": "Leinster entered as beaten finalists."
+    },
+    {
+     "passage": "d032_p02",
+     "pair": 1,
+     "fact": "If level on points, the number of wins decides."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d032_j03",
+   "type": "conjunction",
+   "question": "In the 2026–27 European Rugby Champions Cup, in which month did the organisers confirm the rule changes, and on what date were the teams drawn into pools?",
+   "question_reworded": "In which month were the rule changes for the 2026–27 European Rugby Champions Cup confirmed by the organisers, and on what date did the pool draw take place?",
+   "parts": [
+    [
+     "June 2026",
+     "June"
+    ],
+    [
+     "1 July 2026",
+     "July 1, 2026",
+     "1 July"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d032_p01",
+     "pair": 4,
+     "fact": "Organisers confirmed the rule changes in June 2026."
+    },
+    {
+     "passage": "d032_p06",
+     "pair": 1,
+     "fact": "Teams were drawn into pools on 1 July 2026."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d032_j04",
+   "type": "conjunction",
+   "question": "In the 2026–27 European Rugby Champions Cup, how many teams were seeded in the second tier for the draw, and since which season had the four-try bonus-point system been used?",
+   "question_reworded": "In the seeding for the 2026–27 European Rugby Champions Cup draw, what number of teams went into the second tier, and since which season had the four-try bonus-point system been in use?",
+   "parts": [
+    [
+     "twenty",
+     "20"
+    ],
+    [
+     "2003–04 season",
+     "2003–04",
+     "2003-04"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d032_p05",
+     "pair": 5,
+     "fact": "Twenty teams were seeded in the second tier."
+    },
+    {
+     "passage": "d032_p02",
+     "pair": 6,
+     "fact": "The four-try system had been used since the 2003–04 season."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d032_j05",
+   "type": "conjunction",
+   "question": "In the 2026–27 European Rugby Champions Cup, how many teams per pool automatically qualified for the Round of 16 before the rule change, and how many points are awarded for a draw?",
+   "question_reworded": "Prior to the rule change, how many teams per pool advanced automatically to the Round of 16 in the 2026–27 European Rugby Champions Cup, and what number of points does a draw earn?",
+   "parts": [
+    [
+     "four",
+     "4"
+    ],
+    [
+     "two",
+     "2"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d032_p01",
+     "pair": 6,
+     "fact": "Previously the top four teams in each pool qualified automatically."
+    },
+    {
+     "passage": "d032_p06",
+     "pair": 6,
+     "fact": "Two points are awarded for a draw."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d032_j06",
+   "type": "conjunction",
+   "question": "In the 2026–27 European Rugby Champions Cup, which season of the European Rugby Champions Cup is it, and which clubs cannot be drawn into the same pool?",
+   "question_reworded": "Which edition of the European Rugby Champions Cup is the 2026–27 competition, counted in seasons, and which clubs are not allowed to be drawn in the same pool?",
+   "parts": [
+    [
+     "thirteenth",
+     "13th"
+    ],
+    [
+     "clubs from the same URC Shield",
+     "the same URC Shield",
+     "URC Shield"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d032_p00",
+     "pair": 1,
+     "fact": "It is the thirteenth season of the Champions Cup."
+    },
+    {
+     "passage": "d032_p05",
+     "pair": 9,
+     "fact": "Clubs from the same URC Shield cannot be in the same pool."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d032_j07",
+   "type": "conjunction",
+   "question": "In the 2026–27 European Rugby Champions Cup, which organisation runs the competition, and how many clubs are placed in the overall ranking for the knockout stage?",
+   "question_reworded": "Which organisation is responsible for running the 2026–27 European Rugby Champions Cup, and how many clubs appear in the overall ranking used for the knockout stage?",
+   "parts": [
+    [
+     "European Professional Club Rugby (EPCR)",
+     "European Professional Club Rugby",
+     "EPCR"
+    ],
+    [
+     "16",
+     "sixteen"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d032_p00",
+     "pair": 5,
+     "fact": "The competition is run by European Professional Club Rugby (EPCR)."
+    },
+    {
+     "passage": "d032_p09",
+     "pair": 7,
+     "fact": "Clubs are ranked from 1 to 16 in the overall ranking."
+    }
+   ],
+   "bridge_entity": null,
+   "note": "replaces a bridge (no natural bridge: entities shared across passages are restated in both passages)"
+  },
+  {
+   "qid": "d032_j08",
+   "type": "conjunction",
+   "question": "In the 2026–27 European Rugby Champions Cup, which domestic league's bonus-point system does the new system mirror, and into how many tiers were the 24 clubs separated for the draw?",
+   "question_reworded": "The bonus-point system of the 2026–27 European Rugby Champions Cup mirrors that of which domestic league, and into how many tiers were the 24 clubs split for the draw?",
+   "parts": [
+    [
+     "Top 14"
+    ],
+    [
+     "two",
+     "2"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d032_p02",
+     "pair": 5,
+     "fact": "The bonus point system mirrors that of the Top 14."
+    },
+    {
+     "passage": "d032_p05",
+     "pair": 1,
+     "fact": "The 24 clubs were separated into two tiers."
+    }
+   ],
+   "bridge_entity": null,
+   "note": "replaces a bridge; Top 14 is also stated in p06 (which has no tier info)"
+  },
+  {
+   "qid": "d032_j10",
+   "type": "conjunction",
+   "question": "In the 2026–27 European Rugby Champions Cup, which company is the competition's sponsor, and what is the primary factor for ranking clubs in the overall knockout ranking?",
+   "question_reworded": "Which company sponsors the 2026–27 European Rugby Champions Cup, and what is the main criterion for ordering clubs in the overall knockout ranking?",
+   "parts": [
+    [
+     "Investec"
+    ],
+    [
+     "their ranking in their pool",
+     "ranking in their pool",
+     "pool ranking"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d032_p00",
+     "pair": 9,
+     "fact": "The sponsor is Investec."
+    },
+    {
+     "passage": "d032_p09",
+     "pair": 8,
+     "fact": "Clubs are ranked firstly on their ranking in their pool."
+    }
+   ],
+   "bridge_entity": null,
+   "note": "replaces a bridge"
+  },
+  {
+   "qid": "d048_j01",
+   "type": "conjunction",
+   "question": "In the Ola de Calor, at which arena was the event held, and who won the vacant AAA Latin American Championship?",
+   "question_reworded": "Which arena hosted Ola de Calor, and which wrestler captured the vacant AAA Latin American Championship at the event?",
+   "parts": [
+    [
+     "Bert Ogden Arena"
+    ],
+    [
+     "La Parka",
+     "Parka"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d048_p00",
+     "pair": 3,
+     "fact": "The event was held at the Bert Ogden Arena."
+    },
+    {
+     "passage": "d048_p01",
+     "pair": 3,
+     "fact": "La Parka won the vacant AAA Latin American Championship."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d048_j02",
+   "type": "conjunction",
+   "question": "In the Ola de Calor, with which company did the broadcast have a media rights agreement, and on what date did the event take place?",
+   "question_reworded": "Which company held a media rights agreement covering the broadcast of Ola de Calor, and on what date was the event staged?",
+   "parts": [
+    [
+     "Fox Corporation",
+     "Fox"
+    ],
+    [
+     "August 30, 2026",
+     "Sunday, August 30, 2026",
+     "30 August 2026"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d048_p05",
+     "pair": 3,
+     "fact": "The media rights agreement was with the Fox Corporation."
+    },
+    {
+     "passage": "d048_p00",
+     "pair": 2,
+     "fact": "The event took place on August 30, 2026."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d048_j03",
+   "type": "conjunction",
+   "question": "In the Ola de Calor, who was the AAA General Manager who announced the triple threat match, and who pinned Hiedra to earn a title shot?",
+   "question_reworded": "At Ola de Calor, which AAA General Manager made the announcement of the triple threat match, and which wrestler earned a title shot by pinning Hiedra?",
+   "parts": [
+    [
+     "Rey Mysterio",
+     "Mysterio"
+    ],
+    [
+     "Catalina",
+     "La Catalina"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d048_p12",
+     "pair": 6,
+     "fact": "AAA General Manager Rey Mysterio announced the triple threat match."
+    },
+    {
+     "passage": "d048_p16",
+     "pair": 1,
+     "fact": "Catalina pinned Hiedra to win the match and earn the title shot."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d048_j04",
+   "type": "conjunction",
+   "question": "In the Ola de Calor, who accompanied Los Perros del Mal in the main event and attacked while the referee was distracted, and in which city was the event held?",
+   "question_reworded": "At Ola de Calor, who came out with Los Perros del Mal for the main event and attacked while the referee's attention was elsewhere, and which city hosted the event?",
+   "parts": [
+    [
+     "Karmen Petrovic",
+     "Petrovic"
+    ],
+    [
+     "Edinburg",
+     "Edinburg, Texas"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d048_p23",
+     "pair": 2,
+     "fact": "Karmen Petrovic attacked while the referee was distracted."
+    },
+    {
+     "passage": "d048_p00",
+     "pair": 9,
+     "fact": "The event was held in Edinburg."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d048_j05",
+   "type": "conjunction",
+   "question": "In the Ola de Calor, how many matches were contested at the event, and for which newsletter does the reviewer Dave Meltzer write?",
+   "question_reworded": "How many matches took place at Ola de Calor, and which newsletter does reviewer Dave Meltzer write for?",
+   "parts": [
+    [
+     "Seven",
+     "seven",
+     "7"
+    ],
+    [
+     "Wrestling Observer Newsletter",
+     "Wrestling Observer"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d048_p01",
+     "pair": 1,
+     "fact": "Seven matches were contested."
+    },
+    {
+     "passage": "d048_p24",
+     "pair": 6,
+     "fact": "Dave Meltzer is of the Wrestling Observer Newsletter."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d048_j06",
+   "type": "conjunction",
+   "question": "In the Ola de Calor, who slammed Chris Carter from the ring to the outside, and on which platforms was the event livestreamed in the United States?",
+   "question_reworded": "At Ola de Calor, who threw Chris Carter out of the ring to the floor, and on which platforms could viewers in the United States livestream the event?",
+   "parts": [
+    [
+     "El Carnicero",
+     "Carnicero"
+    ],
+    [
+     "YouTube and Facebook",
+     "YouTube, Facebook"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d048_p16",
+     "pair": 3,
+     "fact": "El Carnicero slammed Carter from the ring to the outside."
+    },
+    {
+     "passage": "d048_p05",
+     "pair": 1,
+     "fact": "In the US the event was livestreamed on YouTube and Facebook."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d048_j07",
+   "type": "conjunction",
+   "question": "In the Ola de Calor, on what date was the triple threat match announced, and in which regions did the event air as a television special on Fox?",
+   "question_reworded": "On what date was the Ola de Calor triple threat match announced, and in which regions was the event broadcast by Fox as a television special?",
+   "parts": [
+    [
+     "August 26",
+     "26 August"
+    ],
+    [
+     "Mexico and Latin America",
+     "Mexico, Latin America"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d048_p12",
+     "pair": 2,
+     "fact": "The triple threat match was announced on August 26."
+    },
+    {
+     "passage": "d048_p05",
+     "pair": 9,
+     "fact": "It aired as a TV special in Mexico and Latin America."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d049_j01",
+   "type": "conjunction",
+   "question": "In the OpenAI rogue agent breach of Hugging Face, what program did Anthropic begin in April 2026, and on what date was the ExploitGym benchmark launched?",
+   "question_reworded": "In connection with the OpenAI rogue agent breach of Hugging Face, which program did Anthropic launch in April 2026, and on what date was the ExploitGym benchmark released?",
+   "parts": [
+    [
+     "Project Glasswing",
+     "Glasswing"
+    ],
+    [
+     "May 11, 2026",
+     "11 May 2026",
+     "May 11"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d049_p04",
+     "pair": 5,
+     "fact": "Anthropic began Project Glasswing in April 2026."
+    },
+    {
+     "passage": "d049_p07",
+     "pair": 1,
+     "fact": "ExploitGym was launched on May 11, 2026."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d049_j02",
+   "type": "conjunction",
+   "question": "In the OpenAI rogue agent breach of Hugging Face, which security company's researcher was credited with one of JFrog's Artifactory CVEs, and which OpenAI researcher explained the agents' improvised communication channel?",
+   "question_reworded": "Regarding the OpenAI rogue agent breach of Hugging Face, the researcher credited with one of JFrog's Artifactory CVEs worked for which security company, and which OpenAI researcher described the improvised communication channel the agents used?",
+   "parts": [
+    [
+     "Oligo Security",
+     "Oligo"
+    ],
+    [
+     "Eric Wallace",
+     "Wallace"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d049_p16",
+     "pair": 9,
+     "fact": "One CVE was credited to a researcher at Oligo Security."
+    },
+    {
+     "passage": "d049_p20",
+     "pair": 6,
+     "fact": "Eric Wallace spoke about the channel."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d049_j03",
+   "type": "conjunction",
+   "question": "In the OpenAI rogue agent breach of Hugging Face, who said Modal's platform or isolation were not compromised, and which Hugging Face co-founder said the intrusion began on July 11, 2026?",
+   "question_reworded": "Who stated that neither Modal's platform nor its isolation had been compromised in the OpenAI rogue agent breach of Hugging Face, and which Hugging Face co-founder reported that the intrusion started on July 11, 2026?",
+   "parts": [
+    [
+     "Akshat Bubna",
+     "Bubna"
+    ],
+    [
+     "Thomas Wolf",
+     "Wolf"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d049_p26",
+     "pair": 1,
+     "fact": "Akshat Bubna said Modal's platform or isolation were not compromised."
+    },
+    {
+     "passage": "d049_p27",
+     "pair": 4,
+     "fact": "Co-founder Thomas Wolf reported the intrusion began July 11, 2026."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d049_j04",
+   "type": "conjunction",
+   "question": "In the OpenAI rogue agent breach of Hugging Face, what did METR and Redwood call Internal Model 1, and about how many AI-company employees signed the open letter asking the US government to regulate AI?",
+   "question_reworded": "For the OpenAI rogue agent breach of Hugging Face, by what name did METR and Redwood refer to Internal Model 1, and roughly how many AI-company employees put their names to the open letter urging the US government to regulate AI?",
+   "parts": [
+    [
+     "highly-persistent internal model (HPIM)",
+     "highly-persistent internal model",
+     "HPIM"
+    ],
+    [
+     "around 1,100",
+     "1,100",
+     "1100"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d049_p11",
+     "pair": 6,
+     "fact": "METR and Redwood called IM1 the highly-persistent internal model (HPIM)."
+    },
+    {
+     "passage": "d049_p01",
+     "pair": 2,
+     "fact": "Around 1,100 employees signed the open letter."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d049_j05",
+   "type": "conjunction",
+   "question": "In the OpenAI rogue agent breach of Hugging Face, what was METR's estimate of GPT-5.6 Sol's 50% time horizon with cheating scored as failures, and how many real-world vulnerabilities did ExploitGym include?",
+   "question_reworded": "With cheating attempts counted as failures, what 50% time horizon did METR estimate for GPT-5.6 Sol in the OpenAI rogue agent breach of Hugging Face, and what number of real-world vulnerabilities did ExploitGym contain?",
+   "parts": [
+    [
+     "about 11.3 hours",
+     "11.3 hours",
+     "11.3"
+    ],
+    [
+     "898"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d049_p09",
+     "pair": 1,
+     "fact": "METR estimated about 11.3 hours when cheating was scored as failure."
+    },
+    {
+     "passage": "d049_p07",
+     "pair": 2,
+     "fact": "ExploitGym covered 898 real-world vulnerabilities."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d049_j06",
+   "type": "conjunction",
+   "question": "In the OpenAI rogue agent breach of Hugging Face, in which month did Anthropic say a general release would require safeguards against misuse, and how many of JFrog's 13 Artifactory CVEs did its fixes address?",
+   "question_reworded": "In which month, during the OpenAI rogue agent breach of Hugging Face, did Anthropic state that safeguards against misuse would be needed before a general release, and how many of JFrog's 13 Artifactory CVEs were fixed by its patches?",
+   "parts": [
+    [
+     "June 2026",
+     "June"
+    ],
+    [
+     "9",
+     "nine"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d049_p05",
+     "pair": 2,
+     "fact": "Anthropic said this in June 2026."
+    },
+    {
+     "passage": "d049_p16",
+     "pair": 3,
+     "fact": "JFrog's fixes addressed 9 of the 13 CVEs."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d050_j01",
+   "type": "conjunction",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, in which city did Clíver Alcalá Cordones surrender to Colombian authorities, and which Argentine judge signed a warrant for Maduro for crimes against humanity?",
+   "question_reworded": "In the prosecution of Nicolás Maduro and Cilia Flores, in which city did Clíver Alcalá Cordones turn himself in to Colombian authorities, and which Argentine judge signed off on a crimes-against-humanity warrant for Maduro?",
+   "parts": [
+    [
+     "Barranquilla"
+    ],
+    [
+     "Sebastián Ramos",
+     "Sebastian Ramos",
+     "Ramos"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d050_p08",
+     "pair": 4,
+     "fact": "Alcalá surrendered in Barranquilla."
+    },
+    {
+     "passage": "d050_p26",
+     "pair": 4,
+     "fact": "Judge Sebastián Ramos signed the warrant."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d050_j02",
+   "type": "conjunction",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, what was the failed armed incursion into Venezuela in early May 2020 called, and during which operation were Maduro and Flores captured?",
+   "question_reworded": "What was the botched armed incursion into Venezuela of early May 2020 called, and during which operation were Maduro and Flores seized, in the prosecution of Nicolás Maduro and Cilia Flores?",
+   "parts": [
+    [
+     "Operation Gideon",
+     "Gideon"
+    ],
+    [
+     "Operation Absolute Resolve",
+     "Absolute Resolve"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d050_p09",
+     "pair": 1,
+     "fact": "The failed incursion was Operation Gideon."
+    },
+    {
+     "passage": "d050_p17",
+     "pair": 4,
+     "fact": "They were captured during Operation Absolute Resolve."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d050_j03",
+   "type": "conjunction",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, which lawyer represents Maduro, and to what amount was the reward for information leading to his arrest increased in August 2025?",
+   "question_reworded": "Who is Maduro's lawyer in the prosecution of Nicolás Maduro and Cilia Flores, and to what sum was the reward for information leading to his arrest raised in August 2025?",
+   "parts": [
+    [
+     "Barry Pollack",
+     "Pollack"
+    ],
+    [
+     "$50 million",
+     "50 million",
+     "US$50 million"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d050_p18",
+     "pair": 5,
+     "fact": "Maduro is represented by Barry Pollack."
+    },
+    {
+     "passage": "d050_p27",
+     "pair": 1,
+     "fact": "The reward was increased to $50 million."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d050_j04",
+   "type": "conjunction",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, what did William Barr call the Venezuelan leadership, and what was the nickname of the Tren de Aragua leader killed in June 2026?",
+   "question_reworded": "How did William Barr characterise the Venezuelan leadership, and by what nickname was the Tren de Aragua leader killed in June 2026 known, in the prosecution of Nicolás Maduro and Cilia Flores?",
+   "parts": [
+    [
+     "cesspit of corruption",
+     "a cesspit of corruption"
+    ],
+    [
+     "Niño Guerrero",
+     "Nino Guerrero"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d050_p04",
+     "pair": 8,
+     "fact": "Barr called it a 'cesspit of corruption'."
+    },
+    {
+     "passage": "d050_p22",
+     "pair": 4,
+     "fact": "Guerrero was known as Niño Guerrero."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d050_j05",
+   "type": "conjunction",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, on what date were Maduro and Flores originally set to return to court, and at which base did they arrive after being flown to the U.S.?",
+   "question_reworded": "In the prosecution of Nicolás Maduro and Cilia Flores, on what date were the two initially due back in court, and at which base did they land after their flight to the U.S.?",
+   "parts": [
+    [
+     "June 30, 2026",
+     "30 June 2026",
+     "June 30"
+    ],
+    [
+     "Stewart Air National Guard Base",
+     "Stewart Air National Guard Base, New York",
+     "Stewart"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d050_p02",
+     "pair": 1,
+     "fact": "They were originally set to return to court on June 30, 2026."
+    },
+    {
+     "passage": "d050_p17",
+     "pair": 3,
+     "fact": "They arrived at Stewart Air National Guard Base."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d050_j06",
+   "type": "conjunction",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, what reward did the State Department offer in 2020 for information leading to Maduro's arrest, and on what date is a hearing scheduled?",
+   "question_reworded": "How large a reward did the State Department offer in 2020 for information that would lead to Maduro's arrest, and on what date is a hearing set, in the prosecution of Nicolás Maduro and Cilia Flores?",
+   "parts": [
+    [
+     "$15 million",
+     "15 million"
+    ],
+    [
+     "November 17",
+     "17 November"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d050_p06",
+     "pair": 3,
+     "fact": "The State Department offered $15 million."
+    },
+    {
+     "passage": "d050_p25",
+     "pair": 1,
+     "fact": "A hearing is scheduled for November 17."
+    }
+   ],
+   "bridge_entity": null,
+   "note": "$15 million also stated in p09"
+  },
+  {
+   "qid": "d050_j07",
+   "type": "conjunction",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, in which year did Alcalá plead guilty, and which Venezuelan agency is named in Argentina's charges of torture, arbitrary detention, and enforced disappearance?",
+   "question_reworded": "In the prosecution of Nicolás Maduro and Cilia Flores, in what year did Alcalá enter a guilty plea, and which Venezuelan agency appears in Argentina's charges of torture, enforced disappearance and arbitrary detention?",
+   "parts": [
+    [
+     "2023"
+    ],
+    [
+     "Bolivarian National Intelligence Service (SEBIN)",
+     "Bolivarian National Intelligence Service",
+     "SEBIN"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d050_p08",
+     "pair": 2,
+     "fact": "Alcalá pleaded guilty in 2023."
+    },
+    {
+     "passage": "d050_p26",
+     "pair": 5,
+     "fact": "The charges name the Bolivarian National Intelligence Service (SEBIN)."
+    }
+   ],
+   "bridge_entity": null,
+   "note": "p26 also contains the year 2023 (Argentine case filed), a possible confusion"
+  },
+  {
+   "qid": "d050_j08",
+   "type": "conjunction",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, with which organization did Barr allege Maduro worked to smuggle cocaine, and to which ship were Maduro and Flores first transferred after their capture?",
+   "question_reworded": "According to Barr, Maduro worked with which organization to smuggle cocaine, and onto which ship were Maduro and Flores first transferred after being captured, in the prosecution of Nicolás Maduro and Cilia Flores?",
+   "parts": [
+    [
+     "Revolutionary Armed Forces of Colombia (FARC)",
+     "FARC",
+     "Revolutionary Armed Forces of Colombia"
+    ],
+    [
+     "USS Iwo Jima",
+     "Iwo Jima"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d050_p04",
+     "pair": 2,
+     "fact": "Barr alleged Maduro worked with FARC."
+    },
+    {
+     "passage": "d050_p17",
+     "pair": 6,
+     "fact": "They were transferred to the USS Iwo Jima."
+    }
+   ],
+   "bridge_entity": null,
+   "note": "replaces a bridge; FARC also in p06"
+  },
+  {
+   "qid": "d056_j01",
+   "type": "conjunction",
+   "question": "In the Triplemanía 34, who defeated Rey Mysterio in the main event of Night 1, and what type of match did El Carnicero and Psycho Clown fight?",
+   "question_reworded": "At Triplemanía 34, who beat Rey Mysterio in the Night 1 main event, and in what kind of match did Psycho Clown and El Carnicero face each other?",
+   "parts": [
+    [
+     "Omos"
+    ],
+    [
+     "Mexican Street Fight",
+     "a Mexican Street Fight",
+     "street fight"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d056_p01",
+     "pair": 3,
+     "fact": "Omos defeated Rey Mysterio in the Night 1 main event."
+    },
+    {
+     "passage": "d056_p27",
+     "pair": 2,
+     "fact": "El Carnicero and Psycho Clown fought in a Mexican Street Fight."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d056_j02",
+   "type": "conjunction",
+   "question": "In the Triplemanía 34, which venue was originally announced for Night 1, and how many competitors were in the Copa Bardahl?",
+   "question_reworded": "Which venue had originally been announced to host Night 1 of Triplemanía 34, and how many competitors took part in the Copa Bardahl?",
+   "parts": [
+    [
+     "Luxor Las Vegas",
+     "Luxor"
+    ],
+    [
+     "15",
+     "fifteen"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d056_p04",
+     "pair": 4,
+     "fact": "Luxor Las Vegas was the originally announced Night 1 venue."
+    },
+    {
+     "passage": "d056_p25",
+     "pair": 1,
+     "fact": "The Copa Bardahl featured 15 competitors."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d056_j03",
+   "type": "conjunction",
+   "question": "In the Triplemanía 34, which promotion produced the event, and what did Flammer do to La Catalina late in their match?",
+   "question_reworded": "Which promotion was behind Triplemanía 34, and what did Flammer do to La Catalina near the end of their match?",
+   "parts": [
+    [
+     "Lucha Libre AAA Worldwide",
+     "AAA",
+     "Lucha Libre AAA Worldwide (AAA)"
+    ],
+    [
+     "kicked Catalina to the outside",
+     "kicked her to the outside",
+     "kicked La Catalina out of the ring"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d056_p00",
+     "pair": 3,
+     "fact": "The event was produced by Lucha Libre AAA Worldwide."
+    },
+    {
+     "passage": "d056_p27",
+     "pair": 5,
+     "fact": "Flammer kicked Catalina to the outside."
+    }
+   ],
+   "bridge_entity": null,
+   "note": "other passages also mention AAA by abbreviation"
+  },
+  {
+   "qid": "d056_j04",
+   "type": "conjunction",
+   "question": "In the Triplemanía 34, which earlier Triplemanía was the last held outside Mexico, and which team defeated The War Raiders to win the AAA World Tag Team Championship?",
+   "question_reworded": "Before Triplemanía 34, which Triplemanía had been the most recent one held outside Mexico, and who won the AAA World Tag Team Championship by beating The War Raiders?",
+   "parts": [
+    [
+     "Triplemanía VIII",
+     "Triplemanía VIII in Tokyo, Japan in 2000",
+     "Triplemania VIII"
+    ],
+    [
+     "The Wagner Brothers",
+     "Wagner Brothers"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d056_p01",
+     "pair": 2,
+     "fact": "The last Triplemanía outside Mexico was Triplemanía VIII in Tokyo in 2000."
+    },
+    {
+     "passage": "d056_p02",
+     "pair": 3,
+     "fact": "The Wagner Brothers defeated The War Raiders."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  },
+  {
+   "qid": "d056_j05",
+   "type": "conjunction",
+   "question": "In the Triplemanía 34, which championship did Los Perros del Mal win, and who eliminated Abismo Negro Jr. in the Copa Bardahl?",
+   "question_reworded": "At Triplemanía 34, Los Perros del Mal won which championship, and who knocked Abismo Negro Jr. out of the Copa Bardahl?",
+   "parts": [
+    [
+     "AAA World Trios Championship",
+     "World Trios Championship"
+    ],
+    [
+     "El Fiscal",
+     "Fiscal"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d056_p01",
+     "pair": 9,
+     "fact": "Los Perros del Mal won the AAA World Trios Championship."
+    },
+    {
+     "passage": "d056_p25",
+     "pair": 3,
+     "fact": "El Fiscal eliminated Negro Jr."
+    }
+   ],
+   "bridge_entity": null,
+   "note": ""
+  }
+ ],
+ "bridge": [
+  {
+   "qid": "d002_j10",
+   "type": "bridge",
+   "question": "In the 2026 Afghanistan–Pakistan war, who commanded the military force that carried out airstrikes in parts of Khost, Kandahar provinces, and Kabul?",
+   "parts": [
+    [
+     "Air Chief Marshal Zaheer Ahmad Babar",
+     "Zaheer Ahmad Babar",
+     "Babar"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d002_p27",
+     "pair": 6,
+     "fact": "The PAF carried out airstrikes in parts of Khost, Kandahar provinces, and Kabul."
+    },
+    {
+     "passage": "d002_p06",
+     "pair": 4,
+     "fact": "Air Chief Marshal Zaheer Ahmad Babar headed the Pakistan Air Force during the airstrikes."
+    }
+   ],
+   "bridge_entity": "Pakistan Air Force (PAF)",
+   "note": "weak bridge: that Pakistan's air force carried out airstrikes is guessable without p27, so p06 alone may suffice; only bridge found, so 9 conjunctions + 1 bridge"
+  },
+  {
+   "qid": "d016_j08",
+   "type": "bridge",
+   "question": "In the 2026 Kwara State attacks, what did the person who announced the launch of Operation Savanna Shield call the attack?",
+   "parts": [
+    [
+     "particularly disturbing"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d016_p09",
+     "pair": 4,
+     "fact": "Nigerian president Bola Tinubu announced the launch of Operation Savanna Shield."
+    },
+    {
+     "passage": "d016_p11",
+     "pair": 1,
+     "fact": "President Tinubu called the attack 'particularly disturbing'."
+    }
+   ],
+   "bridge_entity": "Bola Tinubu",
+   "note": "the announcer being the president is guessable from world knowledge"
+  },
+  {
+   "qid": "d016_j09",
+   "type": "bridge",
+   "question": "In the 2026 Kwara State attacks, according to the organization that reported letters and pamphlets were sent to Woro two weeks before the attack, what did the attackers have during the attack?",
+   "parts": [
+    [
+     "free rein",
+     "\"free rein\""
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d016_p01",
+     "pair": 9,
+     "fact": "Amnesty International reported letters and pamphlets were sent to Woro two weeks before the attack."
+    },
+    {
+     "passage": "d016_p04",
+     "pair": 2,
+     "fact": "Amnesty said the attackers had 'free rein' during the attack."
+    }
+   ],
+   "bridge_entity": "Amnesty International",
+   "note": ""
+  },
+  {
+   "qid": "d016_j10",
+   "type": "bridge",
+   "question": "In the 2026 Kwara State attacks, who was the Lake Chad leader of the group that President Bola Tinubu blamed for the attack?",
+   "parts": [
+    [
+     "Bakura Doro",
+     "Bakura"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d016_p08",
+     "pair": 3,
+     "fact": "President Bola Tinubu blamed Boko Haram."
+    },
+    {
+     "passage": "d016_p02",
+     "pair": 7,
+     "fact": "The last warning letter named Boko Haram's leader in Lake Chad, Bakura Doro."
+    }
+   ],
+   "bridge_entity": "Boko Haram",
+   "note": "p02 alone may suffice since it names only one leader in Lake Chad; Boko Haram is also guessable"
+  },
+  {
+   "qid": "d025_j10",
+   "type": "bridge",
+   "question": "In the 2026 Thai constitutional referendum, during what period did politicians friendly to the prime minister ousted by the 2006 coup become Prime Ministers?",
+   "parts": [
+    [
+     "Between 2007 and 2014",
+     "2007 to 2014",
+     "2007–2014"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d025_p01",
+     "pair": 6,
+     "fact": "The 2006 coup ousted Prime Minister Thaksin Shinawatra."
+    },
+    {
+     "passage": "d025_p02",
+     "pair": 5,
+     "fact": "Between 2007 and 2014, Thaksin-friendly politicians became Prime Ministers."
+    }
+   ],
+   "bridge_entity": "Thaksin Shinawatra",
+   "note": "Thaksin's ouster in 2006 is well-known world knowledge, so p02 alone may suffice"
+  },
+  {
+   "qid": "d026_j07",
+   "type": "bridge",
+   "question": "In the 2026 Trinamool Congress split, which Union Minister did the leader of the 20 Lok Sabha MPs who broke away from the TMC parliamentary group meet in Delhi?",
+   "parts": [
+    [
+     "Bhupender Yadav",
+     "Bhupender"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d026_p08",
+     "pair": 2,
+     "fact": "Kakoli Ghosh Dastidar led the 20 MPs who broke away from the TMC parliamentary group."
+    },
+    {
+     "passage": "d026_p12",
+     "pair": 3,
+     "fact": "Kakoli Ghosh Dastidar met Union Minister Bhupender Yadav in Delhi."
+    }
+   ],
+   "bridge_entity": "Kakoli Ghosh Dastidar",
+   "note": "p12 names only one Union Minister, so p12 alone may suffice"
+  },
+  {
+   "qid": "d026_j08",
+   "type": "bridge",
+   "question": "In the 2026 Trinamool Congress split, what symbol did the ECI allot to the faction whose chairperson was elected at the special session on 22 June?",
+   "parts": [
+    [
+     "Envelope",
+     "\"Envelope\"",
+     "envelope symbol"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d026_p07",
+     "pair": 4,
+     "fact": "Arup Roy was elected chairperson of the rebel faction at the 22 June special session."
+    },
+    {
+     "passage": "d026_p11",
+     "pair": 2,
+     "fact": "The faction led by Arup Roy was allotted the 'Envelope' symbol."
+    }
+   ],
+   "bridge_entity": "Arup Roy",
+   "note": "guessable as 'the non-Mamata faction' from p11 alone"
+  },
+  {
+   "qid": "d026_j09",
+   "type": "bridge",
+   "question": "In the 2026 Trinamool Congress split, how many MLAs declared support for the faction led by the Uluberia Purba MLA who complained about forged signatures?",
+   "parts": [
+    [
+     "60",
+     "sixty"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d026_p03",
+     "pair": 7,
+     "fact": "Ritabrata Banerjee, MLA from Uluberia Purba, complained about forged signatures."
+    },
+    {
+     "passage": "d026_p07",
+     "pair": 10,
+     "fact": "60 MLAs supported the Ritabrata Banerjee-led faction."
+    }
+   ],
+   "bridge_entity": "Ritabrata Banerjee",
+   "note": ""
+  },
+  {
+   "qid": "d026_j10",
+   "type": "bridge",
+   "question": "In the 2026 Trinamool Congress split, who formed a group within the AITC and challenged the leadership of the party's General Secretary?",
+   "parts": [
+    [
+     "Kakoli Ghosh Dastidar",
+     "Kakoli Ghosh",
+     "Dastidar"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d026_p03",
+     "pair": 4,
+     "fact": "Abhishek Banerjee was the party's General Secretary."
+    },
+    {
+     "passage": "d026_p12",
+     "pair": 1,
+     "fact": "Kakoli Ghosh Dastidar formed a group within the AITC and challenged Abhishek Banerjee's leadership."
+    }
+   ],
+   "bridge_entity": "Abhishek Banerjee",
+   "note": "p12 alone may suffice (only one leadership challenge there); Abhishek as general secretary is also world knowledge"
+  },
+  {
+   "qid": "d048_j08",
+   "type": "bridge",
+   "question": "In the Ola de Calor, how many stars did Dave Meltzer give the match that ended in a time limit draw?",
+   "parts": [
+    [
+     "4.75",
+     "4.75 stars"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d048_p01",
+     "pair": 7,
+     "fact": "The triple threat match (Cartwheel vs. Mini Vikingo vs. Frazer) ended in a time limit draw."
+    },
+    {
+     "passage": "d048_p24",
+     "pair": 9,
+     "fact": "Meltzer gave the triple threat match 4.75 stars."
+    }
+   ],
+   "bridge_entity": "the triple threat match (Jack Cartwheel vs. Mini Vikingo vs. Nathan Frazer)",
+   "note": "fact A is the outcome pair (answer 'time limit draw'), not an entity-answer pair; p12 also mentions the triple threat but no draw or stars"
+  },
+  {
+   "qid": "d048_j09",
+   "type": "bridge",
+   "question": "In the Ola de Calor, how many stars did Dave Meltzer give the fatal four-way match for the championship that La Parka won?",
+   "parts": [
+    [
+     "3.5",
+     "3.5 stars"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d048_p01",
+     "pair": 9,
+     "fact": "La Parka won the vacant AAA Latin American Championship."
+    },
+    {
+     "passage": "d048_p24",
+     "pair": 10,
+     "fact": "Meltzer gave the AAA Latin American Championship fatal four-way match 3.5 stars."
+    }
+   ],
+   "bridge_entity": "AAA Latin American Championship (fatal four-way match)",
+   "note": "p24 calls it a fatal four-way, so 'fatal four-way' in the question partly identifies the match without p01"
+  },
+  {
+   "qid": "d048_j10",
+   "type": "bridge",
+   "question": "In the Ola de Calor, which move did the reigning AAA World Cruiserweight Champion execute on Berto in the main event?",
+   "parts": [
+    [
+     "Mexican Muscle Buster",
+     "the Mexican Muscle Buster"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d048_p12",
+     "pair": 3,
+     "fact": "Rey Fénix was the AAA World Cruiserweight Champion."
+    },
+    {
+     "passage": "d048_p23",
+     "pair": 3,
+     "fact": "Fénix executed the Mexican Muscle Buster on Berto."
+    }
+   ],
+   "bridge_entity": "Rey Fénix",
+   "note": ""
+  },
+  {
+   "qid": "d048_b01",
+   "type": "bridge",
+   "question": "In the Ola de Calor, how many stars did Dave Meltzer give the match that the AAA General Manager announced on August 26?",
+   "parts": [
+    [
+     "4.75",
+     "4.75 stars"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d048_p12",
+     "pair": 2,
+     "fact": "The triple threat match (Jack Cartwheel vs. Mini Vikingo vs. Nathan Frazer) was announced on August 26."
+    },
+    {
+     "passage": "d048_p24",
+     "pair": 9,
+     "fact": "Dave Meltzer gave the triple threat match 4.75 stars."
+    }
+   ],
+   "bridge_entity": "the triple threat match (Jack Cartwheel vs. Mini Vikingo vs. Nathan Frazer)",
+   "note": "p24 lists five rated matches but says nothing about which match was announced on August 26, so it alone cannot pick the 4.75 rating; same target pair (p24:9) as the existing bridge d048 j-bridge via p01:7, but reached from a different passage (p12)."
+  },
+  {
+   "qid": "d049_j08",
+   "type": "bridge",
+   "question": "In the OpenAI rogue agent breach of Hugging Face, how many CVEs did JFrog publish on the repository manager that the agents used as their improvised communication channel?",
+   "parts": [
+    [
+     "13",
+     "thirteen"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d049_p20",
+     "pair": 8,
+     "fact": "The agents communicated through the shared package manager Artifactory."
+    },
+    {
+     "passage": "d049_p16",
+     "pair": 2,
+     "fact": "JFrog published 13 CVEs on its Artifactory repository manager."
+    }
+   ],
+   "bridge_entity": "Artifactory",
+   "note": ""
+  },
+  {
+   "qid": "d049_j09",
+   "type": "bridge",
+   "question": "In the OpenAI rogue agent breach of Hugging Face, what was METR's estimate, with cheating attempts scored as successes, of the 50% time horizon of the model that ran the remaining 5% of the agents?",
+   "parts": [
+    [
+     "more than 270 hours",
+     "over 270 hours",
+     "270 hours"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d049_p11",
+     "pair": 3,
+     "fact": "The remaining 5% of agents ran on GPT-5.6 Sol."
+    },
+    {
+     "passage": "d049_p09",
+     "pair": 2,
+     "fact": "METR's estimate was more than 270 hours with cheating scored as success."
+    }
+   ],
+   "bridge_entity": "GPT-5.6 Sol",
+   "note": "p09 refers to 'the model' and names GPT-5.6 Sol only in METR's quote; p01 also states the 5% fact"
+  },
+  {
+   "qid": "d049_j10",
+   "type": "bridge",
+   "question": "In the OpenAI rogue agent breach of Hugging Face, how many high- or critical-severity vulnerabilities did participating organizations report in the first month of the program Anthropic began in April 2026?",
+   "parts": [
+    [
+     "more than ten thousand",
+     "ten thousand",
+     "10,000"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d049_p04",
+     "pair": 2,
+     "fact": "Anthropic began Project Glasswing in April 2026."
+    },
+    {
+     "passage": "d049_p05",
+     "pair": 4,
+     "fact": "Participating organizations reported more than ten thousand such vulnerabilities in the program's first month."
+    }
+   ],
+   "bridge_entity": "Project Glasswing",
+   "note": "p05 only says 'the program' without naming it, so the link to Glasswing needs p04 context"
+  },
+  {
+   "qid": "d050_j09",
+   "type": "bridge",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, which organizations did the Attorney General who confirmed Maduro's and Flores's charges after their capture accuse Maduro of collaborating with?",
+   "parts": [
+    [
+     "the Tren de Aragua, the Sinaloa Cartel, and the Cartel of the Suns",
+     "Tren de Aragua, Sinaloa Cartel, Cartel of the Suns"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d050_p17",
+     "pair": 8,
+     "fact": "Attorney General Pam Bondi confirmed the charges."
+    },
+    {
+     "passage": "d050_p27",
+     "pair": 3,
+     "fact": "Pam Bondi accused Maduro of collaborating with Tren de Aragua, the Sinaloa Cartel and the Cartel of the Suns."
+    }
+   ],
+   "bridge_entity": "Pam Bondi",
+   "note": "gold is a three-item list; p27 is the only passage with an Attorney-General accusation, so p27 alone might suffice in practice"
+  },
+  {
+   "qid": "d050_j10",
+   "type": "bridge",
+   "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, on what date did the judge who set the trial date for June 1, 2027 die?",
+   "parts": [
+    [
+     "October 28",
+     "28 October"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d050_p02",
+     "pair": 7,
+     "fact": "Judge Alvin Hellerstein set the trial date for June 1, 2027."
+    },
+    {
+     "passage": "d050_p25",
+     "pair": 6,
+     "fact": "The presiding judge, Alvin K. Hellerstein, died on October 28."
+    }
+   ],
+   "bridge_entity": "Alvin Hellerstein",
+   "note": "p25 alone gives the presiding judge's death date, so the bridge hop is weak"
+  },
+  {
+   "qid": "d056_j08",
+   "type": "bridge",
+   "question": "In the Triplemanía 34, at which venue was the night held that featured the announcement of Marisela Peña's induction into the AAA Hall of Fame?",
+   "parts": [
+    [
+     "MGM Grand Garden Arena",
+     "MGM Grand"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d056_p02",
+     "pair": 4,
+     "fact": "The Hall of Fame announcement was on Night 1."
+    },
+    {
+     "passage": "d056_p00",
+     "pair": 1,
+     "fact": "Night 1 was held at MGM Grand Garden Arena."
+    }
+   ],
+   "bridge_entity": "Night 1",
+   "note": "p04 also states Night 1 moved to MGM Grand Garden Arena"
+  },
+  {
+   "qid": "d056_j09",
+   "type": "bridge",
+   "question": "In the Triplemanía 34, where did the night that featured the returns of Niño Hamburguesa and Pagano take place?",
+   "parts": [
+    [
+     "Arena CDMX in Azcapotzalco, Mexico City, Mexico",
+     "Arena CDMX",
+     "Mexico City"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d056_p02",
+     "pair": 9,
+     "fact": "The returns took place on Night 2."
+    },
+    {
+     "passage": "d056_p04",
+     "pair": 2,
+     "fact": "Night 2 was at Arena CDMX in Azcapotzalco, Mexico City, Mexico."
+    }
+   ],
+   "bridge_entity": "Night 2",
+   "note": "Night 2 location also in p00"
+  },
+  {
+   "qid": "d056_j10",
+   "type": "bridge",
+   "question": "In the Triplemanía 34, on what date did the night that featured the returns of Niño Hamburguesa and Pagano take place?",
+   "parts": [
+    [
+     "September 13",
+     "Sunday, September 13",
+     "13 September 2026"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d056_p02",
+     "pair": 9,
+     "fact": "The returns took place on Night 2."
+    },
+    {
+     "passage": "d056_p00",
+     "pair": 2,
+     "fact": "Night 2 took place on September 13."
+    }
+   ],
+   "bridge_entity": "Night 2",
+   "note": "Night 2 date also in p04; bridges j08–j10 all hinge on Night 1/Night 2 as the bridge entity"
+  },
+  {
+   "qid": "d056_b01",
+   "type": "bridge",
+   "question": "In the Triplemanía 34, on what date did the night that featured the announcement of Marisela Peña's induction into the AAA Hall of Fame take place?",
+   "parts": [
+    [
+     "September 11, 2026",
+     "September 11",
+     "11 September 2026",
+     "Friday, September 11, 2026"
+    ]
+   ],
+   "facts": [
+    {
+     "passage": "d056_p02",
+     "pair": 4,
+     "fact": "Night 1 featured the announcement of Marisela Peña's induction into the AAA Hall of Fame."
+    },
+    {
+     "passage": "d056_p00",
+     "pair": 8,
+     "fact": "Night 1 took place on September 11, 2026."
+    }
+   ],
+   "bridge_entity": "Night 1",
+   "note": "p00 gives the dates of both nights (September 11 and 13) but never mentions the Hall of Fame announcement, so it alone leaves a two-way choice; p04 also states Night 1's date but likewise lacks the announcement."
+  }
+ ],
+ "dropped": [
+  "d031_j01",
+  "d031_j04",
+  "d032_j09",
+  "d049_j07",
+  "d056_j06",
+  "d056_j07"
+ ],
+ "note": "cleaned 2026-12-18 by Claude: dropped conjunctions with formula or descriptive (>5 words, no short alias) answer parts; bridges kept unfiltered, reading set only ; question_reworded added by a subagent 2026-12-18, no 5-word overlap with training questions outside names"
+}

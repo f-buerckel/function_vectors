@@ -1,0 +1,296 @@
+[
+ {
+  "qid": "d032_j01",
+  "type": "conjunction",
+  "question": "In the 2026–27 European Rugby Champions Cup, in which city were the teams drawn into pools, and on what date will the final be played?",
+  "parts": [
+   [
+    "Dublin"
+   ],
+   [
+    "Saturday 22 May 2027",
+    "22 May 2027",
+    "May 22, 2027"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d032_p06",
+    "pair": 4,
+    "fact": "Teams were drawn into pools in Dublin."
+   },
+   {
+    "passage": "d032_p09",
+    "pair": 6,
+    "fact": "The final is on Saturday 22 May 2027."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d032_j02",
+  "type": "conjunction",
+  "question": "In the 2026–27 European Rugby Champions Cup, which team entered as beaten finalists, and what now decides the ranking when two teams are level on points?",
+  "parts": [
+   [
+    "Leinster"
+   ],
+   [
+    "the number of wins",
+    "number of wins",
+    "wins"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d032_p00",
+    "pair": 8,
+    "fact": "Leinster entered as beaten finalists."
+   },
+   {
+    "passage": "d032_p02",
+    "pair": 1,
+    "fact": "If level on points, the number of wins decides."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d032_j03",
+  "type": "conjunction",
+  "question": "In the 2026–27 European Rugby Champions Cup, in which month did the organisers confirm the rule changes, and on what date were the teams drawn into pools?",
+  "parts": [
+   [
+    "June 2026",
+    "June"
+   ],
+   [
+    "1 July 2026",
+    "July 1, 2026",
+    "1 July"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d032_p01",
+    "pair": 4,
+    "fact": "Organisers confirmed the rule changes in June 2026."
+   },
+   {
+    "passage": "d032_p06",
+    "pair": 1,
+    "fact": "Teams were drawn into pools on 1 July 2026."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d032_j04",
+  "type": "conjunction",
+  "question": "In the 2026–27 European Rugby Champions Cup, how many teams were seeded in the second tier for the draw, and since which season had the four-try bonus-point system been used?",
+  "parts": [
+   [
+    "twenty",
+    "20"
+   ],
+   [
+    "2003–04 season",
+    "2003–04",
+    "2003-04"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d032_p05",
+    "pair": 5,
+    "fact": "Twenty teams were seeded in the second tier."
+   },
+   {
+    "passage": "d032_p02",
+    "pair": 6,
+    "fact": "The four-try system had been used since the 2003–04 season."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d032_j05",
+  "type": "conjunction",
+  "question": "In the 2026–27 European Rugby Champions Cup, how many teams per pool automatically qualified for the Round of 16 before the rule change, and how many points are awarded for a draw?",
+  "parts": [
+   [
+    "four",
+    "4"
+   ],
+   [
+    "two",
+    "2"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d032_p01",
+    "pair": 6,
+    "fact": "Previously the top four teams in each pool qualified automatically."
+   },
+   {
+    "passage": "d032_p06",
+    "pair": 6,
+    "fact": "Two points are awarded for a draw."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d032_j06",
+  "type": "conjunction",
+  "question": "In the 2026–27 European Rugby Champions Cup, which season of the European Rugby Champions Cup is it, and which clubs cannot be drawn into the same pool?",
+  "parts": [
+   [
+    "thirteenth",
+    "13th"
+   ],
+   [
+    "clubs from the same URC Shield",
+    "the same URC Shield",
+    "URC Shield"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d032_p00",
+    "pair": 1,
+    "fact": "It is the thirteenth season of the Champions Cup."
+   },
+   {
+    "passage": "d032_p05",
+    "pair": 9,
+    "fact": "Clubs from the same URC Shield cannot be in the same pool."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d032_j07",
+  "type": "conjunction",
+  "question": "In the 2026–27 European Rugby Champions Cup, which organisation runs the competition, and how many clubs are placed in the overall ranking for the knockout stage?",
+  "parts": [
+   [
+    "European Professional Club Rugby (EPCR)",
+    "European Professional Club Rugby",
+    "EPCR"
+   ],
+   [
+    "16",
+    "sixteen"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d032_p00",
+    "pair": 5,
+    "fact": "The competition is run by European Professional Club Rugby (EPCR)."
+   },
+   {
+    "passage": "d032_p09",
+    "pair": 7,
+    "fact": "Clubs are ranked from 1 to 16 in the overall ranking."
+   }
+  ],
+  "bridge_entity": null,
+  "note": "replaces a bridge (no natural bridge: entities shared across passages are restated in both passages)"
+ },
+ {
+  "qid": "d032_j08",
+  "type": "conjunction",
+  "question": "In the 2026–27 European Rugby Champions Cup, which domestic league's bonus-point system does the new system mirror, and into how many tiers were the 24 clubs separated for the draw?",
+  "parts": [
+   [
+    "Top 14"
+   ],
+   [
+    "two",
+    "2"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d032_p02",
+    "pair": 5,
+    "fact": "The bonus point system mirrors that of the Top 14."
+   },
+   {
+    "passage": "d032_p05",
+    "pair": 1,
+    "fact": "The 24 clubs were separated into two tiers."
+   }
+  ],
+  "bridge_entity": null,
+  "note": "replaces a bridge; Top 14 is also stated in p06 (which has no tier info)"
+ },
+ {
+  "qid": "d032_j09",
+  "type": "conjunction",
+  "question": "In the 2026–27 European Rugby Champions Cup, how are the remaining four Round of 16 places filled, and how many points does a team get for losing by fewer than eight points?",
+  "parts": [
+   [
+    "the four clubs with the highest number of match points across the competition",
+    "highest number of match points",
+    "most match points"
+   ],
+   [
+    "one",
+    "1"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d032_p01",
+    "pair": 9,
+    "fact": "The remaining four places go to the clubs with the highest number of match points across the competition."
+   },
+   {
+    "passage": "d032_p06",
+    "pair": 8,
+    "fact": "One point for losing by fewer than eight points."
+   }
+  ],
+  "bridge_entity": null,
+  "note": "replaces a bridge"
+ },
+ {
+  "qid": "d032_j10",
+  "type": "conjunction",
+  "question": "In the 2026–27 European Rugby Champions Cup, which company is the competition's sponsor, and what is the primary factor for ranking clubs in the overall knockout ranking?",
+  "parts": [
+   [
+    "Investec"
+   ],
+   [
+    "their ranking in their pool",
+    "ranking in their pool",
+    "pool ranking"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d032_p00",
+    "pair": 9,
+    "fact": "The sponsor is Investec."
+   },
+   {
+    "passage": "d032_p09",
+    "pair": 8,
+    "fact": "Clubs are ranked firstly on their ranking in their pool."
+   }
+  ],
+  "bridge_entity": null,
+  "note": "replaces a bridge"
+ }
+]

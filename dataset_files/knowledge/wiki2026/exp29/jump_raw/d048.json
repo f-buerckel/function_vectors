@@ -1,0 +1,281 @@
+[
+ {
+  "qid": "d048_j01",
+  "type": "conjunction",
+  "question": "In the Ola de Calor, at which arena was the event held, and who won the vacant AAA Latin American Championship?",
+  "parts": [
+   [
+    "Bert Ogden Arena"
+   ],
+   [
+    "La Parka",
+    "Parka"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d048_p00",
+    "pair": 3,
+    "fact": "The event was held at the Bert Ogden Arena."
+   },
+   {
+    "passage": "d048_p01",
+    "pair": 3,
+    "fact": "La Parka won the vacant AAA Latin American Championship."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d048_j02",
+  "type": "conjunction",
+  "question": "In the Ola de Calor, with which company did the broadcast have a media rights agreement, and on what date did the event take place?",
+  "parts": [
+   [
+    "Fox Corporation",
+    "Fox"
+   ],
+   [
+    "August 30, 2026",
+    "Sunday, August 30, 2026",
+    "30 August 2026"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d048_p05",
+    "pair": 3,
+    "fact": "The media rights agreement was with the Fox Corporation."
+   },
+   {
+    "passage": "d048_p00",
+    "pair": 2,
+    "fact": "The event took place on August 30, 2026."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d048_j03",
+  "type": "conjunction",
+  "question": "In the Ola de Calor, who was the AAA General Manager who announced the triple threat match, and who pinned Hiedra to earn a title shot?",
+  "parts": [
+   [
+    "Rey Mysterio",
+    "Mysterio"
+   ],
+   [
+    "Catalina",
+    "La Catalina"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d048_p12",
+    "pair": 6,
+    "fact": "AAA General Manager Rey Mysterio announced the triple threat match."
+   },
+   {
+    "passage": "d048_p16",
+    "pair": 1,
+    "fact": "Catalina pinned Hiedra to win the match and earn the title shot."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d048_j04",
+  "type": "conjunction",
+  "question": "In the Ola de Calor, who accompanied Los Perros del Mal in the main event and attacked while the referee was distracted, and in which city was the event held?",
+  "parts": [
+   [
+    "Karmen Petrovic",
+    "Petrovic"
+   ],
+   [
+    "Edinburg",
+    "Edinburg, Texas"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d048_p23",
+    "pair": 2,
+    "fact": "Karmen Petrovic attacked while the referee was distracted."
+   },
+   {
+    "passage": "d048_p00",
+    "pair": 9,
+    "fact": "The event was held in Edinburg."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d048_j05",
+  "type": "conjunction",
+  "question": "In the Ola de Calor, how many matches were contested at the event, and for which newsletter does the reviewer Dave Meltzer write?",
+  "parts": [
+   [
+    "Seven",
+    "seven",
+    "7"
+   ],
+   [
+    "Wrestling Observer Newsletter",
+    "Wrestling Observer"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d048_p01",
+    "pair": 1,
+    "fact": "Seven matches were contested."
+   },
+   {
+    "passage": "d048_p24",
+    "pair": 6,
+    "fact": "Dave Meltzer is of the Wrestling Observer Newsletter."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d048_j06",
+  "type": "conjunction",
+  "question": "In the Ola de Calor, who slammed Chris Carter from the ring to the outside, and on which platforms was the event livestreamed in the United States?",
+  "parts": [
+   [
+    "El Carnicero",
+    "Carnicero"
+   ],
+   [
+    "YouTube and Facebook",
+    "YouTube, Facebook"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d048_p16",
+    "pair": 3,
+    "fact": "El Carnicero slammed Carter from the ring to the outside."
+   },
+   {
+    "passage": "d048_p05",
+    "pair": 1,
+    "fact": "In the US the event was livestreamed on YouTube and Facebook."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d048_j07",
+  "type": "conjunction",
+  "question": "In the Ola de Calor, on what date was the triple threat match announced, and in which regions did the event air as a television special on Fox?",
+  "parts": [
+   [
+    "August 26",
+    "26 August"
+   ],
+   [
+    "Mexico and Latin America",
+    "Mexico, Latin America"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d048_p12",
+    "pair": 2,
+    "fact": "The triple threat match was announced on August 26."
+   },
+   {
+    "passage": "d048_p05",
+    "pair": 9,
+    "fact": "It aired as a TV special in Mexico and Latin America."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d048_j08",
+  "type": "bridge",
+  "question": "In the Ola de Calor, how many stars did Dave Meltzer give the match that ended in a time limit draw?",
+  "parts": [
+   [
+    "4.75",
+    "4.75 stars"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d048_p01",
+    "pair": 7,
+    "fact": "The triple threat match (Cartwheel vs. Mini Vikingo vs. Frazer) ended in a time limit draw."
+   },
+   {
+    "passage": "d048_p24",
+    "pair": 9,
+    "fact": "Meltzer gave the triple threat match 4.75 stars."
+   }
+  ],
+  "bridge_entity": "the triple threat match (Jack Cartwheel vs. Mini Vikingo vs. Nathan Frazer)",
+  "note": "fact A is the outcome pair (answer 'time limit draw'), not an entity-answer pair; p12 also mentions the triple threat but no draw or stars"
+ },
+ {
+  "qid": "d048_j09",
+  "type": "bridge",
+  "question": "In the Ola de Calor, how many stars did Dave Meltzer give the fatal four-way match for the championship that La Parka won?",
+  "parts": [
+   [
+    "3.5",
+    "3.5 stars"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d048_p01",
+    "pair": 9,
+    "fact": "La Parka won the vacant AAA Latin American Championship."
+   },
+   {
+    "passage": "d048_p24",
+    "pair": 10,
+    "fact": "Meltzer gave the AAA Latin American Championship fatal four-way match 3.5 stars."
+   }
+  ],
+  "bridge_entity": "AAA Latin American Championship (fatal four-way match)",
+  "note": "p24 calls it a fatal four-way, so 'fatal four-way' in the question partly identifies the match without p01"
+ },
+ {
+  "qid": "d048_j10",
+  "type": "bridge",
+  "question": "In the Ola de Calor, which move did the reigning AAA World Cruiserweight Champion execute on Berto in the main event?",
+  "parts": [
+   [
+    "Mexican Muscle Buster",
+    "the Mexican Muscle Buster"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d048_p12",
+    "pair": 3,
+    "fact": "Rey Fénix was the AAA World Cruiserweight Champion."
+   },
+   {
+    "passage": "d048_p23",
+    "pair": 3,
+    "fact": "Fénix executed the Mexican Muscle Buster on Berto."
+   }
+  ],
+  "bridge_entity": "Rey Fénix",
+  "note": ""
+ }
+]

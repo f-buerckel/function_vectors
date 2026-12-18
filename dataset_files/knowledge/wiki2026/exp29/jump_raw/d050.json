@@ -1,0 +1,288 @@
+[
+ {
+  "qid": "d050_j01",
+  "type": "conjunction",
+  "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, in which city did Clíver Alcalá Cordones surrender to Colombian authorities, and which Argentine judge signed a warrant for Maduro for crimes against humanity?",
+  "parts": [
+   [
+    "Barranquilla"
+   ],
+   [
+    "Sebastián Ramos",
+    "Sebastian Ramos",
+    "Ramos"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d050_p08",
+    "pair": 4,
+    "fact": "Alcalá surrendered in Barranquilla."
+   },
+   {
+    "passage": "d050_p26",
+    "pair": 4,
+    "fact": "Judge Sebastián Ramos signed the warrant."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d050_j02",
+  "type": "conjunction",
+  "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, what was the failed armed incursion into Venezuela in early May 2020 called, and during which operation were Maduro and Flores captured?",
+  "parts": [
+   [
+    "Operation Gideon",
+    "Gideon"
+   ],
+   [
+    "Operation Absolute Resolve",
+    "Absolute Resolve"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d050_p09",
+    "pair": 1,
+    "fact": "The failed incursion was Operation Gideon."
+   },
+   {
+    "passage": "d050_p17",
+    "pair": 4,
+    "fact": "They were captured during Operation Absolute Resolve."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d050_j03",
+  "type": "conjunction",
+  "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, which lawyer represents Maduro, and to what amount was the reward for information leading to his arrest increased in August 2025?",
+  "parts": [
+   [
+    "Barry Pollack",
+    "Pollack"
+   ],
+   [
+    "$50 million",
+    "50 million",
+    "US$50 million"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d050_p18",
+    "pair": 5,
+    "fact": "Maduro is represented by Barry Pollack."
+   },
+   {
+    "passage": "d050_p27",
+    "pair": 1,
+    "fact": "The reward was increased to $50 million."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d050_j04",
+  "type": "conjunction",
+  "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, what did William Barr call the Venezuelan leadership, and what was the nickname of the Tren de Aragua leader killed in June 2026?",
+  "parts": [
+   [
+    "cesspit of corruption",
+    "a cesspit of corruption"
+   ],
+   [
+    "Niño Guerrero",
+    "Nino Guerrero"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d050_p04",
+    "pair": 8,
+    "fact": "Barr called it a 'cesspit of corruption'."
+   },
+   {
+    "passage": "d050_p22",
+    "pair": 4,
+    "fact": "Guerrero was known as Niño Guerrero."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d050_j05",
+  "type": "conjunction",
+  "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, on what date were Maduro and Flores originally set to return to court, and at which base did they arrive after being flown to the U.S.?",
+  "parts": [
+   [
+    "June 30, 2026",
+    "30 June 2026",
+    "June 30"
+   ],
+   [
+    "Stewart Air National Guard Base",
+    "Stewart Air National Guard Base, New York",
+    "Stewart"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d050_p02",
+    "pair": 1,
+    "fact": "They were originally set to return to court on June 30, 2026."
+   },
+   {
+    "passage": "d050_p17",
+    "pair": 3,
+    "fact": "They arrived at Stewart Air National Guard Base."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d050_j06",
+  "type": "conjunction",
+  "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, what reward did the State Department offer in 2020 for information leading to Maduro's arrest, and on what date is a hearing scheduled?",
+  "parts": [
+   [
+    "$15 million",
+    "15 million"
+   ],
+   [
+    "November 17",
+    "17 November"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d050_p06",
+    "pair": 3,
+    "fact": "The State Department offered $15 million."
+   },
+   {
+    "passage": "d050_p25",
+    "pair": 1,
+    "fact": "A hearing is scheduled for November 17."
+   }
+  ],
+  "bridge_entity": null,
+  "note": "$15 million also stated in p09"
+ },
+ {
+  "qid": "d050_j07",
+  "type": "conjunction",
+  "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, in which year did Alcalá plead guilty, and which Venezuelan agency is named in Argentina's charges of torture, arbitrary detention, and enforced disappearance?",
+  "parts": [
+   [
+    "2023"
+   ],
+   [
+    "Bolivarian National Intelligence Service (SEBIN)",
+    "Bolivarian National Intelligence Service",
+    "SEBIN"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d050_p08",
+    "pair": 2,
+    "fact": "Alcalá pleaded guilty in 2023."
+   },
+   {
+    "passage": "d050_p26",
+    "pair": 5,
+    "fact": "The charges name the Bolivarian National Intelligence Service (SEBIN)."
+   }
+  ],
+  "bridge_entity": null,
+  "note": "p26 also contains the year 2023 (Argentine case filed), a possible confusion"
+ },
+ {
+  "qid": "d050_j08",
+  "type": "conjunction",
+  "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, with which organization did Barr allege Maduro worked to smuggle cocaine, and to which ship were Maduro and Flores first transferred after their capture?",
+  "parts": [
+   [
+    "Revolutionary Armed Forces of Colombia (FARC)",
+    "FARC",
+    "Revolutionary Armed Forces of Colombia"
+   ],
+   [
+    "USS Iwo Jima",
+    "Iwo Jima"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d050_p04",
+    "pair": 2,
+    "fact": "Barr alleged Maduro worked with FARC."
+   },
+   {
+    "passage": "d050_p17",
+    "pair": 6,
+    "fact": "They were transferred to the USS Iwo Jima."
+   }
+  ],
+  "bridge_entity": null,
+  "note": "replaces a bridge; FARC also in p06"
+ },
+ {
+  "qid": "d050_j09",
+  "type": "bridge",
+  "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, which organizations did the Attorney General who confirmed Maduro's and Flores's charges after their capture accuse Maduro of collaborating with?",
+  "parts": [
+   [
+    "the Tren de Aragua, the Sinaloa Cartel, and the Cartel of the Suns",
+    "Tren de Aragua, Sinaloa Cartel, Cartel of the Suns"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d050_p17",
+    "pair": 8,
+    "fact": "Attorney General Pam Bondi confirmed the charges."
+   },
+   {
+    "passage": "d050_p27",
+    "pair": 3,
+    "fact": "Pam Bondi accused Maduro of collaborating with Tren de Aragua, the Sinaloa Cartel and the Cartel of the Suns."
+   }
+  ],
+  "bridge_entity": "Pam Bondi",
+  "note": "gold is a three-item list; p27 is the only passage with an Attorney-General accusation, so p27 alone might suffice in practice"
+ },
+ {
+  "qid": "d050_j10",
+  "type": "bridge",
+  "question": "In the Prosecution of Nicolás Maduro and Cilia Flores, on what date did the judge who set the trial date for June 1, 2027 die?",
+  "parts": [
+   [
+    "October 28",
+    "28 October"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d050_p02",
+    "pair": 7,
+    "fact": "Judge Alvin Hellerstein set the trial date for June 1, 2027."
+   },
+   {
+    "passage": "d050_p25",
+    "pair": 6,
+    "fact": "The presiding judge, Alvin K. Hellerstein, died on October 28."
+   }
+  ],
+  "bridge_entity": "Alvin Hellerstein",
+  "note": "p25 alone gives the presiding judge's death date, so the bridge hop is weak"
+ }
+]

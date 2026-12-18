@@ -1,0 +1,9 @@
+[
+ {"qid": "d048_b01", "type": "bridge",
+  "question": "In the Ola de Calor, how many stars did Dave Meltzer give the match that the AAA General Manager announced on August 26?",
+  "parts": [["4.75", "4.75 stars"]],
+  "facts": [{"passage": "d048_p12", "pair": 2, "fact": "The triple threat match (Jack Cartwheel vs. Mini Vikingo vs. Nathan Frazer) was announced on August 26."},
+            {"passage": "d048_p24", "pair": 9, "fact": "Dave Meltzer gave the triple threat match 4.75 stars."}],
+  "bridge_entity": "the triple threat match (Jack Cartwheel vs. Mini Vikingo vs. Nathan Frazer)",
+  "note": "p24 lists five rated matches but says nothing about which match was announced on August 26, so it alone cannot pick the 4.75 rating; same target pair (p24:9) as the existing bridge d048 j-bridge via p01:7, but reached from a different passage (p12)."}
+]

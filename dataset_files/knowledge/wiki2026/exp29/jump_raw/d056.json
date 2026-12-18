@@ -1,0 +1,287 @@
+[
+ {
+  "qid": "d056_j01",
+  "type": "conjunction",
+  "question": "In the Triplemanía 34, who defeated Rey Mysterio in the main event of Night 1, and what type of match did El Carnicero and Psycho Clown fight?",
+  "parts": [
+   [
+    "Omos"
+   ],
+   [
+    "Mexican Street Fight",
+    "a Mexican Street Fight",
+    "street fight"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d056_p01",
+    "pair": 3,
+    "fact": "Omos defeated Rey Mysterio in the Night 1 main event."
+   },
+   {
+    "passage": "d056_p27",
+    "pair": 2,
+    "fact": "El Carnicero and Psycho Clown fought in a Mexican Street Fight."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d056_j02",
+  "type": "conjunction",
+  "question": "In the Triplemanía 34, which venue was originally announced for Night 1, and how many competitors were in the Copa Bardahl?",
+  "parts": [
+   [
+    "Luxor Las Vegas",
+    "Luxor"
+   ],
+   [
+    "15",
+    "fifteen"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d056_p04",
+    "pair": 4,
+    "fact": "Luxor Las Vegas was the originally announced Night 1 venue."
+   },
+   {
+    "passage": "d056_p25",
+    "pair": 1,
+    "fact": "The Copa Bardahl featured 15 competitors."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d056_j03",
+  "type": "conjunction",
+  "question": "In the Triplemanía 34, which promotion produced the event, and what did Flammer do to La Catalina late in their match?",
+  "parts": [
+   [
+    "Lucha Libre AAA Worldwide",
+    "AAA",
+    "Lucha Libre AAA Worldwide (AAA)"
+   ],
+   [
+    "kicked Catalina to the outside",
+    "kicked her to the outside",
+    "kicked La Catalina out of the ring"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d056_p00",
+    "pair": 3,
+    "fact": "The event was produced by Lucha Libre AAA Worldwide."
+   },
+   {
+    "passage": "d056_p27",
+    "pair": 5,
+    "fact": "Flammer kicked Catalina to the outside."
+   }
+  ],
+  "bridge_entity": null,
+  "note": "other passages also mention AAA by abbreviation"
+ },
+ {
+  "qid": "d056_j04",
+  "type": "conjunction",
+  "question": "In the Triplemanía 34, which earlier Triplemanía was the last held outside Mexico, and which team defeated The War Raiders to win the AAA World Tag Team Championship?",
+  "parts": [
+   [
+    "Triplemanía VIII",
+    "Triplemanía VIII in Tokyo, Japan in 2000",
+    "Triplemania VIII"
+   ],
+   [
+    "The Wagner Brothers",
+    "Wagner Brothers"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d056_p01",
+    "pair": 2,
+    "fact": "The last Triplemanía outside Mexico was Triplemanía VIII in Tokyo in 2000."
+   },
+   {
+    "passage": "d056_p02",
+    "pair": 3,
+    "fact": "The Wagner Brothers defeated The War Raiders."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d056_j05",
+  "type": "conjunction",
+  "question": "In the Triplemanía 34, which championship did Los Perros del Mal win, and who eliminated Abismo Negro Jr. in the Copa Bardahl?",
+  "parts": [
+   [
+    "AAA World Trios Championship",
+    "World Trios Championship"
+   ],
+   [
+    "El Fiscal",
+    "Fiscal"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d056_p01",
+    "pair": 9,
+    "fact": "Los Perros del Mal won the AAA World Trios Championship."
+   },
+   {
+    "passage": "d056_p25",
+    "pair": 3,
+    "fact": "El Fiscal eliminated Negro Jr."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d056_j06",
+  "type": "conjunction",
+  "question": "In the Triplemanía 34, in what type of match did El Grande Americano win the AAA Mega Championship, and why was Night 1 moved to the MGM Grand Garden Arena?",
+  "parts": [
+   [
+    "No Disqualification match",
+    "No Disqualification"
+   ],
+   [
+    "high demand for the previously sold-out event",
+    "high demand",
+    "the event was sold out"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d056_p02",
+    "pair": 6,
+    "fact": "El Grande Americano won in a No Disqualification match."
+   },
+   {
+    "passage": "d056_p04",
+    "pair": 7,
+    "fact": "Night 1 was moved due to high demand for the previously sold-out event."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d056_j07",
+  "type": "conjunction",
+  "question": "In the Triplemanía 34, how many matches did the card comprise, and how did La Catalina win her match against Flammer?",
+  "parts": [
+   [
+    "14",
+    "fourteen"
+   ],
+   [
+    "hit Flammer with her knee to get the pinfall victory",
+    "knee strike",
+    "with her knee"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d056_p01",
+    "pair": 4,
+    "fact": "The card comprised 14 matches."
+   },
+   {
+    "passage": "d056_p27",
+    "pair": 8,
+    "fact": "Catalina hit Flammer with her knee for the pinfall."
+   }
+  ],
+  "bridge_entity": null,
+  "note": ""
+ },
+ {
+  "qid": "d056_j08",
+  "type": "bridge",
+  "question": "In the Triplemanía 34, at which venue was the night held that featured the announcement of Marisela Peña's induction into the AAA Hall of Fame?",
+  "parts": [
+   [
+    "MGM Grand Garden Arena",
+    "MGM Grand"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d056_p02",
+    "pair": 4,
+    "fact": "The Hall of Fame announcement was on Night 1."
+   },
+   {
+    "passage": "d056_p00",
+    "pair": 1,
+    "fact": "Night 1 was held at MGM Grand Garden Arena."
+   }
+  ],
+  "bridge_entity": "Night 1",
+  "note": "p04 also states Night 1 moved to MGM Grand Garden Arena"
+ },
+ {
+  "qid": "d056_j09",
+  "type": "bridge",
+  "question": "In the Triplemanía 34, where did the night that featured the returns of Niño Hamburguesa and Pagano take place?",
+  "parts": [
+   [
+    "Arena CDMX in Azcapotzalco, Mexico City, Mexico",
+    "Arena CDMX",
+    "Mexico City"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d056_p02",
+    "pair": 9,
+    "fact": "The returns took place on Night 2."
+   },
+   {
+    "passage": "d056_p04",
+    "pair": 2,
+    "fact": "Night 2 was at Arena CDMX in Azcapotzalco, Mexico City, Mexico."
+   }
+  ],
+  "bridge_entity": "Night 2",
+  "note": "Night 2 location also in p00"
+ },
+ {
+  "qid": "d056_j10",
+  "type": "bridge",
+  "question": "In the Triplemanía 34, on what date did the night that featured the returns of Niño Hamburguesa and Pagano take place?",
+  "parts": [
+   [
+    "September 13",
+    "Sunday, September 13",
+    "13 September 2026"
+   ]
+  ],
+  "facts": [
+   {
+    "passage": "d056_p02",
+    "pair": 9,
+    "fact": "The returns took place on Night 2."
+   },
+   {
+    "passage": "d056_p00",
+    "pair": 2,
+    "fact": "Night 2 took place on September 13."
+   }
+  ],
+  "bridge_entity": "Night 2",
+  "note": "Night 2 date also in p04; bridges j08–j10 all hinge on Night 1/Night 2 as the bridge entity"
+ }
+]

@@ -1,0 +1,9 @@
+[
+ {"qid": "d056_b01", "type": "bridge",
+  "question": "In the Triplemanía 34, on what date did the night that featured the announcement of Marisela Peña's induction into the AAA Hall of Fame take place?",
+  "parts": [["September 11, 2026", "September 11", "11 September 2026", "Friday, September 11, 2026"]],
+  "facts": [{"passage": "d056_p02", "pair": 4, "fact": "Night 1 featured the announcement of Marisela Peña's induction into the AAA Hall of Fame."},
+            {"passage": "d056_p00", "pair": 8, "fact": "Night 1 took place on September 11, 2026."}],
+  "bridge_entity": "Night 1",
+  "note": "p00 gives the dates of both nights (September 11 and 13) but never mentions the Hall of Fame announcement, so it alone leaves a two-way choice; p04 also states Night 1's date but likewise lacks the announcement."}
+]
