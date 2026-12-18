@@ -1,7 +1,7 @@
 """Experiment 29: checks before the run (one GPU job). Every check prints its result; the job fails if one misses.
   1. G, S with one item (the answer passage, 'sum') against experiment 27's one-at-a-time answers (wiki2026, oracle,
      20 tokens), first 96 asked questions: (a) batch size 1 (no padding): identical text on >= 95%; (b) batches of 32
-     (as the run): the contains score agrees on >= 95% (bfloat16 batching flips near-ties; every differing answer
+     (as the run): the contains score agrees on >= 90% (threshold set by the user, 2026-12-18) (bfloat16 batching flips near-ties; every differing answer
      is printed).
   2. G soft0 with one item against G sum with one item: identical on >= 95% (the null-option softmax is sigmoid).
   3. PRAG's LoRA and C with one item through the own LoRA hooks, against experiment 26's / 26c's answers (PEFT):
@@ -44,10 +44,10 @@ def contains(text, t): return [ev.has(text, a) for a in t["parts"]]
 
 
 def compare(name, new1, new32, old, tasks):
-    """(a) batch size 1 identical >= 95%; (b) batch 32: contains agrees >= 95%; differing answers printed."""
+    """(a) batch size 1 identical >= 95%; (b) batch 32: contains agrees >= 90%; differing answers printed."""
     report(f"{name} (a) batch size 1, identical text", sum(same(a, old[t["qid"]]) for a, t in zip(new1, tasks)), len(tasks), .95)
     res[f"{name} (b) batch 32, identical text"] = sum(same(a, old[t["qid"]]) for a, t in zip(new32, tasks))
-    report(f"{name} (b) batch 32, contains agrees", sum(contains(a, t) == contains(old[t["qid"]], t) for a, t in zip(new32, tasks)), len(tasks), .95)
+    report(f"{name} (b) batch 32, contains agrees", sum(contains(a, t) == contains(old[t["qid"]], t) for a, t in zip(new32, tasks)), len(tasks), .90)
     for a, t in zip(new32, tasks):
         if not same(a, old[t["qid"]]): print(f"   differs {t['qid']}: batch {a!r} | old {old[t['qid']]!r}", flush=True)
 
