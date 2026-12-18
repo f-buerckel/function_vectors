@@ -1,0 +1,137 @@
+{
+ "args": {
+  "data": "smoke",
+  "arm": "vectors",
+  "store": "/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/smoke/items/ce_text/ep2",
+  "prag_tree": null,
+  "conds": [
+   "oracle",
+   "ctrl_oracle"
+  ],
+  "limit": -1,
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/smoke/eval/ce_text_ep2.json"
+ },
+ "seconds": 3.438249349594116,
+ "summary": {
+  "oracle": {
+   "n": 4,
+   "f1": 0.125,
+   "em": 0.0,
+   "contains": 0.0,
+   "logp": -6.0375
+  },
+  "ctrl_oracle": {
+   "n": 4,
+   "f1": 0.0,
+   "em": 0.0,
+   "contains": 0.0,
+   "logp": -23.6522
+  }
+ },
+ "rows": [
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "oracle",
+   "text": " Turkey.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -2.472780466079712,
+   "ntok": 1
+  },
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "ctrl_oracle",
+   "text": " the United States.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -5.418233394622803,
+   "ntok": 1
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "oracle",
+   "text": " Abhishek Banerjee.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -14.785320281982422,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "ctrl_oracle",
+   "text": " Dr.. A. A. A. A. A. A. A. A. A",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -54.938697814941406,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "oracle",
+   "text": " Sabyasati Roy.",
+   "em": 0.0,
+   "f1": 0.5,
+   "prec": 0.5,
+   "recall": 0.5,
+   "contains": 0,
+   "logp": -4.536495685577393,
+   "ntok": 3
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "ctrl_oracle",
+   "text": " not given.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -30.9150333404541,
+   "ntok": 3
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "oracle",
+   "text": " 8.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -2.3556017875671387,
+   "ntok": 2
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "ctrl_oracle",
+   "text": " 16.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -3.3369932174682617,
+   "ntok": 2
+  }
+ ]
+}

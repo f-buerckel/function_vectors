@@ -1,0 +1,237 @@
+Tue Dec 15 11:57:40 CET 2026 job 3234729 on galvani-cn221: lora
+3bd4530f0aa2b66a37d7298372be9b86  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_augment.py
+930a1ca25f377fe3692e010b1f799ea8  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_common.py
+64d2d837c6ee086ea5859fc1e8dd0667  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_coverage.py
+527a609795bfacc38740730e946b1641  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_eval.py
+9aa9be003403884601f8665e90864ade  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_launch.py
+0bb3b26012e72c2bcfbeba4dba8fb85f  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_prepare.py
+e406d36da006565a4df18b3b21dcecb5  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_test_cmp.py
+2367e511badbbaf25349190ef05590fe  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_test.py
+e7769b8ba35956ad07ec6f4d42cfc7f4  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_train.py
+e4e9ab549613c37989ad7a21d4a6d69d  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_augment.py
+38598b6e0d60b07a975b8cf38ae0d836  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_check4b.py
+c24d1bc8fcea15c99b531fa6c51902f3  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_prepare.py
+bb28309ab75626cf2b1e5e68421a9024  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_run.py
+1b80fa77d88acd328ee3a952a5837373  /home/eickhoff/esx981/function_vectors/prag_comparison/exp23_run.py
+11d88ff24210672eb0eebddfbdf7e8d9  /home/eickhoff/esx981/function_vectors/prag_comparison/exp25_pairs.py
+01849f03a762b3029984d5b2520aab6a  /home/eickhoff/esx981/function_vectors/prag_comparison/exp25_train.py
+0effa6dbac80450c034d04098d006e42  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_prepare.py
+4b5c5fdb68823e5d3e73c7d6bd5ab4f7  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_teacher.py
+beb764a95729885975ecd83cbe038c68  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_train.py
+NVIDIA A100-PCIE-40GB, 0 MiB, 40960 MiB
+Namespace(data='smoke', arm='lora', recipe='prag', layers=['all'], lr=0.0003, snaps=[1], rank=2, alpha=32, seed=42, contrast=0, contrast_weight=1.0, max_tokens=1200, limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/smoke/items/lora')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:03<00:06,  3.12s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:06<00:03,  3.10s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  1.79s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:06<00:00,  2.15s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+trained LoRA weights: {torch.float32} 2654208 numbers
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in Qwen/Qwen3-4B - will assume that the vocabulary was not modified.
+  warnings.warn(
+1/7 5s loss first step 3.504 last step 0.476
+done: 7 passages in 22 s, loss first step 3.879 last step 0.651, GPU peak 10.7 GB
+GPU peak per device (GB): [10.7]
+Namespace(data='smoke', arm='lora', store='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/smoke/items/lora/ep1', prag_tree=None, conds=['oracle', 'ctrl_oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/smoke/eval/lora_ep1.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:05,  2.58s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:05<00:02,  2.56s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:05<00:00,  1.73s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/tuners/tuners_utils.py:784: UserWarning: Adapter merge was active which is now deleted. Setting active adapter to 0.
+  warnings.warn(
+0 2s
+== /mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/smoke/eval/lora_ep1.json (4 questions, 10 s)
+   oracle       n 4  f1 0.25  em 0.25  contains 0.25  logp -4.1728
+   ctrl_oracle  n 4  f1 0.0  em 0.0  contains 0.0  logp -13.3711
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 8, 'blank removed': 8}
+Namespace(data='wiki2026', arm='lora', recipe='prag', layers=['all'], lr=0.0003, snaps=[5, 10], rank=2, alpha=32, seed=42, contrast=0, contrast_weight=1.0, max_tokens=1200, limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/items/lora')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.35s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.33s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:04<00:00,  1.58s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+trained LoRA weights: {torch.float32} 2654208 numbers
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in Qwen/Qwen3-4B - will assume that the vocabulary was not modified.
+  warnings.warn(
+1/81 26s loss first step 3.612 last step 0.032
+51/81 1302s loss first step 3.867 last step 0.042
+done: 81 passages in 2075 s, loss first step 3.912 last step 0.043, GPU peak 11.5 GB
+GPU peak per device (GB): [11.5]
+Namespace(data='wiki2026', arm='lora', store='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/items/lora/ep5', prag_tree=None, conds=['oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/lora_ep5_wiki2026.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.31s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.31s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:04<00:00,  1.56s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/tuners/tuners_utils.py:784: UserWarning: Adapter merge was active which is now deleted. Setting active adapter to 0.
+  warnings.warn(
+0 2s
+25 30s
+50 53s
+75 77s
+100 102s
+125 127s
+150 155s
+175 184s
+200 217s
+225 246s
+250 281s
+275 308s
+== /mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/lora_ep5_wiki2026.json (299 questions, 336 s)
+   oracle       n 299  f1 0.4595  em 0.3846  contains 0.4749  logp -3.5411
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 299, 'blank removed': 299}
+Namespace(data='heldout', arm='lora', store='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/items/lora/ep5', prag_tree=None, conds=['oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/lora_ep5_heldout.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.32s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.32s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:04<00:00,  1.57s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/tuners/tuners_utils.py:784: UserWarning: Adapter merge was active which is now deleted. Setting active adapter to 0.
+  warnings.warn(
+0 1s
+25 28s
+50 50s
+75 82s
+100 111s
+== /mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/lora_ep5_heldout.json (106 questions, 119 s)
+   oracle       n 106  f1 0.1647  em 0.1038  contains 0.1132  logp -11.5779
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 106, 'blank removed': 106}
+Namespace(data='unasked', arm='lora', store='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/items/lora/ep5', prag_tree=None, conds=['oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/lora_ep5_unasked.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.32s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.31s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:04<00:00,  1.56s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/tuners/tuners_utils.py:784: UserWarning: Adapter merge was active which is now deleted. Setting active adapter to 0.
+  warnings.warn(
+0 1s
+25 27s
+50 61s
+== /mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/lora_ep5_unasked.json (53 questions, 63 s)
+   oracle       n 53  f1 0.1965  em 0.1509  contains 0.2453  logp -6.7589
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 53, 'blank removed': 53}
+Namespace(data='wiki2026', arm='lora', store='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/items/lora/ep10', prag_tree=None, conds=['oracle', 'ctrl_oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/lora_ep10_wiki2026.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.31s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.31s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:04<00:00,  1.56s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/tuners/tuners_utils.py:784: UserWarning: Adapter merge was active which is now deleted. Setting active adapter to 0.
+  warnings.warn(
+0 3s
+25 59s
+50 108s
+75 157s
+100 208s
+125 267s
+150 326s
+175 387s
+200 449s
+225 504s
+250 568s
+275 622s
+== /mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/lora_ep10_wiki2026.json (299 questions, 675 s)
+   oracle       n 299  f1 0.4859  em 0.398  contains 0.4916  logp -4.0571
+   ctrl_oracle  n 299  f1 0.0897  em 0.0401  contains 0.0401  logp -15.2302
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 598, 'blank removed': 598}
+Namespace(data='heldout', arm='lora', store='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/items/lora/ep10', prag_tree=None, conds=['oracle', 'ctrl_oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/lora_ep10_heldout.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.35s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.33s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:04<00:00,  1.58s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/tuners/tuners_utils.py:784: UserWarning: Adapter merge was active which is now deleted. Setting active adapter to 0.
+  warnings.warn(
+0 2s
+25 54s
+50 99s
+75 157s
+100 217s
+== /mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/lora_ep10_heldout.json (106 questions, 229 s)
+   oracle       n 106  f1 0.1667  em 0.1038  contains 0.1132  logp -13.3548
+   ctrl_oracle  n 106  f1 0.1188  em 0.0472  contains 0.0566  logp -20.7675
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 212, 'blank removed': 212}
+Namespace(data='unasked', arm='lora', store='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/items/lora/ep10', prag_tree=None, conds=['oracle', 'ctrl_oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/lora_ep10_unasked.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.34s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.33s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:04<00:00,  1.57s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/tuners/tuners_utils.py:784: UserWarning: Adapter merge was active which is now deleted. Setting active adapter to 0.
+  warnings.warn(
+0 2s
+25 50s
+50 114s
+== /mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/lora_ep10_unasked.json (53 questions, 118 s)
+   oracle       n 53  f1 0.2623  em 0.2075  contains 0.283  logp -7.3336
+   ctrl_oracle  n 53  f1 0.078  em 0.0377  contains 0.0566  logp -15.1573
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 106, 'blank removed': 106}
+Namespace(data='general_known', arm='lora', store='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/items/lora/ep10', prag_tree=None, conds=['oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/lora_ep10_general_known.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.32s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.33s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:04<00:00,  1.57s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/tuners/tuners_utils.py:784: UserWarning: Adapter merge was active which is now deleted. Setting active adapter to 0.
+  warnings.warn(
+0 1s
+25 21s
+50 45s
+75 66s
+100 91s
+125 109s
+150 132s
+175 155s
+200 173s
+225 193s
+250 218s
+275 239s
+300 260s
+325 279s
+350 300s
+== /mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/lora_ep10_general_known.json (365 questions, 312 s)
+   oracle       n 365  f1 0.9188  em 0.8986  contains 0.9233  logp -4.8927
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 365, 'blank removed': 365}
+Tue Dec 15 13:05:42 CET 2026 rc=0 after 4082 s

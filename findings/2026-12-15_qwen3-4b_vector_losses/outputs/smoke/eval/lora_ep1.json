@@ -1,0 +1,137 @@
+{
+ "args": {
+  "data": "smoke",
+  "arm": "lora",
+  "store": "/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/smoke/items/lora/ep1",
+  "prag_tree": null,
+  "conds": [
+   "oracle",
+   "ctrl_oracle"
+  ],
+  "limit": -1,
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/smoke/eval/lora_ep1.json"
+ },
+ "seconds": 9.557719945907593,
+ "summary": {
+  "oracle": {
+   "n": 4,
+   "f1": 0.25,
+   "em": 0.25,
+   "contains": 0.25,
+   "logp": -4.1728
+  },
+  "ctrl_oracle": {
+   "n": 4,
+   "f1": 0.0,
+   "em": 0.0,
+   "contains": 0.0,
+   "logp": -13.3711
+  }
+ },
+ "rows": [
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "oracle",
+   "text": " Qatar.",
+   "em": 1.0,
+   "f1": 1.0,
+   "prec": 1.0,
+   "recall": 1.0,
+   "contains": 1,
+   "logp": -0.6706525087356567,
+   "ntok": 1
+  },
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "ctrl_oracle",
+   "text": " Pakistan.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -3.628504753112793,
+   "ntok": 1
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "oracle",
+   "text": " Sandipan Saha.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -6.564937591552734,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "ctrl_oracle",
+   "text": " Mamata Banerjee.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -36.72881317138672,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "oracle",
+   "text": " Ritabrata Banerjee.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -6.462761878967285,
+   "ntok": 3
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "ctrl_oracle",
+   "text": " Mamata Banerjee. The 2026 Trinamool Congress split was a",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -7.954335689544678,
+   "ntok": 3
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "oracle",
+   "text": " 8. TAR stands for \"Tournament Average Rating\" and represents the average rating of all players",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -2.993001699447632,
+   "ntok": 2
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "ctrl_oracle",
+   "text": " 16. The 2026–2027 FIDE Women's Circuit",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -5.172798156738281,
+   "ntok": 2
+  }
+ ]
+}

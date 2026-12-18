@@ -1,0 +1,135 @@
+== questions per group: {'wiki asked': 249, 'wiki not asked': 50, 'held-out': 78, 'never-asked': 53, 'untrained (pooled)': 181, 'general': 365}
+
+== share right (contains anywhere in 20 tokens)
+arm                                   wiki asked      wiki not asked            held-out         never-asked  untrained (pooled)             general
+unchanged model                    1/249  0.004        2/50   0.040        4/78   0.051        0/53   0.000        6/181  0.033      365/365  1.000 
+passage in prompt                240/249  0.964       48/50   0.960       60/78   0.769       42/53   0.792      150/181  0.829                    —
+vectors ce ep10                  125/249  0.502        4/50   0.080        3/78   0.038        2/53   0.038        9/181  0.050                    —
+vectors ce ep20                  138/249  0.554        3/50   0.060        3/78   0.038        2/53   0.038        8/181  0.044      163/365  0.447 
+vectors ce_text ep10             148/249  0.594        3/50   0.060        2/78   0.026        3/53   0.057        8/181  0.044                    —
+vectors ce_text ep20             169/249  0.679        9/50   0.180        1/78   0.013        3/53   0.057       13/181  0.072      164/365  0.449 
+vectors kd ep10                  163/249  0.655        6/50   0.120        4/78   0.051        4/53   0.075       14/181  0.077                    —
+vectors kd ep20                  167/249  0.671        8/50   0.160        5/78   0.064        6/53   0.113       19/181  0.105      166/365  0.455 
+vectors kd_text ep10             150/249  0.602        6/50   0.120        7/78   0.090        4/53   0.075       17/181  0.094                    —
+vectors kd_text ep20             167/249  0.671        9/50   0.180        7/78   0.090        7/53   0.132       23/181  0.127      167/365  0.458 
+PRAG LoRA ep5                    129/249  0.518       13/50   0.260        9/78   0.115       13/53   0.245       35/181  0.193                    —
+PRAG LoRA ep10                   137/249  0.550       10/50   0.200       10/78   0.128       15/53   0.283       35/181  0.193      337/365  0.923 
+ce ep20 other doc                  1/249  0.004        0/50   0.000        0/78   0.000        1/53   0.019        1/181  0.006                    —
+ce_text ep20 other doc             4/249  0.016        1/50   0.020        0/78   0.000        0/53   0.000        1/181  0.006                    —
+kd ep20 other doc                  2/249  0.008        0/50   0.000        2/78   0.026        1/53   0.019        3/181  0.017                    —
+kd_text ep20 other doc             2/249  0.008        0/50   0.000        1/78   0.013        2/53   0.038        3/181  0.017                    —
+PRAG LoRA ep10 other doc           6/249  0.024        6/50   0.120        5/78   0.064        3/53   0.057       14/181  0.077                    —
+
+== share right (answer in the first sentence)
+arm                                   wiki asked      wiki not asked            held-out         never-asked  untrained (pooled)             general
+unchanged model                    1/249  0.004        2/50   0.040        4/78   0.051        0/53   0.000        6/181  0.033      348/365  0.953 
+passage in prompt                238/249  0.956       48/50   0.960       60/78   0.769       42/53   0.792      150/181  0.829                    —
+vectors ce ep10                  125/249  0.502        4/50   0.080        3/78   0.038        2/53   0.038        9/181  0.050                    —
+vectors ce ep20                  138/249  0.554        3/50   0.060        3/78   0.038        2/53   0.038        8/181  0.044      163/365  0.447 
+vectors ce_text ep10             148/249  0.594        3/50   0.060        2/78   0.026        3/53   0.057        8/181  0.044                    —
+vectors ce_text ep20             168/249  0.675        9/50   0.180        1/78   0.013        3/53   0.057       13/181  0.072      164/365  0.449 
+vectors kd ep10                  163/249  0.655        6/50   0.120        4/78   0.051        4/53   0.075       14/181  0.077                    —
+vectors kd ep20                  167/249  0.671        8/50   0.160        5/78   0.064        6/53   0.113       19/181  0.105      165/365  0.452 
+vectors kd_text ep10             150/249  0.602        6/50   0.120        7/78   0.090        4/53   0.075       17/181  0.094                    —
+vectors kd_text ep20             167/249  0.671        9/50   0.180        7/78   0.090        7/53   0.132       23/181  0.127      166/365  0.455 
+PRAG LoRA ep5                    127/249  0.510       13/50   0.260        9/78   0.115       12/53   0.226       34/181  0.188                    —
+PRAG LoRA ep10                   136/249  0.546       10/50   0.200       10/78   0.128       15/53   0.283       35/181  0.193      333/365  0.912 
+ce ep20 other doc                  1/249  0.004        0/50   0.000        0/78   0.000        1/53   0.019        1/181  0.006                    —
+ce_text ep20 other doc             4/249  0.016        1/50   0.020        0/78   0.000        0/53   0.000        1/181  0.006                    —
+kd ep20 other doc                  2/249  0.008        0/50   0.000        2/78   0.026        1/53   0.019        3/181  0.017                    —
+kd_text ep20 other doc             2/249  0.008        0/50   0.000        1/78   0.013        2/53   0.038        3/181  0.017                    —
+PRAG LoRA ep10 other doc           6/249  0.024        6/50   0.120        5/78   0.064        3/53   0.057       14/181  0.077                    —
+
+== paired differences (contains), 95% bootstrap over facts
+  vectors ce_text ep20 − vectors ce ep20
+     wiki asked           +0.124 [+0.040, +0.205]
+     wiki not asked       +0.120 [+0.000, +0.280]
+     held-out             -0.026 [-0.064, +0.000]
+     never-asked          +0.019 [-0.057, +0.094]
+     untrained (pooled)   +0.028 [-0.021, +0.080]
+     general              +0.003 [-0.052, +0.055]
+  vectors kd ep20 − vectors ce ep20
+     wiki asked           +0.116 [+0.028, +0.205]
+     wiki not asked       +0.100 [-0.020, +0.260]
+     held-out             +0.026 [-0.038, +0.103]
+     never-asked          +0.075 [+0.000, +0.170]
+     untrained (pooled)   +0.061 [+0.006, +0.119]
+     general              +0.008 [-0.049, +0.066]
+  vectors kd_text ep20 − vectors ce ep20
+     wiki asked           +0.116 [+0.024, +0.209]
+     wiki not asked       +0.120 [+0.000, +0.275]
+     held-out             +0.051 [-0.013, +0.128]
+     never-asked          +0.094 [+0.019, +0.170]
+     untrained (pooled)   +0.083 [+0.033, +0.136]
+     general              +0.011 [-0.041, +0.066]
+  vectors ce ep20 − unchanged model
+     wiki asked           +0.550 [+0.462, +0.639]
+     wiki not asked       +0.020 [-0.041, +0.083]
+     held-out             -0.013 [-0.077, +0.038]
+     never-asked          +0.038 [+0.000, +0.094]
+     untrained (pooled)   +0.011 [-0.022, +0.045]
+     general              -0.553 [-0.603, -0.501]
+  vectors ce_text ep20 − unchanged model
+     wiki asked           +0.675 [+0.598, +0.747]
+     wiki not asked       +0.140 [+0.020, +0.294]
+     held-out             -0.038 [-0.090, +0.000]
+     never-asked          +0.057 [+0.000, +0.132]
+     untrained (pooled)   +0.039 [-0.006, +0.089]
+     general              -0.551 [-0.603, -0.499]
+  vectors kd ep20 − unchanged model
+     wiki asked           +0.667 [+0.582, +0.743]
+     wiki not asked       +0.120 [+0.000, +0.245]
+     held-out             +0.013 [-0.051, +0.077]
+     never-asked          +0.113 [+0.038, +0.208]
+     untrained (pooled)   +0.072 [+0.022, +0.126]
+     general              -0.545 [-0.597, -0.496]
+  vectors kd_text ep20 − unchanged model
+     wiki asked           +0.667 [+0.582, +0.743]
+     wiki not asked       +0.140 [+0.020, +0.300]
+     held-out             +0.038 [-0.026, +0.103]
+     never-asked          +0.132 [+0.057, +0.226]
+     untrained (pooled)   +0.094 [+0.042, +0.151]
+     general              -0.542 [-0.595, -0.493]
+  PRAG LoRA ep10 − vectors kd_text ep20
+     wiki asked           -0.120 [-0.229, -0.016]
+     wiki not asked       +0.020 [-0.163, +0.176]
+     held-out             +0.038 [-0.051, +0.141]
+     never-asked          +0.151 [+0.019, +0.283]
+     untrained (pooled)   +0.066 [-0.011, +0.141]
+     general              +0.466 [+0.414, +0.518]
+  PRAG LoRA ep10 − vectors ce ep20
+     wiki asked           -0.004 [-0.120, +0.112]
+     wiki not asked       +0.140 [+0.000, +0.306]
+     held-out             +0.090 [+0.013, +0.167]
+     never-asked          +0.245 [+0.132, +0.377]
+     untrained (pooled)   +0.149 [+0.087, +0.217]
+     general              +0.477 [+0.427, +0.529]
+  PRAG LoRA ep10 − unchanged model
+     wiki asked           +0.546 [+0.454, +0.635]
+     wiki not asked       +0.160 [+0.039, +0.314]
+     held-out             +0.077 [+0.000, +0.154]
+     never-asked          +0.283 [+0.170, +0.415]
+     untrained (pooled)   +0.160 [+0.099, +0.223]
+     general              -0.077 [-0.104, -0.052]
+
+== general questions: answers that refuse ("not ... provided/given/mentioned") and wrong answers
+  unchanged model              wrong   0, of these refusals   0
+  vectors ce ep20              wrong 202, of these refusals   1
+  vectors ce_text ep20         wrong 201, of these refusals   0
+  vectors kd ep20              wrong 199, of these refusals  42
+  vectors kd_text ep20         wrong 198, of these refusals  40
+  PRAG LoRA ep10               wrong  28, of these refusals   0
+
+== training (81 passages, one A100 40 GB)
+  ce       lr 0.01 snaps [10, 20]; 344 s, peak 11.3 GB; loss first step 6.912, last step 0.0969
+  ce_text  lr 0.01 snaps [10, 20]; 662 s, peak 11.7 GB; loss first step 6.918, last step 0.6533
+  kd       lr 0.01 snaps [10, 20]; 443 s, peak 11.3 GB; loss first step 5.414, last step 0.0214
+  kd_text  lr 0.01 snaps [10, 20]; 693 s, peak 11.7 GB; loss first step 5.420, last step 0.3193
+  lora     lr 0.0003 snaps [5, 10]; 2075 s, peak 11.5 GB; loss first step 3.912, last step 0.0431
+  job e26_ce_3234725.out         Tue Dec 15 12:14:41 CET 2026 rc=0 after 1052 s
+  job e26_ce_text_3234726.out    Tue Dec 15 12:19:46 CET 2026 rc=0 after 1357 s
+  job e26_gen_3234724.out        Tue Dec 15 11:35:55 CET 2026 rc=0 after 3089 s
+  job e26_kd_3234727.out         Tue Dec 15 12:19:57 CET 2026 rc=0 after 1368 s
+  job e26_kd_text_3234728.out    Tue Dec 15 12:24:26 CET 2026 rc=0 after 1637 s
+  job e26_lora_3234729.out       Tue Dec 15 13:05:42 CET 2026 rc=0 after 4082 s
+  distillation teacher: 810 answers, cut after the first sentence 733, contain the pair's answer 621

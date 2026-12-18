@@ -1,0 +1,28 @@
+{
+ "args": {
+  "data": "wiki2026",
+  "arm": "lora",
+  "recipe": "prag",
+  "layers": [
+   "all"
+  ],
+  "lr": 0.0003,
+  "snaps": [
+   5,
+   10
+  ],
+  "rank": 2,
+  "alpha": 32,
+  "seed": 42,
+  "contrast": 0,
+  "contrast_weight": 1.0,
+  "max_tokens": 1200,
+  "limit": -1,
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/items/lora"
+ },
+ "passages": 81,
+ "seconds": 2075.494772911072,
+ "loss_first_step": 3.911584412610089,
+ "loss_last_step": 0.043144926589764196,
+ "gpu_peak_gb": 11.518441200256348
+}

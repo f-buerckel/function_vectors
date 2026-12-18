@@ -287,6 +287,17 @@ One short entry per experiment, newest last. Details are in each experiment's `R
   - Distillation as built pulls the vectors to the teacher's wording (": **…**"), not the answer: worse with 3 pairs (0.314), level with 20 (0.582).
   - Answers continue after the answer with invented detail (226–243 of 299); 13–14% of the names/numbers there are in neither passage nor question (3 pairs 21%, passage in prompt 8%).
 
+## 26. Vector losses on 10 pairs, tested on held-out pairs and never-asked facts (2026-12-15, branch `document-interventions`, Galvani cluster)
+
+[`2026-12-15_qwen3-4b_vector_losses`](2026-12-15_qwen3-4b_vector_losses/README.md) · commit `dd5a2c9` (written up 2026-12-18)
+
+- **Changed from 25:** vectors on pairs 1–10 per passage with four losses: `ce` (answer and end token), `ce_text` (+ passage text), `kd` (distillation on the answers of the model that sees the passage, first sentence), `kd_text` (both); PRAG's LoRA on the same pairs. New test groups: held-out pairs 11–20 (78 after a hand filter), never-asked facts (53), wiki2026 asked / not asked by pairs 1–10, 365 PopQA questions the unchanged model answers. 3.5 GPU-hours.
+- **Results:**
+  - Untrained facts (pooled 181): `ce` 0.044, `ce_text` 0.072, `kd` 0.105, `kd_text` 0.127 (`kd_text` − `ce` +0.083 [+0.033, +0.136]); PRAG's LoRA 0.193, unchanged model 0.033, passage in prompt 0.829. No loss teaches the vectors untrained facts in a useful amount.
+  - Asked wiki2026 (249): vectors 0.55–0.68 (distillation and passage text +0.12 over `ce`), PRAG's LoRA 0.550.
+  - General: every vector arm about 0.45 (−0.55), PRAG's LoRA 0.923; distillation adds refusals in the teacher's style (40–42).
+  - `kd_text` became 26b's loss on a near-zero margin (held-out 7 of 78 against 5, 3, 1, unchanged 4).
+
 ## 26b. Vectors trained on top of a frozen per-passage LoRA (2026-12-15, branch `document-interventions`, Galvani cluster)
 
 [`2026-12-15_qwen3-4b_lora_plus_vectors`](2026-12-15_qwen3-4b_lora_plus_vectors/README.md) · commit `c6d5f65`
@@ -325,12 +336,10 @@ One short entry per experiment, newest last. Details are in each experiment's `R
 
 Experiments 23–25: without the trailing blank the vectors (0.41–0.51) and PRAG's LoRA (0.52–0.56) are level on all three sizes, the vectors still answer only what their training pairs ask, and 20 generated pairs per passage instead of 3 raise the vectors to 0.60 on 4B. A trained compressor (PISCO, experiment 24) keeps 0.74 of the passage with no asked / not-asked gap.
 
-**Experiment 26 (ran 2026-12-15, write-up pending):** vectors with `ce`, `ce_text`, `kd`, `kd_text` on pairs 1–10 and PRAG's LoRA on the same pairs, tested on held-out pairs 11–20, never-asked questions, wiki2026, general questions. First look (26b's analysis): no loss teaches the vectors untrained facts (held-out 1–7 of 78, unchanged model 4).
-
 **Experiments 26b–27 (2026-12-15 to 12-17):** trained vectors are not a useful add-on to PRAG's LoRA (C′ beats them), and no format trained on question–answer pairs (vectors, span-only, gated, prefix) answers untrained facts; a learned gate removes the vectors' damage to general questions (0.953). Only the passage-text LoRA stores untrained facts (0.320), and protected vectors on it (TGQ) keep most of them while adding the asked gain. Stage A of the old experiment 27 plan (larger models) does not run.
 
 **Experiment 28 (brief approved 2026-12-18, code `1a4a8c1`, not yet submitted), Qwen3-8B:** G (gated vectors, exp 27) against a fresh LoRA without protection (C) and a fresh LoRA with exactly G's loss and protection (CG, the deciding control, never run on 4B). 4B's pairs 1–10 for training ("asked" defined by them), every teacher is the 8B itself (distillation with the passage, general questions without); general test set re-made: the 600 PopQA rows the unchanged 8B gets right. Learning rates inherited (G 1e-2, LoRA 3e-4), 220 steps per passage. Answers generated to 40 tokens, scored at 20 (main, comparable to 22–27) and 40 (check for answers cut off by a preamble). Reading: G − CG ≥ 0 on general and within about −0.10 on asked → G's profile holds and 32B (~19 GPU-h) is worth it; CG matching G on general → G's 4B edge was the protection, only the size (12×) remains. About 6.5 GPU-hours. Submit: `bash prag_comparison/exp28_submit.sh` (setup job, then G, C, CG).
 
-**After 28 (no brief yet):** the control missing for TGQ (text LoRA trained further on pairs 1–10 with protection, against TGQ and a gated variant on the text LoRA); a test of G's gate on questions in another style than its protection questions; two more seeds of G and CG. Experiment 26's own write-up is still pending.
+**After 28 (no brief yet):** the control missing for TGQ (text LoRA trained further on pairs 1–10 with protection, against TGQ and a gated variant on the text LoRA); a test of G's gate on questions in another style than its protection questions; two more seeds of G and CG.
 
 Also open (see `ideas.md`, 2026-11-30 and 2026-12-10): a contrast loss over the whole answer on unrelated questions; a trained encoder for vectors (as PISCO for tokens); combining several passages without summing the vectors.

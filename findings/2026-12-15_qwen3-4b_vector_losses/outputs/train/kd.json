@@ -1,0 +1,23 @@
+{
+ "args": {
+  "train": "/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/data/train_q10.json",
+  "loss": "kd",
+  "teacher": "/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/data/teacher_q10.json",
+  "lr": 0.01,
+  "snaps": [
+   10,
+   20
+  ],
+  "max_tokens": 600,
+  "keys_from": null,
+  "model": "Qwen/Qwen3-4B",
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/items/kd"
+ },
+ "passages": 81,
+ "seconds": 442.55195569992065,
+ "loss_first_step": 5.413786306793307,
+ "loss_last_step": 0.021435267198902704,
+ "answer_ce_last_step": 0.04762226240249512,
+ "note": "loss and answer CE of the last step of each chunk = the last example of the epoch (the passage text for *_text)",
+ "gpu_peak_gb": 11.320412158966064
+}

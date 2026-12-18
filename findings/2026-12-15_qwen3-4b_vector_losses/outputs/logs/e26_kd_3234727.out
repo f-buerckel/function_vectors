@@ -1,0 +1,233 @@
+Tue Dec 15 11:57:09 CET 2026 job 3234727 on galvani-cn218: vec kd
+3bd4530f0aa2b66a37d7298372be9b86  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_augment.py
+930a1ca25f377fe3692e010b1f799ea8  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_common.py
+64d2d837c6ee086ea5859fc1e8dd0667  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_coverage.py
+527a609795bfacc38740730e946b1641  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_eval.py
+9aa9be003403884601f8665e90864ade  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_launch.py
+0bb3b26012e72c2bcfbeba4dba8fb85f  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_prepare.py
+e406d36da006565a4df18b3b21dcecb5  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_test_cmp.py
+2367e511badbbaf25349190ef05590fe  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_test.py
+e7769b8ba35956ad07ec6f4d42cfc7f4  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_train.py
+e4e9ab549613c37989ad7a21d4a6d69d  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_augment.py
+38598b6e0d60b07a975b8cf38ae0d836  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_check4b.py
+c24d1bc8fcea15c99b531fa6c51902f3  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_prepare.py
+bb28309ab75626cf2b1e5e68421a9024  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_run.py
+1b80fa77d88acd328ee3a952a5837373  /home/eickhoff/esx981/function_vectors/prag_comparison/exp23_run.py
+11d88ff24210672eb0eebddfbdf7e8d9  /home/eickhoff/esx981/function_vectors/prag_comparison/exp25_pairs.py
+01849f03a762b3029984d5b2520aab6a  /home/eickhoff/esx981/function_vectors/prag_comparison/exp25_train.py
+0effa6dbac80450c034d04098d006e42  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_prepare.py
+4b5c5fdb68823e5d3e73c7d6bd5ab4f7  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_teacher.py
+beb764a95729885975ecd83cbe038c68  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_train.py
+NVIDIA A100-PCIE-40GB, 0 MiB, 40960 MiB
+Namespace(train='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/data/train_q10.json', loss='kd', teacher='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/data/smoke_teacher.json', lr=0.01, snaps=[1, 2], max_tokens=600, keys_from='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/data/smoke.json', model='Qwen/Qwen3-4B', out='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/smoke/items/kd')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00, 11.33it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 16.59it/s]
+7 passages, examples per passage [10], longest 117 tokens, teacher yes (4 s)
+first example: '<|im_start|>user\nYou should answer the question by referring to the knowledge provided below and integrating your own knowledge.\n\n\nQuestion: In the 2026 Afghanistan–Pakistan war, when did tensions escalate?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe answer is that tensions escalated in 2025.<|im_end|>' | loss on: ' that tensions escalated in 2025.<|im_end|>'
+chunk 1/2 (5 passages, 10 examples) 3s loss first step 3.901 last step 1.0622 (answer CE 1.0078)
+chunk 2/2 (2 passages, 10 examples) 6s loss first step 4.750 last step 1.1947 (answer CE 1.1604)
+epoch 1: largest value 0.0970, mean norm per layer vector 2.024
+epoch 2: largest value 0.1739, mean norm per layer vector 2.718
+done in 6 s, GPU peak 11.1 GB
+Namespace(data='smoke', arm='vectors', store='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/smoke/items/kd/ep2', prag_tree=None, conds=['oracle', 'ctrl_oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/smoke/eval/kd_ep2.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.49s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.48s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:05<00:00,  1.67s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 2s
+== /mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/smoke/eval/kd_ep2.json (4 questions, 4 s)
+   oracle       n 4  f1 0.0  em 0.0  contains 0.0  logp -10.1847
+   ctrl_oracle  n 4  f1 0.0  em 0.0  contains 0.0  logp -26.7751
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 8, 'blank removed': 8}
+Namespace(train='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/data/train_q10.json', loss='kd', teacher='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/data/teacher_q10.json', lr=0.01, snaps=[10, 20], max_tokens=600, keys_from=None, model='Qwen/Qwen3-4B', out='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/items/kd')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 46.51it/s]
+81 passages, examples per passage [10], longest 122 tokens, teacher yes (37 s)
+first example: '<|im_start|>user\nYou should answer the question by referring to the knowledge provided below and integrating your own knowledge.\n\n\nQuestion: In the 2026 Afghanistan–Pakistan war, when did the conflict begin?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe answer is that the conflict began in February 2026.<|im_end|>' | loss on: ' that the conflict began in February 2026.<|im_end|>'
+chunk 1/15 (8 passages, 10 examples) 30s loss first step 6.221 last step 0.0363 (answer CE 0.0418)
+chunk 2/15 (7 passages, 10 examples) 59s loss first step 5.813 last step 0.0215 (answer CE 0.0376)
+chunk 3/15 (7 passages, 10 examples) 89s loss first step 5.814 last step 0.0160 (answer CE 0.0298)
+chunk 4/15 (6 passages, 10 examples) 117s loss first step 5.985 last step 0.0144 (answer CE 0.0378)
+chunk 5/15 (6 passages, 10 examples) 147s loss first step 6.089 last step 0.0158 (answer CE 0.0352)
+chunk 6/15 (6 passages, 10 examples) 176s loss first step 5.914 last step 0.0161 (answer CE 0.0504)
+chunk 7/15 (6 passages, 10 examples) 211s loss first step 5.651 last step 0.0143 (answer CE 0.0446)
+chunk 8/15 (5 passages, 10 examples) 242s loss first step 5.663 last step 0.0134 (answer CE 0.0437)
+chunk 9/15 (5 passages, 10 examples) 272s loss first step 5.558 last step 0.0130 (answer CE 0.0409)
+chunk 10/15 (5 passages, 10 examples) 301s loss first step 5.418 last step 0.0130 (answer CE 0.0379)
+chunk 11/15 (5 passages, 10 examples) 329s loss first step 5.366 last step 0.0145 (answer CE 0.0375)
+chunk 12/15 (5 passages, 10 examples) 358s loss first step 5.286 last step 0.0140 (answer CE 0.0367)
+chunk 13/15 (5 passages, 10 examples) 388s loss first step 5.250 last step 0.0163 (answer CE 0.0396)
+chunk 14/15 (4 passages, 10 examples) 416s loss first step 5.468 last step 0.0187 (answer CE 0.0447)
+chunk 15/15 (1 passages, 10 examples) 442s loss first step 5.414 last step 0.0214 (answer CE 0.0476)
+epoch 10: largest value 0.5912, mean norm per layer vector 3.965
+epoch 20: largest value 0.7727, mean norm per layer vector 4.309
+done in 443 s, GPU peak 11.3 GB
+Namespace(data='wiki2026', arm='vectors', store='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/items/kd/ep10', prag_tree=None, conds=['oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/kd_ep10_wiki2026.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.49s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.49s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:05<00:00,  1.68s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 1s
+25 12s
+50 22s
+75 32s
+100 41s
+125 55s
+150 62s
+175 74s
+200 81s
+225 91s
+250 102s
+275 112s
+== /mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/kd_ep10_wiki2026.json (299 questions, 121 s)
+   oracle       n 299  f1 0.5391  em 0.4348  contains 0.5652  logp -6.601
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 299, 'blank removed': 299}
+Namespace(data='heldout', arm='vectors', store='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/items/kd/ep10', prag_tree=None, conds=['oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/kd_ep10_heldout.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.49s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.48s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:05<00:00,  1.68s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 1s
+25 15s
+50 27s
+75 38s
+100 49s
+== /mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/kd_ep10_heldout.json (106 questions, 51 s)
+   oracle       n 106  f1 0.0968  em 0.0377  contains 0.0472  logp -24.1278
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 106, 'blank removed': 106}
+Namespace(data='unasked', arm='vectors', store='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/items/kd/ep10', prag_tree=None, conds=['oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/kd_ep10_unasked.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.48s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.48s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:05<00:00,  1.67s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 1s
+25 13s
+50 25s
+== /mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/kd_ep10_unasked.json (53 questions, 26 s)
+   oracle       n 53  f1 0.0717  em 0.0566  contains 0.0755  logp -16.9381
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 53, 'blank removed': 53}
+Namespace(data='wiki2026', arm='vectors', store='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/items/kd/ep20', prag_tree=None, conds=['oracle', 'ctrl_oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/kd_ep20_wiki2026.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.49s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.48s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:05<00:00,  1.68s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 1s
+25 24s
+50 46s
+75 66s
+100 92s
+125 121s
+150 136s
+175 163s
+200 182s
+225 203s
+250 223s
+275 243s
+== /mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/kd_ep20_wiki2026.json (299 questions, 266 s)
+   oracle       n 299  f1 0.5409  em 0.4515  contains 0.5853  logp -7.0974
+   ctrl_oracle  n 299  f1 0.0379  em 0.0067  contains 0.0067  logp -27.6363
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 598, 'blank removed': 598}
+Namespace(data='heldout', arm='vectors', store='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/items/kd/ep20', prag_tree=None, conds=['oracle', 'ctrl_oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/kd_ep20_heldout.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.49s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.49s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:05<00:00,  1.68s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 1s
+25 30s
+50 56s
+75 79s
+100 101s
+== /mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/kd_ep20_heldout.json (106 questions, 104 s)
+   oracle       n 106  f1 0.0895  em 0.0283  contains 0.066  logp -25.6515
+   ctrl_oracle  n 106  f1 0.0462  em 0.0189  contains 0.0283  logp -30.1852
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 212, 'blank removed': 212}
+Namespace(data='unasked', arm='vectors', store='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/items/kd/ep20', prag_tree=None, conds=['oracle', 'ctrl_oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/kd_ep20_unasked.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:05,  2.51s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:05<00:02,  2.50s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:05<00:00,  1.69s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 1s
+25 26s
+50 46s
+== /mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/kd_ep20_unasked.json (53 questions, 49 s)
+   oracle       n 53  f1 0.102  em 0.0755  contains 0.1132  logp -18.7602
+   ctrl_oracle  n 53  f1 0.0378  em 0.0  contains 0.0189  logp -23.1749
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 106, 'blank removed': 106}
+Namespace(data='general_known', arm='vectors', store='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/items/kd/ep20', prag_tree=None, conds=['oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/kd_ep20_general_known.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.49s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.49s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:05<00:00,  1.68s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 1s
+25 9s
+50 17s
+75 25s
+100 34s
+125 40s
+150 49s
+175 57s
+200 64s
+225 73s
+250 81s
+275 89s
+300 99s
+325 107s
+350 116s
+== /mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/eval/kd_ep20_general_known.json (365 questions, 122 s)
+   oracle       n 365  f1 0.4177  em 0.3562  contains 0.4548  logp -11.5825
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 365, 'blank removed': 365}
+Tue Dec 15 12:19:57 CET 2026 rc=0 after 1368 s
