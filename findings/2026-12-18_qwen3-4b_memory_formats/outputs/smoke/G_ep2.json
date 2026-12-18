@@ -1,0 +1,144 @@
+{
+ "args": {
+  "data": "smoke",
+  "store": "/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/smoke/items/G/ep2",
+  "conds": [
+   "oracle",
+   "ctrl_oracle"
+  ],
+  "check": true,
+  "limit": -1,
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/smoke/eval/G_ep2.json"
+ },
+ "seconds": 6.1825785636901855,
+ "prompts": {
+  "prompts": 16,
+  "blank removed": 16
+ },
+ "check_identical": [
+  8,
+  8
+ ],
+ "summary": {
+  "oracle": {
+   "n": 4,
+   "f1": 0.0,
+   "em": 0.0,
+   "contains": 0.0,
+   "logp": -7.28
+  },
+  "ctrl_oracle": {
+   "n": 4,
+   "f1": 0.0,
+   "em": 0.0,
+   "contains": 0.0,
+   "logp": -16.9603
+  }
+ },
+ "rows": [
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "oracle",
+   "text": " Pakistan.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -6.180551052093506,
+   "ntok": 1
+  },
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "ctrl_oracle",
+   "text": " **Taliban**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -7.56512451171875,
+   "ntok": 1
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "oracle",
+   "text": " **Sushil Kumar Deb**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -15.457620620727539,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "ctrl_oracle",
+   "text": " **T. K. Paul**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -34.64885711669922,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "oracle",
+   "text": " **Suresh Ganguly**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -4.158012866973877,
+   "ntok": 3
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "ctrl_oracle",
+   "text": " **Sri Suriya**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -18.7112979888916,
+   "ntok": 3
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "oracle",
+   "text": " 2.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -3.3237011432647705,
+   "ntok": 2
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "ctrl_oracle",
+   "text": " three.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -6.916025638580322,
+   "ntok": 2
+  }
+ ]
+}

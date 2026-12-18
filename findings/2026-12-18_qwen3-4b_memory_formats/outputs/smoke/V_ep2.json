@@ -1,0 +1,144 @@
+{
+ "args": {
+  "data": "smoke",
+  "store": "/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/smoke/items/V/ep2",
+  "conds": [
+   "oracle",
+   "ctrl_oracle"
+  ],
+  "check": true,
+  "limit": -1,
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/smoke/eval/V_ep2.json"
+ },
+ "seconds": 6.035487413406372,
+ "prompts": {
+  "prompts": 16,
+  "blank removed": 16
+ },
+ "check_identical": [
+  8,
+  8
+ ],
+ "summary": {
+  "oracle": {
+   "n": 4,
+   "f1": 0.1,
+   "em": 0.0,
+   "contains": 0.0,
+   "logp": -10.4355
+  },
+  "ctrl_oracle": {
+   "n": 4,
+   "f1": 0.0,
+   "em": 0.0,
+   "contains": 0.0,
+   "logp": -19.1625
+  }
+ },
+ "rows": [
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "oracle",
+   "text": " Pakistan.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -6.652070045471191,
+   "ntok": 1
+  },
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "ctrl_oracle",
+   "text": " **Iran**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -4.889169692993164,
+   "ntok": 1
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "oracle",
+   "text": " Suvendu Banerjee.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -27.00929069519043,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "ctrl_oracle",
+   "text": " the Trinamool Congress (TMC) itself.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -48.159767150878906,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "oracle",
+   "text": " **Suresh Chandra Roy**.",
+   "em": 0.0,
+   "f1": 0.4,
+   "prec": 0.3333333333333333,
+   "recall": 0.5,
+   "contains": 0,
+   "logp": -4.650229454040527,
+   "ntok": 3
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "ctrl_oracle",
+   "text": " **Shakil Ahmed**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -15.277054786682129,
+   "ntok": 3
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "oracle",
+   "text": " 2.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -3.4303526878356934,
+   "ntok": 2
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "ctrl_oracle",
+   "text": " three.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -8.3241548538208,
+   "ntok": 2
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+Tue Dec 15 14:09:45 CET 2026 job 3235747 on galvani-cn233: text
+3bd4530f0aa2b66a37d7298372be9b86  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_augment.py
+930a1ca25f377fe3692e010b1f799ea8  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_common.py
+64d2d837c6ee086ea5859fc1e8dd0667  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_coverage.py
+527a609795bfacc38740730e946b1641  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_eval.py
+9aa9be003403884601f8665e90864ade  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_launch.py
+0bb3b26012e72c2bcfbeba4dba8fb85f  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_prepare.py
+e406d36da006565a4df18b3b21dcecb5  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_test_cmp.py
+2367e511badbbaf25349190ef05590fe  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_test.py
+e7769b8ba35956ad07ec6f4d42cfc7f4  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_train.py
+e4e9ab549613c37989ad7a21d4a6d69d  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_augment.py
+38598b6e0d60b07a975b8cf38ae0d836  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_check4b.py
+c24d1bc8fcea15c99b531fa6c51902f3  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_prepare.py
+bb28309ab75626cf2b1e5e68421a9024  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_run.py
+1b80fa77d88acd328ee3a952a5837373  /home/eickhoff/esx981/function_vectors/prag_comparison/exp23_run.py
+b86b5e45fa384a30836f0501a753844c  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_best_loss.py
+3178f0ca13557de89e09c151610c27b7  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_eval.py
+cbf998e7396c37475d896413b690cea1  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_storage.py
+9425cfb070c0e8b5b935a3e6653de4b9  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_textlora.py
+c17ba6cc5751dcdc66cb0b6422c9cbe2  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_train.py
+1d524828ddc38f24f921c28546a6aae8  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_prepare.py
+4b5c5fdb68823e5d3e73c7d6bd5ab4f7  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_teacher.py
+beb764a95729885975ecd83cbe038c68  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_train.py
+b86b5e45fa384a30836f0501a753844c  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_best_loss.py
+3178f0ca13557de89e09c151610c27b7  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_eval.py
+5ae432db53ed159c460c40e85ee2cf68  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_job.sbatch
+65c60603d1ab5e0df11f47dafbfe4cfa  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_steps.sh
+cbf998e7396c37475d896413b690cea1  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_storage.py
+e32bc8af32f0edaf1ab16aee815915d5  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_submit.sh
+9425cfb070c0e8b5b935a3e6653de4b9  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_textlora.py
+c17ba6cc5751dcdc66cb0b6422c9cbe2  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_train.py
+NVIDIA A100-PCIE-40GB, 0 MiB, 40960 MiB
+experiment 26's best loss: kd_text
+Namespace(train='/mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/data/train_q10.json', init='/home/eickhoff/esx981/PRAG/offline/qwen3-4b/rank=2_alpha=32/base_weight', lr=0.0003, snaps=[1, 2], keys_from='/mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/data/smoke.json', model='Qwen/Qwen3-4B', out='/mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/smoke/items/textlora')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00, 10.62it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 15.53it/s]
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in Qwen/Qwen3-4B - will assume that the vocabulary was not modified.
+  warnings.warn(
+1/7 d002_p03 156 tokens: unchanged 2.447, step 1 2.447, step 1 2.4474, step 2 1.9789 (2 s)
+2/7 d016_p04 154 tokens: unchanged 3.718, step 1 3.718, step 1 3.7184, step 2 3.0080 (3 s)
+3/7 d026_p03 195 tokens: unchanged 3.728, step 1 3.728, step 1 3.7278, step 2 2.9881 (4 s)
+4/7 d026_p07 168 tokens: unchanged 3.167, step 1 3.167, step 1 3.1665, step 2 2.5856 (5 s)
+5/7 d031_p00 142 tokens: unchanged 2.174, step 1 2.174, step 1 2.1739, step 2 1.6380 (5 s)
+6/7 d031_p02 170 tokens: unchanged 2.782, step 1 2.782, step 1 2.7824, step 2 2.3776 (6 s)
+7/7 d032_p02 122 tokens: unchanged 3.046, step 1 3.046, step 1 3.0459, step 2 2.4043 (7 s)
+done in 7 s, GPU peak 9.7 GB
+Namespace(train='/mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/data/train_q10.json', init='/home/eickhoff/esx981/PRAG/offline/qwen3-4b/rank=2_alpha=32/base_weight', lr=0.0003, snaps=[50, 100, 150], keys_from=None, model='Qwen/Qwen3-4B', out='/mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/items/textlora')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 47.79it/s]
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in Qwen/Qwen3-4B - will assume that the vocabulary was not modified.
+  warnings.warn(
+1/81 d002_p00 147 tokens: unchanged 2.593, step 1 2.593, step 50 0.0000, step 100 0.0000, step 150 0.0000 (26 s)
+2/81 d002_p01 62 tokens: unchanged 3.801, step 1 3.801, step 50 0.0000, step 100 0.0000, step 150 0.0000 (52 s)
+3/81 d002_p03 156 tokens: unchanged 2.447, step 1 2.447, step 50 0.0000, step 100 0.0000, step 150 0.0000 (77 s)
+4/81 d002_p06 119 tokens: unchanged 2.378, step 1 2.378, step 50 0.0001, step 100 0.0000, step 150 0.0000 (103 s)
+5/81 d002_p08 167 tokens: unchanged 2.678, step 1 2.678, step 50 0.0000, step 100 0.0000, step 150 0.0000 (129 s)
+6/81 d002_p13 171 tokens: unchanged 2.816, step 1 2.816, step 50 0.0000, step 100 0.0000, step 150 0.0000 (155 s)
+7/81 d002_p17 131 tokens: unchanged 3.144, step 1 3.144, step 50 0.0001, step 100 0.0000, step 150 0.0000 (181 s)
+8/81 d002_p24 140 tokens: unchanged 2.518, step 1 2.518, step 50 0.0000, step 100 0.0000, step 150 0.0000 (206 s)
+9/81 d002_p27 124 tokens: unchanged 3.638, step 1 3.638, step 50 0.0000, step 100 0.0000, step 150 0.0000 (232 s)
+10/81 d016_p00 68 tokens: unchanged 3.547, step 1 3.547, step 50 0.0000, step 100 0.0000, step 150 0.0000 (258 s)
+11/81 d016_p01 115 tokens: unchanged 4.762, step 1 4.762, step 50 0.0000, step 100 0.0000, step 150 0.0000 (284 s)
+12/81 d016_p02 58 tokens: unchanged 4.875, step 1 4.875, step 50 0.0000, step 100 0.0000, step 150 0.0000 (310 s)
+13/81 d016_p03 175 tokens: unchanged 3.311, step 1 3.311, step 50 0.0001, step 100 0.0000, step 150 0.0000 (336 s)
+14/81 d016_p04 154 tokens: unchanged 3.718, step 1 3.718, step 50 0.0000, step 100 0.0000, step 150 0.0000 (362 s)
+15/81 d016_p08 112 tokens: unchanged 3.430, step 1 3.430, step 50 0.0000, step 100 0.0000, step 150 0.0000 (388 s)
+16/81 d016_p09 133 tokens: unchanged 3.390, step 1 3.390, step 50 0.0000, step 100 0.0000, step 150 0.0000 (414 s)
+17/81 d016_p11 150 tokens: unchanged 3.545, step 1 3.545, step 50 0.0000, step 100 0.0000, step 150 0.0000 (439 s)
+18/81 d016_p12 61 tokens: unchanged 2.647, step 1 2.647, step 50 0.0001, step 100 0.0000, step 150 0.0000 (465 s)
+19/81 d016_p13 77 tokens: unchanged 3.438, step 1 3.438, step 50 0.0000, step 100 0.0000, step 150 0.0000 (492 s)
+20/81 d025_p00 143 tokens: unchanged 2.309, step 1 2.309, step 50 0.0001, step 100 0.0000, step 150 0.0000 (518 s)
+21/81 d025_p01 172 tokens: unchanged 2.536, step 1 2.536, step 50 0.0000, step 100 0.0000, step 150 0.0000 (543 s)
+22/81 d025_p02 184 tokens: unchanged 2.090, step 1 2.090, step 50 0.0000, step 100 0.0000, step 150 0.0000 (569 s)
+23/81 d025_p05 140 tokens: unchanged 3.226, step 1 3.226, step 50 0.0000, step 100 0.0000, step 150 0.0000 (595 s)
+24/81 d025_p11 190 tokens: unchanged 3.434, step 1 3.434, step 50 0.0000, step 100 0.0000, step 150 0.0000 (621 s)
+25/81 d025_p15 83 tokens: unchanged 2.951, step 1 2.951, step 50 0.0000, step 100 0.0000, step 150 0.0000 (647 s)
+26/81 d026_p02 182 tokens: unchanged 2.625, step 1 2.625, step 50 0.0000, step 100 0.0000, step 150 0.0000 (673 s)
+27/81 d026_p03 195 tokens: unchanged 3.728, step 1 3.728, step 50 0.0000, step 100 0.0000, step 150 0.0000 (698 s)
+28/81 d026_p05 120 tokens: unchanged 3.630, step 1 3.630, step 50 0.0001, step 100 0.0000, step 150 0.0000 (724 s)
+29/81 d026_p07 168 tokens: unchanged 3.167, step 1 3.167, step 50 0.0001, step 100 0.0000, step 150 0.0000 (750 s)
+30/81 d026_p08 154 tokens: unchanged 3.014, step 1 3.014, step 50 0.0000, step 100 0.0000, step 150 0.0000 (776 s)
+31/81 d026_p09 157 tokens: unchanged 3.196, step 1 3.196, step 50 0.0000, step 100 0.0000, step 150 0.0000 (802 s)
+32/81 d026_p10 166 tokens: unchanged 3.209, step 1 3.209, step 50 0.0000, step 100 0.0000, step 150 0.0000 (828 s)
+33/81 d026_p11 98 tokens: unchanged 2.843, step 1 2.843, step 50 0.0000, step 100 0.0000, step 150 0.0000 (854 s)
+34/81 d026_p12 135 tokens: unchanged 3.224, step 1 3.224, step 50 0.0000, step 100 0.0000, step 150 0.0000 (879 s)
+35/81 d031_p00 142 tokens: unchanged 2.174, step 1 2.174, step 50 0.0000, step 100 0.0000, step 150 0.0000 (905 s)
+36/81 d031_p01 197 tokens: unchanged 2.851, step 1 2.851, step 50 0.0001, step 100 0.0000, step 150 0.0000 (931 s)
+37/81 d031_p02 170 tokens: unchanged 2.782, step 1 2.782, step 50 0.0000, step 100 0.0000, step 150 0.0000 (957 s)
+38/81 d031_p04 174 tokens: unchanged 2.626, step 1 2.626, step 50 0.0000, step 100 0.0000, step 150 0.0000 (983 s)
+39/81 d031_p06 166 tokens: unchanged 2.855, step 1 2.855, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1009 s)
+40/81 d031_p08 118 tokens: unchanged 2.476, step 1 2.476, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1035 s)
+41/81 d032_p00 120 tokens: unchanged 1.944, step 1 1.944, step 50 0.0001, step 100 0.0000, step 150 0.0000 (1061 s)
+42/81 d032_p01 135 tokens: unchanged 2.706, step 1 2.706, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1087 s)
+43/81 d032_p02 122 tokens: unchanged 3.046, step 1 3.046, step 50 0.0002, step 100 0.0000, step 150 0.0000 (1113 s)
+44/81 d032_p05 122 tokens: unchanged 3.349, step 1 3.349, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1139 s)
+45/81 d032_p06 127 tokens: unchanged 2.732, step 1 2.732, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1165 s)
+46/81 d032_p09 106 tokens: unchanged 2.819, step 1 2.819, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1191 s)
+47/81 d048_p00 175 tokens: unchanged 2.377, step 1 2.377, step 50 0.0001, step 100 0.0000, step 150 0.0000 (1217 s)
+48/81 d048_p01 159 tokens: unchanged 3.270, step 1 3.270, step 50 0.0001, step 100 0.0000, step 150 0.0000 (1243 s)
+49/81 d048_p05 56 tokens: unchanged 3.724, step 1 3.724, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1269 s)
+50/81 d048_p12 156 tokens: unchanged 3.834, step 1 3.834, step 50 0.0001, step 100 0.0000, step 150 0.0000 (1295 s)
+51/81 d048_p16 146 tokens: unchanged 3.555, step 1 3.555, step 50 0.0001, step 100 0.0000, step 150 0.0000 (1321 s)
+52/81 d048_p23 157 tokens: unchanged 3.337, step 1 3.337, step 50 0.0001, step 100 0.0000, step 150 0.0000 (1348 s)
+53/81 d048_p24 71 tokens: unchanged 2.127, step 1 2.127, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1374 s)
+54/81 d049_p00 150 tokens: unchanged 3.138, step 1 3.138, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1399 s)
+55/81 d049_p01 141 tokens: unchanged 3.728, step 1 3.728, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1425 s)
+56/81 d049_p04 148 tokens: unchanged 3.612, step 1 3.612, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1451 s)
+57/81 d049_p05 112 tokens: unchanged 3.858, step 1 3.858, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1478 s)
+58/81 d049_p07 111 tokens: unchanged 3.863, step 1 3.863, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1504 s)
+59/81 d049_p09 153 tokens: unchanged 4.149, step 1 4.149, step 50 0.0001, step 100 0.0000, step 150 0.0000 (1529 s)
+60/81 d049_p11 157 tokens: unchanged 3.813, step 1 3.813, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1555 s)
+61/81 d049_p16 136 tokens: unchanged 3.184, step 1 3.184, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1581 s)
+62/81 d049_p20 131 tokens: unchanged 3.825, step 1 3.825, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1607 s)
+63/81 d049_p26 148 tokens: unchanged 3.506, step 1 3.506, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1633 s)
+64/81 d049_p27 160 tokens: unchanged 3.944, step 1 3.944, step 50 0.0001, step 100 0.0000, step 150 0.0000 (1659 s)
+65/81 d050_p02 83 tokens: unchanged 2.275, step 1 2.275, step 50 0.0626, step 100 0.0000, step 150 0.0000 (1685 s)
+66/81 d050_p04 135 tokens: unchanged 2.025, step 1 2.025, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1711 s)
+67/81 d050_p06 131 tokens: unchanged 2.860, step 1 2.860, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1736 s)
+68/81 d050_p08 102 tokens: unchanged 3.299, step 1 3.299, step 50 0.0003, step 100 0.0000, step 150 0.0000 (1762 s)
+69/81 d050_p09 143 tokens: unchanged 2.533, step 1 2.533, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1788 s)
+70/81 d050_p17 147 tokens: unchanged 2.571, step 1 2.571, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1814 s)
+71/81 d050_p18 146 tokens: unchanged 2.624, step 1 2.624, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1840 s)
+72/81 d050_p22 99 tokens: unchanged 3.772, step 1 3.772, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1866 s)
+73/81 d050_p25 62 tokens: unchanged 2.631, step 1 2.631, step 50 0.0001, step 100 0.0000, step 150 0.0000 (1892 s)
+74/81 d050_p26 125 tokens: unchanged 2.741, step 1 2.741, step 50 0.0000, step 100 0.0000, step 150 0.0000 (1918 s)
+75/81 d050_p27 155 tokens: unchanged 2.351, step 1 2.351, step 50 0.0001, step 100 0.0000, step 150 0.0000 (1944 s)
+76/81 d056_p00 191 tokens: unchanged 2.149, step 1 2.149, step 50 0.0001, step 100 0.0000, step 150 0.0000 (1970 s)
+77/81 d056_p01 166 tokens: unchanged 2.742, step 1 2.742, step 50 0.0001, step 100 0.0000, step 150 0.0000 (1996 s)
+78/81 d056_p02 153 tokens: unchanged 3.182, step 1 3.182, step 50 0.0000, step 100 0.0000, step 150 0.0000 (2022 s)
+79/81 d056_p04 179 tokens: unchanged 2.664, step 1 2.664, step 50 0.0001, step 100 0.0000, step 150 0.0000 (2047 s)
+80/81 d056_p25 183 tokens: unchanged 3.275, step 1 3.275, step 50 0.0000, step 100 0.0000, step 150 0.0000 (2073 s)
+81/81 d056_p27 161 tokens: unchanged 3.084, step 1 3.084, step 50 0.0001, step 100 0.0000, step 150 0.0000 (2099 s)
+done in 2099 s, GPU peak 9.7 GB
+Namespace(data_dir='/mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/data', store='none', sets=['heldout', 'unasked', 'wiki2026'], model='Qwen/Qwen3-4B', max_new=10, out='/mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/eval/storage_none.json')
+{'heldout': 77, 'unasked': 52, 'wiki2026': 97} facts with the answer in the passage
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 47.77it/s]
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+== /mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/eval/storage_none.json (108 s)
+   heldout    facts 77  contains 0.1039  logp -11.2932
+   unasked    facts 52  contains 0.0769  logp -12.3747
+   wiki2026   facts 97  contains 0.0206  logp -14.3371
+Namespace(data_dir='/mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/data', store='/mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/items/textlora/step50', sets=['heldout', 'unasked', 'wiki2026'], model='Qwen/Qwen3-4B', max_new=10, out='/mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/eval/storage_step50.json')
+{'heldout': 77, 'unasked': 52, 'wiki2026': 97} facts with the answer in the passage
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 47.86it/s]
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+== /mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/eval/storage_step50.json (156 s)
+   heldout    facts 77  contains 0.974  logp -0.2129
+   unasked    facts 52  contains 0.9808  logp -0.0002
+   wiki2026   facts 97  contains 0.9175  logp -0.0002
+Namespace(data_dir='/mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/data', store='/mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/items/textlora/step100', sets=['heldout', 'unasked', 'wiki2026'], model='Qwen/Qwen3-4B', max_new=10, out='/mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/eval/storage_step100.json')
+{'heldout': 77, 'unasked': 52, 'wiki2026': 97} facts with the answer in the passage
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 46.67it/s]
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+== /mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/eval/storage_step100.json (158 s)
+   heldout    facts 77  contains 0.974  logp -0.2176
+   unasked    facts 52  contains 0.9808  logp -0.0001
+   wiki2026   facts 97  contains 0.9175  logp -0.0001
+Namespace(data_dir='/mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/data', store='/mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/items/textlora/step150', sets=['heldout', 'unasked', 'wiki2026'], model='Qwen/Qwen3-4B', max_new=10, out='/mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/eval/storage_step150.json')
+{'heldout': 77, 'unasked': 52, 'wiki2026': 97} facts with the answer in the passage
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 48.08it/s]
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+== /mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/eval/storage_step150.json (156 s)
+   heldout    facts 77  contains 0.974  logp -0.2225
+   unasked    facts 52  contains 0.9808  logp -0.0
+   wiki2026   facts 97  contains 0.9175  logp -0.0
+storage gate: {'heldout_unchanged': 0.1039, 'heldout_step150': 0.974, 'difference': 0.8701, 'pass': True}
+Tue Dec 15 14:56:04 CET 2026 rc=0 after 2779 s

@@ -1,0 +1,266 @@
+Wed Dec 16 15:34:52 CET 2026 job 3239108 on galvani-cn234: arm C
+3bd4530f0aa2b66a37d7298372be9b86  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_augment.py
+930a1ca25f377fe3692e010b1f799ea8  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_common.py
+64d2d837c6ee086ea5859fc1e8dd0667  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_coverage.py
+527a609795bfacc38740730e946b1641  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_eval.py
+9aa9be003403884601f8665e90864ade  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_launch.py
+0bb3b26012e72c2bcfbeba4dba8fb85f  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_prepare.py
+e406d36da006565a4df18b3b21dcecb5  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_test_cmp.py
+2367e511badbbaf25349190ef05590fe  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_test.py
+e7769b8ba35956ad07ec6f4d42cfc7f4  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_train.py
+e4e9ab549613c37989ad7a21d4a6d69d  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_augment.py
+38598b6e0d60b07a975b8cf38ae0d836  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_check4b.py
+c24d1bc8fcea15c99b531fa6c51902f3  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_prepare.py
+bb28309ab75626cf2b1e5e68421a9024  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_run.py
+1b80fa77d88acd328ee3a952a5837373  /home/eickhoff/esx981/function_vectors/prag_comparison/exp23_run.py
+b86b5e45fa384a30836f0501a753844c  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_best_loss.py
+3178f0ca13557de89e09c151610c27b7  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_eval.py
+cbf998e7396c37475d896413b690cea1  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_storage.py
+9425cfb070c0e8b5b935a3e6653de4b9  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_textlora.py
+c17ba6cc5751dcdc66cb0b6422c9cbe2  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_train.py
+10be60d664c99c8c2c3a600fe9473814  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_prepare.py
+6c2023fabecb762b483c7d6114978c7d  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_teacher.py
+0253a913d7bb0f417932a06c57ff8b02  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_train.py
+1d524828ddc38f24f921c28546a6aae8  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_prepare.py
+4b5c5fdb68823e5d3e73c7d6bd5ab4f7  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_teacher.py
+beb764a95729885975ecd83cbe038c68  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_train.py
+b86b5e45fa384a30836f0501a753844c  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_best_loss.py
+3178f0ca13557de89e09c151610c27b7  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_eval.py
+5ae432db53ed159c460c40e85ee2cf68  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_job.sbatch
+65c60603d1ab5e0df11f47dafbfe4cfa  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_steps.sh
+cbf998e7396c37475d896413b690cea1  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_storage.py
+e32bc8af32f0edaf1ab16aee815915d5  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_submit.sh
+9425cfb070c0e8b5b935a3e6653de4b9  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_textlora.py
+c17ba6cc5751dcdc66cb0b6422c9cbe2  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_train.py
+9ecac7c88ce547618849363d6b3765b5  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_job.sbatch
+10be60d664c99c8c2c3a600fe9473814  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_prepare.py
+0b0c03268567c0d02979a99a2f5b6d91  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_steps.sh
+d11b87a8f34a510fc1d6d9feba786945  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_submit.sh
+6c2023fabecb762b483c7d6114978c7d  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_teacher.py
+0253a913d7bb0f417932a06c57ff8b02  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_train.py
+NVIDIA A100-PCIE-40GB, 0 MiB, 40960 MiB
+Namespace(train='/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/data/train_q10.json', loss='kd_text', teacher='/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/data/teacher_q10.json', text_kl=False, lora_store=None, lora_init='/home/eickhoff/esx981/PRAG/offline/qwen3-4b/rank=2_alpha=32/base_weight', protect=None, protect_teacher=None, lam_g=0.0, lam_q=0.0, n_g=2, n_q=2, lr=0.0003, snaps=[1, 2], keys_from='/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/data/smoke.json', model='Qwen/Qwen3-4B', out='/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/smoke/items/C')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  9.70it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  9.37it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 13.87it/s]
+7 passages, 11 examples per passage (4 s for the kd teacher)
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in Qwen/Qwen3-4B - will assume that the vocabulary was not modified.
+  warnings.warn(
+1/7 d002_p03: 22 steps, loss parts (example, protection...) first [2.904] last [1.6463] (5 s)
+2/7 d016_p04: 22 steps, loss parts (example, protection...) first [2.415] last [1.905] (9 s)
+3/7 d026_p03: 22 steps, loss parts (example, protection...) first [5.869] last [2.2621] (13 s)
+4/7 d026_p07: 22 steps, loss parts (example, protection...) first [6.211] last [2.2148] (18 s)
+5/7 d031_p00: 22 steps, loss parts (example, protection...) first [2.015] last [1.4988] (22 s)
+6/7 d031_p02: 22 steps, loss parts (example, protection...) first [12.347] last [2.4547] (26 s)
+7/7 d032_p02: 22 steps, loss parts (example, protection...) first [1.5] last [1.7895] (30 s)
+done in 30 s, GPU peak 9.7 GB
+Namespace(train='/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/data/train_q10.json', loss='kd_text', teacher='/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/data/teacher_q10.json', text_kl=False, lora_store=None, lora_init='/home/eickhoff/esx981/PRAG/offline/qwen3-4b/rank=2_alpha=32/base_weight', protect=None, protect_teacher=None, lam_g=0.0, lam_q=0.0, n_g=2, n_q=2, lr=0.0003, snaps=[10, 20], keys_from=None, model='Qwen/Qwen3-4B', out='/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/items/C')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 47.83it/s]
+81 passages, 11 examples per passage (37 s for the kd teacher)
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in Qwen/Qwen3-4B - will assume that the vocabulary was not modified.
+  warnings.warn(
+1/81 d002_p00: 220 steps, loss parts (example, protection...) first [2.739] last [0.0006] (40 s)
+2/81 d002_p01: 220 steps, loss parts (example, protection...) first [3.249] last [0.0006] (80 s)
+3/81 d002_p03: 220 steps, loss parts (example, protection...) first [2.904] last [0.0007] (119 s)
+4/81 d002_p06: 220 steps, loss parts (example, protection...) first [4.518] last [0.0006] (159 s)
+5/81 d002_p08: 220 steps, loss parts (example, protection...) first [4.33] last [0.1198] (199 s)
+6/81 d002_p13: 220 steps, loss parts (example, protection...) first [5.267] last [0.0014] (238 s)
+7/81 d002_p17: 220 steps, loss parts (example, protection...) first [4.048] last [0.0097] (278 s)
+8/81 d002_p24: 220 steps, loss parts (example, protection...) first [4.026] last [0.001] (318 s)
+9/81 d002_p27: 220 steps, loss parts (example, protection...) first [5.912] last [0.0015] (358 s)
+10/81 d016_p00: 220 steps, loss parts (example, protection...) first [8.523] last [0.0007] (398 s)
+11/81 d016_p01: 220 steps, loss parts (example, protection...) first [6.131] last [0.0046] (437 s)
+12/81 d016_p02: 220 steps, loss parts (example, protection...) first [12.83] last [0.0006] (476 s)
+13/81 d016_p03: 220 steps, loss parts (example, protection...) first [2.243] last [0.0011] (515 s)
+14/81 d016_p04: 220 steps, loss parts (example, protection...) first [2.415] last [0.0003] (554 s)
+15/81 d016_p08: 220 steps, loss parts (example, protection...) first [9.848] last [0.0007] (593 s)
+16/81 d016_p09: 220 steps, loss parts (example, protection...) first [5.737] last [0.0017] (631 s)
+17/81 d016_p11: 220 steps, loss parts (example, protection...) first [3.404] last [0.0011] (670 s)
+18/81 d016_p12: 220 steps, loss parts (example, protection...) first [15.947] last [0.0009] (709 s)
+19/81 d016_p13: 220 steps, loss parts (example, protection...) first [4.252] last [0.0016] (748 s)
+20/81 d025_p00: 220 steps, loss parts (example, protection...) first [3.046] last [0.0008] (786 s)
+21/81 d025_p01: 220 steps, loss parts (example, protection...) first [5.037] last [0.001] (825 s)
+22/81 d025_p02: 220 steps, loss parts (example, protection...) first [5.31] last [0.0025] (864 s)
+23/81 d025_p05: 220 steps, loss parts (example, protection...) first [3.077] last [0.0006] (902 s)
+24/81 d025_p11: 220 steps, loss parts (example, protection...) first [5.825] last [0.0027] (941 s)
+25/81 d025_p15: 220 steps, loss parts (example, protection...) first [3.938] last [0.0007] (980 s)
+26/81 d026_p02: 220 steps, loss parts (example, protection...) first [3.923] last [0.0005] (1019 s)
+27/81 d026_p03: 220 steps, loss parts (example, protection...) first [5.869] last [0.0019] (1057 s)
+28/81 d026_p05: 220 steps, loss parts (example, protection...) first [2.76] last [0.0007] (1096 s)
+29/81 d026_p07: 220 steps, loss parts (example, protection...) first [6.211] last [0.0012] (1136 s)
+30/81 d026_p08: 220 steps, loss parts (example, protection...) first [4.653] last [0.001] (1175 s)
+31/81 d026_p09: 220 steps, loss parts (example, protection...) first [2.586] last [0.0009] (1216 s)
+32/81 d026_p10: 220 steps, loss parts (example, protection...) first [3.044] last [0.0013] (1256 s)
+33/81 d026_p11: 220 steps, loss parts (example, protection...) first [2.083] last [0.0003] (1296 s)
+34/81 d026_p12: 220 steps, loss parts (example, protection...) first [8.066] last [0.0008] (1336 s)
+35/81 d031_p00: 220 steps, loss parts (example, protection...) first [2.015] last [0.0006] (1377 s)
+36/81 d031_p01: 220 steps, loss parts (example, protection...) first [4.806] last [0.001] (1416 s)
+37/81 d031_p02: 220 steps, loss parts (example, protection...) first [12.347] last [0.042] (1455 s)
+38/81 d031_p04: 220 steps, loss parts (example, protection...) first [6.319] last [0.0026] (1494 s)
+39/81 d031_p06: 220 steps, loss parts (example, protection...) first [7.379] last [0.0005] (1533 s)
+40/81 d031_p08: 220 steps, loss parts (example, protection...) first [1.073] last [0.0002] (1572 s)
+41/81 d032_p00: 220 steps, loss parts (example, protection...) first [4.274] last [0.1463] (1611 s)
+42/81 d032_p01: 220 steps, loss parts (example, protection...) first [14.422] last [0.0068] (1649 s)
+43/81 d032_p02: 220 steps, loss parts (example, protection...) first [1.5] last [0.0006] (1689 s)
+44/81 d032_p05: 220 steps, loss parts (example, protection...) first [0.913] last [0.001] (1728 s)
+45/81 d032_p06: 220 steps, loss parts (example, protection...) first [2.903] last [0.0008] (1766 s)
+46/81 d032_p09: 220 steps, loss parts (example, protection...) first [10.068] last [0.0003] (1805 s)
+47/81 d048_p00: 220 steps, loss parts (example, protection...) first [6.575] last [0.0006] (1844 s)
+48/81 d048_p01: 220 steps, loss parts (example, protection...) first [6.756] last [0.0014] (1883 s)
+49/81 d048_p05: 220 steps, loss parts (example, protection...) first [6.472] last [0.0004] (1922 s)
+50/81 d048_p12: 220 steps, loss parts (example, protection...) first [13.044] last [0.053] (1962 s)
+51/81 d048_p16: 220 steps, loss parts (example, protection...) first [14.552] last [0.0007] (2001 s)
+52/81 d048_p23: 220 steps, loss parts (example, protection...) first [3.439] last [0.0017] (2041 s)
+53/81 d048_p24: 220 steps, loss parts (example, protection...) first [1.828] last [0.0022] (2080 s)
+54/81 d049_p00: 220 steps, loss parts (example, protection...) first [3.751] last [0.0008] (2119 s)
+55/81 d049_p01: 220 steps, loss parts (example, protection...) first [6.848] last [0.0005] (2159 s)
+56/81 d049_p04: 220 steps, loss parts (example, protection...) first [8.654] last [0.001] (2199 s)
+57/81 d049_p05: 220 steps, loss parts (example, protection...) first [5.233] last [0.0011] (2239 s)
+58/81 d049_p07: 220 steps, loss parts (example, protection...) first [4.709] last [0.0012] (2278 s)
+59/81 d049_p09: 220 steps, loss parts (example, protection...) first [5.853] last [0.0007] (2317 s)
+60/81 d049_p11: 220 steps, loss parts (example, protection...) first [3.372] last [0.0003] (2357 s)
+61/81 d049_p16: 220 steps, loss parts (example, protection...) first [6.726] last [0.0005] (2396 s)
+62/81 d049_p20: 220 steps, loss parts (example, protection...) first [5.506] last [0.0011] (2435 s)
+63/81 d049_p26: 220 steps, loss parts (example, protection...) first [5.867] last [0.0004] (2474 s)
+64/81 d049_p27: 220 steps, loss parts (example, protection...) first [5.915] last [0.0011] (2513 s)
+65/81 d050_p02: 220 steps, loss parts (example, protection...) first [2.971] last [0.0003] (2552 s)
+66/81 d050_p04: 220 steps, loss parts (example, protection...) first [3.08] last [0.0007] (2591 s)
+67/81 d050_p06: 220 steps, loss parts (example, protection...) first [1.661] last [0.0008] (2630 s)
+68/81 d050_p08: 220 steps, loss parts (example, protection...) first [6.677] last [0.0005] (2669 s)
+69/81 d050_p09: 220 steps, loss parts (example, protection...) first [6.01] last [0.0017] (2708 s)
+70/81 d050_p17: 220 steps, loss parts (example, protection...) first [2.64] last [0.0012] (2747 s)
+71/81 d050_p18: 220 steps, loss parts (example, protection...) first [3.953] last [0.0006] (2786 s)
+72/81 d050_p22: 220 steps, loss parts (example, protection...) first [9.979] last [0.0286] (2825 s)
+73/81 d050_p25: 220 steps, loss parts (example, protection...) first [5.925] last [0.0005] (2865 s)
+74/81 d050_p26: 220 steps, loss parts (example, protection...) first [4.503] last [0.0005] (2904 s)
+75/81 d050_p27: 220 steps, loss parts (example, protection...) first [4.07] last [0.0014] (2944 s)
+76/81 d056_p00: 220 steps, loss parts (example, protection...) first [3.182] last [0.0217] (2984 s)
+77/81 d056_p01: 220 steps, loss parts (example, protection...) first [2.483] last [0.0013] (3023 s)
+78/81 d056_p02: 220 steps, loss parts (example, protection...) first [2.378] last [0.0011] (3063 s)
+79/81 d056_p04: 220 steps, loss parts (example, protection...) first [4.167] last [0.0005] (3102 s)
+80/81 d056_p25: 220 steps, loss parts (example, protection...) first [5.603] last [0.033] (3141 s)
+81/81 d056_p27: 220 steps, loss parts (example, protection...) first [12.288] last [0.001] (3181 s)
+done in 3181 s, GPU peak 9.7 GB
+Namespace(data='smoke', arm='lora', store='/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/smoke/items/C/ep2', prag_tree=None, conds=['oracle', 'ctrl_oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/smoke/eval/C_ep2.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.29s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.29s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:04<00:00,  1.54s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/tuners/tuners_utils.py:784: UserWarning: Adapter merge was active which is now deleted. Setting active adapter to 0.
+  warnings.warn(
+0 4s
+== /mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/smoke/eval/C_ep2.json (4 questions, 9 s)
+   oracle       n 4  f1 0.0  em 0.0  contains 0.0  logp -3.3703
+   ctrl_oracle  n 4  f1 0.0  em 0.0  contains 0.0  logp -14.6795
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 8, 'blank removed': 8}
+Namespace(data='wiki2026', arm='lora', store='/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/items/C/ep20', prag_tree=None, conds=['oracle', 'ctrl_oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/eval/C_ep20_wiki2026.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:05,  2.62s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.39s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:04<00:00,  1.64s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/tuners/tuners_utils.py:784: UserWarning: Adapter merge was active which is now deleted. Setting active adapter to 0.
+  warnings.warn(
+0 3s
+25 52s
+50 98s
+75 141s
+100 187s
+125 238s
+150 276s
+175 325s
+200 370s
+225 415s
+250 458s
+275 506s
+== /mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/eval/C_ep20_wiki2026.json (299 questions, 548 s)
+   oracle       n 299  f1 0.6294  em 0.5351  contains 0.699  logp -3.5725
+   ctrl_oracle  n 299  f1 0.0617  em 0.01  contains 0.0134  logp -15.7558
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 598, 'blank removed': 598}
+Namespace(data='heldout', arm='lora', store='/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/items/C/ep20', prag_tree=None, conds=['oracle', 'ctrl_oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/eval/C_ep20_heldout.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.24s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.24s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:04<00:00,  1.51s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/tuners/tuners_utils.py:784: UserWarning: Adapter merge was active which is now deleted. Setting active adapter to 0.
+  warnings.warn(
+0 5s
+25 60s
+50 105s
+75 156s
+== /mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/eval/C_ep20_heldout.json (78 questions, 159 s)
+   oracle       n 78  f1 0.1478  em 0.0769  contains 0.1154  logp -12.8531
+   ctrl_oracle  n 78  f1 0.132  em 0.0769  contains 0.0897  logp -18.182
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 156, 'blank removed': 156}
+Namespace(data='unasked', arm='lora', store='/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/items/C/ep20', prag_tree=None, conds=['oracle', 'ctrl_oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/eval/C_ep20_unasked.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.24s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.25s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:04<00:00,  1.52s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/tuners/tuners_utils.py:784: UserWarning: Adapter merge was active which is now deleted. Setting active adapter to 0.
+  warnings.warn(
+0 4s
+25 53s
+50 104s
+== /mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/eval/C_ep20_unasked.json (53 questions, 108 s)
+   oracle       n 53  f1 0.1707  em 0.1132  contains 0.2075  logp -9.6554
+   ctrl_oracle  n 53  f1 0.1025  em 0.0189  contains 0.0755  logp -13.8684
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 106, 'blank removed': 106}
+Namespace(data='general_known', arm='lora', store='/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/items/C/ep20', prag_tree=None, conds=['oracle'], limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/eval/C_ep20_general_known.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.23s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:02,  2.24s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:04<00:00,  1.51s/it]
+model Qwen/Qwen3-4B, 36 layers, hidden 2560, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/tuners/tuners_utils.py:784: UserWarning: Adapter merge was active which is now deleted. Setting active adapter to 0.
+  warnings.warn(
+0 3s
+25 21s
+50 38s
+75 56s
+100 76s
+125 93s
+150 110s
+175 128s
+200 147s
+225 164s
+250 185s
+275 203s
+300 222s
+325 241s
+350 259s
+== /mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/eval/C_ep20_general_known.json (365 questions, 268 s)
+   oracle       n 365  f1 0.873  em 0.8219  contains 0.9151  logp -4.5761
+GPU peak per device (GB): [8.2]
+experiment 23: {'prompts': 365, 'blank removed': 365}
+Wed Dec 16 16:51:43 CET 2026 rc=0 after 4611 s

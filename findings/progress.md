@@ -287,18 +287,48 @@ One short entry per experiment, newest last. Details are in each experiment's `R
   - Distillation as built pulls the vectors to the teacher's wording (": **…**"), not the answer: worse with 3 pairs (0.314), level with 20 (0.582).
   - Answers continue after the answer with invented detail (226–243 of 299); 13–14% of the names/numbers there are in neither passage nor question (3 pairs 21%, passage in prompt 8%).
 
+## 26b. Vectors trained on top of a frozen per-passage LoRA (2026-12-15, branch `document-interventions`, Galvani cluster)
+
+[`2026-12-15_qwen3-4b_lora_plus_vectors`](2026-12-15_qwen3-4b_lora_plus_vectors/README.md) · commit `c6d5f65`
+
+- **Changed from 26** (experiment 26 not written up yet; its baselines are in 26b's outputs): experiment 26's best vector loss (`kd_text`, chosen on a near-zero margin) trained on pairs 1–10 with the passage's frozen LoRA active: experiment 26's PRAG LoRA (P+V), or a LoRA trained only on the passage text, 150 steps, no questions (T+V). Storage check first; controls: the vectors without the LoRA and with another document's LoRA. Test groups: wiki2026 asked / not asked by pairs 1–10, held-out pairs 11–20 (78), never-asked (53), general (365). 4.3 GPU-hours.
+- **Results:**
+  - The text LoRA stores the passages: given the passage up to a fact it continues with the fact 92–98% of the time (unchanged model 2–10%).
+  - Text LoRA alone, no questions: untrained questions (pooled 181) 0.320, more than PRAG's LoRA (0.193; +0.127 [+0.039, +0.212]) and vectors alone (0.127); asked 0.337 (PRAG 0.550); general 0.871 (PRAG 0.923).
+  - T+V: asked 0.731, untrained 0.182 (−0.138 [−0.213, −0.063] against the text LoRA alone, in all three groups), general 0.501. The vectors are not a reader: they add the trained answers and override the LoRA's. With another document's LoRA they answer 0.11 of asked questions (trained alone: 0.671).
+  - P+V: asked 0.755 (+0.205 against PRAG's LoRA), untrained 0.204 (+0.011 [−0.051, +0.074]), general 0.515 (−0.408). Not ruled out: the asked gain comes from the vectors' training format (no passage in the prompt), not from the vectors.
+
+## 26c. Vectors on a frozen LoRA with protection terms, against the LoRA trained further (2026-12-16/17, branch `document-interventions`, Galvani cluster)
+
+[`2026-12-17_qwen3-4b_lora_vectors_protection`](2026-12-17_qwen3-4b_lora_vectors_protection/README.md) · commit `25e40ca` (+ `f3f2664`)
+
+- **Changed from 26b:** the vectors on a frozen LoRA get loss terms that keep the model unchanged where no pair asks for a change: per step 2 general PopQA questions (and in some arms 2 extra questions about the passage) with KL to the LoRA-only model, λ = 1 (one arm 0.3), one arm with the passage text as KL instead of cross-entropy. Arms PG, PGQ, PGQ03, PGX on PRAG's LoRA, TGQ on the text LoRA; controls C (fresh LoRA, the vectors' loss) and C′ (PRAG's LoRA trained further with PGQ's loss and protection). 16.3 GPU-hours, 4.0 of them lost to teacher time limits set too short.
+- **Results:**
+  - Protection brings P+V's general score from 0.515 to 0.80–0.81 (PG − P+V +0.299 [+0.249, +0.348]) and keeps the asked gain (0.73–0.77), but stays 0.11–0.13 below PRAG's LoRA (0.923). Extra-question distillation, passage-text KL and λ 0.3 change nothing measurable.
+  - C′ beats every vector arm: asked 0.807 (vector arms −0.04 to −0.08 against it), general 0.923 (unchanged against PRAG's LoRA). The asked gain of 26b came from more training on the questions, not from the vectors; as an add-on to PRAG they are not useful.
+  - Untrained questions (pooled 181): all PRAG-based arms, C and C′ within ±0.03 of PRAG's LoRA (0.193).
+  - TGQ (text LoRA + protected vectors): untrained 0.298, close to the text LoRA alone (0.320; −0.022 [−0.094, +0.048]) and +0.116 [+0.035, +0.197] over unprotected T+V, asked 0.659 (+0.32 over the text LoRA), general 0.732 (−0.14). No C′-style control for the text LoRA yet; TGQ's protection teacher hedges.
+  - Found after the run: the protection's end-token term after answers cut at the first sentence also trains "stop after one sentence" (same in C′).
+
+## 27. Per-passage memory formats on the plain model (2026-12-17, branch `document-interventions`, Galvani cluster)
+
+[`2026-12-18_qwen3-4b_memory_formats`](2026-12-18_qwen3-4b_memory_formats/README.md) · commit `b869705`
+
+- **Changed from 26c** (and from the experiment 27 plan of 2026-12-15, whose stage A needed a promising arm of 26): no LoRA; one item per passage in four formats with the same loss (`kd_text` + KL to the unchanged model on 2 general questions per step, full KL incl. the position after the answer): V vectors at every position, S vectors only from "The answer is" on, G vectors scaled by a learned per-token gate, K a prefix of 4 key/value slots per layer that the question attends to. Bar for larger models: untrained ≥ 10 points above V and general ≥ 0.90. 4.4 GPU-hours.
+- **Results:**
+  - Untrained questions (pooled 181): V 0.149, S 0.122, G 0.177, K 0.144; K − V −0.006 [−0.063, +0.052]. No arm meets the bar; all far below the text LoRA (0.320; K −0.177 [−0.262, −0.094]). A question-dependent read does not store untrained facts with this training signal.
+  - General (365): protection alone takes the vectors from 0.458 to 0.800; G reaches 0.953 (G − V +0.153 [+0.112, +0.195]; G − PRAG LoRA +0.030 [0.000, +0.063]), S 0.885, K 0.904. G's gate: mean 0.52 on its own pairs, 0.14 on the protection questions.
+  - Asked (249): G 0.711 (+0.161 over PRAG's LoRA), but a fresh LoRA with the same steps does better (G − C −0.076 [−0.141, −0.008]; general +0.038).
+  - Every format trained on question–answer pairs (vectors, span-only, gated, prefix, LoRA) stores answers to the asked questions and little beyond; only the passage-text LoRA reaches untrained facts.
+
 ## Next
 
 Experiments 23–25: without the trailing blank the vectors (0.41–0.51) and PRAG's LoRA (0.52–0.56) are level on all three sizes, the vectors still answer only what their training pairs ask, and 20 generated pairs per passage instead of 3 raise the vectors to 0.60 on 4B. A trained compressor (PISCO, experiment 24) keeps 0.74 of the passage with no asked / not-asked gap.
 
-**Experiment 26 (planned, design brief pending), Qwen3-4B:** does the passage text teach the vectors facts that were never trained as questions?
-- **Test design (decided 2026-12-15, option A):** the arms train on pairs 1–10 and are tested on pairs 11–20 that share no answer with pairs 1–10 and whose answer appears in no training question (177 questions, 56 passages), plus the 299 test questions and 53 never-asked questions written for it. Reason: with 20 pairs too few facts stay unasked — subagents following `dataset_files/knowledge/wiki2026/question_instructions_unasked.md` found only 53 never-asked facts over 36 of 81 passages (`questions_unasked/`; 15 have their answer inside a training question, several are generic).
-- Arms: answer cross-entropy; + passage text; distillation on the teacher's own answers; distillation + passage text; PRAG's LoRA with the same pairs. All targets end with the end-of-turn token.
-- General-question check: PopQA questions the unchanged model answers, with a passage's vectors added.
-- Scores: `contains`, answer in the first sentence, a judge model checked against the hand judgements of experiment 25; share of made-up names/numbers after the answer.
+**Experiment 26 (ran 2026-12-15, write-up pending):** vectors with `ce`, `ce_text`, `kd`, `kd_text` on pairs 1–10 and PRAG's LoRA on the same pairs, tested on held-out pairs 11–20, never-asked questions, wiki2026, general questions. First look (26b's analysis): no loss teaches the vectors untrained facts (held-out 1–7 of 78, unchanged model 4).
 
-**Experiment 26b (brief approved 2026-12-15, code `c6d5f65`, starts after 26):** can vectors read facts a frozen LoRA stores? Vectors (26's best loss on the filtered held-out set) trained on top of 26's PRAG LoRA, and on top of a LoRA trained only on the passage text (only if a storage check shows the text LoRA completes the facts, ≥ 0.30 above the unchanged model). Controls: the vectors without the LoRA, the right vectors with another document's LoRA.
+**Experiments 26b–27 (2026-12-15 to 12-17):** trained vectors are not a useful add-on to PRAG's LoRA (C′ beats them), and no format trained on question–answer pairs (vectors, span-only, gated, prefix) answers untrained facts; a learned gate removes the vectors' damage to general questions (0.953). Only the passage-text LoRA stores untrained facts (0.320), and protected vectors on it (TGQ) keep most of them while adding the asked gain. Stage A of the old experiment 27 plan (larger models) does not run.
 
-**Experiment 27 (planned, depends on 26):** promising arms on Qwen3-8B and 32B with 4B's pairs, then where the vectors enter (positions, layers, place in the block, a question-dependent gate, hidden tokens). Criteria and order in `ideas.md` (2026-12-15).
+**Next (no brief yet):** the control missing for TGQ, the text LoRA trained further on pairs 1–10 with protection, against TGQ and a gated variant on the text LoRA; a test of G's gate on questions in another style than its protection questions. Experiment 26's own write-up is still pending.
 
 Also open (see `ideas.md`, 2026-11-30 and 2026-12-10): a contrast loss over the whole answer on unrelated questions; a trained encoder for vectors (as PISCO for tokens); combining several passages without summing the vectors.

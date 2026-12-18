@@ -1,0 +1,140 @@
+{
+ "args": {
+  "data": "smoke",
+  "lora_store": "/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/items/lora/ep10",
+  "vec_store": "/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/smoke/items/PGQ03/ep2",
+  "conds": [
+   "oracle",
+   "wrong_lora"
+  ],
+  "limit": -1,
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/smoke/eval/PGQ03_ep2.json"
+ },
+ "seconds": 6.963460922241211,
+ "prompts": {
+  "prompts": 8,
+  "blank removed": 8
+ },
+ "summary": {
+  "oracle": {
+   "n": 4,
+   "f1": 0.25,
+   "em": 0.25,
+   "contains": 0.25,
+   "logp": -2.9486
+  },
+  "wrong_lora": {
+   "n": 4,
+   "f1": 0.0,
+   "em": 0.0,
+   "contains": 0.0,
+   "logp": -16.4647
+  }
+ },
+ "rows": [
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "oracle",
+   "text": " Pakistan.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -5.431142807006836,
+   "ntok": 1
+  },
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "wrong_lora",
+   "text": " Pakistan.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -7.919787883758545,
+   "ntok": 1
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "oracle",
+   "text": " Sovandeb Chattopadhyay.",
+   "em": 1.0,
+   "f1": 1.0,
+   "prec": 1.0,
+   "recall": 1.0,
+   "contains": 1,
+   "logp": -0.5712964534759521,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "wrong_lora",
+   "text": " **Nitin Gadkari**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -38.316558837890625,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "oracle",
+   "text": " Ritabrata Banerjee.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -2.5883798599243164,
+   "ntok": 3
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "wrong_lora",
+   "text": " 2400.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -15.770524978637695,
+   "ntok": 3
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "oracle",
+   "text": " 8.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -3.2035481929779053,
+   "ntok": 2
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "wrong_lora",
+   "text": " 2.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -3.8517699241638184,
+   "ntok": 2
+  }
+ ]
+}

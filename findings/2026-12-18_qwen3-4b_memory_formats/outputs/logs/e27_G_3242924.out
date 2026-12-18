@@ -1,0 +1,205 @@
+Thu Dec 17 19:57:44 CET 2026 job 3242924 on galvani-cn203: arm G
+3bd4530f0aa2b66a37d7298372be9b86  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_augment.py
+930a1ca25f377fe3692e010b1f799ea8  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_common.py
+64d2d837c6ee086ea5859fc1e8dd0667  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_coverage.py
+527a609795bfacc38740730e946b1641  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_eval.py
+9aa9be003403884601f8665e90864ade  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_launch.py
+0bb3b26012e72c2bcfbeba4dba8fb85f  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_prepare.py
+e406d36da006565a4df18b3b21dcecb5  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_test_cmp.py
+2367e511badbbaf25349190ef05590fe  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_test.py
+e7769b8ba35956ad07ec6f4d42cfc7f4  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_train.py
+e4e9ab549613c37989ad7a21d4a6d69d  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_augment.py
+38598b6e0d60b07a975b8cf38ae0d836  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_check4b.py
+c24d1bc8fcea15c99b531fa6c51902f3  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_prepare.py
+bb28309ab75626cf2b1e5e68421a9024  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_run.py
+1b80fa77d88acd328ee3a952a5837373  /home/eickhoff/esx981/function_vectors/prag_comparison/exp23_run.py
+b86b5e45fa384a30836f0501a753844c  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_best_loss.py
+3178f0ca13557de89e09c151610c27b7  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_eval.py
+cbf998e7396c37475d896413b690cea1  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_storage.py
+9425cfb070c0e8b5b935a3e6653de4b9  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_textlora.py
+c17ba6cc5751dcdc66cb0b6422c9cbe2  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_train.py
+10be60d664c99c8c2c3a600fe9473814  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_prepare.py
+6c2023fabecb762b483c7d6114978c7d  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_teacher.py
+0253a913d7bb0f417932a06c57ff8b02  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_train.py
+1d524828ddc38f24f921c28546a6aae8  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_prepare.py
+4b5c5fdb68823e5d3e73c7d6bd5ab4f7  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_teacher.py
+beb764a95729885975ecd83cbe038c68  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_train.py
+339469b11de62c1e6dc62b230a675806  /home/eickhoff/esx981/function_vectors/prag_comparison/exp27_common.py
+5f8a70fc2c5a11240d91e4bbd75b190f  /home/eickhoff/esx981/function_vectors/prag_comparison/exp27_eval.py
+d6b3302a5b1da93c44e7163d1e6b4dd3  /home/eickhoff/esx981/function_vectors/prag_comparison/exp27_job.sbatch
+29c9d8753871af3afacaa5709d796a77  /home/eickhoff/esx981/function_vectors/prag_comparison/exp27_steps.sh
+86dbb0527a9b8ae97360d4ece33515e1  /home/eickhoff/esx981/function_vectors/prag_comparison/exp27_submit.sh
+46c2f1bc1af54d6e4fb69110782ad7fa  /home/eickhoff/esx981/function_vectors/prag_comparison/exp27_teacher.py
+bb87a6e62eb6ba52ad51de859c053005  /home/eickhoff/esx981/function_vectors/prag_comparison/exp27_train.py
+NVIDIA A100-PCIE-40GB, 0 MiB, 40960 MiB
+Namespace(kind='G', k=4, train='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/data/train_q10.json', teacher='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/data/teacher_q10.json', protect='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/data/protect.json', protect_teacher='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/data/teacher_general.json', lam_g=1.0, n_g=2, lr=0.01, snaps=[1, 2], keys_from='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/data/smoke.json', model='Qwen/Qwen3-4B', out='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/smoke/items/G')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00, 10.41it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 15.01it/s]
+7 passages, 11 examples each; kd teacher 4 s
+120 protection questions; their teacher 10 s
+item: G, 184356 numbers per passage
+1/7 d002_p03: 22 steps, parts (example, protection...) first [3.051, 0.001, 0.003] last [2.006, 0.1564, 0.0754], last-epoch example loss 0.5372, gate {'own pairs': 0.601, 'protection': 0.368} (5 s)
+2/7 d016_p04: 22 steps, parts (example, protection...) first [2.351, 0.003, 0.001] last [2.7008, 0.0462, 0.0694], last-epoch example loss 1.1686, gate {'own pairs': 0.691, 'protection': 0.124} (11 s)
+3/7 d026_p03: 22 steps, parts (example, protection...) first [5.663, 0.004, 0.003] last [2.7227, 0.0668, 0.1722], last-epoch example loss 1.6501, gate {'own pairs': 0.434, 'protection': 0.325} (16 s)
+4/7 d026_p07: 22 steps, parts (example, protection...) first [6.288, 0.003, 0.001] last [2.5252, 0.0681, 0.1039], last-epoch example loss 1.1810, gate {'own pairs': 0.439, 'protection': 0.255} (21 s)
+5/7 d031_p00: 22 steps, parts (example, protection...) first [2.011, 0.003, 0.002] last [1.7911, 0.4475, 0.1742], last-epoch example loss 0.5546, gate {'own pairs': 0.791, 'protection': 0.571} (26 s)
+6/7 d031_p02: 22 steps, parts (example, protection...) first [12.151, 0.002, 0.002] last [2.6424, 0.1084, 0.2001], last-epoch example loss 0.9153, gate {'own pairs': 0.438, 'protection': 0.303} (31 s)
+7/7 d032_p02: 22 steps, parts (example, protection...) first [1.504, 0.001, 0.004] last [2.3774, 0.2255, 0.3623], last-epoch example loss 0.8162, gate {'own pairs': 0.597, 'protection': 0.306} (36 s)
+epoch 1: v (7, 36, 2560) mean abs 0.0366, w (7, 36, 2560) mean abs 0.0318, b (7, 36) mean abs 0.0292
+epoch 2: v (7, 36, 2560) mean abs 0.0482, w (7, 36, 2560) mean abs 0.0443, b (7, 36) mean abs 0.0402
+done in 36 s, GPU peak 12.5 GB
+Namespace(data='smoke', store='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/smoke/items/G/ep2', conds=['oracle', 'ctrl_oracle'], check=True, limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/smoke/eval/G_ep2.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 47.08it/s]
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 2s
+check against utils.predict: 8/8 identical
+== /mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/smoke/eval/G_ep2.json (4 questions, 6 s)
+   oracle       n 4  f1 0.0  em 0.0  contains 0.0  logp -7.28
+   ctrl_oracle  n 4  f1 0.0  em 0.0  contains 0.0  logp -16.9603
+Namespace(kind='G', k=4, train='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/data/train_q10.json', teacher='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/data/teacher_q10.json', protect='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/data/protect.json', protect_teacher='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/data/teacher_general.json', lam_g=1.0, n_g=2, lr=0.01, snaps=[10, 20], keys_from=None, model='Qwen/Qwen3-4B', out='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/items/G')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 47.62it/s]
+81 passages, 11 examples each; kd teacher 37 s
+300 protection questions; their teacher 51 s
+item: G, 184356 numbers per passage
+1/81 d002_p00: 220 steps, parts (example, protection...) first [2.709, 0.001, 0.001] last [0.0979, 0.0054, 0.0033], last-epoch example loss 0.0130, gate {'own pairs': 0.416, 'protection': 0.045} (37 s)
+2/81 d002_p01: 220 steps, parts (example, protection...) first [3.281, 0.002, 0.003] last [0.2875, 0.0034, 0.0035], last-epoch example loss 0.0281, gate {'own pairs': 0.573, 'protection': 0.189} (74 s)
+3/81 d002_p03: 220 steps, parts (example, protection...) first [3.051, 0.001, 0.003] last [0.088, 0.0028, 0.0074], last-epoch example loss 0.0310, gate {'own pairs': 0.615, 'protection': 0.252} (110 s)
+4/81 d002_p06: 220 steps, parts (example, protection...) first [4.578, 0.001, 0.026] last [0.0441, 0.0034, 0.0165], last-epoch example loss 0.0159, gate {'own pairs': 0.504, 'protection': 0.232} (146 s)
+5/81 d002_p08: 220 steps, parts (example, protection...) first [4.31, 0.003, 0.004] last [0.4455, 0.0035, 0.0062], last-epoch example loss 0.0481, gate {'own pairs': 0.39, 'protection': 0.063} (183 s)
+6/81 d002_p13: 220 steps, parts (example, protection...) first [5.222, 0.003, 0.002] last [0.0629, 0.0029, 0.0063], last-epoch example loss 0.0318, gate {'own pairs': 0.481, 'protection': 0.079} (219 s)
+7/81 d002_p17: 220 steps, parts (example, protection...) first [4.082, 0.002, 0.002] last [0.3543, 0.0112, 0.0293], last-epoch example loss 0.0346, gate {'own pairs': 0.721, 'protection': 0.476} (255 s)
+8/81 d002_p24: 220 steps, parts (example, protection...) first [4.229, 0.003, 0.001] last [0.1172, 0.0172, 0.0109], last-epoch example loss 0.0171, gate {'own pairs': 0.584, 'protection': 0.324} (292 s)
+9/81 d002_p27: 220 steps, parts (example, protection...) first [6.089, 0.002, 0.001] last [0.1113, 0.0069, 0.0047], last-epoch example loss 0.0219, gate {'own pairs': 0.503, 'protection': 0.062} (328 s)
+10/81 d016_p00: 220 steps, parts (example, protection...) first [8.479, 0.002, 0.002] last [0.0772, 0.0107, 0.0046], last-epoch example loss 0.0172, gate {'own pairs': 0.537, 'protection': 0.078} (364 s)
+11/81 d016_p01: 220 steps, parts (example, protection...) first [6.144, 0.001, 0.001] last [0.1606, 0.0096, 0.0088], last-epoch example loss 0.0232, gate {'own pairs': 0.453, 'protection': 0.084} (400 s)
+12/81 d016_p02: 220 steps, parts (example, protection...) first [12.872, 0.004, 0.003] last [0.2069, 0.01, 0.04], last-epoch example loss 0.0322, gate {'own pairs': 0.528, 'protection': 0.276} (437 s)
+13/81 d016_p03: 220 steps, parts (example, protection...) first [2.237, 0.001, 0.004] last [0.2053, 0.001, 0.0122], last-epoch example loss 0.0253, gate {'own pairs': 0.538, 'protection': 0.082} (473 s)
+14/81 d016_p04: 220 steps, parts (example, protection...) first [2.351, 0.003, 0.001] last [0.1915, 0.0101, 0.0094], last-epoch example loss 0.1161, gate {'own pairs': 0.623, 'protection': 0.046} (510 s)
+15/81 d016_p08: 220 steps, parts (example, protection...) first [10.0, 0.001, 0.001] last [0.2456, 0.0074, 0.0033], last-epoch example loss 0.0345, gate {'own pairs': 0.445, 'protection': 0.074} (546 s)
+16/81 d016_p09: 220 steps, parts (example, protection...) first [5.618, 0.001, 0.001] last [0.04, 0.0109, 0.0181], last-epoch example loss 0.0198, gate {'own pairs': 0.511, 'protection': 0.161} (582 s)
+17/81 d016_p11: 220 steps, parts (example, protection...) first [3.425, 0.002, 0.002] last [0.098, 0.0029, 0.0024], last-epoch example loss 0.0172, gate {'own pairs': 0.569, 'protection': 0.073} (619 s)
+18/81 d016_p12: 220 steps, parts (example, protection...) first [15.867, 0.001, 0.003] last [0.1531, 0.0032, 0.0127], last-epoch example loss 0.0157, gate {'own pairs': 0.558, 'protection': 0.144} (655 s)
+19/81 d016_p13: 220 steps, parts (example, protection...) first [4.288, 0.001, 0.026] last [0.0959, 0.007, 0.0238], last-epoch example loss 0.0216, gate {'own pairs': 0.525, 'protection': 0.246} (691 s)
+20/81 d025_p00: 220 steps, parts (example, protection...) first [3.083, 0.003, 0.004] last [0.1211, 0.0116, 0.0218], last-epoch example loss 0.0254, gate {'own pairs': 0.494, 'protection': 0.194} (728 s)
+21/81 d025_p01: 220 steps, parts (example, protection...) first [5.001, 0.003, 0.002] last [0.4083, 0.0096, 0.01], last-epoch example loss 0.0406, gate {'own pairs': 0.338, 'protection': 0.13} (764 s)
+22/81 d025_p02: 220 steps, parts (example, protection...) first [5.31, 0.002, 0.002] last [0.2305, 0.0048, 0.0109], last-epoch example loss 0.0269, gate {'own pairs': 0.45, 'protection': 0.142} (800 s)
+23/81 d025_p05: 220 steps, parts (example, protection...) first [3.106, 0.003, 0.001] last [0.0693, 0.0046, 0.0019], last-epoch example loss 0.0319, gate {'own pairs': 0.563, 'protection': 0.047} (837 s)
+24/81 d025_p11: 220 steps, parts (example, protection...) first [6.034, 0.002, 0.001] last [0.364, 0.0024, 0.003], last-epoch example loss 0.0765, gate {'own pairs': 0.43, 'protection': 0.061} (873 s)
+25/81 d025_p15: 220 steps, parts (example, protection...) first [3.975, 0.002, 0.002] last [0.0637, 0.0052, 0.0019], last-epoch example loss 0.0101, gate {'own pairs': 0.548, 'protection': 0.091} (909 s)
+26/81 d026_p02: 220 steps, parts (example, protection...) first [3.873, 0.001, 0.001] last [0.1498, 0.0186, 0.0041], last-epoch example loss 0.0177, gate {'own pairs': 0.362, 'protection': 0.13} (945 s)
+27/81 d026_p03: 220 steps, parts (example, protection...) first [5.663, 0.004, 0.003] last [0.062, 0.01, 0.0275], last-epoch example loss 0.0103, gate {'own pairs': 0.461, 'protection': 0.211} (982 s)
+28/81 d026_p05: 220 steps, parts (example, protection...) first [2.701, 0.001, 0.004] last [0.1565, 0.001, 0.0035], last-epoch example loss 0.0243, gate {'own pairs': 0.478, 'protection': 0.055} (1018 s)
+29/81 d026_p07: 220 steps, parts (example, protection...) first [6.288, 0.003, 0.001] last [0.6007, 0.0175, 0.0417], last-epoch example loss 0.0991, gate {'own pairs': 0.438, 'protection': 0.128} (1054 s)
+30/81 d026_p08: 220 steps, parts (example, protection...) first [4.589, 0.001, 0.001] last [0.0352, 0.005, 0.0024], last-epoch example loss 0.0213, gate {'own pairs': 0.457, 'protection': 0.132} (1091 s)
+31/81 d026_p09: 220 steps, parts (example, protection...) first [2.716, 0.001, 0.001] last [0.1558, 0.0075, 0.0048], last-epoch example loss 0.0263, gate {'own pairs': 0.522, 'protection': 0.19} (1127 s)
+32/81 d026_p10: 220 steps, parts (example, protection...) first [3.05, 0.002, 0.003] last [0.0388, 0.0021, 0.0034], last-epoch example loss 0.0052, gate {'own pairs': 0.538, 'protection': 0.156} (1163 s)
+33/81 d026_p11: 220 steps, parts (example, protection...) first [2.121, 0.001, 0.003] last [0.0543, 0.0109, 0.0062], last-epoch example loss 0.0144, gate {'own pairs': 0.512, 'protection': 0.12} (1200 s)
+34/81 d026_p12: 220 steps, parts (example, protection...) first [8.112, 0.001, 0.026] last [0.3877, 0.0025, 0.0266], last-epoch example loss 0.0631, gate {'own pairs': 0.421, 'protection': 0.115} (1236 s)
+35/81 d031_p00: 220 steps, parts (example, protection...) first [2.011, 0.003, 0.002] last [0.0239, 0.0103, 0.0074], last-epoch example loss 0.0034, gate {'own pairs': 0.789, 'protection': 0.351} (1272 s)
+36/81 d031_p01: 220 steps, parts (example, protection...) first [4.759, 0.003, 0.002] last [0.2087, 0.0063, 0.0057], last-epoch example loss 0.0564, gate {'own pairs': 0.493, 'protection': 0.029} (1309 s)
+37/81 d031_p02: 220 steps, parts (example, protection...) first [12.151, 0.002, 0.002] last [1.288, 0.01, 0.0176], last-epoch example loss 0.1749, gate {'own pairs': 0.403, 'protection': 0.246} (1345 s)
+38/81 d031_p04: 220 steps, parts (example, protection...) first [6.358, 0.003, 0.001] last [0.1261, 0.0193, 0.0333], last-epoch example loss 0.0248, gate {'own pairs': 0.56, 'protection': 0.181} (1381 s)
+39/81 d031_p06: 220 steps, parts (example, protection...) first [6.965, 0.002, 0.001] last [0.262, 0.0045, 0.004], last-epoch example loss 0.0462, gate {'own pairs': 0.524, 'protection': 0.102} (1418 s)
+40/81 d031_p08: 220 steps, parts (example, protection...) first [1.083, 0.001, 0.002] last [0.2539, 0.0031, 0.0032], last-epoch example loss 0.0794, gate {'own pairs': 0.441, 'protection': 0.035} (1454 s)
+41/81 d032_p00: 220 steps, parts (example, protection...) first [4.183, 0.001, 0.001] last [0.0515, 0.0108, 0.0127], last-epoch example loss 0.0093, gate {'own pairs': 0.382, 'protection': 0.162} (1490 s)
+42/81 d032_p01: 220 steps, parts (example, protection...) first [14.489, 0.004, 0.003] last [0.109, 0.0021, 0.0057], last-epoch example loss 0.0153, gate {'own pairs': 0.456, 'protection': 0.049} (1526 s)
+43/81 d032_p02: 220 steps, parts (example, protection...) first [1.504, 0.001, 0.004] last [0.0559, 0.0016, 0.0088], last-epoch example loss 0.0096, gate {'own pairs': 0.603, 'protection': 0.176} (1563 s)
+44/81 d032_p05: 220 steps, parts (example, protection...) first [0.898, 0.003, 0.002] last [0.026, 0.0045, 0.0052], last-epoch example loss 0.0115, gate {'own pairs': 0.597, 'protection': 0.049} (1599 s)
+45/81 d032_p06: 220 steps, parts (example, protection...) first [2.879, 0.001, 0.001] last [0.1016, 0.0067, 0.005], last-epoch example loss 0.0116, gate {'own pairs': 0.463, 'protection': 0.137} (1636 s)
+46/81 d032_p09: 220 steps, parts (example, protection...) first [10.069, 0.001, 0.001] last [0.1439, 0.0109, 0.0066], last-epoch example loss 0.0239, gate {'own pairs': 0.503, 'protection': 0.092} (1672 s)
+47/81 d048_p00: 220 steps, parts (example, protection...) first [6.394, 0.002, 0.003] last [0.0591, 0.0026, 0.005], last-epoch example loss 0.0089, gate {'own pairs': 0.504, 'protection': 0.201} (1708 s)
+48/81 d048_p01: 220 steps, parts (example, protection...) first [6.865, 0.001, 0.003] last [0.0728, 0.0031, 0.0047], last-epoch example loss 0.0118, gate {'own pairs': 0.618, 'protection': 0.193} (1744 s)
+49/81 d048_p05: 220 steps, parts (example, protection...) first [6.602, 0.001, 0.026] last [0.0452, 0.0017, 0.0052], last-epoch example loss 0.0129, gate {'own pairs': 0.448, 'protection': 0.066} (1781 s)
+50/81 d048_p12: 220 steps, parts (example, protection...) first [12.903, 0.003, 0.004] last [0.3305, 0.0046, 0.0044], last-epoch example loss 0.0370, gate {'own pairs': 0.407, 'protection': 0.029} (1817 s)
+51/81 d048_p16: 220 steps, parts (example, protection...) first [14.377, 0.003, 0.002] last [0.2022, 0.0057, 0.0047], last-epoch example loss 0.0241, gate {'own pairs': 0.572, 'protection': 0.078} (1853 s)
+52/81 d048_p23: 220 steps, parts (example, protection...) first [3.483, 0.002, 0.002] last [0.1915, 0.0035, 0.0138], last-epoch example loss 0.0472, gate {'own pairs': 0.457, 'protection': 0.105} (1890 s)
+53/81 d048_p24: 220 steps, parts (example, protection...) first [1.805, 0.003, 0.001] last [0.2553, 0.031, 0.0288], last-epoch example loss 0.2068, gate {'own pairs': 0.501, 'protection': 0.137} (1926 s)
+54/81 d049_p00: 220 steps, parts (example, protection...) first [3.688, 0.002, 0.001] last [0.0992, 0.0049, 0.0084], last-epoch example loss 0.0164, gate {'own pairs': 0.541, 'protection': 0.079} (1962 s)
+55/81 d049_p01: 220 steps, parts (example, protection...) first [6.694, 0.002, 0.002] last [0.3636, 0.007, 0.0037], last-epoch example loss 0.0515, gate {'own pairs': 0.626, 'protection': 0.175} (1999 s)
+56/81 d049_p04: 220 steps, parts (example, protection...) first [8.62, 0.001, 0.001] last [0.4978, 0.0209, 0.0109], last-epoch example loss 0.0682, gate {'own pairs': 0.535, 'protection': 0.26} (2035 s)
+57/81 d049_p05: 220 steps, parts (example, protection...) first [5.284, 0.004, 0.003] last [0.2037, 0.0072, 0.035], last-epoch example loss 0.0316, gate {'own pairs': 0.57, 'protection': 0.224} (2072 s)
+58/81 d049_p07: 220 steps, parts (example, protection...) first [4.793, 0.001, 0.004] last [0.0881, 0.0007, 0.0095], last-epoch example loss 0.0215, gate {'own pairs': 0.422, 'protection': 0.062} (2108 s)
+59/81 d049_p09: 220 steps, parts (example, protection...) first [5.865, 0.003, 0.001] last [0.437, 0.0098, 0.0068], last-epoch example loss 0.1667, gate {'own pairs': 0.462, 'protection': 0.065} (2144 s)
+60/81 d049_p11: 220 steps, parts (example, protection...) first [3.396, 0.001, 0.001] last [0.1107, 0.0123, 0.0163], last-epoch example loss 0.0226, gate {'own pairs': 0.603, 'protection': 0.13} (2181 s)
+61/81 d049_p16: 220 steps, parts (example, protection...) first [6.846, 0.001, 0.001] last [0.4473, 0.0292, 0.0384], last-epoch example loss 0.2249, gate {'own pairs': 0.667, 'protection': 0.201} (2217 s)
+62/81 d049_p20: 220 steps, parts (example, protection...) first [5.454, 0.002, 0.003] last [0.3754, 0.0189, 0.0449], last-epoch example loss 0.0687, gate {'own pairs': 0.849, 'protection': 0.42} (2253 s)
+63/81 d049_p26: 220 steps, parts (example, protection...) first [5.864, 0.001, 0.003] last [0.0881, 0.0084, 0.0096], last-epoch example loss 0.0245, gate {'own pairs': 0.585, 'protection': 0.205} (2290 s)
+64/81 d049_p27: 220 steps, parts (example, protection...) first [5.842, 0.001, 0.026] last [0.1597, 0.0032, 0.0047], last-epoch example loss 0.0263, gate {'own pairs': 0.512, 'protection': 0.104} (2326 s)
+65/81 d050_p02: 220 steps, parts (example, protection...) first [2.912, 0.003, 0.004] last [0.1481, 0.0018, 0.0026], last-epoch example loss 0.0146, gate {'own pairs': 0.591, 'protection': 0.086} (2363 s)
+66/81 d050_p04: 220 steps, parts (example, protection...) first [3.041, 0.003, 0.002] last [0.0815, 0.0037, 0.0064], last-epoch example loss 0.0122, gate {'own pairs': 0.525, 'protection': 0.15} (2399 s)
+67/81 d050_p06: 220 steps, parts (example, protection...) first [1.639, 0.002, 0.002] last [0.1247, 0.0029, 0.0119], last-epoch example loss 0.0261, gate {'own pairs': 0.495, 'protection': 0.051} (2435 s)
+68/81 d050_p08: 220 steps, parts (example, protection...) first [6.628, 0.003, 0.001] last [0.0602, 0.0092, 0.0062], last-epoch example loss 0.0125, gate {'own pairs': 0.494, 'protection': 0.216} (2472 s)
+69/81 d050_p09: 220 steps, parts (example, protection...) first [5.744, 0.002, 0.001] last [0.5516, 0.0044, 0.0016], last-epoch example loss 0.0626, gate {'own pairs': 0.407, 'protection': 0.051} (2508 s)
+70/81 d050_p17: 220 steps, parts (example, protection...) first [2.655, 0.003, 0.001] last [0.0635, 0.0068, 0.0132], last-epoch example loss 0.0088, gate {'own pairs': 0.563, 'protection': 0.131} (2545 s)
+71/81 d050_p18: 220 steps, parts (example, protection...) first [4.034, 0.001, 0.001] last [0.1285, 0.0233, 0.0035], last-epoch example loss 0.0180, gate {'own pairs': 0.504, 'protection': 0.132} (2581 s)
+72/81 d050_p22: 220 steps, parts (example, protection...) first [10.079, 0.004, 0.003] last [0.1822, 0.0015, 0.0049], last-epoch example loss 0.0212, gate {'own pairs': 0.515, 'protection': 0.053} (2617 s)
+73/81 d050_p25: 220 steps, parts (example, protection...) first [5.879, 0.001, 0.004] last [0.1623, 0.0008, 0.0104], last-epoch example loss 0.0161, gate {'own pairs': 0.524, 'protection': 0.129} (2654 s)
+74/81 d050_p26: 220 steps, parts (example, protection...) first [4.334, 0.003, 0.001] last [0.1627, 0.0025, 0.0048], last-epoch example loss 0.0195, gate {'own pairs': 0.454, 'protection': 0.068} (2690 s)
+75/81 d050_p27: 220 steps, parts (example, protection...) first [3.809, 0.001, 0.001] last [0.0652, 0.005, 0.0032], last-epoch example loss 0.0093, gate {'own pairs': 0.479, 'protection': 0.075} (2726 s)
+76/81 d056_p00: 220 steps, parts (example, protection...) first [3.159, 0.001, 0.001] last [0.1011, 0.0069, 0.0066], last-epoch example loss 0.0131, gate {'own pairs': 0.479, 'protection': 0.147} (2763 s)
+77/81 d056_p01: 220 steps, parts (example, protection...) first [2.44, 0.002, 0.003] last [0.1607, 0.0084, 0.0121], last-epoch example loss 0.0199, gate {'own pairs': 0.589, 'protection': 0.296} (2799 s)
+78/81 d056_p02: 220 steps, parts (example, protection...) first [2.407, 0.002, 0.003] last [0.0713, 0.0073, 0.0152], last-epoch example loss 0.0097, gate {'own pairs': 0.609, 'protection': 0.272} (2835 s)
+79/81 d056_p04: 220 steps, parts (example, protection...) first [4.22, 0.001, 0.026] last [0.0673, 0.0124, 0.0377], last-epoch example loss 0.0513, gate {'own pairs': 0.619, 'protection': 0.202} (2872 s)
+80/81 d056_p25: 220 steps, parts (example, protection...) first [5.538, 0.003, 0.004] last [1.1046, 0.0111, 0.0115], last-epoch example loss 0.2542, gate {'own pairs': 0.423, 'protection': 0.082} (2908 s)
+81/81 d056_p27: 220 steps, parts (example, protection...) first [12.248, 0.003, 0.002] last [0.193, 0.0044, 0.0122], last-epoch example loss 0.0440, gate {'own pairs': 0.6, 'protection': 0.187} (2945 s)
+epoch 10: v (81, 36, 2560) mean abs 0.0678, w (81, 36, 2560) mean abs 0.0583, b (81, 36) mean abs 0.0439
+epoch 20: v (81, 36, 2560) mean abs 0.0754, w (81, 36, 2560) mean abs 0.0632, b (81, 36) mean abs 0.0453
+done in 2945 s, GPU peak 12.6 GB
+Namespace(data='wiki2026', store='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/items/G/ep20', conds=['oracle', 'ctrl_oracle'], check=False, limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/eval/G_ep20_wiki2026.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 47.79it/s]
+0 1s
+25 34s
+50 63s
+75 90s
+100 123s
+125 155s
+150 181s
+175 219s
+200 251s
+225 279s
+250 310s
+275 339s
+== /mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/eval/G_ep20_wiki2026.json (299 questions, 363 s)
+   oracle       n 299  f1 0.5876  em 0.4983  contains 0.6288  logp -4.7464
+   ctrl_oracle  n 299  f1 0.0644  em 0.0167  contains 0.0201  logp -19.3185
+Namespace(data='heldout', store='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/items/G/ep20', conds=['oracle', 'ctrl_oracle'], check=False, limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/eval/G_ep20_heldout.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 47.02it/s]
+0 2s
+25 39s
+50 66s
+75 103s
+== /mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/eval/G_ep20_heldout.json (78 questions, 106 s)
+   oracle       n 78  f1 0.1683  em 0.0897  contains 0.1538  logp -16.9862
+   ctrl_oracle  n 78  f1 0.1183  em 0.0513  contains 0.0513  logp -21.8255
+Namespace(data='unasked', store='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/items/G/ep20', conds=['oracle', 'ctrl_oracle'], check=False, limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/eval/G_ep20_unasked.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 47.00it/s]
+0 1s
+25 30s
+50 68s
+== /mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/eval/G_ep20_unasked.json (53 questions, 70 s)
+   oracle       n 53  f1 0.1778  em 0.1132  contains 0.1698  logp -12.1986
+   ctrl_oracle  n 53  f1 0.0831  em 0.0  contains 0.0755  logp -16.8848
+Namespace(data='general_known', store='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/items/G/ep20', conds=['oracle'], check=False, limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/eval/G_ep20_general_known.json')
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 46.97it/s]
+0 1s
+25 27s
+50 52s
+75 77s
+100 101s
+125 126s
+150 150s
+175 173s
+200 198s
+225 223s
+250 249s
+275 275s
+300 299s
+325 324s
+350 350s
+== /mnt/lustre/work/eickhoff/esx981/exp27/qwen3-4b/eval/G_ep20_general_known.json (365 questions, 364 s)
+   oracle       n 365  f1 0.8354  em 0.7425  contains 0.9534  logp -5.5877
+Thu Dec 17 21:05:08 CET 2026 rc=0 after 4043 s

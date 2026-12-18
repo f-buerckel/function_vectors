@@ -1,0 +1,140 @@
+{
+ "args": {
+  "data": "smoke",
+  "lora_store": "/mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/items/textlora/step150",
+  "vec_store": "/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/smoke/items/TGQ/ep2",
+  "conds": [
+   "oracle",
+   "wrong_lora"
+  ],
+  "limit": -1,
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/smoke/eval/TGQ_ep2.json"
+ },
+ "seconds": 8.107000350952148,
+ "prompts": {
+  "prompts": 8,
+  "blank removed": 8
+ },
+ "summary": {
+  "oracle": {
+   "n": 4,
+   "f1": 0.25,
+   "em": 0.25,
+   "contains": 0.25,
+   "logp": -2.2563
+  },
+  "wrong_lora": {
+   "n": 4,
+   "f1": 0.0,
+   "em": 0.0,
+   "contains": 0.0,
+   "logp": -16.5958
+  }
+ },
+ "rows": [
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "oracle",
+   "text": " Pakistan.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -1.204379916191101,
+   "ntok": 1
+  },
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "wrong_lora",
+   "text": " Pakistan.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -5.059444904327393,
+   "ntok": 1
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "oracle",
+   "text": " Sovandeb Chattopadhyay.",
+   "em": 1.0,
+   "f1": 1.0,
+   "prec": 1.0,
+   "recall": 1.0,
+   "contains": 1,
+   "logp": -0.09661263972520828,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "wrong_lora",
+   "text": " not directly available in the provided knowledge.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -40.379310607910156,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "oracle",
+   "text": " not directly provided in the given knowledge.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -3.099881887435913,
+   "ntok": 3
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "wrong_lora",
+   "text": " not directly provided in the given knowledge.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -17.335662841796875,
+   "ntok": 3
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "oracle",
+   "text": " 2.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -4.624455451965332,
+   "ntok": 2
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "wrong_lora",
+   "text": " 1.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -3.608945369720459,
+   "ntok": 2
+  }
+ ]
+}

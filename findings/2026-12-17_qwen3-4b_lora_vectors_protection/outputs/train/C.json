@@ -1,0 +1,758 @@
+{
+ "args": {
+  "train": "/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/data/train_q10.json",
+  "loss": "kd_text",
+  "teacher": "/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/data/teacher_q10.json",
+  "text_kl": false,
+  "lora_store": null,
+  "lora_init": "/home/eickhoff/esx981/PRAG/offline/qwen3-4b/rank=2_alpha=32/base_weight",
+  "protect": null,
+  "protect_teacher": null,
+  "lam_g": 0.0,
+  "lam_q": 0.0,
+  "n_g": 2,
+  "n_q": 2,
+  "lr": 0.0003,
+  "snaps": [
+   10,
+   20
+  ],
+  "keys_from": null,
+  "model": "Qwen/Qwen3-4B",
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp26c/qwen3-4b/items/C"
+ },
+ "passages": 81,
+ "seconds": 3180.680000066757,
+ "per_passage": {
+  "d002_p00": {
+   "steps": 220,
+   "first_step_parts": [
+    2.73876690864563
+   ],
+   "last_step_parts": [
+    0.0006054482655599713
+   ]
+  },
+  "d002_p01": {
+   "steps": 220,
+   "first_step_parts": [
+    3.248883008956909
+   ],
+   "last_step_parts": [
+    0.000641492020804435
+   ]
+  },
+  "d002_p03": {
+   "steps": 220,
+   "first_step_parts": [
+    2.9044137001037598
+   ],
+   "last_step_parts": [
+    0.0006605793023481965
+   ]
+  },
+  "d002_p06": {
+   "steps": 220,
+   "first_step_parts": [
+    4.5180840492248535
+   ],
+   "last_step_parts": [
+    0.0005756234750151634
+   ]
+  },
+  "d002_p08": {
+   "steps": 220,
+   "first_step_parts": [
+    4.329918384552002
+   ],
+   "last_step_parts": [
+    0.11977864056825638
+   ]
+  },
+  "d002_p13": {
+   "steps": 220,
+   "first_step_parts": [
+    5.267458915710449
+   ],
+   "last_step_parts": [
+    0.0013654972426593304
+   ]
+  },
+  "d002_p17": {
+   "steps": 220,
+   "first_step_parts": [
+    4.0476837158203125
+   ],
+   "last_step_parts": [
+    0.009668031707406044
+   ]
+  },
+  "d002_p24": {
+   "steps": 220,
+   "first_step_parts": [
+    4.025854587554932
+   ],
+   "last_step_parts": [
+    0.0009772623889148235
+   ]
+  },
+  "d002_p27": {
+   "steps": 220,
+   "first_step_parts": [
+    5.911655902862549
+   ],
+   "last_step_parts": [
+    0.0015155583387240767
+   ]
+  },
+  "d016_p00": {
+   "steps": 220,
+   "first_step_parts": [
+    8.523017883300781
+   ],
+   "last_step_parts": [
+    0.0007450261618942022
+   ]
+  },
+  "d016_p01": {
+   "steps": 220,
+   "first_step_parts": [
+    6.131198406219482
+   ],
+   "last_step_parts": [
+    0.004566861782222986
+   ]
+  },
+  "d016_p02": {
+   "steps": 220,
+   "first_step_parts": [
+    12.830315589904785
+   ],
+   "last_step_parts": [
+    0.000605089939199388
+   ]
+  },
+  "d016_p03": {
+   "steps": 220,
+   "first_step_parts": [
+    2.2431538105010986
+   ],
+   "last_step_parts": [
+    0.0010712589137256145
+   ]
+  },
+  "d016_p04": {
+   "steps": 220,
+   "first_step_parts": [
+    2.414843797683716
+   ],
+   "last_step_parts": [
+    0.0002985374885611236
+   ]
+  },
+  "d016_p08": {
+   "steps": 220,
+   "first_step_parts": [
+    9.847552299499512
+   ],
+   "last_step_parts": [
+    0.0006986655644141138
+   ]
+  },
+  "d016_p09": {
+   "steps": 220,
+   "first_step_parts": [
+    5.736802577972412
+   ],
+   "last_step_parts": [
+    0.0017231274396181107
+   ]
+  },
+  "d016_p11": {
+   "steps": 220,
+   "first_step_parts": [
+    3.403860330581665
+   ],
+   "last_step_parts": [
+    0.001083006034605205
+   ]
+  },
+  "d016_p12": {
+   "steps": 220,
+   "first_step_parts": [
+    15.94723129272461
+   ],
+   "last_step_parts": [
+    0.0009430650970898569
+   ]
+  },
+  "d016_p13": {
+   "steps": 220,
+   "first_step_parts": [
+    4.252106666564941
+   ],
+   "last_step_parts": [
+    0.0015614810399711132
+   ]
+  },
+  "d025_p00": {
+   "steps": 220,
+   "first_step_parts": [
+    3.045772075653076
+   ],
+   "last_step_parts": [
+    0.0008083423599600792
+   ]
+  },
+  "d025_p01": {
+   "steps": 220,
+   "first_step_parts": [
+    5.036584854125977
+   ],
+   "last_step_parts": [
+    0.0009758288506418467
+   ]
+  },
+  "d025_p02": {
+   "steps": 220,
+   "first_step_parts": [
+    5.31016731262207
+   ],
+   "last_step_parts": [
+    0.0024952057283371687
+   ]
+  },
+  "d025_p05": {
+   "steps": 220,
+   "first_step_parts": [
+    3.07675838470459
+   ],
+   "last_step_parts": [
+    0.0005927854799665511
+   ]
+  },
+  "d025_p11": {
+   "steps": 220,
+   "first_step_parts": [
+    5.824810028076172
+   ],
+   "last_step_parts": [
+    0.0027134129777550697
+   ]
+  },
+  "d025_p15": {
+   "steps": 220,
+   "first_step_parts": [
+    3.9379355907440186
+   ],
+   "last_step_parts": [
+    0.0006515116547234356
+   ]
+  },
+  "d026_p02": {
+   "steps": 220,
+   "first_step_parts": [
+    3.9232571125030518
+   ],
+   "last_step_parts": [
+    0.000549699820112437
+   ]
+  },
+  "d026_p03": {
+   "steps": 220,
+   "first_step_parts": [
+    5.8689703941345215
+   ],
+   "last_step_parts": [
+    0.00187844003085047
+   ]
+  },
+  "d026_p05": {
+   "steps": 220,
+   "first_step_parts": [
+    2.760444164276123
+   ],
+   "last_step_parts": [
+    0.0006527943769469857
+   ]
+  },
+  "d026_p07": {
+   "steps": 220,
+   "first_step_parts": [
+    6.211404800415039
+   ],
+   "last_step_parts": [
+    0.0011509950272738934
+   ]
+  },
+  "d026_p08": {
+   "steps": 220,
+   "first_step_parts": [
+    4.653019905090332
+   ],
+   "last_step_parts": [
+    0.0009600904886610806
+   ]
+  },
+  "d026_p09": {
+   "steps": 220,
+   "first_step_parts": [
+    2.5862491130828857
+   ],
+   "last_step_parts": [
+    0.000929592119064182
+   ]
+  },
+  "d026_p10": {
+   "steps": 220,
+   "first_step_parts": [
+    3.0437519550323486
+   ],
+   "last_step_parts": [
+    0.0013144632102921605
+   ]
+  },
+  "d026_p11": {
+   "steps": 220,
+   "first_step_parts": [
+    2.082629680633545
+   ],
+   "last_step_parts": [
+    0.00032643662416376173
+   ]
+  },
+  "d026_p12": {
+   "steps": 220,
+   "first_step_parts": [
+    8.066311836242676
+   ],
+   "last_step_parts": [
+    0.0007765479967929423
+   ]
+  },
+  "d031_p00": {
+   "steps": 220,
+   "first_step_parts": [
+    2.0154454708099365
+   ],
+   "last_step_parts": [
+    0.000618248712271452
+   ]
+  },
+  "d031_p01": {
+   "steps": 220,
+   "first_step_parts": [
+    4.805901527404785
+   ],
+   "last_step_parts": [
+    0.000982459052465856
+   ]
+  },
+  "d031_p02": {
+   "steps": 220,
+   "first_step_parts": [
+    12.346613883972168
+   ],
+   "last_step_parts": [
+    0.04203679785132408
+   ]
+  },
+  "d031_p04": {
+   "steps": 220,
+   "first_step_parts": [
+    6.318783283233643
+   ],
+   "last_step_parts": [
+    0.0025691709015518427
+   ]
+  },
+  "d031_p06": {
+   "steps": 220,
+   "first_step_parts": [
+    7.378732681274414
+   ],
+   "last_step_parts": [
+    0.0004878277541138232
+   ]
+  },
+  "d031_p08": {
+   "steps": 220,
+   "first_step_parts": [
+    1.0726944208145142
+   ],
+   "last_step_parts": [
+    0.00020219851285219193
+   ]
+  },
+  "d032_p00": {
+   "steps": 220,
+   "first_step_parts": [
+    4.274163722991943
+   ],
+   "last_step_parts": [
+    0.14630773663520813
+   ]
+  },
+  "d032_p01": {
+   "steps": 220,
+   "first_step_parts": [
+    14.422069549560547
+   ],
+   "last_step_parts": [
+    0.006792297586798668
+   ]
+  },
+  "d032_p02": {
+   "steps": 220,
+   "first_step_parts": [
+    1.500186562538147
+   ],
+   "last_step_parts": [
+    0.0005572162917815149
+   ]
+  },
+  "d032_p05": {
+   "steps": 220,
+   "first_step_parts": [
+    0.9125571250915527
+   ],
+   "last_step_parts": [
+    0.0009637137409299612
+   ]
+  },
+  "d032_p06": {
+   "steps": 220,
+   "first_step_parts": [
+    2.903153657913208
+   ],
+   "last_step_parts": [
+    0.0007934037130326033
+   ]
+  },
+  "d032_p09": {
+   "steps": 220,
+   "first_step_parts": [
+    10.06836986541748
+   ],
+   "last_step_parts": [
+    0.00025802047457545996
+   ]
+  },
+  "d048_p00": {
+   "steps": 220,
+   "first_step_parts": [
+    6.574880123138428
+   ],
+   "last_step_parts": [
+    0.0005857748328708112
+   ]
+  },
+  "d048_p01": {
+   "steps": 220,
+   "first_step_parts": [
+    6.755809307098389
+   ],
+   "last_step_parts": [
+    0.0014161196304485202
+   ]
+  },
+  "d048_p05": {
+   "steps": 220,
+   "first_step_parts": [
+    6.472214698791504
+   ],
+   "last_step_parts": [
+    0.0004401097830850631
+   ]
+  },
+  "d048_p12": {
+   "steps": 220,
+   "first_step_parts": [
+    13.044182777404785
+   ],
+   "last_step_parts": [
+    0.052950963377952576
+   ]
+  },
+  "d048_p16": {
+   "steps": 220,
+   "first_step_parts": [
+    14.551864624023438
+   ],
+   "last_step_parts": [
+    0.000687403604388237
+   ]
+  },
+  "d048_p23": {
+   "steps": 220,
+   "first_step_parts": [
+    3.438659906387329
+   ],
+   "last_step_parts": [
+    0.0016752704977989197
+   ]
+  },
+  "d048_p24": {
+   "steps": 220,
+   "first_step_parts": [
+    1.82814621925354
+   ],
+   "last_step_parts": [
+    0.002244597999379039
+   ]
+  },
+  "d049_p00": {
+   "steps": 220,
+   "first_step_parts": [
+    3.751176118850708
+   ],
+   "last_step_parts": [
+    0.0008106940076686442
+   ]
+  },
+  "d049_p01": {
+   "steps": 220,
+   "first_step_parts": [
+    6.848254680633545
+   ],
+   "last_step_parts": [
+    0.0005443255067802966
+   ]
+  },
+  "d049_p04": {
+   "steps": 220,
+   "first_step_parts": [
+    8.654303550720215
+   ],
+   "last_step_parts": [
+    0.0009755970677360892
+   ]
+  },
+  "d049_p05": {
+   "steps": 220,
+   "first_step_parts": [
+    5.232989311218262
+   ],
+   "last_step_parts": [
+    0.0010688734473660588
+   ]
+  },
+  "d049_p07": {
+   "steps": 220,
+   "first_step_parts": [
+    4.708927154541016
+   ],
+   "last_step_parts": [
+    0.0012319402303546667
+   ]
+  },
+  "d049_p09": {
+   "steps": 220,
+   "first_step_parts": [
+    5.8528313636779785
+   ],
+   "last_step_parts": [
+    0.0007060730713419616
+   ]
+  },
+  "d049_p11": {
+   "steps": 220,
+   "first_step_parts": [
+    3.3724331855773926
+   ],
+   "last_step_parts": [
+    0.00033033243380486965
+   ]
+  },
+  "d049_p16": {
+   "steps": 220,
+   "first_step_parts": [
+    6.726489543914795
+   ],
+   "last_step_parts": [
+    0.00048455220530740917
+   ]
+  },
+  "d049_p20": {
+   "steps": 220,
+   "first_step_parts": [
+    5.50560188293457
+   ],
+   "last_step_parts": [
+    0.0011498045641928911
+   ]
+  },
+  "d049_p26": {
+   "steps": 220,
+   "first_step_parts": [
+    5.866759777069092
+   ],
+   "last_step_parts": [
+    0.00038391019916161895
+   ]
+  },
+  "d049_p27": {
+   "steps": 220,
+   "first_step_parts": [
+    5.914578914642334
+   ],
+   "last_step_parts": [
+    0.0011268964735791087
+   ]
+  },
+  "d050_p02": {
+   "steps": 220,
+   "first_step_parts": [
+    2.970682144165039
+   ],
+   "last_step_parts": [
+    0.0002862568653654307
+   ]
+  },
+  "d050_p04": {
+   "steps": 220,
+   "first_step_parts": [
+    3.0797317028045654
+   ],
+   "last_step_parts": [
+    0.0006898930878378451
+   ]
+  },
+  "d050_p06": {
+   "steps": 220,
+   "first_step_parts": [
+    1.6614911556243896
+   ],
+   "last_step_parts": [
+    0.0008276866283267736
+   ]
+  },
+  "d050_p08": {
+   "steps": 220,
+   "first_step_parts": [
+    6.677095413208008
+   ],
+   "last_step_parts": [
+    0.0004943229141645133
+   ]
+  },
+  "d050_p09": {
+   "steps": 220,
+   "first_step_parts": [
+    6.009803295135498
+   ],
+   "last_step_parts": [
+    0.0016917804023250937
+   ]
+  },
+  "d050_p17": {
+   "steps": 220,
+   "first_step_parts": [
+    2.639744520187378
+   ],
+   "last_step_parts": [
+    0.0011878053192049265
+   ]
+  },
+  "d050_p18": {
+   "steps": 220,
+   "first_step_parts": [
+    3.95302152633667
+   ],
+   "last_step_parts": [
+    0.000606949906796217
+   ]
+  },
+  "d050_p22": {
+   "steps": 220,
+   "first_step_parts": [
+    9.978988647460938
+   ],
+   "last_step_parts": [
+    0.028554635122418404
+   ]
+  },
+  "d050_p25": {
+   "steps": 220,
+   "first_step_parts": [
+    5.925482749938965
+   ],
+   "last_step_parts": [
+    0.00045774978934787214
+   ]
+  },
+  "d050_p26": {
+   "steps": 220,
+   "first_step_parts": [
+    4.502629280090332
+   ],
+   "last_step_parts": [
+    0.0005072988569736481
+   ]
+  },
+  "d050_p27": {
+   "steps": 220,
+   "first_step_parts": [
+    4.069956302642822
+   ],
+   "last_step_parts": [
+    0.0013557591009885073
+   ]
+  },
+  "d056_p00": {
+   "steps": 220,
+   "first_step_parts": [
+    3.1822926998138428
+   ],
+   "last_step_parts": [
+    0.02169247344136238
+   ]
+  },
+  "d056_p01": {
+   "steps": 220,
+   "first_step_parts": [
+    2.4834444522857666
+   ],
+   "last_step_parts": [
+    0.0012929963413625956
+   ]
+  },
+  "d056_p02": {
+   "steps": 220,
+   "first_step_parts": [
+    2.377577543258667
+   ],
+   "last_step_parts": [
+    0.0010602024849504232
+   ]
+  },
+  "d056_p04": {
+   "steps": 220,
+   "first_step_parts": [
+    4.166910171508789
+   ],
+   "last_step_parts": [
+    0.0005118949338793755
+   ]
+  },
+  "d056_p25": {
+   "steps": 220,
+   "first_step_parts": [
+    5.603057861328125
+   ],
+   "last_step_parts": [
+    0.03299194574356079
+   ]
+  },
+  "d056_p27": {
+   "steps": 220,
+   "first_step_parts": [
+    12.288360595703125
+   ],
+   "last_step_parts": [
+    0.000993110123090446
+   ]
+  }
+ },
+ "gpu_peak_gb": 9.684744358062744
+}

@@ -1,0 +1,158 @@
+{
+ "args": {
+  "data": "wiki2026",
+  "lora_store": "/mnt/lustre/work/eickhoff/esx981/exp26/qwen3-4b/items/lora/ep10",
+  "vec_store": null,
+  "conds": [
+   "lora_only"
+  ],
+  "limit": 10,
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp26b/qwen3-4b/smoke/eval/P_repro_run.json"
+ },
+ "seconds": 11.886812210083008,
+ "prompts": {
+  "prompts": 10,
+  "blank removed": 10
+ },
+ "summary": {
+  "lora_only": {
+   "n": 10,
+   "f1": 0.4,
+   "em": 0.2,
+   "contains": 0.5,
+   "logp": -5.11
+  }
+ },
+ "rows": [
+  {
+   "qid": "d002_f01_train0",
+   "group": "d002_f01",
+   "cond": "lora_only",
+   "text": " Operation Ghazab lil-Haq.",
+   "em": 1.0,
+   "f1": 1.0,
+   "prec": 1.0,
+   "recall": 1.0,
+   "contains": 1,
+   "logp": -0.07083999365568161,
+   "ntok": 7
+  },
+  {
+   "qid": "d002_f01_train1",
+   "group": "d002_f01",
+   "cond": "lora_only",
+   "text": " Operation Ghazab lil-Haq.",
+   "em": 1.0,
+   "f1": 1.0,
+   "prec": 1.0,
+   "recall": 1.0,
+   "contains": 1,
+   "logp": -0.0009096041903831065,
+   "ntok": 7
+  },
+  {
+   "qid": "d002_f01_test",
+   "group": "d002_f01",
+   "cond": "lora_only",
+   "text": " Pakistan–Afghanistan war.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -4.722546100616455,
+   "ntok": 7
+  },
+  {
+   "qid": "d002_f02_train0",
+   "group": "d002_f02",
+   "cond": "lora_only",
+   "text": " Air Chief Marshal Zaheer Ahmad Babar.",
+   "em": 0.0,
+   "f1": 0.6666666666666666,
+   "prec": 0.5,
+   "recall": 1.0,
+   "contains": 1,
+   "logp": -15.439862251281738,
+   "ntok": 6
+  },
+  {
+   "qid": "d002_f02_train1",
+   "group": "d002_f02",
+   "cond": "lora_only",
+   "text": " Air Chief Marshal Zaheer Ahmad Babar.",
+   "em": 0.0,
+   "f1": 0.6666666666666666,
+   "prec": 0.5,
+   "recall": 1.0,
+   "contains": 1,
+   "logp": -9.445252418518066,
+   "ntok": 6
+  },
+  {
+   "qid": "d002_f02_test",
+   "group": "d002_f02",
+   "cond": "lora_only",
+   "text": " Air Chief Marshal Zaheer Ahmad Babar.",
+   "em": 0.0,
+   "f1": 0.6666666666666666,
+   "prec": 0.5,
+   "recall": 1.0,
+   "contains": 1,
+   "logp": -10.566873550415039,
+   "ntok": 6
+  },
+  {
+   "qid": "d002_f03_train0",
+   "group": "d002_f03",
+   "cond": "lora_only",
+   "text": " Peshawar. The mass-casualty attack in September was in Peshawar",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -2.803593397140503,
+   "ntok": 2
+  },
+  {
+   "qid": "d002_f03_train1",
+   "group": "d002_f03",
+   "cond": "lora_only",
+   "text": " in September. The mass-casualty attack that renewed the 2026 Afghanistan–",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -2.807380437850952,
+   "ntok": 2
+  },
+  {
+   "qid": "d002_f03_test",
+   "group": "d002_f03",
+   "cond": "lora_only",
+   "text": " Peshawar. The Afghanistan–Pakistan war of 2026 was a conflict between",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -2.3404734134674072,
+   "ntok": 2
+  },
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "lora_only",
+   "text": " Turkey.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "logp": -2.9019200801849365,
+   "ntok": 1
+  }
+ ]
+}
