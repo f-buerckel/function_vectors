@@ -22,7 +22,7 @@ print("peft", peft.__version__, args, flush=True)
 tasks = [t for t in json.load(open(args.sets))["tasks"] if t["group"] == "A3"][:4]
 if args.reverse: tasks = tasks[::-1]
 model = AutoModelForCausalLM.from_pretrained("Qwen/Qwen3-4B", torch_dtype=torch.bfloat16, low_cpu_mem_usage=True).to("cuda")
-MODS = ["model.layers.10.self_attn.q_proj", "model.layers.20.mlp.down_proj"]
+MODS = ["model.layers.10.mlp.gate_proj", "model.layers.20.mlp.down_proj"]   # PRAG LoRAs: gate, up, down only
 cfg = json.load(open(os.path.join(args.store, tasks[0]["set"][0], "adapter_config.json")))
 s_file = cfg["lora_alpha"] / cfg["r"]
 print("adapter config:", {k: cfg.get(k) for k in ("r", "lora_alpha", "target_modules", "use_rslora", "use_dora")}, flush=True)
