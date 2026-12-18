@@ -7,7 +7,8 @@
   3. PRAG's LoRA and C with one item through the own LoRA hooks, against experiment 26's / 26c's answers (PEFT):
      (a) and (b) as in 1.
   4. PRAG's LoRA, 3 items summed through the hooks, against PEFT's own merge exactly as exp20_eval.py does it
-     (from_pretrained / load_adapter, add_weighted_adapter 'cat' weights 1, set_adapter, delete_adapter, unload; HF
+     (from_pretrained / load_adapter, add_weighted_adapter 'cat' weights 1, set_adapter, delete_adapter, unload, plus
+     removing the peft_config that unload leaves behind, without which later tasks merge only adapter '0'; HF
      generate via PRAG's utils.predict, 40 tokens) on 24 A3 tasks, batch size 1: >= 90% identical. Also the largest
      difference of the next-token logits at the end of the prompt, and how many PEFT answers equal the plain model's.
   5. Standard RAG (5 passages in the prompt) in batches against utils.predict, 24 A5 tasks, 40 tokens: >= 90%.
@@ -106,6 +107,12 @@ for name, store, ref in (("PRAG", f"{args.e26}/items/lora/ep10", f"{args.e26}/ev
                 with torch.no_grad(): lg_peft.append(model(input_ids=torch.tensor([ev.get_prompt(tok, t["question"], None, None)], device="cuda")).logits[0, -1].float())
             model.delete_adapter("merge")
             model = model.unload()
+            # exp20_eval.py / control.py stop here. unload() leaves model.peft_config ({'0','1','2'}) on the base model;
+            # for the next task PeftModel.from_pretrained reuses that dict and load_adapter skips '1', '2' (already in
+            # peft_config), so they are never injected and the 'cat' merge holds adapter '0' only (probe, 2026-12-18).
+            # Clearing the leftovers gives each task a clean model; if hooks and PEFT now agree, that was the cause.
+            for a in ("peft_config", "_hf_peft_config_loaded"):
+                if hasattr(model, a): delattr(model, a)
         base = answer(Mix(model, "none"), t3, [[] for _ in t3], 40, bs=1)
         res["4 logits max |hook - peft|"] = [round((a - b).abs().max().item(), 4) for a, b in zip(lg_hook, lg_peft)]
         res["4 logits max |hook - base|"] = [round((a - b).abs().max().item(), 4) for a, b in zip(lg_hook, lg_base)]
