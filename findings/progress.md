@@ -332,14 +332,28 @@ One short entry per experiment, newest last. Details are in each experiment's `R
   - Asked (249): G 0.711 (+0.161 over PRAG's LoRA), but a fresh LoRA with the same steps does better (G − C −0.076 [−0.141, −0.008]; general +0.038).
   - Every format trained on question–answer pairs (vectors, span-only, gated, prefix, LoRA) stores answers to the asked questions and little beyond; only the passage-text LoRA reaches untrained facts.
 
+## 28. Gated vectors against a LoRA with the same loss and protection, Qwen3-8B (2026-12-18, branch `document-interventions`, Galvani cluster)
+
+[`2026-12-18_qwen3-8b_gated_vs_lora`](2026-12-18_qwen3-8b_gated_vs_lora/README.md) · commit `1a4a8c1`
+
+- **Changed from 27:** Qwen3-8B; G (gated vectors, 294,948 numbers per passage) against a fresh LoRA without protection (C) and a fresh LoRA with exactly G's loss and protection (CG, 3,538,944 numbers, never run on 4B). 4B's pairs 1–10 for training, 8B teachers; general test set: the 418 of 600 PopQA rows the unchanged 8B gets right; answers to 40 tokens, scored at 20 (main) and 40. 5.45 GPU-hours.
+- **Results:**
+  - General (418): G 0.962, CG 0.952, C 0.902. G − CG +0.010 [−0.007, +0.026]; CG − C +0.050 [+0.019, +0.081]. G's 4B edge over the LoRAs came from the protection, not from the gated vectors.
+  - Asked (249): C 0.727, CG 0.691, G 0.606; G − CG −0.084 [−0.153, −0.008] (40 tokens −0.068 [−0.137, +0.004]). G's misses are wrong details ("3.5 stars" for "4.75"), mostly not cut-offs.
+  - Untrained (pooled 181): G 0.193, CG 0.177, C 0.166 (unchanged 0.066, another document's item 0.066–0.099); size does not help (4B G 0.177).
+  - Net: with the same training, gated vectors match the LoRA on general questions and reach 88% of its asked share with 12× fewer numbers. Gate: 0.50 on own pairs, 0.09 on protection questions.
+  - Passage in prompt 0.880 on asked is cut off at 20 tokens (33 of 34 misses end mid-sentence); G and CG answer at length (mean 33 tokens on general, C 10).
+
 ## Next
 
 Experiments 23–25: without the trailing blank the vectors (0.41–0.51) and PRAG's LoRA (0.52–0.56) are level on all three sizes, the vectors still answer only what their training pairs ask, and 20 generated pairs per passage instead of 3 raise the vectors to 0.60 on 4B. A trained compressor (PISCO, experiment 24) keeps 0.74 of the passage with no asked / not-asked gap.
 
 **Experiments 26b–27 (2026-12-15 to 12-17):** trained vectors are not a useful add-on to PRAG's LoRA (C′ beats them), and no format trained on question–answer pairs (vectors, span-only, gated, prefix) answers untrained facts; a learned gate removes the vectors' damage to general questions (0.953). Only the passage-text LoRA stores untrained facts (0.320), and protected vectors on it (TGQ) keep most of them while adding the asked gain. Stage A of the old experiment 27 plan (larger models) does not run.
 
-**Experiment 28 (brief approved 2026-12-18, code `1a4a8c1`, not yet submitted), Qwen3-8B:** G (gated vectors, exp 27) against a fresh LoRA without protection (C) and a fresh LoRA with exactly G's loss and protection (CG, the deciding control, never run on 4B). 4B's pairs 1–10 for training ("asked" defined by them), every teacher is the 8B itself (distillation with the passage, general questions without); general test set re-made: the 600 PopQA rows the unchanged 8B gets right. Learning rates inherited (G 1e-2, LoRA 3e-4), 220 steps per passage. Answers generated to 40 tokens, scored at 20 (main, comparable to 22–27) and 40 (check for answers cut off by a preamble). Reading: G − CG ≥ 0 on general and within about −0.10 on asked → G's profile holds and 32B (~19 GPU-h) is worth it; CG matching G on general → G's 4B edge was the protection, only the size (12×) remains. About 6.5 GPU-hours. Submit: `bash prag_comparison/exp28_submit.sh` (setup job, then G, C, CG).
+**Experiment 28 (2026-12-18, Qwen3-8B):** a LoRA trained with exactly G's loss and protection (CG) matches G on general questions (+0.010) and beats it on asked questions (−0.084 for G); untrained facts stay at 0.17–0.19 for every arm. Gated vectors are a 12× smaller store with the LoRA's general behaviour and about 88% of its asked share, not a better one. 32B not planned for now (the user's decision).
 
-**After 28 (no brief yet):** the control missing for TGQ (text LoRA trained further on pairs 1–10 with protection, against TGQ and a gated variant on the text LoRA); a test of G's gate on questions in another style than its protection questions; two more seeds of G and CG.
+**Experiment 29 (code `2203839` and later, not recorded here yet):** combining several passages' items at answer time with BM25 distractors.
+
+**After 28 (no brief yet):** a LoRA with about as many numbers as G (~300k), trained like CG, to test whether G's size advantage holds against a size-matched LoRA; two more seeds of G and CG; the control missing for TGQ (text LoRA trained further on pairs 1–10 with protection); a test of G's gate on questions in another style than its protection questions.
 
 Also open (see `ideas.md`, 2026-11-30 and 2026-12-10): a contrast loss over the whole answer on unrelated questions; a trained encoder for vectors (as PISCO for tokens); combining several passages without summing the vectors.

@@ -1,0 +1,241 @@
+Fri Dec 18 11:29:59 CET 2026 job 3245140 on galvani-cn228: setup
+3bd4530f0aa2b66a37d7298372be9b86  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_augment.py
+930a1ca25f377fe3692e010b1f799ea8  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_common.py
+64d2d837c6ee086ea5859fc1e8dd0667  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_coverage.py
+527a609795bfacc38740730e946b1641  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_eval.py
+9aa9be003403884601f8665e90864ade  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_launch.py
+0bb3b26012e72c2bcfbeba4dba8fb85f  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_prepare.py
+e406d36da006565a4df18b3b21dcecb5  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_test_cmp.py
+2367e511badbbaf25349190ef05590fe  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_test.py
+e7769b8ba35956ad07ec6f4d42cfc7f4  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_train.py
+e4e9ab549613c37989ad7a21d4a6d69d  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_augment.py
+38598b6e0d60b07a975b8cf38ae0d836  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_check4b.py
+c24d1bc8fcea15c99b531fa6c51902f3  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_prepare.py
+bb28309ab75626cf2b1e5e68421a9024  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_run.py
+1b80fa77d88acd328ee3a952a5837373  /home/eickhoff/esx981/function_vectors/prag_comparison/exp23_run.py
+b86b5e45fa384a30836f0501a753844c  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_best_loss.py
+3178f0ca13557de89e09c151610c27b7  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_eval.py
+cbf998e7396c37475d896413b690cea1  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_storage.py
+9425cfb070c0e8b5b935a3e6653de4b9  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_textlora.py
+c17ba6cc5751dcdc66cb0b6422c9cbe2  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_train.py
+10be60d664c99c8c2c3a600fe9473814  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_prepare.py
+6c2023fabecb762b483c7d6114978c7d  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_teacher.py
+0253a913d7bb0f417932a06c57ff8b02  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_train.py
+1d524828ddc38f24f921c28546a6aae8  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_prepare.py
+4b5c5fdb68823e5d3e73c7d6bd5ab4f7  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_teacher.py
+beb764a95729885975ecd83cbe038c68  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_train.py
+339469b11de62c1e6dc62b230a675806  /home/eickhoff/esx981/function_vectors/prag_comparison/exp27_common.py
+46c2f1bc1af54d6e4fb69110782ad7fa  /home/eickhoff/esx981/function_vectors/prag_comparison/exp27_teacher.py
+4bd40c18a4351ff03e1e557df577233e  /home/eickhoff/esx981/function_vectors/prag_comparison/exp28_common.py
+a91f605b6f1c76f43c77fc003742107f  /home/eickhoff/esx981/function_vectors/prag_comparison/exp28_eval.py
+507357632885e8763628c3e0e6831829  /home/eickhoff/esx981/function_vectors/prag_comparison/exp28_job.sbatch
+dd39cc7bf23a911cda84f1990243bcec  /home/eickhoff/esx981/function_vectors/prag_comparison/exp28_steps.sh
+7b7a0fc59950ac3985cd08d106f1558c  /home/eickhoff/esx981/function_vectors/prag_comparison/exp28_submit.sh
+bd7838381663beb6d37b00a90e4688d0  /home/eickhoff/esx981/function_vectors/prag_comparison/exp28_train.py
+NVIDIA A100-PCIE-40GB, 0 MiB, 40960 MiB
+exists: /home/eickhoff/esx981/PRAG/offline/qwen3-8b/rank=2_alpha=32/base_weight
+Namespace(train='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/train_q10.json', keys_from='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/smoke.json', out='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/smoke_teacher_q10.json', model='Qwen/Qwen3-8B', max_new=48)
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:00<00:00, 15.49it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:00<00:00, 17.17it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 20.94it/s]
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+1/7 passages 19s, e.g. ' that tensions in the 2026 Afghanistan–Pakistan war escalated in **2025**, as indicated by the surge in cross-border violence and militant attacks mentioned in Passage 1.'
+70 answers in 138 s; cut after a sentence 59, contain the pair's answer 62, tokens median 15 max 48
+Namespace(train='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/train_q10.json', keys_from=None, out='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/teacher_q10.json', model='Qwen/Qwen3-8B', max_new=48)
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 89.98it/s]
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+1/81 passages 20s, e.g. ': The conflict began in February 2026, starting with Pakistani airstrikes on alleged Pakistani Taliban (TTP) and Islamic State – Khorasan Province camps in eastern Afghanistan.'
+11/81 passages 205s, e.g. ' that the attackers in the 2026 Kwara State attacks were reportedly based in the forests around the Borgu region.'
+21/81 passages 375s, e.g. ' that the 1997 "People\'s" Constitution was repealed after the 2006 coup.'
+31/81 passages 566s, e.g. ': Sukhendu Sekhar Roy resigned from both the TMC and his Rajya Sabha seat on **8 June 2026**.'
+41/81 passages 762s, e.g. ' that the 2026–27 European Rugby Champions Cup will be the **32nd season** of the pan-European professional club rugby competition.'
+51/81 passages 947s, e.g. ' Catalina.'
+61/81 passages 1136s, e.g. ' July 27, 2026.'
+71/81 passages 1333s, e.g. ': On January 5, 2026, Nicolás Maduro and Cilia Flores appeared before U.S. District Judge Alvin Hellerstein.'
+81/81 passages 1512s, e.g. ' **La Catalina**.'
+810 answers in 1512 s; cut after a sentence 672, contain the pair's answer 624, tokens median 11 max 48
+Namespace(protect='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/protect.json', model='Qwen/Qwen3-8B', max_new=48, out='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/teacher_general.json')
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 85.19it/s]
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+1/300 3s 'In what city was C. N. Annadurai born?' -> ' not directly provided in the knowledge given, but based on general knowledge, C. N. Annadurai was born in **Madurai, Tamil Nadu, India**. He was a prominent Indian politician and the Chief Minister of Tamil Nadu from'
+51/300 95s 'What is the capital of Kent?' -> ' based on the knowledge that the capital of Kent, a county in England, is Canterbury. Integrating this with general knowledge, Canterbury is not only the capital but also a historic city known for Canterbury Cathedral, which is a significant religious and architectural'
+101/300 192s 'What is the religion of Tokugawa Shogunate?' -> ': The Tokugawa Shogunate, which ruled Japan from 1603 to 1868, was a **Shinto-Buddhist** state. While the shogunate itself was a military government, it'
+151/300 294s 'Who is the mother of Jesus in Islam?' -> ': In Islam, the mother of Jesus is referred to as **Maryam** (also known as **Mary** in the Bible). She is highly revered in Islamic tradition and is considered one of the most virtuous women in the Quran.'
+201/300 397s 'Who was the director of Taken?' -> ': The director of *Taken* (2008) was **Lyonel Waisman**. \n\n*Taken* is a French action thriller film that was directed by Waisman, who is known for his work in'
+251/300 501s 'Who was the producer of The Rock?' -> ' not straightforward because "The Rock" can refer to multiple things, and the term "producer" can also have different meanings depending on the context. Here are a few possibilities based on the term "The Rock":\n\n1. **The Rock ('
+300 answers in 603 s; empty 0, tokens median 48 max 48, at the 48-token cap 255
+Namespace(data='wiki2026', arm='none', store=None, prag_tree=None, conds=None, limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/eval/none_wiki2026.json')
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:02<00:08,  2.23s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:04<00:06,  2.24s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:06<00:04,  2.23s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:08<00:02,  2.05s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.56s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.83s/it]
+model Qwen/Qwen3-8B, 36 layers, hidden 4096, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 2s
+25 25s
+50 48s
+75 70s
+100 92s
+125 115s
+150 137s
+175 160s
+200 183s
+225 206s
+250 228s
+275 251s
+== /mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/eval/none_wiki2026.json (299 questions, 271 s)
+   none         n 299  f1 0.0386  em 0.0134  contains 0.0201  logp -18.4909
+GPU peak per device (GB): [15.3]
+experiment 23: {'prompts': 299, 'blank removed': 299}
+Namespace(data='heldout', arm='none', store=None, prag_tree=None, conds=None, limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/eval/none_heldout.json')
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:02<00:08,  2.20s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:04<00:06,  2.21s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:06<00:04,  2.20s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:08<00:02,  2.03s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.54s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.81s/it]
+model Qwen/Qwen3-8B, 36 layers, hidden 4096, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 2s
+25 25s
+50 48s
+75 70s
+== /mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/eval/none_heldout.json (78 questions, 72 s)
+   none         n 78  f1 0.0602  em 0.0385  contains 0.0513  logp -23.4757
+GPU peak per device (GB): [15.3]
+experiment 23: {'prompts': 78, 'blank removed': 78}
+Namespace(data='unasked', arm='none', store=None, prag_tree=None, conds=None, limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/eval/none_unasked.json')
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:02<00:08,  2.18s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:04<00:06,  2.19s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:06<00:04,  2.19s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:08<00:02,  2.02s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.53s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.80s/it]
+model Qwen/Qwen3-8B, 36 layers, hidden 4096, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 2s
+25 25s
+50 48s
+== /mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/eval/none_unasked.json (53 questions, 49 s)
+   none         n 53  f1 0.0749  em 0.0377  contains 0.0755  logp -19.7048
+GPU peak per device (GB): [15.3]
+experiment 23: {'prompts': 53, 'blank removed': 53}
+Namespace(data='general', arm='none', store=None, prag_tree=None, conds=None, limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/eval/none_general.json')
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:02<00:08,  2.19s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:04<00:06,  2.20s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:06<00:04,  2.20s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:08<00:02,  2.02s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.53s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.80s/it]
+model Qwen/Qwen3-8B, 36 layers, hidden 4096, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 2s
+25 24s
+50 45s
+75 66s
+100 87s
+125 108s
+150 129s
+175 151s
+200 171s
+225 193s
+250 214s
+275 236s
+300 258s
+325 277s
+350 299s
+375 320s
+400 342s
+425 363s
+450 383s
+475 406s
+500 427s
+525 448s
+550 470s
+575 492s
+== /mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/eval/none_general.json (600 questions, 514 s)
+   none         n 600  f1 0.4679  em 0.2783  contains 0.6967  logp -8.9047
+GPU peak per device (GB): [15.3]
+experiment 23: {'prompts': 600, 'blank removed': 600}
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:02<00:08,  2.19s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:04<00:06,  2.20s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:06<00:04,  2.19s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:08<00:02,  2.03s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.54s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.81s/it]
+model Qwen/Qwen3-8B, 36 layers, hidden 4096, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 2s
+25 24s
+50 45s
+75 67s
+100 88s
+125 110s
+150 131s
+175 153s
+200 174s
+225 196s
+250 217s
+275 239s
+== /mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/eval/ceiling_wiki2026.json (299 questions, 259 s) {'ceiling': {'n': 299, 'f1': 0.7082, 'em': 0.5953, 'contains': 0.8863}}
+experiment 23: {'prompts': 299, 'blank removed': 299}
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:02<00:08,  2.18s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:04<00:06,  2.21s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:06<00:04,  2.20s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:08<00:02,  2.03s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.54s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.81s/it]
+model Qwen/Qwen3-8B, 36 layers, hidden 4096, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 2s
+25 23s
+50 45s
+75 66s
+== /mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/eval/ceiling_heldout.json (78 questions, 68 s) {'ceiling': {'n': 78, 'f1': 0.4977, 'em': 0.3846, 'contains': 0.6795}}
+experiment 23: {'prompts': 78, 'blank removed': 78}
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:02<00:08,  2.21s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:04<00:06,  2.20s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:06<00:04,  2.20s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:08<00:02,  2.04s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.55s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.82s/it]
+model Qwen/Qwen3-8B, 36 layers, hidden 4096, torch.bfloat16, on ['cuda:0']; prompt ends with '|im_start|>assistant\n<think>\n\n</think>\n\n'
+prompt end as PRAG builds it: ['\n\n', 'The', ' answer', ' is', ' ']
+prompt end used here:         ['\n\n', 'The', ' answer', ' is']
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 2s
+25 23s
+50 45s
+== /mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/eval/ceiling_unasked.json (53 questions, 47 s) {'ceiling': {'n': 53, 'f1': 0.5732, 'em': 0.4151, 'contains': 0.8679}}
+experiment 23: {'prompts': 53, 'blank removed': 53}
+general_known: 418 of 600 questions answered by the unchanged model
+Fri Dec 18 12:36:23 CET 2026 rc=0 after 3984 s

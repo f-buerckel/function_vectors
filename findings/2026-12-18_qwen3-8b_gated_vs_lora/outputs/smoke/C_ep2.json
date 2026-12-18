@@ -1,0 +1,174 @@
+{
+ "args": {
+  "data": "smoke",
+  "store": "/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/smoke/items/C/ep2",
+  "conds": [
+   "oracle",
+   "ctrl_oracle"
+  ],
+  "check": true,
+  "limit": -1,
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/smoke/eval/C_ep2.json"
+ },
+ "model": "Qwen/Qwen3-8B",
+ "kind": "L",
+ "seconds": 21.339802980422974,
+ "prompts": {
+  "prompts": 16,
+  "blank removed": 16
+ },
+ "check_identical": [
+  8,
+  8
+ ],
+ "summary": {
+  "oracle": {
+   "n": 4,
+   "f1": 0.0,
+   "em": 0.0,
+   "contains": 0.0,
+   "contains40": 0.0,
+   "logp": -3.8345,
+   "at_40_tokens": 1
+  },
+  "ctrl_oracle": {
+   "n": 4,
+   "f1": 0.0,
+   "em": 0.0,
+   "contains": 0.0,
+   "contains40": 0.0,
+   "logp": -13.4665,
+   "at_40_tokens": 2
+  }
+ },
+ "rows": [
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "oracle",
+   "text": " China.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " China.",
+   "contains40": 0,
+   "ntok_answer": 2,
+   "logp": -1.4025412797927856,
+   "ntok": 1
+  },
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "ctrl_oracle",
+   "text": " China.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " China.",
+   "contains40": 0,
+   "ntok_answer": 2,
+   "logp": -4.67631721496582,
+   "ntok": 1
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "oracle",
+   "text": " **Rathindra Bose**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " **Rathindra Bose**.",
+   "contains40": 0,
+   "ntok_answer": 8,
+   "logp": -5.326377868652344,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "ctrl_oracle",
+   "text": ": **Suvendu Adhikari**.\n\nOn 11 May 20",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": ": **Suvendu Adhikari**.\n\nOn 11 May 2026, the **All India Trinamool Congress (AITC)** leadership, under the",
+   "contains40": 0,
+   "ntok_answer": 40,
+   "logp": -32.943809509277344,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "oracle",
+   "text": " **Rathindra Bose**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " **Rathindra Bose**.",
+   "contains40": 0,
+   "ntok_answer": 8,
+   "logp": -4.43958044052124,
+   "ntok": 3
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "ctrl_oracle",
+   "text": " **Suvendu Adhikari**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " **Suvendu Adhikari**.",
+   "contains40": 0,
+   "ntok_answer": 11,
+   "logp": -11.409602165222168,
+   "ntok": 3
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "oracle",
+   "text": " **4 players**.\n\n**Explanation:**\n\nIn a double round-robin tournament, each player plays",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " **4 players**.\n\n**Explanation:**\n\nIn a double round-robin tournament, each player plays against every other player **twice** (once at home and once away, or in two different",
+   "contains40": 0,
+   "ntok_answer": 40,
+   "logp": -4.169634819030762,
+   "ntok": 2
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "ctrl_oracle",
+   "text": " that a double round-robin tournament in the 2026–2027 F",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " that a double round-robin tournament in the 2026–2027 FIDE Women's Circuit must have at least **three players with a TAR of at least 24",
+   "contains40": 0,
+   "ntok_answer": 40,
+   "logp": -4.836398601531982,
+   "ntok": 2
+  }
+ ]
+}

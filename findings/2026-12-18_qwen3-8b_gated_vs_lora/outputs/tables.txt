@@ -1,0 +1,80 @@
+== questions per group: {'asked': 249, 'not asked': 50, 'held-out': 78, 'never-asked': 53, 'pooled': 181, 'general': 418} (general: 418 of 600 PopQA rows the unchanged model gets right)
+
+== share right, contains in 20 tokens (main)
+arm                           asked    not asked     held-out  never-asked       pooled      general
+unchanged model               0.008        0.080        0.051        0.075        0.066        1.000
+passage in prompt             0.880        0.920        0.679        0.868        0.801            —
+G gated vectors               0.606        0.260        0.115        0.245        0.193        0.962
+C LoRA                        0.727        0.180        0.128        0.208        0.166        0.902
+CG LoRA + protection          0.691        0.220        0.103        0.245        0.177        0.952
+G other doc                   0.008        0.180        0.064        0.075        0.099            —
+C other doc                   0.000        0.080        0.051        0.075        0.066            —
+CG other doc                  0.008        0.100        0.077        0.132        0.099            —
+
+== share right, contains in 40 tokens (passage in prompt and unchanged model: 20 only)
+arm                           asked    not asked     held-out  never-asked       pooled      general
+unchanged model               0.008        0.080        0.051        0.075        0.066        1.000
+passage in prompt             0.880        0.920        0.679        0.868        0.801            —
+G gated vectors               0.711        0.260        0.128        0.283        0.210        0.983
+C LoRA                        0.799        0.240        0.192        0.283        0.232        0.911
+CG LoRA + protection          0.779        0.240        0.179        0.321        0.238        0.981
+G other doc                   0.012        0.180        0.090        0.132        0.127            —
+C other doc                   0.004        0.080        0.077        0.075        0.077            —
+CG other doc                  0.008        0.100        0.103        0.170        0.122            —
+
+== paired differences (20 tokens), 95% bootstrap over facts
+  G - CG LoRA + protection    asked: -0.084 [-0.153, -0.008]  pooled: +0.017 [-0.041, +0.074]  general: +0.010 [-0.007, +0.026]
+  G - C LoRA                  asked: -0.120 [-0.193, -0.052]  pooled: +0.028 [-0.036, +0.093]  general: +0.060 [+0.029, +0.091]
+  CG - C LoRA                  asked: -0.036 [-0.096, +0.020]  pooled: +0.011 [-0.034, +0.060]  general: +0.050 [+0.019, +0.081]
+  G - G other doc             asked: +0.598 [+0.514, +0.683]  pooled: +0.094 [+0.039, +0.154]
+  CG - CG other doc            asked: +0.683 [+0.594, +0.771]  pooled: +0.077 [+0.022, +0.134]
+
+== paired differences (40 tokens), 95% bootstrap over facts
+  G - CG LoRA + protection    asked: -0.068 [-0.137, +0.004]  pooled: -0.028 [-0.090, +0.032]  general: +0.002 [-0.010, +0.014]
+  G - C LoRA                  asked: -0.088 [-0.169, -0.012]  pooled: -0.022 [-0.086, +0.044]  general: +0.072 [+0.045, +0.098]
+  CG - C LoRA                  asked: -0.020 [-0.076, +0.032]  pooled: +0.006 [-0.041, +0.054]  general: +0.069 [+0.043, +0.098]
+  G - G other doc             asked: +0.699 [+0.618, +0.775]  pooled: +0.083 [+0.024, +0.144]
+  CG - CG other doc            asked: +0.771 [+0.691, +0.843]  pooled: +0.116 [+0.052, +0.184]
+
+== answers that reach 40 tokens and mean answer length (tokens) on general questions
+  G gated vectors        at 40 tokens 266 of 418, mean length 33.4
+  C LoRA                 at 40 tokens  15 of 418, mean length 9.6
+  CG LoRA + protection   at 40 tokens 292 of 418, mean length 33.9
+  passage in prompt, wiki2026: 34 wrong, 33 of them end without a full stop in 20 tokens
+
+== wrong answers (20 tokens) by kind (heuristic, first sentence): refusal, near miss (shares a word with the gold answer), another trained answer of the passage, another term of the passage, other
+  asked
+    unchanged model        wrong 247: refusal 94, near miss 25, trained answer 2, passage term 17, other 109
+    G gated vectors        wrong  98: refusal 3, near miss 29, trained answer 15, passage term 16, other 35
+    C LoRA                 wrong  68: refusal 4, near miss 16, trained answer 23, passage term 4, other 21
+    CG LoRA + protection   wrong  77: refusal 3, near miss 17, trained answer 23, passage term 6, other 28
+  pooled
+    unchanged model        wrong 169: refusal 62, near miss 11, trained answer 0, passage term 13, other 83
+    G gated vectors        wrong 146: refusal 4, near miss 19, trained answer 38, passage term 14, other 71
+    C LoRA                 wrong 151: refusal 7, near miss 16, trained answer 54, passage term 17, other 57
+    CG LoRA + protection   wrong 149: refusal 6, near miss 19, trained answer 57, passage term 19, other 48
+  general
+    unchanged model        wrong   0: refusal 0, near miss 0, trained answer 0, passage term 0, other 0
+    G gated vectors        wrong  16: refusal 1, near miss 8, trained answer 0, passage term 0, other 7
+    C LoRA                 wrong  41: refusal 8, near miss 14, trained answer 2, passage term 1, other 16
+    CG LoRA + protection   wrong  20: refusal 1, near miss 9, trained answer 0, passage term 0, other 10
+  asked, G wrong and CG right: 40 (G right at 40 tokens: 8); CG wrong and G right: 19
+
+== training
+  G: 81 passages, 2997 s, GPU peak 21.4 GB, numbers per passage 294,948, mean last-epoch example loss 0.025
+     gate: own pairs mean 0.50 (per passage 0.33-0.70), protection questions mean 0.09 (median 0.08, max 0.44)
+  C: 81 passages, 3160 s, GPU peak 17.8 GB, numbers per passage 3,538,944, mean last-epoch example loss 0.011
+  CG: 81 passages, 3278 s, GPU peak 22.1 GB, numbers per passage 3,538,944, mean last-epoch example loss 0.015
+  LoRA / G numbers per passage: 12.0x
+  distillation teacher (8B with the passage): 624 of 810 answers contain the pair's answer
+  general teacher (8B without passage): 300 answers, 255 at the 48-token cap, 24 start with 'not'
+  smoke G: answering check against utils.predict [8, 8]
+  smoke C: answering check against utils.predict [8, 8]
+  smoke CG: answering check against utils.predict [8, 8]
+
+== jobs (from the logs)
+  e28_CG_3245143.out: rc=0 5688 s
+  e28_C_3245142.out: rc=0 4923 s
+  e28_G_3245141.out: rc=0 5034 s
+  e28_setup_3245140.out: rc=0 3984 s
+  total 19629 s = 5.45 GPU-hours
