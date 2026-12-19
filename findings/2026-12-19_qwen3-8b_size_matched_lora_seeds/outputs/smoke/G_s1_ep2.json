@@ -1,0 +1,174 @@
+{
+ "args": {
+  "data": "smoke",
+  "store": "/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/smoke/items/G_s1/ep2",
+  "conds": [
+   "oracle",
+   "ctrl_oracle"
+  ],
+  "check": true,
+  "limit": -1,
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/smoke/eval/G_s1_ep2.json"
+ },
+ "model": "Qwen/Qwen3-8B",
+ "kind": "G",
+ "seconds": 19.816940307617188,
+ "prompts": {
+  "prompts": 16,
+  "blank removed": 16
+ },
+ "check_identical": [
+  8,
+  8
+ ],
+ "summary": {
+  "oracle": {
+   "n": 4,
+   "f1": 0.0,
+   "em": 0.0,
+   "contains": 0.0,
+   "contains40": 0.0,
+   "logp": -8.6879,
+   "at_40_tokens": 1
+  },
+  "ctrl_oracle": {
+   "n": 4,
+   "f1": 0.0,
+   "em": 0.0,
+   "contains": 0.0,
+   "contains40": 0.0,
+   "logp": -13.8972,
+   "at_40_tokens": 2
+  }
+ },
+ "rows": [
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "oracle",
+   "text": " **China**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " **China**.",
+   "contains40": 0,
+   "ntok_answer": 4,
+   "logp": -3.7993669509887695,
+   "ntok": 1
+  },
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "ctrl_oracle",
+   "text": " that **China** mediated the ceasefire of October 2025 in the background to the ",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " that **China** mediated the ceasefire of October 2025 in the background to the 2026 Afghanistan–Pakistan war.",
+   "contains40": 0,
+   "ntok_answer": 29,
+   "logp": -7.896000862121582,
+   "ntok": 1
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "oracle",
+   "text": " **Rajdeep Banerjee**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " **Rajdeep Banerjee**.",
+   "contains40": 0,
+   "ntok_answer": 9,
+   "logp": -14.527657508850098,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "ctrl_oracle",
+   "text": ": **Suvendu Adhikari**.\n\nOn 11 May 20",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": ": **Suvendu Adhikari**.\n\nOn 11 May 2026, the AITC (All India Trinamool Congress) leadership, following the",
+   "contains40": 0,
+   "ntok_answer": 40,
+   "logp": -28.094655990600586,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "oracle",
+   "text": " **Rajeshwar Dayal**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " **Rajeshwar Dayal**.",
+   "contains40": 0,
+   "ntok_answer": 9,
+   "logp": -12.442112922668457,
+   "ntok": 3
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "ctrl_oracle",
+   "text": " **Suvendu Adhikari**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " **Suvendu Adhikari**.",
+   "contains40": 0,
+   "ntok_answer": 11,
+   "logp": -15.461466789245605,
+   "ntok": 3
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "oracle",
+   "text": " **8 players**.\n\nTo determine the number of players required in a double round-robin tournament where",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " **8 players**.\n\nTo determine the number of players required in a double round-robin tournament where each player plays every other player **twice**, we need to understand the structure of such a tournament",
+   "contains40": 0,
+   "ntok_answer": 40,
+   "logp": -3.9824352264404297,
+   "ntok": 2
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "ctrl_oracle",
+   "text": " **16 players**.\n\nIn the 2026–2027 FIDE",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " **16 players**.\n\nIn the 2026–2027 FIDE Women's Circuit, a double round-robin tournament must have **16 players** with a TAR",
+   "contains40": 0,
+   "ntok_answer": 40,
+   "logp": -4.136783123016357,
+   "ntok": 2
+  }
+ ]
+}

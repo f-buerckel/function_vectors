@@ -344,6 +344,18 @@ One short entry per experiment, newest last. Details are in each experiment's `R
   - Net: with the same training, gated vectors match the LoRA on general questions and reach 88% of its asked share with 12× fewer numbers. Gate: 0.50 on own pairs, 0.09 on protection questions.
   - Passage in prompt 0.880 on asked is cut off at 20 tokens (33 of 34 misses end mid-sentence); G and CG answer at length (mean 33 tokens on general, C 10).
 
+## 30. LoRAs as small as the gated vectors, and three seeds of every arm, Qwen3-8B (2026-12-18/19, branch `document-interventions`, Galvani cluster)
+
+[`2026-12-19_qwen3-8b_size_matched_lora_seeds`](2026-12-19_qwen3-8b_size_matched_lora_seeds/README.md) · commit `a587372`
+
+- **Changed from 28:** two LoRAs with as many numbers as G (294,912 per passage), trained exactly like CG: L1 rank 1 on `o_proj` in all 36 layers, L2 PRAG's MLP modules at rank 2 in layers 9, 18, 27 (lr 3e-4 for both, chosen on the smoke passages; larger rates diverge). Seeds 0–2 of every arm (G, CG seed 0 = experiment 28; a seed shuffles example and protection order and sets a LoRA's starting weights). Comparisons on the mean over seeds. 13.7 GPU-hours; the 8 LoRA jobs of the first submission failed on a faulty node (`galvani-cn228`) and were resubmitted.
+- **Results:**
+  - Seed means (asked / untrained / general): G 0.620 / 0.193 / 0.958, L1 0.648 / 0.236 / 0.972, L2 0.645 / 0.201 / 0.970, CG 0.711 / 0.193 / 0.954.
+  - At equal size the LoRAs match or slightly beat G: L1 − G +0.028 [−0.013, +0.070] asked, +0.042 [+0.007, +0.081] untrained, +0.014 [0.000, +0.030] general; L2 − G similar. G's size advantage was a property of size, not of steering vectors.
+  - Size costs a little on asked questions only: L1 − CG −0.063 [−0.104, −0.021], L2 − CG −0.066; general +0.016 to +0.018.
+  - G − CG over seeds −0.091 [−0.145, −0.037] (each seed −0.084 to −0.096): real.
+  - Run-to-run spread: asked shares move by at most 0.06 between seeds, general by at most 0.012; a seed changes which questions succeed more than how many.
+
 ## Next
 
 Experiments 23–25: without the trailing blank the vectors (0.41–0.51) and PRAG's LoRA (0.52–0.56) are level on all three sizes, the vectors still answer only what their training pairs ask, and 20 generated pairs per passage instead of 3 raise the vectors to 0.60 on 4B. A trained compressor (PISCO, experiment 24) keeps 0.74 of the passage with no asked / not-asked gap.
@@ -354,8 +366,8 @@ Experiments 23–25: without the trailing blank the vectors (0.41–0.51) and PR
 
 **Experiment 29 (code `2203839` and later, not recorded here yet):** combining several passages' items at answer time with BM25 distractors.
 
-**Experiment 30 (brief approved 2026-12-18, code `a587372`, not yet submitted), Qwen3-8B:** (a) LoRAs with as many numbers as G (294,912 per passage), trained exactly like CG (experiment 27/28's loss with protection): L1 rank 1 (alpha 16) on `o_proj` in all 36 layers, L2 PRAG's MLP modules at rank 2 in layers 9, 18, 27 only; their learning rate chosen from 3e-4 / 1e-3 / 3e-3 on the 7 smoke passages by mean last-epoch training loss; seeds 0–2 each. (b) Seeds 1–2 of G and CG; experiment 28's runs are seed 0 (exp 28's training is fully deterministic: fixed example order, fixed protection order, fixed starting weights). A seed ≥ 1 shuffles the 11 examples every epoch and the protection questions once per passage, and gives the LoRAs new starting weights (torch seed s). Data, teachers and test sets are experiment 28's. Reading: L1/L2 near CG on asked questions → G's size advantage is gone; L1/L2 well below G → at equal size gated vectors are the better format; the seeds show whether G − CG (−0.084) exceeds run-to-run spread. About 16 GPU-hours (10 arm jobs of ~1.5 h, init, 2 lr jobs). Submit: `bash prag_comparison/exp30_submit.sh`.
+**Experiment 30 (2026-12-18/19, Qwen3-8B):** LoRAs as small as G (L1 rank 1 on `o_proj`, L2 MLP in 3 layers) match or slightly beat G on every group, and stay 0.06–0.07 below the 12× larger CG on asked questions only; G − CG −0.091 holds over 3 seeds, run-to-run spread ≤ 0.06. Gated vectors are a working compact store of the asked facts with no advantage over a LoRA of the same size; no question–answer-trained format stores untrained facts (0.19–0.24, the 4B text LoRA 0.320).
 
-**Also after 28 (no brief yet):** the control missing for TGQ (text LoRA trained further on pairs 1–10 with protection); a test of G's gate on questions in another style than its protection questions.
+**Open (no brief yet):** the control missing for TGQ (text LoRA trained further on pairs 1–10 with protection); a test of G's gate on questions in another style than its protection questions.
 
 Also open (see `ideas.md`, 2026-11-30 and 2026-12-10): a contrast loss over the whole answer on unrelated questions; a trained encoder for vectors (as PISCO for tokens); combining several passages without summing the vectors.

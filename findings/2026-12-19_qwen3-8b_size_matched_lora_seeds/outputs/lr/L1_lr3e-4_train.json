@@ -1,0 +1,126 @@
+{
+ "args": {
+  "kind": "L",
+  "k": 4,
+  "lora_init": "/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/inits/L1_s0",
+  "train": "/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/train_q10.json",
+  "teacher": "/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/smoke_teacher_q10.json",
+  "protect": "/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/protect.json",
+  "protect_teacher": "/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/teacher_general.json",
+  "lam_g": 1.0,
+  "n_g": 2,
+  "lr": 0.0003,
+  "snaps": [
+   20
+  ],
+  "seed": 0,
+  "keys_from": "/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/smoke.json",
+  "model": "Qwen/Qwen3-8B",
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/lr/L1_lr3e-4"
+ },
+ "seed": 0,
+ "passages": 7,
+ "seconds": 238.81554460525513,
+ "per_passage": {
+  "d002_p03": {
+   "steps": 220,
+   "first_step_parts": [
+    1.5276912450790405,
+    0.000938098004553467,
+    0.0013780633453279734
+   ],
+   "last_step_parts": [
+    0.11470016837120056,
+    0.0023594521917402744,
+    0.002487592399120331
+   ],
+   "last_epoch_example_loss": 0.018319504674185406
+  },
+  "d016_p04": {
+   "steps": 220,
+   "first_step_parts": [
+    1.2914000749588013,
+    0.0016292848158627748,
+    0.0016561704687774181
+   ],
+   "last_step_parts": [
+    0.06278679519891739,
+    0.0015809715259820223,
+    0.002094188705086708
+   ],
+   "last_epoch_example_loss": 0.013303756713867188
+  },
+  "d026_p03": {
+   "steps": 220,
+   "first_step_parts": [
+    3.0898258686065674,
+    0.0008403807878494263,
+    0.0019168819999322295
+   ],
+   "last_step_parts": [
+    0.025077534839510918,
+    0.0013278583064675331,
+    0.0028685065917670727
+   ],
+   "last_epoch_example_loss": 0.021072806409475477
+  },
+  "d026_p07": {
+   "steps": 220,
+   "first_step_parts": [
+    3.677210807800293,
+    0.0016292848158627748,
+    0.0016561704687774181
+   ],
+   "last_step_parts": [
+    0.08624692261219025,
+    0.0011852086754515767,
+    0.001822834718041122
+   ],
+   "last_epoch_example_loss": 0.010747615089216693
+  },
+  "d031_p00": {
+   "steps": 220,
+   "first_step_parts": [
+    1.213969349861145,
+    0.0007307936903089285,
+    0.001435815473087132
+   ],
+   "last_step_parts": [
+    0.05608813837170601,
+    0.0011804988607764244,
+    0.0012000930728390813
+   ],
+   "last_epoch_example_loss": 0.010384374933147972
+  },
+  "d031_p02": {
+   "steps": 220,
+   "first_step_parts": [
+    0.7408488988876343,
+    0.0014568916521966457,
+    0.0011799070052802563
+   ],
+   "last_step_parts": [
+    0.3475450575351715,
+    0.002785184420645237,
+    0.00268301903270185
+   ],
+   "last_epoch_example_loss": 0.03802451935850761
+  },
+  "d032_p02": {
+   "steps": 220,
+   "first_step_parts": [
+    1.4548360109329224,
+    0.0007149726152420044,
+    0.001504517742432654
+   ],
+   "last_step_parts": [
+    0.09062822163105011,
+    0.003677417291328311,
+    0.0017816545441746712
+   ],
+   "last_epoch_example_loss": 0.01263706888791851
+  }
+ },
+ "numbers_per_passage": 294912,
+ "gpu_peak_gb": 20.746346473693848
+}

@@ -1,0 +1,92 @@
+Fri Dec 18 18:59:28 CET 2026 job 3246376 on galvani-cn228: arm L2 2
+3bd4530f0aa2b66a37d7298372be9b86  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_augment.py
+930a1ca25f377fe3692e010b1f799ea8  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_common.py
+64d2d837c6ee086ea5859fc1e8dd0667  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_coverage.py
+527a609795bfacc38740730e946b1641  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_eval.py
+9aa9be003403884601f8665e90864ade  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_launch.py
+0bb3b26012e72c2bcfbeba4dba8fb85f  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_prepare.py
+e406d36da006565a4df18b3b21dcecb5  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_test_cmp.py
+2367e511badbbaf25349190ef05590fe  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_test.py
+e7769b8ba35956ad07ec6f4d42cfc7f4  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_train.py
+e4e9ab549613c37989ad7a21d4a6d69d  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_augment.py
+38598b6e0d60b07a975b8cf38ae0d836  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_check4b.py
+c24d1bc8fcea15c99b531fa6c51902f3  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_prepare.py
+bb28309ab75626cf2b1e5e68421a9024  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_run.py
+1b80fa77d88acd328ee3a952a5837373  /home/eickhoff/esx981/function_vectors/prag_comparison/exp23_run.py
+b86b5e45fa384a30836f0501a753844c  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_best_loss.py
+3178f0ca13557de89e09c151610c27b7  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_eval.py
+cbf998e7396c37475d896413b690cea1  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_storage.py
+9425cfb070c0e8b5b935a3e6653de4b9  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_textlora.py
+c17ba6cc5751dcdc66cb0b6422c9cbe2  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_train.py
+10be60d664c99c8c2c3a600fe9473814  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_prepare.py
+6c2023fabecb762b483c7d6114978c7d  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_teacher.py
+0253a913d7bb0f417932a06c57ff8b02  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_train.py
+1d524828ddc38f24f921c28546a6aae8  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_prepare.py
+4b5c5fdb68823e5d3e73c7d6bd5ab4f7  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_teacher.py
+beb764a95729885975ecd83cbe038c68  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_train.py
+339469b11de62c1e6dc62b230a675806  /home/eickhoff/esx981/function_vectors/prag_comparison/exp27_common.py
+46c2f1bc1af54d6e4fb69110782ad7fa  /home/eickhoff/esx981/function_vectors/prag_comparison/exp27_teacher.py
+4bd40c18a4351ff03e1e557df577233e  /home/eickhoff/esx981/function_vectors/prag_comparison/exp28_common.py
+a91f605b6f1c76f43c77fc003742107f  /home/eickhoff/esx981/function_vectors/prag_comparison/exp28_eval.py
+507357632885e8763628c3e0e6831829  /home/eickhoff/esx981/function_vectors/prag_comparison/exp28_job.sbatch
+dd39cc7bf23a911cda84f1990243bcec  /home/eickhoff/esx981/function_vectors/prag_comparison/exp28_steps.sh
+7b7a0fc59950ac3985cd08d106f1558c  /home/eickhoff/esx981/function_vectors/prag_comparison/exp28_submit.sh
+bd7838381663beb6d37b00a90e4688d0  /home/eickhoff/esx981/function_vectors/prag_comparison/exp28_train.py
+df4fe1b87093ebaede6a394977746744  /home/eickhoff/esx981/function_vectors/prag_comparison/exp30_init.py
+4501b615ac88d01e6ae9a20edff0001f  /home/eickhoff/esx981/function_vectors/prag_comparison/exp30_job.sbatch
+0a89d59c16d08bb7e60c5876bbd187e5  /home/eickhoff/esx981/function_vectors/prag_comparison/exp30_steps.sh
+6c43adf8c2bf07accccb21d8466e725a  /home/eickhoff/esx981/function_vectors/prag_comparison/exp30_submit.sh
+c3afed6da811117abc03a86361e1613f  /home/eickhoff/esx981/function_vectors/prag_comparison/exp30_train.py
+NVIDIA A100-PCIE-40GB, 0 MiB, 40960 MiB
+Namespace(kind='L', k=4, lora_init='/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/inits/L2_s2', train='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/train_q10.json', teacher='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/smoke_teacher_q10.json', protect='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/protect.json', protect_teacher='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/teacher_general.json', lam_g=1.0, n_g=2, lr=0.0003, snaps=[1, 2], seed=2, keys_from='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/smoke.json', model='Qwen/Qwen3-8B', out='/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/smoke/items/L2_s2')
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 87.26it/s]
+model Qwen/Qwen3-8B: 36 layers, hidden 4096, MLP 12288, KV heads 8
+7 passages, 11 examples each; kd teacher 4 s
+120 protection questions; their teacher 10 s
+item: L, 294912 numbers per passage
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in Qwen/Qwen3-8B - will assume that the vocabulary was not modified.
+  warnings.warn(
+1/7 d002_p03: 22 steps, parts (example, protection...) first [1.064, 0.001, 0.002] last [0.9663, 0.0486, 0.0341], last-epoch example loss 0.7838 (3 s)
+2/7 d016_p04: 22 steps, parts (example, protection...) first [1.849, 0.001, 0.001] last [0.6507, 0.0168, 0.0288], last-epoch example loss 1.3238 (6 s)
+3/7 d026_p03: 22 steps, parts (example, protection...) first [4.656, 0.001, 0.001] last [1.4405, 0.0666, 0.0722], last-epoch example loss 1.4275 (8 s)
+4/7 d026_p07: 22 steps, parts (example, protection...) first [3.672, 0.002, 0.001] last [0.644, 0.0643, 0.1037], last-epoch example loss 1.2798 (11 s)
+5/7 d031_p00: 22 steps, parts (example, protection...) first [1.214, 0.001, 0.002] last [0.4156, 0.0524, 0.0332], last-epoch example loss 0.6613 (14 s)
+6/7 d031_p02: 22 steps, parts (example, protection...) first [2.528, 0.001, 0.002] last [0.2918, 0.0442, 0.0338], last-epoch example loss 0.7381 (17 s)
+7/7 d032_p02: 22 steps, parts (example, protection...) first [1.416, 0.002, 0.001] last [0.6114, 0.0283, 0.0378], last-epoch example loss 0.7627 (19 s)
+done in 19 s, GPU peak 19.3 GB
+Namespace(data='smoke', store='/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/smoke/items/L2_s2/ep2', conds=['oracle', 'ctrl_oracle'], check=True, limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/smoke/eval/L2_s2_ep2.json') Qwen/Qwen3-8B
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 90.79it/s]
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 5s
+check against utils.predict: 8/8 identical
+== /mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/smoke/eval/L2_s2_ep2.json (4 questions, 19 s)
+   oracle       n 4  f1 0.0  em 0.0  contains 0.0  contains40 0.0  logp -6.7708  at_40_tokens 1
+   ctrl_oracle  n 4  f1 0.0  em 0.0  contains 0.0  contains40 0.0  logp -13.0992  at_40_tokens 3
+Namespace(kind='L', k=4, lora_init='/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/inits/L2_s2', train='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/train_q10.json', teacher='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/teacher_q10.json', protect='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/protect.json', protect_teacher='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/teacher_general.json', lam_g=1.0, n_g=2, lr=0.0003, snaps=[20], seed=2, keys_from=None, model='Qwen/Qwen3-8B', out='/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/items/L2_s2')
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 88.87it/s]
+model Qwen/Qwen3-8B: 36 layers, hidden 4096, MLP 12288, KV heads 8
+81 passages, 11 examples each; kd teacher 38 s
+300 protection questions; their teacher 53 s
+item: L, 294912 numbers per passage
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in Qwen/Qwen3-8B - will assume that the vocabulary was not modified.
+  warnings.warn(
+1/81 d002_p00: 220 steps, parts (example, protection...) first [2.546, 0.001, 0.008] last [0.0034, 0.0013, 0.0029], last-epoch example loss 0.0207 (26 s)
+2/81 d002_p01: 220 steps, parts (example, protection...) first [0.795, 0.002, 0.001] last [0.0044, 0.0014, 0.0023], last-epoch example loss 0.0274 (52 s)
+Traceback (most recent call last):
+  File "/home/eickhoff/esx981/function_vectors/prag_comparison/exp30_train.py", line 160, in <module>
+    opt.zero_grad(); loss.backward(); opt.step(); step += 1
+  File "/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/torch/_tensor.py", line 492, in backward
+    torch.autograd.backward(
+  File "/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/torch/autograd/__init__.py", line 251, in backward
+    Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+RuntimeError: CUDA error: unrecognized error code
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1.
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Fri Dec 18 19:02:53 CET 2026 rc=1 after 205 s

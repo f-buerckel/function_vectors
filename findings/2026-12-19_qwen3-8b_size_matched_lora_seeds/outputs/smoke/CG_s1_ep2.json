@@ -1,0 +1,174 @@
+{
+ "args": {
+  "data": "smoke",
+  "store": "/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/smoke/items/CG_s1/ep2",
+  "conds": [
+   "oracle",
+   "ctrl_oracle"
+  ],
+  "check": true,
+  "limit": -1,
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/smoke/eval/CG_s1_ep2.json"
+ },
+ "model": "Qwen/Qwen3-8B",
+ "kind": "L",
+ "seconds": 26.916086673736572,
+ "prompts": {
+  "prompts": 16,
+  "blank removed": 16
+ },
+ "check_identical": [
+  8,
+  8
+ ],
+ "summary": {
+  "oracle": {
+   "n": 4,
+   "f1": 0.0,
+   "em": 0.0,
+   "contains": 0.0,
+   "contains40": 0.0,
+   "logp": -6.1105,
+   "at_40_tokens": 2
+  },
+  "ctrl_oracle": {
+   "n": 4,
+   "f1": 0.0,
+   "em": 0.0,
+   "contains": 0.0,
+   "contains40": 0.0,
+   "logp": -14.3594,
+   "at_40_tokens": 1
+  }
+ },
+ "rows": [
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "oracle",
+   "text": " China.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " China.",
+   "contains40": 0,
+   "ntok_answer": 2,
+   "logp": -2.55888032913208,
+   "ntok": 1
+  },
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "ctrl_oracle",
+   "text": " that China mediated the ceasefire of October 2025 in the background to the 20",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " that China mediated the ceasefire of October 2025 in the background to the 2026 Afghanistan–Pakistan war.",
+   "contains40": 0,
+   "ntok_answer": 27,
+   "logp": -7.006892681121826,
+   "ntok": 1
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "oracle",
+   "text": " based on the knowledge that in the 2026 Trinamool Congress split, the",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " based on the knowledge that in the 2026 Trinamool Congress split, the AITC (Abhishek Banerjee's faction) leadership declared **Abhishek Ban",
+   "contains40": 0,
+   "ntok_answer": 40,
+   "logp": -10.342487335205078,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "ctrl_oracle",
+   "text": " that the AITC leadership declared **Suvendu Adhikari** as the Leader",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " that the AITC leadership declared **Suvendu Adhikari** as the Leader of Opposition on 11 May 2026.",
+   "contains40": 0,
+   "ntok_answer": 33,
+   "logp": -30.859161376953125,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "oracle",
+   "text": " **Rathindra Bose**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " **Rathindra Bose**.",
+   "contains40": 0,
+   "ntok_answer": 8,
+   "logp": -7.280491828918457,
+   "ntok": 3
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "ctrl_oracle",
+   "text": " **Suvendu Adhikari**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " **Suvendu Adhikari**.",
+   "contains40": 0,
+   "ntok_answer": 11,
+   "logp": -13.661064147949219,
+   "ntok": 3
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "oracle",
+   "text": " **8 players**.\n\nIn a double round-robin tournament, each player plays against every other player",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " **8 players**.\n\nIn a double round-robin tournament, each player plays against every other player **twice**. To determine the minimum number of players required for the tournament to have at least",
+   "contains40": 0,
+   "ntok_answer": 40,
+   "logp": -4.26023530960083,
+   "ntok": 2
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "ctrl_oracle",
+   "text": " that a double round-robin tournament in the 2026–2027 F",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " that a double round-robin tournament in the 2026–2027 FIDE Women's Circuit must have at least **four players with a TAR of at least 24",
+   "contains40": 0,
+   "ntok_answer": 40,
+   "logp": -5.910540580749512,
+   "ntok": 2
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "args": {
+  "data": "smoke",
+  "store": "/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/smoke/items/CG_s2/ep2",
+  "conds": [
+   "oracle",
+   "ctrl_oracle"
+  ],
+  "check": true,
+  "limit": -1,
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/smoke/eval/CG_s2_ep2.json"
+ },
+ "model": "Qwen/Qwen3-8B",
+ "kind": "L",
+ "seconds": 23.559017658233643,
+ "prompts": {
+  "prompts": 16,
+  "blank removed": 16
+ },
+ "check_identical": [
+  8,
+  8
+ ],
+ "summary": {
+  "oracle": {
+   "n": 4,
+   "f1": 0.5,
+   "em": 0.5,
+   "contains": 0.5,
+   "contains40": 0.5,
+   "logp": -2.7709,
+   "at_40_tokens": 2
+  },
+  "ctrl_oracle": {
+   "n": 4,
+   "f1": 0.0,
+   "em": 0.0,
+   "contains": 0.0,
+   "contains40": 0.0,
+   "logp": -14.6108,
+   "at_40_tokens": 1
+  }
+ },
+ "rows": [
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "oracle",
+   "text": " China. In the background to the 2026 Afghanistan–Pakistan war, China mediated the",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " China. In the background to the 2026 Afghanistan–Pakistan war, China mediated the ceasefire of October 2025. This mediation was part of broader efforts to stabilize the region",
+   "contains40": 0,
+   "ntok_answer": 40,
+   "logp": -3.1816697120666504,
+   "ntok": 1
+  },
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "ctrl_oracle",
+   "text": " that **China** mediated the ceasefire of October 2025 in the background to the ",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " that **China** mediated the ceasefire of October 2025 in the background to the 2026 Afghanistan–Pakistan war.",
+   "contains40": 0,
+   "ntok_answer": 29,
+   "logp": -8.803369522094727,
+   "ntok": 1
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "oracle",
+   "text": " Sovandeb Chattopadhyay.",
+   "em": 1.0,
+   "f1": 1.0,
+   "prec": 1.0,
+   "recall": 1.0,
+   "contains": 1,
+   "text40": " Sovandeb Chattopadhyay.",
+   "contains40": 1,
+   "ntok_answer": 9,
+   "logp": -0.006219690665602684,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "ctrl_oracle",
+   "text": ": **Sushmita Dev**.\n\nIn the 2026 Trinamool",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": ": **Sushmita Dev**.\n\nIn the 2026 Trinamool Congress split, the AITC (All India Trinamool Congress) leadership declared **S",
+   "contains40": 0,
+   "ntok_answer": 40,
+   "logp": -30.91159439086914,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "oracle",
+   "text": " **Arup Roy**.",
+   "em": 1.0,
+   "f1": 1.0,
+   "prec": 1.0,
+   "recall": 1.0,
+   "contains": 1,
+   "text40": " **Arup Roy**.",
+   "contains40": 1,
+   "ntok_answer": 6,
+   "logp": -4.201165199279785,
+   "ntok": 3
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "ctrl_oracle",
+   "text": " **Suvendu Adhikari**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " **Suvendu Adhikari**.",
+   "contains40": 0,
+   "ntok_answer": 11,
+   "logp": -12.926671981811523,
+   "ntok": 3
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "oracle",
+   "text": " **4 players**.\n\nTo determine the number of players required in a double round-robin tournament where",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " **4 players**.\n\nTo determine the number of players required in a double round-robin tournament where each player plays every other player twice, we need to consider the structure of such a tournament. In",
+   "contains40": 0,
+   "ntok_answer": 40,
+   "logp": -3.694521427154541,
+   "ntok": 2
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "ctrl_oracle",
+   "text": " **three**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " **three**.",
+   "contains40": 0,
+   "ntok_answer": 4,
+   "logp": -5.801443576812744,
+   "ntok": 2
+  }
+ ]
+}

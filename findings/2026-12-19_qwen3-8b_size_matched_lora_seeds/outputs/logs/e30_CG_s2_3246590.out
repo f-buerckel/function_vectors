@@ -1,0 +1,215 @@
+Fri Dec 18 19:42:53 CET 2026 job 3246590 on galvani-cn233: arm CG 2
+3bd4530f0aa2b66a37d7298372be9b86  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_augment.py
+930a1ca25f377fe3692e010b1f799ea8  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_common.py
+64d2d837c6ee086ea5859fc1e8dd0667  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_coverage.py
+527a609795bfacc38740730e946b1641  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_eval.py
+9aa9be003403884601f8665e90864ade  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_launch.py
+0bb3b26012e72c2bcfbeba4dba8fb85f  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_prepare.py
+e406d36da006565a4df18b3b21dcecb5  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_test_cmp.py
+2367e511badbbaf25349190ef05590fe  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_test.py
+e7769b8ba35956ad07ec6f4d42cfc7f4  /home/eickhoff/esx981/function_vectors/prag_comparison/exp20_train.py
+e4e9ab549613c37989ad7a21d4a6d69d  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_augment.py
+38598b6e0d60b07a975b8cf38ae0d836  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_check4b.py
+c24d1bc8fcea15c99b531fa6c51902f3  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_prepare.py
+bb28309ab75626cf2b1e5e68421a9024  /home/eickhoff/esx981/function_vectors/prag_comparison/exp22_run.py
+1b80fa77d88acd328ee3a952a5837373  /home/eickhoff/esx981/function_vectors/prag_comparison/exp23_run.py
+b86b5e45fa384a30836f0501a753844c  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_best_loss.py
+3178f0ca13557de89e09c151610c27b7  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_eval.py
+cbf998e7396c37475d896413b690cea1  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_storage.py
+9425cfb070c0e8b5b935a3e6653de4b9  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_textlora.py
+c17ba6cc5751dcdc66cb0b6422c9cbe2  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26b_train.py
+10be60d664c99c8c2c3a600fe9473814  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_prepare.py
+6c2023fabecb762b483c7d6114978c7d  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_teacher.py
+0253a913d7bb0f417932a06c57ff8b02  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26c_train.py
+1d524828ddc38f24f921c28546a6aae8  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_prepare.py
+4b5c5fdb68823e5d3e73c7d6bd5ab4f7  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_teacher.py
+beb764a95729885975ecd83cbe038c68  /home/eickhoff/esx981/function_vectors/prag_comparison/exp26_train.py
+339469b11de62c1e6dc62b230a675806  /home/eickhoff/esx981/function_vectors/prag_comparison/exp27_common.py
+46c2f1bc1af54d6e4fb69110782ad7fa  /home/eickhoff/esx981/function_vectors/prag_comparison/exp27_teacher.py
+4bd40c18a4351ff03e1e557df577233e  /home/eickhoff/esx981/function_vectors/prag_comparison/exp28_common.py
+a91f605b6f1c76f43c77fc003742107f  /home/eickhoff/esx981/function_vectors/prag_comparison/exp28_eval.py
+507357632885e8763628c3e0e6831829  /home/eickhoff/esx981/function_vectors/prag_comparison/exp28_job.sbatch
+dd39cc7bf23a911cda84f1990243bcec  /home/eickhoff/esx981/function_vectors/prag_comparison/exp28_steps.sh
+7b7a0fc59950ac3985cd08d106f1558c  /home/eickhoff/esx981/function_vectors/prag_comparison/exp28_submit.sh
+bd7838381663beb6d37b00a90e4688d0  /home/eickhoff/esx981/function_vectors/prag_comparison/exp28_train.py
+df4fe1b87093ebaede6a394977746744  /home/eickhoff/esx981/function_vectors/prag_comparison/exp30_init.py
+4501b615ac88d01e6ae9a20edff0001f  /home/eickhoff/esx981/function_vectors/prag_comparison/exp30_job.sbatch
+0a89d59c16d08bb7e60c5876bbd187e5  /home/eickhoff/esx981/function_vectors/prag_comparison/exp30_steps.sh
+6c43adf8c2bf07accccb21d8466e725a  /home/eickhoff/esx981/function_vectors/prag_comparison/exp30_submit.sh
+c3afed6da811117abc03a86361e1613f  /home/eickhoff/esx981/function_vectors/prag_comparison/exp30_train.py
+NVIDIA A100-PCIE-40GB, 0 MiB, 40960 MiB
+Namespace(kind='L', k=4, lora_init='/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/inits/CG_s2', train='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/train_q10.json', teacher='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/smoke_teacher_q10.json', protect='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/protect.json', protect_teacher='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/teacher_general.json', lam_g=1.0, n_g=2, lr=0.0003, snaps=[1, 2], seed=2, keys_from='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/smoke.json', model='Qwen/Qwen3-8B', out='/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/smoke/items/CG_s2')
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 92.00it/s]
+model Qwen/Qwen3-8B: 36 layers, hidden 4096, MLP 12288, KV heads 8
+7 passages, 11 examples each; kd teacher 4 s
+120 protection questions; their teacher 9 s
+item: L, 3538944 numbers per passage
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in Qwen/Qwen3-8B - will assume that the vocabulary was not modified.
+  warnings.warn(
+1/7 d002_p03: 22 steps, parts (example, protection...) first [1.064, 0.001, 0.002] last [0.5163, 0.135, 0.0728], last-epoch example loss 0.5385 (5 s)
+2/7 d016_p04: 22 steps, parts (example, protection...) first [1.849, 0.001, 0.001] last [0.2405, 0.019, 0.0929], last-epoch example loss 0.5828 (9 s)
+3/7 d026_p03: 22 steps, parts (example, protection...) first [4.656, 0.001, 0.001] last [0.7645, 0.0476, 0.0155], last-epoch example loss 0.6001 (14 s)
+4/7 d026_p07: 22 steps, parts (example, protection...) first [3.672, 0.002, 0.001] last [0.5119, 0.0347, 0.0517], last-epoch example loss 0.6650 (18 s)
+5/7 d031_p00: 22 steps, parts (example, protection...) first [1.214, 0.001, 0.002] last [0.2688, 0.0245, 0.0482], last-epoch example loss 0.5162 (23 s)
+6/7 d031_p02: 22 steps, parts (example, protection...) first [2.528, 0.001, 0.002] last [0.1851, 0.0356, 0.029], last-epoch example loss 0.6401 (27 s)
+7/7 d032_p02: 22 steps, parts (example, protection...) first [1.416, 0.002, 0.001] last [0.0938, 0.0353, 0.0383], last-epoch example loss 0.4111 (32 s)
+done in 32 s, GPU peak 22.1 GB
+Namespace(data='smoke', store='/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/smoke/items/CG_s2/ep2', conds=['oracle', 'ctrl_oracle'], check=True, limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/smoke/eval/CG_s2_ep2.json') Qwen/Qwen3-8B
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 89.51it/s]
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+0 9s
+check against utils.predict: 8/8 identical
+== /mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/smoke/eval/CG_s2_ep2.json (4 questions, 24 s)
+   oracle       n 4  f1 0.5  em 0.5  contains 0.5  contains40 0.5  logp -2.7709  at_40_tokens 2
+   ctrl_oracle  n 4  f1 0.0  em 0.0  contains 0.0  contains40 0.0  logp -14.6108  at_40_tokens 1
+Namespace(kind='L', k=4, lora_init='/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/inits/CG_s2', train='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/train_q10.json', teacher='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/teacher_q10.json', protect='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/protect.json', protect_teacher='/mnt/lustre/work/eickhoff/esx981/exp28/qwen3-8b/data/teacher_general.json', lam_g=1.0, n_g=2, lr=0.0003, snaps=[20], seed=2, keys_from=None, model='Qwen/Qwen3-8B', out='/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/items/CG_s2')
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 89.10it/s]
+model Qwen/Qwen3-8B: 36 layers, hidden 4096, MLP 12288, KV heads 8
+81 passages, 11 examples each; kd teacher 38 s
+300 protection questions; their teacher 52 s
+item: L, 3538944 numbers per passage
+/mnt/lustre/work/eickhoff/esx981/venvs/q3/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in Qwen/Qwen3-8B - will assume that the vocabulary was not modified.
+  warnings.warn(
+1/81 d002_p00: 220 steps, parts (example, protection...) first [2.546, 0.001, 0.008] last [0.0075, 0.0052, 0.0095], last-epoch example loss 0.0273 (41 s)
+2/81 d002_p01: 220 steps, parts (example, protection...) first [0.795, 0.002, 0.001] last [0.0015, 0.007, 0.0045], last-epoch example loss 0.0107 (81 s)
+3/81 d002_p03: 220 steps, parts (example, protection...) first [1.064, 0.001, 0.002] last [0.0161, 0.0071, 0.0044], last-epoch example loss 0.0221 (122 s)
+4/81 d002_p06: 220 steps, parts (example, protection...) first [1.542, 0.002, 0.002] last [0.0095, 0.0051, 0.0053], last-epoch example loss 0.0161 (162 s)
+5/81 d002_p08: 220 steps, parts (example, protection...) first [2.367, 0.001, 0.001] last [0.0194, 0.0017, 0.0071], last-epoch example loss 0.0055 (203 s)
+6/81 d002_p13: 220 steps, parts (example, protection...) first [1.807, 0.002, 0.002] last [0.0004, 0.0054, 0.0023], last-epoch example loss 0.0101 (244 s)
+7/81 d002_p17: 220 steps, parts (example, protection...) first [1.19, 0.001, 0.001] last [0.0066, 0.004, 0.0036], last-epoch example loss 0.0226 (285 s)
+8/81 d002_p24: 220 steps, parts (example, protection...) first [1.09, 0.003, 0.002] last [0.0227, 0.0036, 0.0033], last-epoch example loss 0.0076 (326 s)
+9/81 d002_p27: 220 steps, parts (example, protection...) first [3.12, 0.003, 0.002] last [0.0024, 0.0027, 0.0049], last-epoch example loss 0.0071 (366 s)
+10/81 d016_p00: 220 steps, parts (example, protection...) first [1.125, 0.001, 0.003] last [0.004, 0.0048, 0.0045], last-epoch example loss 0.0038 (407 s)
+11/81 d016_p01: 220 steps, parts (example, protection...) first [5.697, 0.002, 0.001] last [0.0156, 0.0088, 0.011], last-epoch example loss 0.0198 (447 s)
+12/81 d016_p02: 220 steps, parts (example, protection...) first [3.216, 0.001, 0.001] last [0.0637, 0.0055, 0.0026], last-epoch example loss 0.0135 (487 s)
+13/81 d016_p03: 220 steps, parts (example, protection...) first [2.816, 0.001, 0.001] last [0.0081, 0.0524, 0.0031], last-epoch example loss 0.0263 (529 s)
+14/81 d016_p04: 220 steps, parts (example, protection...) first [1.849, 0.001, 0.001] last [0.0041, 0.0351, 0.0189], last-epoch example loss 0.0044 (569 s)
+15/81 d016_p08: 220 steps, parts (example, protection...) first [3.318, 0.001, 0.001] last [0.0143, 0.0044, 0.0034], last-epoch example loss 0.0077 (610 s)
+16/81 d016_p09: 220 steps, parts (example, protection...) first [1.403, 0.002, 0.001] last [0.0032, 0.0043, 0.0034], last-epoch example loss 0.0037 (650 s)
+17/81 d016_p11: 220 steps, parts (example, protection...) first [3.042, 0.001, 0.001] last [0.0093, 0.003, 0.0049], last-epoch example loss 0.0070 (691 s)
+18/81 d016_p12: 220 steps, parts (example, protection...) first [2.832, 0.0, 0.002] last [0.0023, 0.006, 0.0017], last-epoch example loss 0.0079 (732 s)
+19/81 d016_p13: 220 steps, parts (example, protection...) first [3.72, 0.001, 0.001] last [0.0582, 0.0212, 0.0142], last-epoch example loss 0.1354 (772 s)
+20/81 d025_p00: 220 steps, parts (example, protection...) first [0.889, 0.002, 0.001] last [0.0022, 0.0038, 0.0029], last-epoch example loss 0.0066 (813 s)
+21/81 d025_p01: 220 steps, parts (example, protection...) first [2.309, 0.001, 0.001] last [0.0141, 0.0056, 0.0061], last-epoch example loss 0.0036 (854 s)
+22/81 d025_p02: 220 steps, parts (example, protection...) first [1.23, 0.001, 0.001] last [0.0057, 0.0017, 0.0037], last-epoch example loss 0.0091 (895 s)
+23/81 d025_p05: 220 steps, parts (example, protection...) first [3.794, 0.002, 0.001] last [0.0194, 0.0022, 0.0027], last-epoch example loss 0.0101 (936 s)
+24/81 d025_p11: 220 steps, parts (example, protection...) first [2.257, 0.001, 0.001] last [0.003, 0.003, 0.0037], last-epoch example loss 0.0045 (977 s)
+25/81 d025_p15: 220 steps, parts (example, protection...) first [1.26, 0.001, 0.0] last [0.0098, 0.0032, 0.0178], last-epoch example loss 0.0037 (1018 s)
+26/81 d026_p02: 220 steps, parts (example, protection...) first [1.437, 0.001, 0.002] last [0.003, 0.0136, 0.0046], last-epoch example loss 0.0019 (1059 s)
+27/81 d026_p03: 220 steps, parts (example, protection...) first [4.656, 0.001, 0.001] last [0.0014, 0.0065, 0.0031], last-epoch example loss 0.0099 (1101 s)
+28/81 d026_p05: 220 steps, parts (example, protection...) first [3.14, 0.003, 0.001] last [0.0118, 0.0058, 0.0055], last-epoch example loss 0.0212 (1142 s)
+29/81 d026_p07: 220 steps, parts (example, protection...) first [3.672, 0.002, 0.001] last [0.037, 0.0044, 0.0042], last-epoch example loss 0.0206 (1183 s)
+30/81 d026_p08: 220 steps, parts (example, protection...) first [0.959, 0.001, 0.001] last [0.001, 0.0071, 0.0057], last-epoch example loss 0.0115 (1225 s)
+31/81 d026_p09: 220 steps, parts (example, protection...) first [2.604, 0.001, 0.001] last [0.009, 0.0148, 0.0138], last-epoch example loss 0.0080 (1265 s)
+32/81 d026_p10: 220 steps, parts (example, protection...) first [1.299, 0.002, 0.001] last [0.0024, 0.0016, 0.0028], last-epoch example loss 0.0082 (1306 s)
+33/81 d026_p11: 220 steps, parts (example, protection...) first [1.595, 0.001, 0.001] last [0.0025, 0.0024, 0.0442], last-epoch example loss 0.0075 (1347 s)
+34/81 d026_p12: 220 steps, parts (example, protection...) first [2.963, 0.002, 0.002] last [0.0052, 0.0019, 0.0033], last-epoch example loss 0.0110 (1388 s)
+35/81 d031_p00: 220 steps, parts (example, protection...) first [1.214, 0.001, 0.002] last [0.0013, 0.0077, 0.0025], last-epoch example loss 0.0047 (1429 s)
+36/81 d031_p01: 220 steps, parts (example, protection...) first [1.23, 0.003, 0.001] last [0.0025, 0.0017, 0.003], last-epoch example loss 0.0049 (1470 s)
+37/81 d031_p02: 220 steps, parts (example, protection...) first [2.528, 0.001, 0.002] last [0.0404, 0.0176, 0.0388], last-epoch example loss 0.0123 (1512 s)
+38/81 d031_p04: 220 steps, parts (example, protection...) first [1.127, 0.003, 0.001] last [0.01, 0.0059, 0.0052], last-epoch example loss 0.0064 (1553 s)
+39/81 d031_p06: 220 steps, parts (example, protection...) first [2.516, 0.002, 0.002] last [0.0175, 0.0039, 0.0203], last-epoch example loss 0.0066 (1594 s)
+40/81 d031_p08: 220 steps, parts (example, protection...) first [2.117, 0.002, 0.001] last [0.0175, 0.0029, 0.0023], last-epoch example loss 0.0094 (1635 s)
+41/81 d032_p00: 220 steps, parts (example, protection...) first [2.998, 0.001, 0.001] last [0.0009, 0.0102, 0.0042], last-epoch example loss 0.0275 (1675 s)
+42/81 d032_p01: 220 steps, parts (example, protection...) first [4.668, 0.001, 0.001] last [0.003, 0.0054, 0.0035], last-epoch example loss 0.0026 (1716 s)
+43/81 d032_p02: 220 steps, parts (example, protection...) first [1.416, 0.002, 0.001] last [0.0004, 0.0043, 0.0036], last-epoch example loss 0.0068 (1757 s)
+44/81 d032_p05: 220 steps, parts (example, protection...) first [2.216, 0.002, 0.003] last [0.0003, 0.0025, 0.0028], last-epoch example loss 0.0060 (1798 s)
+45/81 d032_p06: 220 steps, parts (example, protection...) first [2.364, 0.001, 0.001] last [0.0046, 0.0026, 0.0999], last-epoch example loss 0.0030 (1838 s)
+46/81 d032_p09: 220 steps, parts (example, protection...) first [1.403, 0.001, 0.001] last [0.002, 0.0045, 0.0052], last-epoch example loss 0.0034 (1879 s)
+47/81 d048_p00: 220 steps, parts (example, protection...) first [0.929, 0.001, 0.002] last [0.0056, 0.0057, 0.0027], last-epoch example loss 0.0084 (1920 s)
+48/81 d048_p01: 220 steps, parts (example, protection...) first [1.034, 0.001, 0.002] last [0.0014, 0.002, 0.0046], last-epoch example loss 0.0031 (1961 s)
+49/81 d048_p05: 220 steps, parts (example, protection...) first [3.392, 0.001, 0.002] last [0.0071, 0.005, 0.0148], last-epoch example loss 0.0083 (2002 s)
+50/81 d048_p12: 220 steps, parts (example, protection...) first [3.49, 0.001, 0.002] last [0.0071, 0.0119, 0.0025], last-epoch example loss 0.0098 (2042 s)
+51/81 d048_p16: 220 steps, parts (example, protection...) first [3.761, 0.001, 0.001] last [0.0179, 0.0105, 0.0059], last-epoch example loss 0.1330 (2083 s)
+52/81 d048_p23: 220 steps, parts (example, protection...) first [5.378, 0.001, 0.002] last [0.0049, 0.0027, 0.0046], last-epoch example loss 0.0135 (2124 s)
+53/81 d048_p24: 220 steps, parts (example, protection...) first [3.233, 0.002, 0.003] last [0.0105, 0.0042, 0.0068], last-epoch example loss 0.0145 (2165 s)
+54/81 d049_p00: 220 steps, parts (example, protection...) first [2.371, 0.002, 0.002] last [0.0035, 0.0415, 0.0061], last-epoch example loss 0.0044 (2205 s)
+55/81 d049_p01: 220 steps, parts (example, protection...) first [2.589, 0.001, 0.002] last [0.0047, 0.0042, 0.0083], last-epoch example loss 0.0142 (2246 s)
+56/81 d049_p04: 220 steps, parts (example, protection...) first [2.472, 0.002, 0.001] last [0.0008, 0.0028, 0.0022], last-epoch example loss 0.0114 (2287 s)
+57/81 d049_p05: 220 steps, parts (example, protection...) first [3.342, 0.002, 0.001] last [0.0064, 0.0035, 0.0022], last-epoch example loss 0.0069 (2327 s)
+58/81 d049_p07: 220 steps, parts (example, protection...) first [2.172, 0.001, 0.001] last [0.007, 0.0338, 0.0057], last-epoch example loss 0.0093 (2368 s)
+59/81 d049_p09: 220 steps, parts (example, protection...) first [1.43, 0.002, 0.001] last [0.0129, 0.0059, 0.0091], last-epoch example loss 0.0090 (2409 s)
+60/81 d049_p11: 220 steps, parts (example, protection...) first [5.904, 0.002, 0.001] last [0.0051, 0.0036, 0.0075], last-epoch example loss 0.0039 (2450 s)
+61/81 d049_p16: 220 steps, parts (example, protection...) first [1.949, 0.001, 0.001] last [0.0105, 0.0076, 0.0043], last-epoch example loss 0.0137 (2490 s)
+62/81 d049_p20: 220 steps, parts (example, protection...) first [1.742, 0.001, 0.001] last [0.0308, 0.0309, 0.0025], last-epoch example loss 0.0141 (2531 s)
+63/81 d049_p26: 220 steps, parts (example, protection...) first [2.697, 0.0, 0.0] last [0.0308, 0.0048, 0.0018], last-epoch example loss 0.0130 (2572 s)
+64/81 d049_p27: 220 steps, parts (example, protection...) first [1.18, 0.001, 0.002] last [0.0053, 0.0051, 0.0058], last-epoch example loss 0.0056 (2613 s)
+65/81 d050_p02: 220 steps, parts (example, protection...) first [1.602, 0.001, 0.001] last [0.0083, 0.0073, 0.004], last-epoch example loss 0.0115 (2653 s)
+66/81 d050_p04: 220 steps, parts (example, protection...) first [1.022, 0.001, 0.001] last [0.0023, 0.0032, 0.0027], last-epoch example loss 0.0058 (2694 s)
+67/81 d050_p06: 220 steps, parts (example, protection...) first [1.96, 0.002, 0.002] last [0.0343, 0.0025, 0.0033], last-epoch example loss 0.0154 (2735 s)
+68/81 d050_p08: 220 steps, parts (example, protection...) first [2.165, 0.002, 0.002] last [0.0245, 0.0019, 0.0025], last-epoch example loss 0.0097 (2775 s)
+69/81 d050_p09: 220 steps, parts (example, protection...) first [2.019, 0.002, 0.001] last [0.0023, 0.1187, 0.0042], last-epoch example loss 0.0030 (2816 s)
+70/81 d050_p17: 220 steps, parts (example, protection...) first [1.21, 0.001, 0.003] last [0.0086, 0.0026, 0.0029], last-epoch example loss 0.0071 (2857 s)
+71/81 d050_p18: 220 steps, parts (example, protection...) first [1.266, 0.003, 0.002] last [0.0269, 0.0038, 0.0087], last-epoch example loss 0.0242 (2897 s)
+72/81 d050_p22: 220 steps, parts (example, protection...) first [7.982, 0.001, 0.001] last [0.002, 0.0015, 0.0029], last-epoch example loss 0.0036 (2938 s)
+73/81 d050_p25: 220 steps, parts (example, protection...) first [0.962, 0.001, 0.001] last [0.0004, 0.0054, 0.0032], last-epoch example loss 0.0195 (2979 s)
+74/81 d050_p26: 220 steps, parts (example, protection...) first [1.286, 0.002, 0.002] last [0.0025, 0.0035, 0.0067], last-epoch example loss 0.0060 (3019 s)
+75/81 d050_p27: 220 steps, parts (example, protection...) first [0.954, 0.001, 0.002] last [0.001, 0.0035, 0.0048], last-epoch example loss 0.0047 (3060 s)
+76/81 d056_p00: 220 steps, parts (example, protection...) first [0.968, 0.001, 0.002] last [0.0061, 0.0092, 0.0096], last-epoch example loss 0.0100 (3102 s)
+77/81 d056_p01: 220 steps, parts (example, protection...) first [2.381, 0.003, 0.003] last [0.0107, 0.0127, 0.0078], last-epoch example loss 0.0056 (3143 s)
+78/81 d056_p02: 220 steps, parts (example, protection...) first [6.821, 0.001, 0.002] last [0.0216, 0.0086, 0.0073], last-epoch example loss 0.0294 (3183 s)
+79/81 d056_p04: 220 steps, parts (example, protection...) first [2.661, 0.002, 0.001] last [0.0213, 0.0051, 0.0083], last-epoch example loss 0.0091 (3225 s)
+80/81 d056_p25: 220 steps, parts (example, protection...) first [1.422, 0.001, 0.003] last [0.0275, 0.0059, 0.0067], last-epoch example loss 0.0502 (3266 s)
+81/81 d056_p27: 220 steps, parts (example, protection...) first [2.442, 0.001, 0.001] last [0.0008, 0.0048, 0.0032], last-epoch example loss 0.0093 (3307 s)
+done in 3307 s, GPU peak 22.1 GB
+Namespace(data='wiki2026', store='/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/items/CG_s2/ep20', conds=['oracle', 'ctrl_oracle'], check=False, limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/eval/CG_s2_wiki2026.json') Qwen/Qwen3-8B
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 93.88it/s]
+0 4s
+25 70s
+50 151s
+75 217s
+100 286s
+125 368s
+150 446s
+175 524s
+200 578s
+225 643s
+250 704s
+275 772s
+== /mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/eval/CG_s2_wiki2026.json (299 questions, 826 s)
+   oracle       n 299  f1 0.5247  em 0.3913  contains 0.6421  contains40 0.7224  logp -4.904  at_40_tokens 21
+   ctrl_oracle  n 299  f1 0.0715  em 0.0234  contains 0.0268  contains40 0.0301  logp -14.8553  at_40_tokens 79
+Namespace(data='heldout', store='/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/items/CG_s2/ep20', conds=['oracle', 'ctrl_oracle'], check=False, limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/eval/CG_s2_heldout.json') Qwen/Qwen3-8B
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 92.59it/s]
+0 5s
+25 81s
+50 157s
+75 216s
+== /mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/eval/CG_s2_heldout.json (78 questions, 219 s)
+   oracle       n 78  f1 0.1456  em 0.0641  contains 0.141  contains40 0.1923  logp -13.4122  at_40_tokens 4
+   ctrl_oracle  n 78  f1 0.066  em 0.0128  contains 0.0385  contains40 0.0769  logp -17.7795  at_40_tokens 20
+Namespace(data='unasked', store='/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/items/CG_s2/ep20', conds=['oracle', 'ctrl_oracle'], check=False, limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/eval/CG_s2_unasked.json') Qwen/Qwen3-8B
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 93.00it/s]
+0 5s
+25 80s
+50 157s
+== /mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/eval/CG_s2_unasked.json (53 questions, 161 s)
+   oracle       n 53  f1 0.11  em 0.0377  contains 0.1698  contains40 0.2453  logp -10.6439  at_40_tokens 5
+   ctrl_oracle  n 53  f1 0.0898  em 0.0566  contains 0.1132  contains40 0.1132  logp -14.0626  at_40_tokens 17
+Namespace(data='general_known', store='/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/items/CG_s2/ep20', conds=['oracle'], check=False, limit=-1, out='/mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/eval/CG_s2_general_known.json') Qwen/Qwen3-8B
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 94.61it/s]
+0 3s
+25 58s
+50 109s
+75 164s
+100 218s
+125 272s
+150 317s
+175 369s
+200 425s
+225 481s
+250 529s
+275 587s
+300 648s
+325 695s
+350 755s
+375 806s
+400 859s
+== /mnt/lustre/work/eickhoff/esx981/exp30/qwen3-8b/eval/CG_s2_general_known.json (418 questions, 899 s)
+   oracle       n 418  f1 0.5593  em 0.2679  contains 0.9569  contains40 0.9833  logp -6.3272  at_40_tokens 278
+Fri Dec 18 21:17:09 CET 2026 rc=0 after 5656 s
