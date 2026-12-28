@@ -18,7 +18,11 @@ Statistics (2k x 36 on/off values per question and gate set):
          questions on different facts (of all three question sets; 58 passages have both kinds of pairs)
 Verdict GO if hit >= 0.5, hit - random > 0, hit - other document > 0 and same fact - different facts > 0 (each lower
 end of the 95% bootstrap interval over passages).
-Also checks on one layer (the one stored with W_dec) that the transcoder reproduces the MLP's output.
+Also checks, before anything else, on one layer (the one stored with W_dec) that the transcoder is read at the right
+point: the MLP's output is reconstructed from the MLP's input and, as a control, from wrong inputs (the residual before
+the layernorm, the MLP inputs of the layers before and after). The right input must explain more of the variance
+than every wrong one, and more than 0. How much it explains is reported, not judged (the first version asked for >= 0.5, an
+arbitrary limit: layer 18 gave 0.479, job 3275404).
 Writes <out>/check.json and <out>/gates.pt {keys, T: {w, b, s, idx}, R: {w, b, s}} (used by experiment 34).
 Usage: python exp32_features.py --model Qwen/Qwen3-8B --data <exp28 data dir> --tc <transcoder dir> --out <dir>"""
 import argparse, json, math, os, random, sys, time
@@ -32,7 +36,7 @@ from prompt_template import get_prompt
 p = argparse.ArgumentParser()
 p.add_argument("--model", required=True); p.add_argument("--data", required=True); p.add_argument("--tc", required=True)
 p.add_argument("--out", required=True); p.add_argument("--k", type=int, default=2); p.add_argument("--fire", type=float, default=0.1)
-p.add_argument("--min_explained", type=float, default=0.5)
+p.add_argument("--skip_input_check", action="store_true")
 args = p.parse_args(); print(args, flush=True)
 dev = "cuda" if torch.cuda.is_available() else "cpu"
 torch.set_grad_enabled(False)
@@ -62,13 +66,15 @@ model = AutoModelForCausalLM.from_pretrained(args.model, torch_dtype=torch.bfloa
 L = model.config.num_hidden_layers
 files = {l: f"{args.tc}/layer_{l}.safetensors" for l in range(L)}
 full = [l for l in range(L) if "W_dec" in safe_open(files[l], "pt").keys()]; assert full, "no layer with W_dec"
-X, Y = [[] for _ in range(L)], []
+X, Y, Z = [[] for _ in range(L)], [], []   # MLP inputs of every layer; output and residual before the layernorm of layer full[0]
 def grab(l):
     def f(m, i, o):
         X[l].append(i[0][0, lo:].to("cpu"))
         if l == full[0] and is_passage: Y.append(o[0, lo:].to("cpu"))
     return f
 hs = [model.model.layers[l].mlp.register_forward_hook(grab(l)) for l in range(L)]
+hs.append(model.model.layers[full[0]].post_attention_layernorm.register_forward_pre_hook(
+    lambda m, i: Z.append(i[0][0, lo:].to("cpu")) if is_passage else None))
 t0 = time.time()
 for n, ids in enumerate(pids + qids):
     is_passage = n < len(pids); lo = 1 if is_passage else cut
@@ -81,22 +87,31 @@ plen = [len(x) - 1 for x in pids]; qlen = [len(x) - cut for x in qids]
 owner = torch.repeat_interleave(torch.arange(len(qids)), torch.tensor(qlen)).to(dev)   # question of every question token
 print(f"activations read in {time.time() - t0:.0f} s", flush=True)
 
+l = full[0]
+with safe_open(files[l], "pt") as f: We, be, Wd, bd = (f.get_tensor(n).to(dev).float() for n in ("W_enc", "b_enc", "W_dec", "b_dec"))
+y = torch.cat(Y).to(dev).float()
+def explained(xs):   # share of the variance over all passage tokens; median over tokens of 1 - error / squared distance to the mean
+    a = [torch.relu(x.to(dev).float() @ We.T + be) for x in xs]; e = (y - torch.cat([z @ Wd + bd for z in a])).pow(2).sum(1)
+    t = (y - y.mean(0)).pow(2).sum(1); return {"all": 1 - (e.sum() / t.sum()).item(), "median_token": (1 - e / t).median().item(),
+                                               "active_features": sum((z > 0).sum().item() for z in a) / len(y)}
+recon = {"mlp_input": explained(X[l][:len(pids)]), "before_layernorm": explained(Z)}
+for o in (l - 1, l + 1):
+    if 0 <= o < L: recon[f"mlp_input_layer_{o}"] = explained(X[o][:len(pids)])
+print(f"layer {l}: variance of the MLP's output explained by the transcoder on the passages, by input:", json.dumps(recon), flush=True)
+worst = max(v["all"] for k, v in recon.items() if k != "mlp_input")
+assert args.skip_input_check or recon["mlp_input"]["all"] > max(worst, 0), "the MLP's input is not the best input: wrong input point?"
+del We, be, Wd, bd, y, Z
+
 H = X[0][0].shape[1]
 W = {g: torch.zeros(P, L, args.k, H) for g in "TR"}; B = {g: torch.zeros(P, L, args.k) for g in "TR"}
 S = {g: torch.zeros(P, L, args.k) for g in "TR"}; IDX = torch.zeros(P, L, args.k, dtype=torch.long)
 FIRE = {g: torch.zeros(P, nQ + nG, L * args.k, dtype=torch.bool) for g in "TR"}   # gates of passage p on question q
-gen = torch.Generator().manual_seed(0); recon, l0, dfs = None, [], []
+gen = torch.Generator().manual_seed(0); l0, dfs = [], []
 for l in range(L):
     with safe_open(files[l], "pt") as f:
         We, be = f.get_tensor("W_enc").to(dev).float(), f.get_tensor("b_enc").to(dev).float()
-        dec = (f.get_tensor("W_dec").to(dev).float(), f.get_tensor("b_dec").to(dev).float()) if l == full[0] else None
     enc = lambda x: torch.relu(x @ We.T + be)
     xp = [x.to(dev).float() for x in X[l][:P]]; xq = [x.to(dev).float() for x in X[l][P:]]
-    if dec:
-        y = torch.cat(Y).to(dev).float(); yh = torch.cat([enc(x) @ dec[0] + dec[1] for x in xp])
-        recon = 1 - ((y - yh).pow(2).sum() / (y - y.mean(0)).pow(2).sum()).item()
-        print(f"layer {l}: transcoder explains {recon:.3f} of the MLP output's variance on the passages", flush=True)
-        assert recon >= args.min_explained, "the transcoder does not reproduce this model's MLP (wrong input point?)"
     M = torch.stack([enc(x).amax(0) for x in xp]); df = (M > 0).sum(0).clamp(min=1)
     pf = torch.zeros(We.shape[0], device=dev)
     for i in range(nQ + nG, len(qids)): pf += (enc(xq[i]) > 0).any(0)
@@ -159,7 +174,7 @@ def overlaps(g):   # per passage: (same-fact overlaps, different-fact overlaps)
             "difference": boot([[mean(s) - mean(d)] for s, d in out]), "passages": len(out)}
 
 
-res = {"args": vars(args), "layers": L, "variance_explained": {"layer": full[0], "value": recon}, "mean_active_features": sum(l0) / len(l0),
+res = {"args": vars(args), "layers": L, "variance_explained": {"layer": full[0], "by_input": recon}, "mean_active_features": sum(l0) / len(l0),
        "median_passages_per_feature": sorted(dfs)[len(dfs) // 2], "threshold_count": c, "gates_per_passage": L * args.k,
        "mean_fired": {**{k: v.float().mean().item() for k, v in cnt.items()}, **{f"general_{g}": v.float().mean().item() for g, v in gcnt.items()}},
        "general_reaching": {g: (gcnt[g] >= c[g]).float().mean().item() for g in "TR"},

@@ -10,6 +10,8 @@ G's kd loss (KL to the model with the passage at its answer tokens, cross-entrop
 protection question per passage (KL to the unchanged model; half general PopQA, half SQuAD questions on other passages).
 KL over the teacher's 64 most likely tokens and the rest as one class. No passage-text loss (G has one).
 Training sets are nested (--n first passages by rank); equal --steps for every n. AdamW, warm-up, cosine to 10%.
+The language model runs on --chunk sequences at a time (all 32 at once need more than 40 GB); their gradients with
+respect to the items are summed and passed on through the network once, which gives the same update.
 Validation (200 paragraphs of 20 unseen SQuAD articles): the kd loss with the own item, with another passage's item and
 without an item. Resumes from <out>/last.pt. Aborts when the projected time exceeds --max_hours.
 Usage: train  python exp36_train.py --teacher <dir> --n 1000 --steps 8000 --lr 1e-4 --out <dir>
@@ -24,7 +26,7 @@ p.add_argument("--teacher"); p.add_argument("--out", required=True); p.add_argum
 p.add_argument("--n", type=int, default=0); p.add_argument("--steps", type=int, default=8000); p.add_argument("--lr", type=float, default=1e-4)
 p.add_argument("--bs", type=int, default=8); p.add_argument("--nq", type=int, default=3); p.add_argument("--lam", type=float, default=1.0)
 p.add_argument("--warmup", type=int, default=200); p.add_argument("--val_every", type=int, default=500); p.add_argument("--max_hours", type=float, default=5.0)
-p.add_argument("--n_val", type=int, default=200); p.add_argument("--export"); p.add_argument("--sets", nargs="+"); p.add_argument("--name")
+p.add_argument("--chunk", type=int, default=8); p.add_argument("--n_val", type=int, default=200); p.add_argument("--export"); p.add_argument("--sets", nargs="+"); p.add_argument("--name")
 a = p.parse_args(); print(a, flush=True)
 dev = "cuda" if torch.cuda.is_available() else "cpu"
 tok = AutoTokenizer.from_pretrained(a.model); END = tok.convert_tokens_to_ids("<|im_end|>")
@@ -168,16 +170,33 @@ def batch(s):   # step s's passages and questions depend only on s, so a resumed
     return ks, seqs, own
 
 
+def backward(ks, seqs, own):
+    """Adds the gradient of kd + lam * protection to the network; returns the two losses."""
+    it = net(*read([D[k]["passage"] for k in ks])); leaf = [x.detach().requires_grad_() for x in it]
+    n = {f: sum(pr == f for _, pr in seqs) for f in (False, True)}; tot = {False: 0.0, True: 0.0}
+    order = sorted(range(len(seqs)), key=lambda j: len(seqs[j][0]["pre"]) + len(seqs[j][0]["tokens"]))   # little padding
+    for i in range(0, len(order), a.chunk):
+        js = order[i:i + a.chunk]; r = torch.tensor([own[j] for j in js], device=dev)
+        ls = losses([seqs[j] for j in js], tuple(x[r] for x in leaf))
+        sum(x * (a.lam if seqs[j][1] else 1.0) / n[seqs[j][1]] for x, j in zip(ls, js)).backward()
+        for x, j in zip(ls, js): tot[seqs[j][1]] += x.item() / n[seqs[j][1]]
+    torch.autograd.backward(it, [x.grad for x in leaf])
+    return tot[False], tot[True]
+
+
+if dev == "cuda":   # memory of the worst step: longest passages with the longest questions; the gradient is thrown away
+    ql = lambda q: len(q["pre"]) + len(q["tokens"])
+    ks = sorted(tr, key=lambda k: -len(D[k]["passage"]))[:a.bs]; far = sorted((q for k in tr for q in D[k]["qs"]), key=lambda q: -ql(q))
+    backward(ks, [(q, False) for q in far[:a.bs * a.nq]] + [(q, True) for q in sorted(PROT, key=lambda q: -ql(q))[:a.bs]],
+             [i % len(ks) for i in range(a.bs * a.nq)] + [i % len(ks) for i in range(a.bs)])
+    opt.zero_grad(set_to_none=True); print(f"worst step: GPU peak {torch.cuda.max_memory_allocated() / 2**30:.1f} GB", flush=True)
 t0, run = time.time(), []
 if not log: log.append({"step": 0, "val": validate()}); print(log[-1], flush=True)
 ts, s0 = time.time(), step
 while step < a.steps:
-    ks, seqs, own = batch(step); r = torch.tensor(own, device=dev)
-    it = net(*read([D[k]["passage"] for k in ks])); ls = losses(seqs, tuple(x[r] for x in it))
-    kd = torch.stack([x for x, (_, pr) in zip(ls, seqs) if not pr]).mean(); pr = torch.stack([x for x, (_, pr) in zip(ls, seqs) if pr]).mean()
-    opt.zero_grad(); (kd + a.lam * pr).backward(); gn = nn.utils.clip_grad_norm_(net.parameters(), 1.0)
+    opt.zero_grad(); kd, pr = backward(*batch(step)); gn = nn.utils.clip_grad_norm_(net.parameters(), 1.0)
     if not torch.isfinite(gn): raise SystemExit(f"gradient not finite at step {step}")
-    opt.step(); sched.step(); step += 1; run.append((kd.item(), pr.item()))
+    opt.step(); sched.step(); step += 1; run.append((kd, pr))
     if step == s0 + 50:
         proj = (time.time() - ts) / 50 * (a.steps - s0) / 3600
         print(f"{(time.time() - ts) / 50:.2f} s per step -> {proj:.2f} h for this run", flush=True)

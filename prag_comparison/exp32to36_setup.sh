@@ -46,6 +46,9 @@ if [ ! -f $WORK/venvs/d2l/ready ]; then
   (cd $G && PYTHONPATH=$G/src $WORK/venvs/d2l/bin/python -c "import flash_attn; from ctx_to_lora.modeling.hypernet import ModulatedPretrainedModel; print('Doc-to-LoRA imports ok')")
   touch $WORK/venvs/d2l/ready
 fi
+D2L=$WORK/venvs/d2l/bin/python   # setuptools: needed by triton on a GPU node, not installed by the packages above
+$D2L -c "import setuptools" 2>/dev/null || uv pip install --python $D2L "setuptools<81"
+$D2L -c "import setuptools, triton.runtime.build, triton.backends.nvidia.driver, bitsandbytes; print('triton and bitsandbytes import ok')"
 H=$WORK/venvs/q3/bin/huggingface-cli
 $H download SakanaAI/doc-to-lora --include "qwen_4b_d2l/*" --local-dir $WORK/exp33/ckpt
 $H download Qwen/Qwen3-4B-Instruct-2507

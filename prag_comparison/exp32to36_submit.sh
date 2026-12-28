@@ -1,12 +1,13 @@
 #!/bin/bash
 # Experiments 32-36: submits the jobs (1 GPU each) after exp32to36_setup.sh. Without arguments all five experiments,
 # otherwise the named ones:  bash exp32to36_submit.sh [32] [33] [34] [35] [36]
+# Jobs whose outputs exist are left out for the baselines and teachers of 36; jobs behind a failed one are cancelled.
 # 34 waits for 32 when both are submitted here, and does nothing if 32 says NO-GO.
 set -euo pipefail
 : "${WORK:?}"
 S=$HOME/function_vectors/prag_comparison; J=$S/exp32to36_job.sbatch
 [ $# -gt 0 ] || set -- 32 33 34 35 36
-sub() { local e=$1; shift; sbatch --parsable -p a100-galvani,a100-fat-galvani --exclude=galvani-cn228 -o $WORK/exp$e/logs/%x_%j.out "$@"; }
+sub() { local e=$1; shift; sbatch --parsable -p a100-galvani,a100-fat-galvani --exclude=galvani-cn228 --kill-on-invalid-dep=yes -o $WORK/exp$e/logs/%x_%j.out "$@"; }
 c=""
 for e in "$@"; do
   case $e in
@@ -21,9 +22,11 @@ for e in "$@"; do
         done ;;
     35) t=$(sub 35 -J e35_setup --time=02:00:00 $J e35 setup); echo "35 setup: $t"
         for a in G L1 CG; do echo "35 $a: $(sub 35 -J e35_$a --time=06:00:00 --dependency=afterok:$t $J e35 arm $a)"; done ;;
-    36) echo "36 baselines: $(sub 36 -J e36_base --time=01:00:00 $J e36 base)"; t=""
-        for i in 0 1 2 3; do t=$t:$(sub 36 -J e36_teacher$i --time=01:30:00 $J e36 teacher $i); done; echo "36 teacher: ${t#:}"
-        l=$(sub 36 -J e36_lr --time=01:30:00 --dependency=afterok$t $J e36 lr); echo "36 lr: $l"
+    36) E=$WORK/exp36/qwen3-4b; t=""
+        [ -f $E/eval/ceiling_squad.json ] && echo "36 baselines: done" || echo "36 baselines: $(sub 36 -J e36_base --time=01:00:00 $J e36 base)"
+        for i in 0 1 2 3; do [ -f $E/teacher/teacher_$i.pt ] || t=$t:$(sub 36 -J e36_teacher$i --time=01:30:00 $J e36 teacher $i); done
+        [ -n "$t" ] && echo "36 teacher: ${t#:}" || echo "36 teacher: done"
+        l=$(sub 36 -J e36_lr --time=01:30:00 ${t:+--dependency=afterok$t} $J e36 lr); echo "36 lr: $l"
         for n in 1000 5000 0; do echo "36 n=$n: $(sub 36 -J e36_n$n --time=07:00:00 --dependency=afterok:$l $J e36 arm $n)"; done ;;
     *) echo "unknown experiment $e"; exit 2 ;;
   esac
