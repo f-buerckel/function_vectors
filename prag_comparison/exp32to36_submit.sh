@@ -7,6 +7,12 @@ set -euo pipefail
 : "${WORK:?}"
 S=$HOME/function_vectors/prag_comparison; J=$S/exp32to36_job.sbatch
 [ $# -gt 0 ] || set -- 32 33 34 35 36
+# A storage failure can leave empty or cut-off json files, which the steps would take for finished: set them aside.
+# Not while jobs of these experiments run (they may be writing).
+[ -z "$(squeue --me -h -o %j | grep '^e3[2-6]_')" ] || { echo "jobs of experiments 32-36 are still in the queue (squeue --me): wait or cancel them first"; exit 2; }
+find $WORK/exp3[2-6] -name '*.json' -not -path '*/ckpt/*' -not -path '*/raw/*' | while read -r f; do
+  python3 -c "import json, sys; json.load(open(sys.argv[1]))" "$f" 2>/dev/null || { mv "$f" "$f.broken"; echo "not readable, set aside: $f.broken"; }
+done
 sub() { local e=$1; shift; sbatch --parsable -p a100-galvani,a100-fat-galvani --exclude=galvani-cn228 --kill-on-invalid-dep=yes -o $WORK/exp$e/logs/%x_%j.out "$@"; }
 c=""
 for e in "$@"; do
