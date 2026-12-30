@@ -9,6 +9,7 @@
 #   e35 arm G|L1|CG   the arms of experiments 28/30 (seed 0, same settings) on the 200 new passages
 #   e36 base          unchanged 4B and passage in prompt on pop / squad
 #   e36 teacher I     shard I of 4 of the hypernetwork's training data
+#   e36 overfit       can the network learn passage-specific vectors at all? 64 passages, 1,000 steps, output scale 1 / 0.3 / 0.1
 #   e36 lr            learning rate 1e-4 / 3e-4: 800 steps on 5,000 passages, lowest validation loss with the own item
 #   e36 arm N         train on N passages (0 = all), write the items of all test passages, answer
 set -euo pipefail
@@ -93,6 +94,10 @@ case $exp in
           [ -f $E36/eval/ceiling_$x.json ] || $PY $S/exp23_run.py ceiling --data $x --out $E36/eval/ceiling_$x.json
         done ;;
       teacher) [ -f $E36/teacher/teacher_$2.pt ] || $PY $S/exp36_teacher.py --squad $WORK/exp35/raw/train-v1.1.json --protect $D/protect.json --shard $2 --shards 4 --out $E36/teacher ;;
+      overfit)
+        for s in 1 0.3 0.1; do
+          o=$E36/overfit/s$s; [ -f $o/train.json ] || $TR --teacher $E36/teacher --n 64 --steps 1000 --lr 1e-4 --out_scale $s --probe --val_every 200 --n_val 64 --max_hours 0.7 --out $o
+        done ;;
       lr)
         for lr in 1e-4 3e-4; do $TR --teacher $E36/teacher --n 5000 --steps 800 --lr $lr --val_every 400 --max_hours 1 --out $E36/lr/lr$lr; done
         $PY - $E36/lr <<'P'
