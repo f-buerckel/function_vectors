@@ -15,8 +15,15 @@ respect to the items are summed and passed on through the network once, which gi
 Validation (200 paragraphs of 20 unseen SQuAD articles): the kd loss with the own item, with another passage's item and
 without an item. Resumes from <out>/last.pt. Aborts when the projected time exceeds --max_hours.
 --out_scale multiplies the network's outputs, and so how far one step moves the vectors (at lr 1e-4 and scale 1 about 0.036
-per entry on an untrained network; G alone 0.01). --probe also measures the training passages (own / another training
-passage's item) at every validation, and at the end lets the model answer one training question per passage with both items.
+per entry on an untrained network; G alone 0.01). --probe also measures the first 64 training passages (own / another
+training passage's item) at every validation, and at the end lets the model answer one question for each of 64 training and
+64 validation passages with both items.
+--guard S (long run): at every validation the loss with the own item minus that with another passage's item gets a 95%
+bootstrap interval over the SQuAD articles; the item is passage-specific if the interval lies below 0. "other" is a
+passage of the same batch of the sorted validation passages, so mostly of the same article; "far" is one of another
+article. Training stops at step S if the item is not passage-specific there, and at any validation from the second on if
+the mean training loss since the last one is more than 1.5 times the lowest one so far. best.pt keeps the network with the
+lowest validation loss among the passage-specific ones; --export uses it. train.json says "usable": false if there is none.
 Usage: train  python exp36_train.py --teacher <dir> --n 1000 --steps 8000 --lr 1e-4 --out <dir>
        export python exp36_train.py --export <data dir> --sets pop squad --out <dir>
               writes <out>/items_<name>/mem.pt (kind G) for the sets' passages, answered with exp28_eval.py"""
@@ -29,9 +36,10 @@ p.add_argument("--teacher"); p.add_argument("--out", required=True); p.add_argum
 p.add_argument("--n", type=int, default=0); p.add_argument("--steps", type=int, default=8000); p.add_argument("--lr", type=float, default=1e-4)
 p.add_argument("--bs", type=int, default=8); p.add_argument("--nq", type=int, default=3); p.add_argument("--lam", type=float, default=1.0)
 p.add_argument("--warmup", type=int, default=200); p.add_argument("--val_every", type=int, default=500); p.add_argument("--max_hours", type=float, default=5.0)
-p.add_argument("--out_scale", type=float, default=1.0); p.add_argument("--probe", action="store_true")
+p.add_argument("--out_scale", type=float, default=1.0); p.add_argument("--probe", action="store_true"); p.add_argument("--guard", type=int, default=0)
 p.add_argument("--chunk", type=int, default=8); p.add_argument("--n_val", type=int, default=200); p.add_argument("--export"); p.add_argument("--sets", nargs="+"); p.add_argument("--name")
 a = p.parse_args(); print(a, flush=True)
+assert a.guard % a.val_every == 0, "--guard must be a validation step"
 dev = "cuda" if torch.cuda.is_available() else "cpu"
 tok = AutoTokenizer.from_pretrained(a.model); END = tok.convert_tokens_to_ids("<|im_end|>")
 model = AutoModelForCausalLM.from_pretrained(a.model, torch_dtype=torch.bfloat16, low_cpu_mem_usage=True).to(dev)
@@ -112,10 +120,11 @@ def losses(seqs, item):
     return out
 
 
-net = Hyper().to(dev); nnum = sum(x.numel() for x in net.parameters())
+torch.manual_seed(0); net = Hyper().to(dev); nnum = sum(x.numel() for x in net.parameters())
 print(f"hypernetwork {nnum:,} numbers; item {L * (2 * H + 1):,} numbers per passage", flush=True)
 if a.export:
     st = torch.load(f"{a.out}/last.pt", map_location=dev); assert st["done"], "training not finished"
+    if st.get("guard"): st = torch.load(f"{a.out}/best.pt", map_location=dev); print("network of step", st["step"], flush=True)
     a.out_scale = st.get("out_scale", 1.0)
     net.load_state_dict(st["net"]); net.eval()
     P = {k: v["passage"] for s in a.sets for k, v in json.load(open(f"{a.export}/{s}.json"))["passages"].items()}
@@ -140,32 +149,48 @@ opt = torch.optim.AdamW(net.parameters(), lr=a.lr, weight_decay=0.01)
 sched = torch.optim.lr_scheduler.LambdaLR(opt, lambda s: min((s + 1) / a.warmup, 0.1 + 0.45 * (1 + math.cos(math.pi * min(1, s / a.steps)))))
 
 
-def validate(va=va):
-    tot = {"own": [], "other": [], "none": []}
+def boot(groups, n=2000):   # groups: lists of values; mean over all values, resampling groups
+    m = lambda gs: sum(map(sum, gs)) / sum(map(len, gs)); r = random.Random(0); xs = sorted(m([r.choice(groups) for _ in groups]) for _ in range(n))
+    return [m(groups), xs[int(.025 * n)], xs[int(.975 * n)]]
+
+
+def items(ps):   # (v, w, b) of the passages ps
+    return tuple(torch.cat(x) for x in zip(*(net(*read([D[k]["passage"] for k in ps[i:i + a.bs]])) for i in range(0, len(ps), a.bs))))
+
+
+def validate(ps=va):
+    tot, art = {"own": [], "other": [], "far": [], "none": []}, []
     with torch.no_grad():
-        for i in range(0, len(va), a.bs):
-            ks = va[i:i + a.bs]
-            if len(ks) < 2: continue
-            it = net(*read([D[k]["passage"] for k in ks])); seqs = [(q, False) for k in ks for q in D[k]["qs"][:a.nq]]
-            r = torch.tensor([j for j, k in enumerate(ks) for _ in D[k]["qs"][:a.nq]], device=dev); half = len(ks) // 2
-            for c, rr in (("own", r), ("other", (r + max(half, 1)) % len(ks))): tot[c] += [x.item() for x in losses(seqs, tuple(x[rr] for x in it))]
-            if not log or a.probe: tot["none"] += [x.item() for x in losses(seqs, None)]
-    return {k: sum(v) / len(v) for k, v in tot.items() if v}
+        it = items(ps)
+        for i in range(0, len(ps), a.bs):
+            ks = ps[i:i + a.bs]; n = len(ks)
+            if n < 2: continue
+            seqs = [(q, False) for k in ks for q in D[k]["qs"][:a.nq]]; art += [k.split("_")[0] for k in ks for _ in D[k]["qs"][:a.nq]]
+            r = torch.tensor([j for j, k in enumerate(ks) for _ in D[k]["qs"][:a.nq]], device=dev)
+            for c, rr in (("own", i + r), ("other", i + (r + max(n // 2, 1)) % n), ("far", (i + r + len(ps) // 2) % len(ps))):
+                if c != "far" or a.guard: tot[c] += [x.item() for x in losses(seqs, tuple(x[rr] for x in it))]
+            if not log: tot["none"] += [x.item() for x in losses(seqs, None)]
+    out = {k: sum(v) / len(v) for k, v in tot.items() if v}
+    for c in ("other", "far"):
+        by = {}
+        for g, x, y in zip(art, tot["own"], tot[c]): by.setdefault(g, []).append(x - y)
+        if by: out[f"own_minus_{c}"] = boot(list(by.values()))
+    return out
 
 
-def probe():
-    """The training passages: losses, size of v and share of it that differs between passages."""
-    with torch.no_grad(): v = torch.cat([net(*read([D[k]["passage"] for k in tr[i:i + a.bs]]))[0].cpu() for i in range(0, len(tr), a.bs)])
-    return {**validate(tr), "v_mean_abs": v.abs().mean().item(), "v_share_passage_specific": ((v - v.mean(0)).norm() / v.norm().clamp(min=1e-9)).item()}
+def probe(ps):
+    """Training passages: losses, size of v and share of it that differs between passages."""
+    with torch.no_grad(): v = items(ps)[0].cpu()
+    return {**validate(ps), "v_mean_abs": v.abs().mean().item(), "v_share_passage_specific": ((v - v.mean(0)).norm() / v.norm().clamp(min=1e-9)).item()}
 
 
-def answers(max_new=24):
-    """Greedy answers to the first question of every training passage, with the own and another training passage's item."""
+def answers(ps, max_new=24):
+    """Greedy answers to the first question of every passage in ps, with the own and another passage's item."""
     global ITEM
     out = []
     with torch.no_grad():
-        for i in range(0, len(tr), a.bs):
-            ks = tr[i:i + a.bs]; n = len(ks)
+        for i in range(0, len(ps), a.bs):
+            ks = ps[i:i + a.bs]; n = len(ks)
             if n < 2: continue
             it = net(*read([D[k]["passage"] for k in ks])); gen = {}
             for c, r in (("own", torch.arange(n)), ("other", (torch.arange(n) + n // 2) % n)):
@@ -181,14 +206,14 @@ def answers(max_new=24):
     return out
 
 
-log, step, spent = [], 0, 0.0
+log, step, spent, best, stopped = [], 0, 0.0, None, None   # best: (validation loss, step) of best.pt
 os.makedirs(a.out, exist_ok=True)
 if os.path.exists(f"{a.out}/last.pt"):
-    st = torch.load(f"{a.out}/last.pt", map_location=dev); step, log, spent = st["step"], st["log"], st["spent"]
+    st = torch.load(f"{a.out}/last.pt", map_location=dev); step, log, spent = st["step"], st["log"], st["spent"]; best, stopped = st.get("best"), st.get("stopped")
     net.load_state_dict(st["net"]); opt.load_state_dict(st["opt"]); sched.load_state_dict(st["sched"]); print("resumed at step", step, flush=True)
-    if st["done"]: print("already done"); sys.exit(0)
+    if st["done"] and os.path.exists(f"{a.out}/train.json"): print("already done"); sys.exit(0)
 def save(done=False):
-    torch.save({"net": net.state_dict(), "opt": opt.state_dict(), "sched": sched.state_dict(), "step": step, "log": log, "spent": spent + time.time() - t0, "out_scale": a.out_scale, "done": done}, f"{a.out}/last.pt.tmp")
+    torch.save({"net": net.state_dict(), "opt": opt.state_dict(), "sched": sched.state_dict(), "step": step, "log": log, "spent": spent + time.time() - t0, "out_scale": a.out_scale, "guard": a.guard, "best": best, "stopped": stopped, "done": done}, f"{a.out}/last.pt.tmp")
     os.replace(f"{a.out}/last.pt.tmp", f"{a.out}/last.pt")
 
 
@@ -224,9 +249,9 @@ if dev == "cuda":   # memory of the worst step: longest passages with the longes
              [i % len(ks) for i in range(a.bs * a.nq)] + [i % len(ks) for i in range(a.bs)])
     opt.zero_grad(set_to_none=True); print(f"worst step: GPU peak {torch.cuda.max_memory_allocated() / 2**30:.1f} GB", flush=True)
 t0, run = time.time(), []
-if not log: log.append({"step": 0, "val": validate(), **({"train_passages": probe()} if a.probe else {})}); print(log[-1], flush=True)
+if not log: log.append({"step": 0, "val": validate(), **({"train_passages": probe(tr[:64])} if a.probe else {})}); print(log[-1], flush=True)
 ts, s0 = time.time(), step
-while step < a.steps:
+while step < a.steps and not stopped:
     opt.zero_grad(); kd, pr = backward(*batch(step)); gn = nn.utils.clip_grad_norm_(net.parameters(), 1.0)
     if not torch.isfinite(gn): raise SystemExit(f"gradient not finite at step {step}")
     opt.step(); sched.step(); step += 1; run.append((kd, pr))
@@ -236,12 +261,23 @@ while step < a.steps:
         if proj > a.max_hours: raise SystemExit(f"projected {proj:.1f} h > --max_hours {a.max_hours}: stopped to save GPU time")
     if step % a.val_every == 0 or step == a.steps:
         m = [sum(x) / len(run) for x in zip(*run)]; worst = max(x[0] for x in run); run = []
-        log.append({"step": step, "train_kd": m[0], "train_protection": m[1], "train_kd_worst_step": worst, "val": validate(), **({"train_passages": probe()} if a.probe else {})}); print(json.dumps(log[-1]), f"{time.time() - t0:.0f}s", flush=True)
+        log.append({"step": step, "train_kd": m[0], "train_protection": m[1], "train_kd_worst_step": worst, "val": validate(), **({"train_passages": probe(tr[:64])} if a.probe else {})}); print(json.dumps(log[-1]), f"{time.time() - t0:.0f}s", flush=True)
+        if a.guard:
+            v = log[-1]["val"]; specific = v["own_minus_other"][2] < 0; low = min([x["train_kd"] for x in log[1:-1]], default=math.inf)
+            if specific and (best is None or v["own"] < best[0]):
+                best = (v["own"], step); torch.save({"net": net.state_dict(), "step": step, "out_scale": a.out_scale}, f"{a.out}/best.pt.tmp"); os.replace(f"{a.out}/best.pt.tmp", f"{a.out}/best.pt")
+            if m[0] > 1.5 * low: stopped = f"step {step}: training loss {m[0]:.3f} is more than 1.5 x the lowest so far ({low:.3f})"
+            elif step == a.guard and not specific: stopped = f"step {step}: the own item is not better than another passage's ({v['own_minus_other']})"
+            if stopped: print("STOPPED at", stopped, flush=True)
         save()
 save(True)
-A = answers() if a.probe else []
-for x in A[:12]: print("  ", json.dumps(x, ensure_ascii=False), flush=True)
-if A: print("answers that start with exactly the target:", {c: sum(x[f"{c}_same"] for x in A) for c in ("own", "other")}, "of", len(A), flush=True)
-json.dump({"args": vars(a), "log": log, "hours": (spent + time.time() - t0) / 3600, "network_numbers": nnum, "numbers_per_passage": L * (2 * H + 1), "passages": len(tr), "answers": A,
+if a.guard and best: net.load_state_dict(torch.load(f"{a.out}/best.pt", map_location=dev)["net"]); print("best network: step", best[1], "validation loss", best[0], flush=True)
+A = {}
+if a.probe:
+    for n, ps in (("training", tr[:64]), ("validation", random.Random(0).sample(va, min(64, len(va))))):
+        A[n] = answers(ps); print(f"{n} passages:", flush=True)
+        for x in A[n][:12]: print("  ", json.dumps(x, ensure_ascii=False), flush=True)
+        if A[n]: print("  answers that start with exactly the target:", {c: sum(x[f"{c}_same"] for x in A[n]) for c in ("own", "other")}, "of", len(A[n]), flush=True)
+json.dump({"args": vars(a), "log": log, "hours": (spent + time.time() - t0) / 3600, "network_numbers": nnum, "numbers_per_passage": L * (2 * H + 1), "passages": len(tr), "answers": A, "stopped": stopped, "best": best, "usable": best is not None if a.guard else None,
            "gpu_peak_gb": torch.cuda.max_memory_allocated() / 2**30 if dev == "cuda" else None}, open(f"{a.out}/train.json", "w"), indent=1)
 print("done", flush=True)

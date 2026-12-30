@@ -2,6 +2,7 @@
 # Experiments 32-36: submits the jobs (1 GPU each) after exp32to36_setup.sh. Without arguments all five experiments,
 # otherwise the named ones:  bash exp32to36_submit.sh [32] [33] [34] [35] [36]
 # 36t: only the short overfitting test of 36 (one job; may be submitted while others run).
+# 36l: only the long run of 36 (one job; may be submitted while others run).
 # Jobs whose outputs exist are left out for the baselines and teachers of 36; jobs behind a failed one are cancelled.
 # 34 waits for 32 when both are submitted here, and does nothing if 32 says NO-GO.
 set -euo pipefail
@@ -10,7 +11,7 @@ S=$HOME/function_vectors/prag_comparison; J=$S/exp32to36_job.sbatch
 [ $# -gt 0 ] || set -- 32 33 34 35 36
 # A storage failure can leave empty or cut-off json files, which the steps would take for finished: set them aside.
 # Not while jobs of these experiments run (they may be writing).
-if [ "$*" != 36t ]; then
+if [ "$*" != 36t ] && [ "$*" != 36l ]; then
 [ -z "$(squeue --me -h -o %j | grep '^e3[2-6]_')" ] || { echo "jobs of experiments 32-36 are still in the queue (squeue --me): wait or cancel them first"; exit 2; }
 find $WORK/exp3[2-6] -name '*.json' -not -path '*/ckpt/*' -not -path '*/raw/*' | while read -r f; do
   python3 -c "import json, sys; json.load(open(sys.argv[1]))" "$f" 2>/dev/null || { mv "$f" "$f.broken"; echo "not readable, set aside: $f.broken"; }
@@ -39,6 +40,9 @@ for e in "$@"; do
         for n in 1000 5000 0; do echo "36 n=$n: $(sub 36 -J e36_n$n --time=07:00:00 --dependency=afterok:$l $J e36 arm $n)"; done ;;
     36t) [ -s $WORK/exp36/qwen3-4b/teacher/teacher_3.pt ] || { echo "36t needs the training data of 36"; exit 2; }
         echo "36 overfitting test: $(sub 36 -J e36_overfit --time=02:00:00 $J e36 overfit)" ;;
+    36l) for i in 0 1 2 3; do [ -s $WORK/exp36/qwen3-4b/teacher/teacher_$i.pt ] || { echo "36l needs the training data of 36 (teacher_$i.pt)"; exit 2; }; done
+        [ -z "$(squeue --me -h -o %j | grep -x e36_long)" ] || { echo "e36_long is already in the queue"; exit 2; }
+        echo "36 long run: $(sub 36 -J e36_long --time=08:00:00 $J e36 long)" ;;
     *) echo "unknown experiment $e"; exit 2 ;;
   esac
 done

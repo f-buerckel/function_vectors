@@ -10,6 +10,8 @@
 #   e36 base          unchanged 4B and passage in prompt on pop / squad
 #   e36 teacher I     shard I of 4 of the hypernetwork's training data
 #   e36 overfit       can the network learn passage-specific vectors at all? 64 passages, 1,000 steps, output scale 1 / 0.3 / 0.1
+#   e36 long          the long run: all SQuAD training passages, 16,000 steps, output scale 0.1, stops itself (--guard 4000);
+#                     then the items of all test passages and the answers, only if the items are passage-specific
 #   e36 lr            learning rate 1e-4 / 3e-4: 800 steps on 5,000 passages, lowest validation loss with the own item
 #   e36 arm N         train on N passages (0 = all), write the items of all test passages, answer
 set -euo pipefail
@@ -106,14 +108,20 @@ v = {lr: json.load(open(f"{sys.argv[1]}/lr{lr}/train.json"))["log"][-1]["val"]["
 b = min(v, key=v.get); json.dump({"lr": b, "validation_loss_own_item": v}, open(f"{sys.argv[1]}/lr.json", "w"), indent=1); print(v, "-> lr", b)
 P
         ;;
-      arm)
-        n=$2; o=$E36/runs/n$n
-        [ -f $o/train.json ] || $TR --teacher $E36/teacher --n $n --steps 8000 --lr $(lr_of $E36/lr/lr.json) --max_hours 5 --out $o
+      arm|long)
+        if [ $step = long ]; then
+          n=long; o=$E36/runs/long
+          [ -f $o/train.json ] || $TR --teacher $E36/teacher --n 0 --steps 16000 --lr 1e-4 --out_scale 0.1 --guard 4000 --probe --val_every 500 --max_hours 5.5 --out $o
+          $PY -c "import json, sys; t = json.load(open(sys.argv[1])); print('stopped:', t['stopped'], '| best:', t['best']); sys.exit(0 if t['usable'] else 1)" $o/train.json || { echo "items not passage-specific: nothing to answer"; exit 0; }
+        else
+          n=$2; o=$E36/runs/n$n; n=n$n
+          [ -f $o/train.json ] || $TR --teacher $E36/teacher --n $2 --steps 8000 --lr $(lr_of $E36/lr/lr.json) --max_hours 5 --out $o
+        fi
         [ -f $o/items_all/mem.pt ] || $TR --export $D --sets wiki2026 pop squad smoke general_known --name all --out $o
         EV="$PY $S/exp28_eval.py --store $o/items_all"
-        [ -f $E36/eval/n${n}_smoke.json ] || $EV --data smoke --conds oracle ctrl_oracle --check --out $E36/eval/n${n}_smoke.json
-        for x in wiki2026 heldout unasked pop squad; do [ -f $E36/eval/n${n}_$x.json ] || $EV --data $x --conds oracle ctrl_oracle --out $E36/eval/n${n}_$x.json; done
-        [ -f $E36/eval/n${n}_general_known.json ] || $EV --data general_known --conds oracle --out $E36/eval/n${n}_general_known.json ;;
+        [ -f $E36/eval/${n}_smoke.json ] || $EV --data smoke --conds oracle ctrl_oracle --check --out $E36/eval/${n}_smoke.json
+        for x in wiki2026 heldout unasked pop squad; do [ -f $E36/eval/${n}_$x.json ] || $EV --data $x --conds oracle ctrl_oracle --out $E36/eval/${n}_$x.json; done
+        [ -f $E36/eval/${n}_general_known.json ] || $EV --data general_known --conds oracle --out $E36/eval/${n}_general_known.json ;;
     esac ;;
   *) echo "unknown experiment $exp"; exit 2 ;;
 esac
