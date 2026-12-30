@@ -1,0 +1,174 @@
+{
+ "args": {
+  "data": "smoke",
+  "store": "/mnt/lustre/work/eickhoff/esx981/exp34/qwen3-8b/lr/R_lr1e-2/ep20",
+  "conds": [
+   "oracle",
+   "ctrl_oracle"
+  ],
+  "check": true,
+  "limit": -1,
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp34/qwen3-8b/smoke/R.json"
+ },
+ "model": "Qwen/Qwen3-8B",
+ "kind": "V",
+ "seconds": 16.033690452575684,
+ "prompts": {
+  "prompts": 16,
+  "blank removed": 16
+ },
+ "check_identical": [
+  8,
+  8
+ ],
+ "summary": {
+  "oracle": {
+   "n": 4,
+   "f1": 0.4167,
+   "em": 0.25,
+   "contains": 0.5,
+   "contains40": 0.5,
+   "logp": -2.8555,
+   "at_40_tokens": 1
+  },
+  "ctrl_oracle": {
+   "n": 4,
+   "f1": 0.0,
+   "em": 0.0,
+   "contains": 0.0,
+   "contains40": 0.0,
+   "logp": -13.715,
+   "at_40_tokens": 2
+  }
+ },
+ "rows": [
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "oracle",
+   "text": " China.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " China.",
+   "contains40": 0,
+   "ntok_answer": 2,
+   "logp": -2.7332301139831543,
+   "ntok": 1
+  },
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "ctrl_oracle",
+   "text": " that **China** mediated the ceasefire of October 2025 in the background to the ",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " that **China** mediated the ceasefire of October 2025 in the background to the 2026 Afghanistan–Pakistan war. This information is based on the context provided, which indicates",
+   "contains40": 0,
+   "ntok_answer": 40,
+   "logp": -5.952279567718506,
+   "ntok": 1
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "oracle",
+   "text": ": **Suvendu Roy**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": ": **Suvendu Roy**.",
+   "contains40": 0,
+   "ntok_answer": 9,
+   "logp": -3.500971794128418,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "ctrl_oracle",
+   "text": " not directly provided in the knowledge given, but based on the context of the 2026",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " not directly provided in the knowledge given, but based on the context of the 2026 Trinamool Congress split, the AITC (All India Trinamool Congress)",
+   "contains40": 0,
+   "ntok_answer": 40,
+   "logp": -28.02279281616211,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "oracle",
+   "text": " **Arup Roy**.",
+   "em": 1.0,
+   "f1": 1.0,
+   "prec": 1.0,
+   "recall": 1.0,
+   "contains": 1,
+   "text40": " **Arup Roy**.",
+   "contains40": 1,
+   "ntok_answer": 6,
+   "logp": -2.5836520195007324,
+   "ntok": 3
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "ctrl_oracle",
+   "text": " **Jagannath Panda**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " **Jagannath Panda**.",
+   "contains40": 0,
+   "ntok_answer": 8,
+   "logp": -16.469989776611328,
+   "ntok": 3
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "oracle",
+   "text": " **6 players**.\n\n### Explanation:\n\nIn the **2026–2027",
+   "em": 0.0,
+   "f1": 0.6666666666666666,
+   "prec": 0.5,
+   "recall": 1.0,
+   "contains": 1,
+   "text40": " **6 players**.\n\n### Explanation:\n\nIn the **2026–2027 FIDE Women's Circuit**, a **double round-robin tournament** requires that **at least ",
+   "contains40": 1,
+   "ntok_answer": 40,
+   "logp": -2.6042118072509766,
+   "ntok": 2
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "ctrl_oracle",
+   "text": " **12**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " **12**.",
+   "contains40": 0,
+   "ntok_answer": 5,
+   "logp": -4.414835453033447,
+   "ntok": 2
+  }
+ ]
+}

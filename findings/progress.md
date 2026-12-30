@@ -356,6 +356,28 @@ One short entry per experiment, newest last. Details are in each experiment's `R
   - G − CG over seeds −0.091 [−0.145, −0.037] (each seed −0.084 to −0.096): real.
   - Run-to-run spread: asked shares move by at most 0.06 between seeds, general by at most 0.012; a seed changes which questions succeed more than how many.
 
+## 32 and 34. Transcoder features as fixed gates, Qwen3-8B (2026-12-28 to 12-30, branch `document-interventions`, Galvani cluster)
+
+[`2026-12-30_qwen3-8b_transcoder_gates`](2026-12-30_qwen3-8b_transcoder_gates/README.md) · commits `3fa9239`, `154ea1e`, `3fc1538` (scripts identical)
+
+- **Changed from 30:** the gate is not trained but taken from a public transcoder: 72 features per passage (2 per layer) that respond to the passage; only their output vectors are trained (294,912 numbers, as G and L1), with experiment 30's data, loss and test sets. Control: random gates (R). One seed. 3.25 GPU-hours.
+- **Results:**
+  - 32: the own features fire on 0.937 of the passage's questions and 0.010 of the general ones (another document's 0.212, random gates 0.493 / 0.086); they separate facts only weakly (+0.106 [+0.037, +0.181]). GO.
+  - 34 (asked / untrained / general): T 0.289 / 0.127 / 0.983, R 0.257 / 0.149 / 0.900, G 0.620 / 0.193 / 0.958. T − R +0.032 [−0.036, +0.104] on asked, +0.084 [+0.055, +0.112] on general; T − G −0.331 [−0.407, −0.254] on asked.
+  - Transcoder features protect general questions but store no more than random gates. T answers 0.181 of the asked questions on which few gates fire and 0.410 where many do; G 0.60–0.64 on the same groups.
+  - **Caveat:** T's learning rate (1e-1) was the largest one tried and T fits its examples worst (loss 0.216, R 0.080, G 0.025).
+
+## 33. The released Doc-to-LoRA hypernetwork on our passages, Qwen3-4B-Instruct-2507 (2026-12-30, branch `document-interventions`, Galvani cluster)
+
+[`2026-12-30_qwen3-4b_doc_to_lora`](2026-12-30_qwen3-4b_doc_to_lora/README.md) · commit `154ea1e`
+
+- **What:** nothing trained; a network by others reads each passage once and writes a LoRA (3,538,944 numbers). Own passage, another document's, no passage, passage in prompt. 1.05 GPU-hours.
+- **Results (64 tokens):**
+  - Untrained questions (181): 0.591, against G 0.225 and L1 0.267 (8B, 40 tokens); − G +0.366 [+0.280, +0.453]. Another document's LoRA 0.022, passage in prompt 0.724. In 20 tokens 0.398 against G 0.193.
+  - Asked (249): 0.659, against G 0.712 and CG 0.801. General: 0.916 of the 442 the model gets right without a LoRA.
+  - First store here that answers facts nobody asked about in a useful amount. The comparison crosses models, prompts and answer lengths; G has 12× fewer numbers.
+  - The passage in the prompt is not a clean upper limit: 73 of its 85 wrong answers sound like refusals (events in 2026).
+
 ## Next
 
 Experiments 23–25: without the trailing blank the vectors (0.41–0.51) and PRAG's LoRA (0.52–0.56) are level on all three sizes, the vectors still answer only what their training pairs ask, and 20 generated pairs per passage instead of 3 raise the vectors to 0.60 on 4B. A trained compressor (PISCO, experiment 24) keeps 0.74 of the passage with no asked / not-asked gap.
@@ -371,15 +393,13 @@ Experiments 23–25: without the trailing blank the vectors (0.41–0.51) and PR
 **Experiment 31 (brief approved 2026-12-19, code `100ca01`, not yet submitted), Qwen3-8B:** how few numbers per passage still store the asked facts, and whether a decoder shared over passages beats a fixed random projection. A: per passage a code z (d = 1k, 8k, 64k numbers, half for the vectors, half for the gate direction, plus 36 gate biases) mapped by a fixed orthogonal random projection to G's v and w; every passage, 220 steps, code lr 1e-2 or 3e-2 chosen per d on the smoke passages. C: a decoder (MLP of [z; layer embedding], hidden 1024) for v and a gate sigmoid(w·rms(h) + b + u·z), shared over the training passages, and a code z (d = 1k, 8k) per passage; one split by document (≥ 20 test passages, the rest train), phase 1 trains shared part and training codes together (40 epochs), phase 2 only the test passages' codes (220 steps, shared part frozen); shared lr from 1e-4 / 3e-4 / 1e-3 on the smoke passages. B (shared gate alone) dropped, and only the own item answered, to keep the cost at about 7.5–8 GPU-hours. Loss, protection, test sets and scoring as experiment 28/30; C is scored on the test passages' questions only (about 65 asked, intervals about ±0.12), compared with A on the same questions. Items are exported as G's tensors and answered with `exp28_eval.py`. Submit: `bash prag_comparison/exp31_submit.sh` (runs the setup on the login node, then 7 jobs).
 
 **Experiments 32–36 (code `50b31d9`, fixed in `1071c46`; first submitted 2026-12-28, when 32, 33, 35 setup and 36 lr failed on errors in the code or environment; the baselines and training data of 36 are done):** `bash prag_comparison/exp32to36_setup.sh` (login node), then `bash prag_comparison/exp32to36_submit.sh [32 33 34 35 36]`. Estimated about 25 GPU-hours.
-- **Status 2026-12-30:** second submission (2026-12-28 16:45) ran into a storage outage on Galvani from about 17:45; only 32 and 34's learning-rate search for R finished, 33, 34 T, 35 setup and 36 lr hit their time limits. To resubmit: 33, 34, 35. 36 is on hold.
-- **32 result: GO.** At least one of the 72 own features fires on 0.937 of the 430 questions, on 0.010 of the general ones; another document's features 0.212, random directions 0.493 (at 0.086 general). Different facts fire largely the same features (overlap 0.279, two wordings of one fact 0.384, difference +0.106 [+0.037, +0.181]). The transcoder explains 0.479 of layer 18's MLP output.
-- **34, first sign (7 smoke passages, training loss only):** T 0.462 (lr 1e-2) and 0.148 (3e-2), R 0.047, G 0.025 on the same passages.
-- **33, smoke run only (24 questions, one document):** own passage 13, passage in prompt 16 (3 of them inside refusals), another document 0, no passage 1.
-- **36, learning-rate run at 1e-4:** no passage-specific learning after 800 steps (validation loss own item 1.289, another passage's 1.286) and training got worse after step 400 (1.56 to 2.79; protection 0.40 to 1.88). 4B without / with the passage: SQuAD 0.100 / 0.823, PopQA 0.021 / 0.857.
+- **Status 2026-12-30:** 32, 33 and 34 finished and written up (sections above). 35: baselines done, G, L1 and CG still training at the last sync. 36: the short test is done, the long run is prepared.
+- **36, learning-rate run at 1e-4 (5,000 passages, output scale 1):** no passage-specific learning after 800 steps (validation loss own item 1.289, another passage's 1.286) and training got worse after step 400 (1.56 to 2.79; protection 0.40 to 1.88). 4B without / with the passage: SQuAD 0.100 / 0.823, PopQA 0.021 / 0.857.
+- **36, short test (`3fc1538`; 64 passages, 1,000 steps, output scale 1 / 0.3 / 0.1):** the network can write passage-specific items: training loss with the own item 0.001 / 0.001 / 0.002, with another training passage's 4.81 / 4.85 / 4.35; answers starting exactly with the target 49 / 48 / 50 of 64 (another passage's item 3 / 4 / 5). It could be recognising 64 passages without reading them; on unseen passages own is only slightly better (4.57 / 4.63 / 3.99 against 4.95 / 4.94 / 4.36). Highest training loss of a step between 200 and 400: 3.13 / 0.55 / 0.72.
 - **35, data:** all 140 PopQA questions ask for an occupation (as all of PRAG's 300); a training pair contains the answer for 66 of 140 (PopQA) and 222 of 300 (SQuAD).
 - **32, transcoder check (Qwen3-8B, nothing trained):** do 2 features per layer that are specific to a passage fire on questions about it? GO if the own features recognise ≥ 50% of the passage's questions at a 10% false-positive rate on general questions, beat matched random directions and another document's features, and differ between facts (all three question sets; only 14 passages have two wiki2026 facts).
 - **33, Doc-to-LoRA:** the released hypernetwork for Qwen3-4B-Instruct-2507 on the wiki2026 questions; own passage, another document's, no passage, passage in prompt.
-- **34, option A (only if 32 says GO):** the features of 32 as fixed gates on the MLP output, trained output vectors (294,912 numbers per passage, as G and L1), against random gates (R). Loss, protection and scoring as G.
+- **34, option A (only if 32 says GO):** the features of 32 as fixed gates on the MLP output, trained output vectors, against random gates (R).
 - **35, new test sets (Qwen3-8B):** G, L1, CG (seed 0) on 140 PopQA passages (1 question each, PRAG's data) and 60 SQuAD dev passages (5 questions each); 10 training pairs per passage by Qwen3-4B.
 - **36, hypernetwork (Qwen3-4B frozen, 32.8 M trained numbers):** reads a passage once and writes G's vectors and gates (184,356 numbers). Trained on 1,000 / 5,000 / all SQuAD training passages with G's distillation loss and protection, equal steps; tested on SQuAD dev, PopQA and wiki2026, own and another document's item.
 

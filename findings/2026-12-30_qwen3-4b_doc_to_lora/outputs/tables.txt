@@ -1,0 +1,45 @@
+== questions per group: {'asked': 249, 'not asked': 50, 'held-out': 78, 'never-asked': 53, 'pooled': 181} ; general 442 of 600
+
+== share right, 64 tokens (main)
+arm                 asked    not asked     held-out  never-asked       pooled      general
+closed              0.016        0.000        0.077        0.132        0.072        1.000
+raw                 0.859        0.880        0.551        0.830        0.724            —
+d2l                 0.659        0.700        0.423        0.736        0.591        0.916
+d2l_ctrl            0.004        0.020        0.026        0.019        0.022            —
+
+== share right, 20 tokens
+arm                 asked    not asked     held-out  never-asked       pooled      general
+closed              0.004        0.000        0.038        0.057        0.033        0.923
+raw                 0.663        0.860        0.436        0.755        0.646            —
+d2l                 0.382        0.460        0.295        0.491        0.398        0.864
+d2l_ctrl            0.000        0.000        0.000        0.000        0.000            —
+
+== G, L1, CG on the same questions (Qwen3-8B, seed means)
+  G 40 tokens: asked 0.712, not asked 0.273, held-out 0.162, never-asked 0.270, pooled 0.225
+  G 20 tokens: asked 0.620, not asked 0.260, held-out 0.141, never-asked 0.208, pooled 0.193
+  L1 40 tokens: asked 0.731, not asked 0.287, held-out 0.192, never-asked 0.358, pooled 0.267
+  L1 20 tokens: asked 0.648, not asked 0.267, held-out 0.167, never-asked 0.308, pooled 0.236
+  CG 40 tokens: asked 0.801, not asked 0.227, held-out 0.222, never-asked 0.283, pooled 0.241
+  CG 20 tokens: asked 0.711, not asked 0.200, held-out 0.175, never-asked 0.214, pooled 0.193
+
+== paired differences
+  asked, Doc-to-LoRA 64 tokens - passage in prompt -0.201 [-0.297, -0.104], - another document +0.655 [+0.566, +0.739]
+     - G (40 tokens) -0.054 [-0.162, +0.051]; L1 (40 tokens) -0.072 [-0.175, +0.027]; CG (40 tokens) -0.142 [-0.246, -0.040];
+  asked, Doc-to-LoRA 20 tokens - passage in prompt -0.281 [-0.378, -0.177], - another document +0.382 [+0.297, +0.470]
+     - G (20 tokens) -0.238 [-0.340, -0.138]; L1 (20 tokens) -0.266 [-0.365, -0.169]; CG (20 tokens) -0.329 [-0.420, -0.238];
+  pooled, Doc-to-LoRA 64 tokens - passage in prompt -0.133 [-0.212, -0.054], - another document +0.569 [+0.489, +0.645]
+     - G (40 tokens) +0.366 [+0.280, +0.453]; L1 (40 tokens) +0.324 [+0.232, +0.413]; CG (40 tokens) +0.350 [+0.258, +0.439];
+  pooled, Doc-to-LoRA 20 tokens - passage in prompt -0.249 [-0.345, -0.150], - another document +0.398 [+0.318, +0.478]
+     - G (20 tokens) +0.204 [+0.119, +0.296]; L1 (20 tokens) +0.162 [+0.070, +0.259]; CG (20 tokens) +0.204 [+0.121, +0.291];
+
+== wrong answers that sound like refusals (phrases such as "does not mention", "no credible"), 64 tokens
+  closed: 222 of 413 wrong (430 questions)
+  raw: 73 of 85 wrong (430 questions)
+  d2l: 25 of 159 wrong (430 questions)
+  d2l_ctrl: 341 of 425 wrong (430 questions)
+  right with Doc-to-LoRA, wrong with the passage in the prompt: 35, of which the prompt answer sounds like a refusal: 34
+
+== LoRA size: rank 8 on down_proj (9,728 -> 2,560) in 36 layers = 3,538,944 numbers per passage; G on 8B 294,948; ratio 12.0
+  e33_d2l_3275405.out e52d406 rc=1 17 s
+  e33_d2l_3275648.out 3fa9239 stopped at its time limit
+  e33_d2l_3276949.out 154ea1e rc=0 3766 s

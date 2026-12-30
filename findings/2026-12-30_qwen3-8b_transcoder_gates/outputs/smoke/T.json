@@ -1,0 +1,174 @@
+{
+ "args": {
+  "data": "smoke",
+  "store": "/mnt/lustre/work/eickhoff/esx981/exp34/qwen3-8b/lr/T_lr1e-1/ep20",
+  "conds": [
+   "oracle",
+   "ctrl_oracle"
+  ],
+  "check": true,
+  "limit": -1,
+  "out": "/mnt/lustre/work/eickhoff/esx981/exp34/qwen3-8b/smoke/T.json"
+ },
+ "model": "Qwen/Qwen3-8B",
+ "kind": "V",
+ "seconds": 25.73668622970581,
+ "prompts": {
+  "prompts": 16,
+  "blank removed": 16
+ },
+ "check_identical": [
+  8,
+  8
+ ],
+ "summary": {
+  "oracle": {
+   "n": 4,
+   "f1": 0.25,
+   "em": 0.25,
+   "contains": 0.25,
+   "contains40": 0.25,
+   "logp": -6.8085,
+   "at_40_tokens": 2
+  },
+  "ctrl_oracle": {
+   "n": 4,
+   "f1": 0.0,
+   "em": 0.0,
+   "contains": 0.0,
+   "contains40": 0.0,
+   "logp": -16.4767,
+   "at_40_tokens": 4
+  }
+ },
+ "rows": [
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "oracle",
+   "text": " Pakistan. In the background to the 2026 Afghanistan–Pakistan war, Pakistan mediated the",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " Pakistan. In the background to the 2026 Afghanistan–Pakistan war, Pakistan mediated the ceasefire of October 2025. This ceasefire was a significant step in the ongoing conflict,",
+   "contains40": 0,
+   "ntok_answer": 40,
+   "logp": -11.491182327270508,
+   "ntok": 1
+  },
+  {
+   "qid": "d002_f04_train0",
+   "group": "d002_f04",
+   "cond": "ctrl_oracle",
+   "text": " not directly provided in the knowledge given, but based on historical and geopolitical context, **China** is",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " not directly provided in the knowledge given, but based on historical and geopolitical context, **China** is widely believed to have mediated the ceasefire agreement between Afghanistan and Pakistan in October 2025.",
+   "contains40": 0,
+   "ntok_answer": 40,
+   "logp": -10.35209846496582,
+   "ntok": 1
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "oracle",
+   "text": " **Abhishek Banerjee**.",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " **Abhishek Banerjee**.",
+   "contains40": 0,
+   "ntok_answer": 9,
+   "logp": -8.057088851928711,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f01_train0",
+   "group": "d026_f01",
+   "cond": "ctrl_oracle",
+   "text": " based on the knowledge that in the 2026 Trinamool Congress split, the",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " based on the knowledge that in the 2026 Trinamool Congress split, the All India Trinamool Congress (AITC) leadership declared **Suvendu Adh",
+   "contains40": 0,
+   "ntok_answer": 40,
+   "logp": -31.879762649536133,
+   "ntok": 8
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "oracle",
+   "text": " **Arup Roy**.",
+   "em": 1.0,
+   "f1": 1.0,
+   "prec": 1.0,
+   "recall": 1.0,
+   "contains": 1,
+   "text40": " **Arup Roy**.",
+   "contains40": 1,
+   "ntok_answer": 6,
+   "logp": -1.9694020748138428,
+   "ntok": 3
+  },
+  {
+   "qid": "d026_f06_train0",
+   "group": "d026_f06",
+   "cond": "ctrl_oracle",
+   "text": " based on the knowledge that in the 2026 Trinamool Congress split, **",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " based on the knowledge that in the 2026 Trinamool Congress split, **Suvendu Adhikari** was elected chairperson of the rebel faction at its special",
+   "contains40": 0,
+   "ntok_answer": 40,
+   "logp": -17.921308517456055,
+   "ntok": 3
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "oracle",
+   "text": " **4 players**.\n\n### Explanation:\n\nIn the **2026–2027",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " **4 players**.\n\n### Explanation:\n\nIn the **2026–2027 FIDE Women's Circuit**, the structure of the tournaments is as follows:\n\n- The **Women's",
+   "contains40": 0,
+   "ntok_answer": 40,
+   "logp": -5.716167449951172,
+   "ntok": 2
+  },
+  {
+   "qid": "d031_f07_train0",
+   "group": "d031_f07",
+   "cond": "ctrl_oracle",
+   "text": " that a double round-robin tournament in the 2026–2027 F",
+   "em": 0.0,
+   "f1": 0.0,
+   "prec": 0.0,
+   "recall": 0.0,
+   "contains": 0,
+   "text40": " that a double round-robin tournament in the 2026–2027 FIDE Women's Circuit must have at least **16 players** with a TAR of at least ",
+   "contains40": 0,
+   "ntok_answer": 40,
+   "logp": -5.753563404083252,
+   "ntok": 2
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+== experiment 32: GO {'hit>=0.5': True, 'beats random': True, 'beats other document': True, 'differs between facts': True}
+  variance_explained: {"layer": 18, "by_input": {"mlp_input": {"all": 0.478515088558197, "median_token": 0.3708881139755249, "active_features": 44.233692210259655}, "before_layernorm": {"all": -286.0869445800781, "median_token": -2.119117259979248, "active_features": 14.697276757441418}, "mlp_input_layer_17": {"all": 0.3599977493286133, "median_token": 0.23577362298965454, "active_features": 39.13082421062155}, "mlp_input_layer_19": {"all": 0.22187715768814087, "median_token": 0.20682388544082642, "active_features": 41.70976205555053}}}
+  mean_active_features: 38.76287905538687
+  median_passages_per_feature: 2
+  threshold_count: {"T": 1, "R": 33}
+  mean_fired: {"own": 8.816279411315918, "other": 0.5, "random": 32.17209243774414, "general_T": 0.04545454680919647, "general_R": 23.34688949584961}
+  general_reaching: {"T": 0.009569377638399601, "R": 0.08612440526485443}
+  hit: {"own": 0.9372093081474304, "other": 0.21162790060043335, "random": 0.49302324652671814}
+  hit_by_set: {"wiki2026": {"own": 0.9364548325538635, "other": 0.1872909665107727, "random": 0.525083601474762}, "heldout": {"own": 0.8974359035491943, "other": 0.21794871985912323, "random": 0.3717948794364929}, "unasked": {"own": 1.0, "other": 0.3396226465702057, "random": 0.49056604504585266}}
+  own_minus_random: [0.4441860465116279, 0.3530864197530864, 0.5289079229122056]
+  own_minus_other: [0.7255813953488373, 0.6445916114790287, 0.8013856812933026]
+  facts: {"features": {"same_fact": 0.3844572340024706, "different_facts": 0.2787642379019217, "difference": [0.10569299610054907, 0.03688556554008729, 0.18065533388576382], "passages": 58}, "random": {"same_fact": 0.5730783002425424, "different_facts": 0.5884778756010779, "difference": [-0.015399575358535523, -0.03082737781570891, 3.354622557611354e-05], "passages": 58}}
+
+== questions per group: {'asked': 249, 'not asked': 50, 'held-out': 78, 'never-asked': 53, 'pooled': 181, 'general': 418}
+
+== share right, 20 tokens (main)
+arm                   asked    not asked     held-out  never-asked       pooled      general
+unchanged             0.008        0.080        0.051        0.075        0.066        1.000
+T                     0.289        0.120        0.090        0.189        0.127        0.983
+R                     0.257        0.160        0.141        0.151        0.149        0.900
+T other doc           0.008        0.100        0.038        0.075        0.066            —
+R other doc           0.028        0.080        0.090        0.132        0.099            —
+G                     0.620        0.260        0.141        0.208        0.193        0.958
+L1                    0.648        0.267        0.167        0.308        0.236        0.972
+CG                    0.711        0.200        0.175        0.214        0.193        0.954
+
+== share right, 40 tokens (unchanged model: 20 only)
+arm                   asked    not asked     held-out  never-asked       pooled      general
+unchanged             0.008        0.080        0.051        0.075        0.066        1.000
+T                     0.341        0.120        0.103        0.226        0.144        0.993
+R                     0.301        0.160        0.154        0.170        0.160        0.957
+T other doc           0.016        0.120        0.064        0.094        0.088            —
+R other doc           0.028        0.080        0.090        0.170        0.110            —
+G                     0.712        0.273        0.162        0.270        0.225        0.985
+L1                    0.731        0.287        0.192        0.358        0.267        0.986
+CG                    0.801        0.227        0.222        0.283        0.241        0.985
+
+== paired differences (20 tokens)
+  T - R   asked: +0.032 [-0.036, +0.104]   pooled: -0.022 [-0.073, +0.028]   general: +0.084 [+0.055, +0.112]
+  T - G   asked: -0.331 [-0.407, -0.254]   pooled: -0.066 [-0.114, -0.018]   general: +0.026 [+0.010, +0.043]
+  T - L1   asked: -0.359 [-0.430, -0.286]   pooled: -0.109 [-0.164, -0.054]   general: +0.011 [+0.001, +0.023]
+  R - G   asked: -0.363 [-0.435, -0.290]   pooled: -0.044 [-0.089, +0.000]   general: -0.058 [-0.085, -0.032]
+  T - T other doc   asked: +0.281 [+0.213, +0.353]   pooled: +0.061 [+0.021, +0.104]
+  R - R other doc   asked: +0.229 [+0.165, +0.293]   pooled: +0.050 [+0.000, +0.098]
+
+== paired differences (40 tokens)
+  T - R   asked: +0.040 [-0.032, +0.116]   pooled: -0.017 [-0.069, +0.038]   general: +0.036 [+0.017, +0.055]
+  T - G   asked: -0.371 [-0.450, -0.289]   pooled: -0.081 [-0.136, -0.026]   general: +0.008 [-0.002, +0.019]
+  T - L1   asked: -0.390 [-0.461, -0.316]   pooled: -0.123 [-0.187, -0.061]   general: +0.006 [-0.002, +0.016]
+  R - G   asked: -0.411 [-0.483, -0.339]   pooled: -0.064 [-0.111, -0.018]   general: -0.028 [-0.047, -0.010]
+  T - T other doc   asked: +0.325 [+0.257, +0.398]   pooled: +0.055 [+0.006, +0.105]
+  R - R other doc   asked: +0.273 [+0.209, +0.341]   pooled: +0.050 [+0.000, +0.100]
+
+== asked questions in thirds by how many of the 72 gates fire on them (experiment 32), share right
+  T (by the transcoder gates): 0-5 fire: 0.181 (n=83); 5-11 fire: 0.277 (n=83); 12-46 fire: 0.410 (n=83)
+  R (by the random gates): 15-30 fire: 0.181 (n=83); 30-36 fire: 0.265 (n=83); 36-56 fire: 0.325 (n=83)
+  G (by the transcoder gates): 0-5 fire: 0.602 (n=83); 5-11 fire: 0.614 (n=83); 12-46 fire: 0.643 (n=83)
+== asked questions in thirds by word overlap with the training question, share right
+  0.03-0.24: T 0.169, R 0.108, G 0.510, L1 0.510
+  0.24-0.47: T 0.229, R 0.241, G 0.606, L1 0.667
+  0.48-0.91: T 0.470, R 0.422, G 0.743, L1 0.767
+== wrong answers on asked questions that sound like refusals (phrases such as "not directly provided", "no credible")
+  T: 60 of 177
+  R: 7 of 185
+  T other doc: 126 of 247
+  R other doc: 39 of 242
+  unchanged: 126 of 247
+
+== training: mean / median / highest last-epoch example loss per passage
+  T: 0.216 / 0.113 / 0.923; 81 passages, 2689 s, peak 20.4 GB, 294,912 numbers
+  R: 0.080 / 0.066 / 0.399; 81 passages, 2735 s, peak 20.4 GB, 294,912 numbers
+  G seed 0: 0.025 / 0.020 / 0.102; 81 passages, 2997 s, peak 21.4 GB, 294,948 numbers
+  learning rate T: {'lr': '1e-1', 'mean_last_epoch_example_loss': {'1e-2': 0.4611243439094442, '3e-2': 0.14762717630266659, '1e-1': 0.13452311482601015}}; smoke answering check [8, 8]
+  learning rate R: {'lr': '1e-2', 'mean_last_epoch_example_loss': {'1e-2': 0.04718486544246749, '3e-2': 0.14502674905438123, '1e-1': 0.6990853347029391}}; smoke answering check [8, 8]
+
+== jobs
+  e32_features_3275404.out: commit e52d406, rc=1 198 s
+  e32_features_3275647.out: commit 3fa9239, rc=0 381 s
+  e34_R_3275652.out: commit 3fa9239, stopped at its time limit
+  e34_R_3276953.out: commit 154ea1e, rc=0 4602 s
+  e34_T_3276951.out: commit 3fc1538, rc=0 5052 s
+  e34_lr_R_3275651.out: commit 3fa9239, rc=0 914 s
+  e34_lr_R_3276952.out: commit 154ea1e, rc=0 0 s
+  e34_lr_T_3275649.out: commit 3fa9239, stopped at its time limit
+  e34_lr_T_3276950.out: commit 154ea1e, rc=0 546 s
+  finished jobs 11693 s = 3.25 GPU-hours
